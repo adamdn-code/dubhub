@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T06:47",
+ "updated": "2026-11-28T23:15",
  "events": [
   {
    "id": "DgGkMHCEd0g-0",
@@ -466,6 +466,30 @@
    "posts": 1
   },
   {
+   "id": "DgLuA1ekhdK-0",
+   "title": "Boxing Tryouts",
+   "type": "Club",
+   "host": "UW BOXING (@huskyboxing)",
+   "where": null,
+   "pos": null,
+   "date": "2026-11-30",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgLuA1ekhdK/",
+   "source": "instagram",
+   "description": "TRYOUTS CONTINUE NOV 30",
+   "image": "/ig/posts/DgLuA1ekhdK.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgLuA1ekhdK": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgGdzOSyU1O-0",
    "title": "Mini Conchas Fundraiser",
    "type": "Food",
@@ -770,6 +794,33 @@
    "comments": null,
    "post_counts": {
     "Dfk3-FPkrol": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgRs9SkMDvV-0",
+   "title": "FDE Speaker Panel",
+   "type": "Club",
+   "host": "BITS at UW (@bitsatuw)",
+   "where": "PCAR 390",
+   "pos": [
+    47.65909,
+    -122.30867
+   ],
+   "date": "2026-12-01",
+   "start": "17:30",
+   "end": "18:30",
+   "url": "https://www.instagram.com/p/DgRs9SkMDvV/",
+   "source": "instagram",
+   "description": "Come join BITS, Product Space, and CrossCountry Consulting for an FDE Speaker Panel! This hot emerging field is where consultants work directly with clients to implement real solutions. \n\nPlease note that the location will be different for this week’s meeting. RSVP through the link in bio and we hope to see you there!\n\n📅 Tuesday, December 1st\n⏰ 5:30 – 6:30 PM\n📍 PCAR 390",
+   "image": "/ig/posts/DgRs9SkMDvV.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgRs9SkMDvV": [
      null,
      null
     ]
@@ -1411,6 +1462,57 @@
    "posts": 1
   },
   {
+   "id": "DgQwyRGx_ol-0",
+   "title": "Marketing & Tech Panel",
+   "type": "Club",
+   "host": "American Marketing Association (@uw_ama)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-02",
+   "start": "18:30",
+   "end": "19:30",
+   "url": "https://www.instagram.com/p/DgQwyRGx_ol/",
+   "source": "instagram",
+   "description": "Happy Friendsgiving from AMA! 🍁🫶\n\nWe hope you all have enjoyed spending time with your friends and family during this Thanksgiving season. AMA’s Executive Board celebrated by coming together for a beautiful Friendsgiving hosted by Co-President Serina Su, where lots of treats, fun memories, and stories of gratitude were shared! 🥧\n\nWe can’t wait to see you all again on campus for our Marketing & Tech Panel this upcoming Wednesday from 6:30-7:30 PM 💻🧡",
+   "image": "/ig/posts/DgQwyRGx_ol.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgQwyRGx_ol": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgQTNqHp1wV-0",
+   "title": "Marketing & Tech Speaker Panel",
+   "type": "Club",
+   "host": "American Marketing Association (@uw_ama)",
+   "where": "PACCAR 390",
+   "pos": [
+    47.65909,
+    -122.30867
+   ],
+   "date": "2026-12-02",
+   "start": "18:30",
+   "end": "19:30",
+   "url": "https://www.instagram.com/p/DgQTNqHp1wV/",
+   "source": "instagram",
+   "description": "Get a glimpse into the marketing & tech world! 📱📌\n\nJoin us for next week’s speaker meeting to hear from marketing professionals in the tech industry. This is a great opportunity to explore the rapidly evolving intersection of marketing and technology, gain insights into industry trends, and discover potential career paths. 💡\n\n🗓️Mark your calendar: \nWednesday, December 2nd\n6:30-7:30 PM\nPACCAR 390\n\n*This panel is exclusive to paid AMA members. Not a member yet? Check out the link in our bio to join!",
+   "image": "/ig/posts/DgQTNqHp1wV.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgQTNqHp1wV": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "hl-375374",
    "title": "Large Group",
    "type": "Club",
@@ -1444,6 +1546,54 @@
    "comments": null,
    "post_counts": {
     "DgDqB6ykl-6": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgTcExCBF2I-0",
+   "title": "We Are Everywhere Screening",
+   "type": "Club",
+   "host": "LUX: Film Production Club (@uwluxvideo)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-02",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgTcExCBF2I/",
+   "source": "instagram",
+   "description": "Come see We Are Everywhere directed by Abbey Swiedom at our fall quarter screening this coming Wednesday! Ticket link is in our bio!\n\n\"When a college student’s best friend disappears, her growing suspicions about her charming boyfriend threaten to unravel their seemingly perfect romance.\"",
+   "image": "/ig/posts/DgTcExCBF2I.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgTcExCBF2I": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgRFHIhJiFR-0",
+   "title": "Arcana XIII Screening",
+   "type": "Club",
+   "host": "LUX: Film Production Club (@uwluxvideo)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-02",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgRFHIhJiFR/",
+   "source": "instagram",
+   "description": "Come see Arcana XIII directed by Guinevere Drewery at out fall quarter screening this coming Wednesday!\n \n\"When a woman draws the Death card, she becomes determined to defy fate. But what if the ending she’s fighting was the fresh start she needed all along?\"",
+   "image": "/ig/posts/DgRFHIhJiFR.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgRFHIhJiFR": [
      null,
      null
     ]
@@ -1748,6 +1898,33 @@
    "description": "Meet at Fridays at 3pm in the Asian Languages & Literature Department Lounge (M218) of Gowen Hall. All are welcome!",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_625493_quillauchina2542574_1920jpg_97356529-b868-49c1-9194-fb50579f127b_1016184932.jpeg",
    "rsvps": 0
+  },
+  {
+   "id": "DgTKwocThIt-0",
+   "title": "GeoClub Winter Party",
+   "type": "Food",
+   "host": "UW ESS Geoclub (@uwessgeoclub)",
+   "where": "JHN 162",
+   "pos": [
+    47.65442,
+    -122.30875
+   ],
+   "date": "2026-12-04",
+   "start": "16:30",
+   "end": "19:00",
+   "url": "https://www.instagram.com/p/DgTKwocThIt/",
+   "source": "instagram",
+   "description": "THIS FRIDAY!! Come and bring your friends to our annual winter party!! Eat awesome food, win cool prizes, and hang out with GeoClub, ESS grad students, and ESS faculty! All proceeds will help GeoClub fundraise for our spring trip! See you there!! 🪨❄️🎉",
+   "image": "/ig/posts/DgTKwocThIt.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgTKwocThIt": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
   },
   {
    "id": "DgGJ2UkPCty-0",
@@ -2167,6 +2344,37 @@
     ]
    },
    "posts": 1
+  },
+  {
+   "id": "DgQXTwCvEsJ-0",
+   "title": "Hounds of Music Concert",
+   "type": "Club",
+   "host": "Hounds of Music at UW (@uwhounds)",
+   "where": "Ethnic Cultural Theater",
+   "pos": [
+    47.65514,
+    -122.31419
+   ],
+   "date": "2026-12-05",
+   "start": "19:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgQXTwCvEsJ/",
+   "source": "instagram",
+   "description": "see you at the Ethnic Cultural Theater on Saturday, Dec. 5th @ 7PM (DOORS OPEN 6:45) for our CONCERTTTTT!!! BE THERE OR BE SQUARE",
+   "image": "/ig/posts/DgQXTwCvEsJ.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgQXTwCvEsJ": [
+     null,
+     null
+    ],
+    "DgQWSm5D3hA": [
+     null,
+     null
+    ]
+   },
+   "posts": 2
   },
   {
    "id": "DgQxS-kSOVa-0",

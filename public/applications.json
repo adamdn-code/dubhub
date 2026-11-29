@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T06:46",
+ "updated": "2026-11-28T23:12",
  "applications": [
   {
    "id": "DgJRyk-Gv7n",
@@ -36,6 +36,18 @@
    "posted": "2026-11-12",
    "logo": "/ig/clubs/uwcostumeclub.jpg",
    "category": "Arts"
+  },
+  {
+   "id": "DgLuA1ekhdK",
+   "host": "UW BOXING (@huskyboxing)",
+   "for": "Boxing tryouts",
+   "kind": "Auditions & tryouts",
+   "deadline": "2026-11-30",
+   "link": null,
+   "post": "https://www.instagram.com/p/DgLuA1ekhdK/",
+   "posted": "2026-11-25",
+   "logo": "/ig/clubs/huskyboxing.jpg",
+   "category": "Sports"
   },
   {
    "id": "DevbqCqFMXr",
@@ -384,6 +396,18 @@
    "posted": "2026-11-24",
    "logo": "/ig/clubs/washingtonyachtclub.jpg",
    "category": "Sports"
+  },
+  {
+   "id": "DgNzxnluYfD",
+   "host": "Undergraduate Theatre Society @ University of Washington (@uw_uts)",
+   "for": "Crew positions",
+   "kind": "Team & staff",
+   "deadline": null,
+   "link": "http://linktr.ee/uwuts/",
+   "post": "https://www.instagram.com/p/DgNzxnluYfD/",
+   "posted": "2026-11-26",
+   "logo": "/ig/clubs/uw_uts.jpg",
+   "category": "Arts"
   }
  ]
 }

@@ -148,10 +148,10 @@
    "instagram": "https://www.instagram.com/uw_ama/",
    "website": "https://linktr.ee/uw.ama",
    "category": "Business",
-   "about": "Student organization focused on marketing and networking.",
-   "description": "The American Marketing Association at UW connects students with marketing professionals through events like networking mixers and trend discussions. Members share hot takes on campaigns and learn from industry speakers, fostering a community of future marketers.",
+   "about": "Student chapter exploring marketing trends and networking with professionals.",
+   "description": "AMA brings students into the world of marketing with speaker series, networking mixers, and themed events like Marketing & Mocktails. It’s a place to explore the intersection of marketing and technology.",
    "logo": "/ig/clubs/uw_ama.jpg",
-   "last_event": "2026-11-24",
+   "last_event": "2026-12-02",
    "fields": [
     "Business"
    ]
@@ -251,8 +251,8 @@
    "instagram": "https://www.instagram.com/uwarmyrotc/",
    "website": "http://linktr.ee/uwarmyrotc",
    "category": "Service",
-   "about": "Army ROTC program developing future military leaders at UW.",
-   "description": "UW Army ROTC builds leadership and mentorship among cadets, highlighting members and participating in campus events like Salute to Service. The program celebrates its community and prepares students for Army commissions.",
+   "about": "Army ROTC program developing leadership and military skills for students.",
+   "description": "UW Army ROTC develops student leaders through military training, mentorship, and community service. The program honors alumni and cadet achievements while preparing future officers.",
    "logo": "/ig/clubs/uwarmyrotc.jpg",
    "last_event": "2026-11-28",
    "fields": []
@@ -592,13 +592,12 @@
    "instagram": "https://www.instagram.com/bitsatuw/",
    "website": "https://linktr.ee/uwbits",
    "category": "Business",
-   "about": "Student group blending business and technology skills.",
-   "description": "BITS empowers students at the intersection of business and technology through networking socials, study sessions, and skill‑building workshops. Join to collaborate with peers, learn tools like SQL, and gain career insights.",
+   "about": "Student group linking business and tech for networking and skill-building.",
+   "description": "BITS connects business and tech students through panels, study socials, and fun events like boba nights. Join to network, learn from professionals, and collaborate on projects.",
    "logo": "/ig/clubs/bitsatuw.jpg",
-   "last_event": "2026-11-30",
+   "last_event": "2026-12-01",
    "fields": [
     "Business",
-    "Engineering",
     "Computing & Math"
    ]
   },
@@ -1054,6 +1053,20 @@
    ]
   },
   {
+   "name": "ESS GeoClub at UW",
+   "handle": "uwessgeoclub",
+   "instagram": "https://www.instagram.com/uwessgeoclub/",
+   "website": "https://linktr.ee/essgeoclub",
+   "category": "Academic",
+   "about": "Student geoscience club offering hikes, events, and fundraisers.",
+   "description": "The ESS Geoclub brings together students interested in geology through hikes, social events, and fundraisers. Members meet weekly, explore local terrain, and raise money for trips and activities.",
+   "logo": "/ig/clubs/uwessgeoclub.jpg",
+   "last_event": "2026-12-04",
+   "fields": [
+    "Sciences"
+   ]
+  },
+  {
    "name": "Ethnic Cultural Center",
    "handle": "uw_ecc",
    "instagram": "https://www.instagram.com/uw_ecc/",
@@ -1351,10 +1364,10 @@
    "instagram": "https://www.instagram.com/uwhounds/",
    "website": "https://www.tiktok.com/@hounds.of.music?_t=8qVJUwebwD8&_r=1",
    "category": "Arts",
-   "about": "Co‑ed a cappella group performing, hosting events, and taking gig bookings.",
-   "description": "Hounds of Music is a co‑ed a cappella group that performs on campus and accepts gig bookings. They keep members updated with events and leadership introductions.",
+   "about": "Co‑ed a cappella group performing concerts and booking campus gigs.",
+   "description": "Hounds of Music is a co‑ed a cappella group that performs concerts and welcomes bookings for campus events. They share updates about performances and invite friends to join the fun.",
    "logo": "/ig/clubs/uwhounds.jpg",
-   "last_event": "2026-11-28",
+   "last_event": "2026-12-05",
    "fields": [
     "Arts & Humanities"
    ]
@@ -1538,7 +1551,7 @@
    "website": "https://www.tickettailor.com/events/washingtonicehockey",
    "category": "Sports",
    "about": "Men’s ice hockey team representing UW in collegiate competition.",
-   "description": "The Washington Men’s Ice Hockey Instagram shares game updates and highlights as the Huskies compete in the season. Follow for scores, player moments, and upcoming matchups against regional rivals.",
+   "description": "Washington Men’s Ice Hockey competes in the collegiate season, drawing fans to home games and celebrating player milestones. Catch the Huskies on the ice this winter.",
    "logo": "/ig/clubs/uw_icehockey.jpg",
    "last_event": "2026-12-12",
    "fields": []
@@ -1730,8 +1743,8 @@
    "instagram": "https://www.instagram.com/gh_nupes/",
    "website": "https://fundraising.stjude.org/site/TR/TAEvents/Events?px=7192659&pg=personal&fr_id=158992",
    "category": "Greek Life",
-   "about": "Kappa Alpha Psi fraternity fostering brotherhood and leadership.",
-   "description": "The Gamma Eta chapter of Kappa Alpha Psi at UW hosts panels on mental health and celebrates new members. Brotherhood activities blend tradition with community engagement.",
+   "about": "Kappa Alpha Psi fraternity chapter focusing on brotherhood and service.",
+   "description": "Kappa Alpha Psi’s Gamma Eta Chapter builds brotherhood through service, leadership, and community events. They host panels on mental health and give back during the holiday season.",
    "logo": "/ig/clubs/gh_nupes.jpg",
    "last_event": "2026-12-08",
    "fields": []
@@ -1836,10 +1849,10 @@
    "instagram": "https://www.instagram.com/uwluxvideo/",
    "website": "http://linktr.ee/uwluxvideo",
    "category": "Arts",
-   "about": "Student film club that meets weekly to make and discuss movies.",
-   "description": "LUX is UW's film production club where students collaborate on short films and learn filmmaking skills. Weekly meetings include directing workshops, talk shows, and opportunities to work on set.",
+   "about": "Student film club that meets weekly to make and screen movies.",
+   "description": "LUX is UW’s film production club where students collaborate to create short films and host screenings. Weekly meetings let members pitch ideas, shoot, and edit together.",
    "logo": "/ig/clubs/uwluxvideo.jpg",
-   "last_event": "2026-11-18",
+   "last_event": "2026-12-02",
    "fields": [
     "Arts & Humanities"
    ]
@@ -2261,8 +2274,8 @@
    "instagram": "https://www.instagram.com/uwpkmn/",
    "website": "http://linktr.ee/uwpkmn",
    "category": "Gaming",
-   "about": "Campus club for Pokémon fans offering tournaments, meetups, and games.",
-   "description": "The Pokémon Trainer Club brings together UW students who love Pokémon for tournaments, concerts, and creative activities. Their Instagram promotes game nights, art features, and lively meet‑ups.",
+   "about": "Club for Pokémon fans hosting tournaments, meetups, and art showcases.",
+   "description": "The Pokémon Trainer Club gathers fans for tournaments, game nights, and creative art showcases. Activities include live concerts, board‑game sessions, and community art features.",
    "logo": "/ig/clubs/uwpkmn.jpg",
    "discord": "https://discord.gg/PHgz2hWk8C",
    "discord_server": "Pokemon Trainer Club @ UW",
@@ -3068,8 +3081,8 @@
    "instagram": "https://www.instagram.com/uw_uts/",
    "website": "http://linktr.ee/uwuts/",
    "category": "Arts",
-   "about": "Student theatre group producing inclusive productions for undergrads.",
-   "description": "UTS creates equitable learning opportunities and stages plays like Antigone and Trouble in Mind for the UW community. Rehearsal photos and ticket info showcase their collaborative, student‑run performances.",
+   "about": "Student‑run theatre group providing inclusive productions and learning.",
+   "description": "UTS creates inclusive theatre experiences for undergraduates, producing shows and offering crew and acting opportunities. Auditions, rehearsals, and performances are open to all students.",
    "logo": "/ig/clubs/uw_uts.jpg",
    "last_event": "2026-11-22",
    "fields": [
@@ -3131,16 +3144,30 @@
    ]
   },
   {
+   "name": "UW BOXING",
+   "handle": "huskyboxing",
+   "instagram": "https://www.instagram.com/huskyboxing/",
+   "website": "https://docs.google.com/forms/d/13rH6tRJ3FBy3-W5U4RNX8Ki9-l9MBl5dkwrKyH9j1T4/viewform?edit_requested=true",
+   "category": "Sports",
+   "about": "UW Husky Boxing Team competing and training together.",
+   "description": "The Husky Boxing Team trains and competes together, fostering pride and teamwork. Tryouts are open for new members to join the squad.",
+   "logo": "/ig/clubs/huskyboxing.jpg",
+   "last_event": "2026-11-30",
+   "fields": []
+  },
+  {
    "name": "UW Counseling Center",
    "handle": "uwcounseling",
    "instagram": "https://www.instagram.com/uwcounseling/",
    "website": "https://linktr.ee/uwcounseling",
    "category": "Service",
-   "about": "Provides mental health counseling and resources for UW students.",
-   "description": "UW Counseling Center offers confidential mental‑health counseling and shares tips for wellbeing. Their Instagram shares supportive messages about holidays, identity, and navigating tough conversations.",
+   "about": "Provides mental health counseling services to UW Seattle students.",
+   "description": "The UW Counseling Center offers confidential mental‑health counseling and resources for Huskies. Their Instagram shares supportive reminders, holiday self‑care tips, and information about safe spaces for transgender and other students.",
    "logo": "/ig/clubs/uwcounseling.jpg",
    "last_event": "2026-11-19",
-   "fields": []
+   "fields": [
+    "Health"
+   ]
   },
   {
    "name": "UW GWSS RSO",

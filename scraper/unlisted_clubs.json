@@ -4173,6 +4173,12 @@
    "post by @uwtridelta"
   ]
  },
+ "momentumclimbingseattle": {
+  "status": "new",
+  "found": [
+   "post by @climbuw"
+  ]
+ },
  "monique_copado": {
   "status": "new",
   "found": [
@@ -6557,7 +6563,8 @@
  "uw_football": {
   "status": "not",
   "found": [
-   "post by @washingtonmensgymnastics"
+   "post by @washingtonmensgymnastics",
+   "post by @uwalphachi"
   ],
   "name": "Washington Football",
   "why": "doesn't say UW",
@@ -7253,6 +7260,17 @@
   "latest": "2026-05-22",
   "checked": "2026-11-19",
   "why": "event account, not a standing club"
+ },
+ "uwoceanography": {
+  "status": "not",
+  "found": [
+   "post by @uwrov"
+  ],
+  "name": "UW School of Oceanography",
+  "bio": "Community activity within the School of Oceanography at the University of Washington Seattle\nTag us to be featured!",
+  "latest": "2026-11-26",
+  "checked": "2026-11-28",
+  "why": "department account"
  },
  "uwpoe": {
   "status": "not",

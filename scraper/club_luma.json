@@ -11,7 +11,7 @@
    "status": "club",
    "club": "cseed (@cseeduw)",
    "why": "matches a club DubHub knows",
-   "checked": "2026-11-19"
+   "checked": "2026-11-28"
   },
   "cal-4sCzh3E6Dr5ORFx": {
    "name": "Haulvana",
@@ -315,6 +315,16 @@
    "start": "2026-12-01",
    "by": [
     "Claude Builder Club @ UW (@claude.uofwa)"
+   ]
+  },
+  "ob230jhm": {
+   "kind": "event",
+   "event": "evt-EnrCNE5SnAWt73x",
+   "calendar": "cal-wo0hC1fb640GqRN",
+   "personal": false,
+   "start": "2026-12-03",
+   "by": [
+    "cseed (@cseeduw)"
    ]
   }
  }

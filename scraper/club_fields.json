@@ -316,7 +316,7 @@
 "fields": [
 "Business"
 ],
-"from": "American Marketing Association, UW Chapter|Student organization focused on marketing and networking."
+"from": "American Marketing Association, UW Chapter|Student chapter exploring marketing trends and networking with professionals."
 },
 "americanmedicalwomensassociationatuwsomgraduate": {
 "fields": [
@@ -487,7 +487,7 @@
 },
 "armyrotc": {
 "fields": [],
-"from": "ARMY ROTC at UW|Army ROTC program developing future military leaders at UW."
+"from": "ARMY ROTC at UW|Army ROTC program developing leadership and military skills for students."
 },
 "artificialintelligencestudentcollective": {
 "fields": [
@@ -1837,7 +1837,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "ESS GeoClub at UW|Our goal is to encourage personal, academic, and professional interest in geology and all related disciplines by…"
+"from": "ESS GeoClub at UW|Student geoscience club offering hikes, events, and fundraisers."
 },
 "esteam": {
 "fields": [
@@ -2454,7 +2454,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Hounds of Music A Cappella|Co‑ed a cappella group performing, hosting events, and taking gig bookings."
+"from": "Hounds of Music A Cappella|Co‑ed a cappella group performing concerts and booking campus gigs."
 },
 "huapsychologyclub": {
 "fields": [
@@ -3081,7 +3081,7 @@
 },
 "kappaalphapsiincgammaeta": {
 "fields": [],
-"from": "Kappa Alpha Psi Inc. Gamma Eta Chapter|Kappa Alpha Psi fraternity fostering brotherhood and leadership."
+"from": "Kappa Alpha Psi Inc. Gamma Eta Chapter|Kappa Alpha Psi fraternity chapter focusing on brotherhood and service."
 },
 "kappaalphatheta": {
 "fields": [],
@@ -3338,7 +3338,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "LUX: Film Production Club|Student film club that meets weekly to make and discuss movies."
+"from": "LUX: Film Production Club|Student film club that meets weekly to make and screen movies."
 },
 "machmotorcycleclub": {
 "fields": [],
@@ -4208,7 +4208,7 @@
 },
 "pokemontrainerclub": {
 "fields": [],
-"from": "Pokemon Trainer Club at UW|Campus club for Pokémon fans offering tournaments, meetups, and games."
+"from": "Pokemon Trainer Club at UW|Club for Pokémon fans hosting tournaments, meetups, and art showcases."
 },
 "polynesianstudentalliance": {
 "fields": [],
@@ -5702,7 +5702,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Undergraduate Theater Society|Student theatre group producing inclusive productions for undergrads."
+"from": "Undergraduate Theater Society|Student‑run theatre group providing inclusive productions and learning."
 },
 "undergraduatewomeninbusinessuwib": {
 "fields": [
@@ -6340,10 +6340,9 @@
 "bits": {
 "fields": [
 "Business",
-"Engineering",
 "Computing & Math"
 ],
-"from": "BITS at UW|Student group blending business and technology skills."
+"from": "BITS at UW|Student group linking business and tech for networking and skill-building."
 },
 "nsbhp": {
 "fields": [
@@ -6362,8 +6361,10 @@
 "from": "JSA UW Career|Shares career and internship resources for Japanese and international UW students."
 },
 "counselingcenter": {
-"fields": [],
-"from": "UW Counseling Center|Provides mental health counseling and resources for UW students."
+"fields": [
+"Health"
+],
+"from": "UW Counseling Center|Provides mental health counseling services to UW Seattle students."
 },
 "msavolunteercorps": {
 "fields": [],
@@ -6389,5 +6390,9 @@
 "Computing & Math"
 ],
 "from": "Claude Builder Club @ UW Seattle|Build AI projects and host hackathons for students."
+},
+"boxing": {
+"fields": [],
+"from": "UW BOXING|UW Husky Boxing Team competing and training together."
 }
 }

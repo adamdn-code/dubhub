@@ -8,10 +8,12 @@
   "checked": "2026-11-19"
  },
  "ACCE": {
-  "status": "new",
+  "status": "none",
   "by": [
    "@vsauw"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-11-28"
  },
  "AEPi": {
   "status": "none",
@@ -94,10 +96,12 @@
   "checked": "2026-11-27"
  },
  "ASUWT": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW GPSS (@gpssuw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-11-28"
  },
  "ATSA": {
   "status": "none",
@@ -445,6 +449,12 @@
    "an event on Luma, on the UW campus"
   ]
  },
+ "Panhellenic Community": {
+  "status": "new",
+  "by": [
+   "UW CHI OMEGA (@uwchiomega)"
+  ]
+ },
  "Perplexity": {
   "status": "new",
   "by": [
@@ -652,6 +662,12 @@
   ],
   "handle": null,
   "checked": "2026-11-14"
+ },
+ "UW Student Organizations Association": {
+  "status": "new",
+  "by": [
+   "IxDA at UW (@uw.ixda)"
+  ]
  },
  "UWAA": {
   "status": "new",
