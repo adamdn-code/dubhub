@@ -196,6 +196,22 @@
    ]
   },
   {
+   "name": "American Society of Mechanical Engineers University of Washington Chapter",
+   "handle": "asmeuw",
+   "instagram": "https://www.instagram.com/asmeuw/",
+   "website": "https://linktr.ee/asmeuw",
+   "category": "Engineering",
+   "about": "ASME student chapter offering mechanical engineering networking and events.",
+   "description": "ASME at UW brings mechanical engineering students together for panels, career advice, and fun events like spaghetti‑tower contests. Members also enjoy free professional portrait sessions and networking with alumni.",
+   "logo": "/ig/clubs/asmeuw.jpg",
+   "discord": "https://discord.gg/9yvTNfvZdm",
+   "discord_server": "ASME@UW",
+   "last_event": "2026-12-02",
+   "fields": [
+    "Engineering"
+   ]
+  },
+  {
    "name": "Anime Nation at the University of Washington",
    "handle": "animenationuw",
    "instagram": "https://www.instagram.com/animenationuw/",
@@ -293,8 +309,8 @@
    "instagram": "https://www.instagram.com/uwaacf/",
    "website": "https://www.flowcode.com/page/uwaacf",
    "category": "Faith & Spirituality",
-   "about": "Christian fellowship for Asian American students with weekly worship and community.",
-   "description": "Asian American Christian Fellowship offers weekly worship, fellowship, and service for Asian American students. It provides a supportive faith community and opportunities to connect.",
+   "about": "Asian American Christian Fellowship for UW students.",
+   "description": "Asian American Christian Fellowship gathers students for weekly worship and fellowship on campus. The group shares testimonies, offers devotional resources, and provides merch for members.",
    "logo": "/ig/clubs/uwaacf.jpg",
    "last_event": "2027-01-10",
    "fields": []
@@ -738,10 +754,10 @@
    "instagram": "https://www.instagram.com/csauw/",
    "website": "https://linktr.ee/csauw",
    "category": "Cultural",
-   "about": "Chinese Student Association promoting Chinese culture and student connections.",
-   "description": "CSA UW brings together Chinese and interested students through cultural events, discounts at local spots, and community gatherings. Members enjoy perks like the CSA Perk Card and campus‑wide activities.",
+   "about": "Chinese Student Association connecting UW students with Chinese culture.",
+   "description": "CSA UW promotes Chinese culture through social gatherings, seasonal events, and member perks like discount cards for local eateries. It offers a welcoming space for students to share traditions and make friends.",
    "logo": "/ig/clubs/csauw.jpg",
-   "last_event": "2026-11-20",
+   "last_event": "2026-12-03",
    "fields": []
   },
   {
@@ -1378,8 +1394,8 @@
    "instagram": "https://www.instagram.com/hawaiiclubatuw/",
    "website": "https://linktr.ee/hawaiiclubatuw",
    "category": "Cultural",
-   "about": "UW Hawai‘i Club hosting social gatherings, tailgates, and cultural mixers.",
-   "description": "Hui Hoaloha Ulana is UW’s Hawai‘i Club, organizing tailgates, big‑little mixers, and general meetings to celebrate Hawaiian culture and friendship.",
+   "about": "UW Hawai‘i Club celebrating Hawaiian heritage and community.",
+   "description": "The Hawai‘i Club at UW celebrates Hawaiian culture with events such as Independence Day celebrations and community watch parties. Members also get exclusive merch and enjoy shared meals and activities.",
    "logo": "/ig/clubs/hawaiiclubatuw.jpg",
    "last_event": "2026-11-14",
    "fields": []
@@ -1768,13 +1784,13 @@
    "handle": "kpopclubuw",
    "instagram": "https://www.instagram.com/kpopclubuw/",
    "website": "http://linktr.ee/kpopclubuw",
-   "category": "Arts",
-   "about": "UW K‑pop fan club hosting events and shows.",
-   "description": "K‑pop Club @ UW brings together fans for weekly meet‑ups, memorabilia showcases, debates, and variety‑show competitions. The group also maintains a Discord for members to stay connected.",
+   "category": "Cultural",
+   "about": "UW K‑Pop fan club hosting weekly meet‑ups and fan‑led activities.",
+   "description": "UW’s K‑Pop Club meets weekly for fan‑led events, including show‑and‑tell sessions, debate nights, and group celebrations of new comebacks. It’s a lively community for students who love Korean pop music.",
    "logo": "/ig/clubs/kpopclubuw.jpg",
    "discord": "https://discord.gg/xU9Wad6PNT",
    "discord_server": "KPOP CLUB @ UW 🐾",
-   "last_event": "2026-11-24",
+   "last_event": "2026-12-01",
    "fields": []
   },
   {
@@ -2231,8 +2247,8 @@
    "instagram": "https://www.instagram.com/uwpct/",
    "website": "https://linktr.ee/uwpct",
    "category": "Business",
-   "about": "Co‑ed professional business fraternity for networking, skill building, and career growth.",
-   "description": "Phi Chi Theta is a co‑ed professional business fraternity open to all majors, offering networking and career‑building events. Members meet for speaker panels, fundraisers, and social gatherings on campus.",
+   "about": "Co-ed professional business fraternity offering networking and career development.",
+   "description": "Phi Chi Theta is a co‑ed professional business fraternity at UW Seattle. It welcomes students from any major and provides networking, career‑building workshops, and social events such as speaker panels and fundraisers. Join to connect with peers and industry professionals.",
    "logo": "/ig/clubs/uwpct.jpg",
    "last_event": "2026-11-06",
    "fields": [
@@ -2328,12 +2344,12 @@
    "instagram": "https://www.instagram.com/uwprepharmacy/",
    "website": "https://linktr.ee/uwprepharm",
    "category": "Academic",
-   "about": "Supports pre‑pharmacy students with resources and career guidance.",
-   "description": "UW Pre‑Pharmacy Club provides information on pharmacy careers, study sessions, and networking opportunities. Join to learn about the field, prepare for exams, and connect with peers.",
+   "about": "Student group supporting pre‑pharmacy students with resources and networking.",
+   "description": "The UW Pre‑Pharmacy Club is an undergraduate group for students interested in pharmacy careers. It offers study sessions, CASPer exam prep, and volunteer opportunities like fundraising for health centres. Members connect to learn about the profession and build relevant skills.",
    "logo": "/ig/clubs/uwprepharmacy.jpg",
    "discord": "https://discord.gg/VqS93CqrpA",
    "discord_server": "UW Pre-Pharmacy Club",
-   "last_event": "2026-11-17",
+   "last_event": "2026-12-02",
    "fields": [
     "Health"
    ]
@@ -3328,6 +3344,18 @@
    "description": "UW Women's Lacrosse fields a top‑ranked team competing in regional championships. The club holds open tryouts, team events, and community fundraisers such as bake sales.",
    "logo": "/ig/clubs/uwwomenslax.jpg",
    "last_event": "2026-11-19",
+   "fields": []
+  },
+  {
+   "name": "Washington Women’s Ultimate Frisbee",
+   "handle": "uwelement",
+   "instagram": "https://www.instagram.com/uwelement/",
+   "website": "http://grouprai.se/krispykreme91958s",
+   "category": "Sports",
+   "about": "UW women's ultimate frisbee team competing in collegiate leagues.",
+   "description": "Element Ultimate is UW’s women’s ultimate frisbee team, competing at the Division 1 level and hosting round‑robin tournaments. The club also runs fundraising drives, like donut sales, to support the team.",
+   "logo": "/ig/clubs/uwelement.jpg",
+   "last_event": "2026-12-05",
    "fields": []
   },
   {

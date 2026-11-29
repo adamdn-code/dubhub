@@ -119,6 +119,12 @@
   "handle": null,
   "checked": "2026-11-20"
  },
+ "Brady Battalion": {
+  "status": "new",
+  "by": [
+   "University of Washington Army ROTC (@uwarmyrotc)"
+  ]
+ },
  "Brothers of Zeta Pi Lambda Chapter": {
   "status": "none",
   "by": [
@@ -136,10 +142,12 @@
   "checked": "2026-11-21"
  },
  "BuildHER": {
-  "status": "new",
+  "status": "none",
   "by": [
    "cseed"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-11-29"
  },
  "BUILDSPACE": {
   "status": "new",
@@ -202,6 +210,12 @@
   ],
   "handle": null,
   "checked": "2026-11-23"
+ },
+ "CrossCountry Consulting": {
+  "status": "new",
+  "by": [
+   "BITS at UW (@bitsatuw)"
+  ]
  },
  "Cursor": {
   "status": "none",
@@ -346,6 +360,12 @@
   ]
  },
  "KHB": {
+  "status": "new",
+  "by": [
+   "University of Washington Army ROTC (@uwarmyrotc)"
+  ]
+ },
+ "Kinnear Husky Battalion": {
   "status": "new",
   "by": [
    "University of Washington Army ROTC (@uwarmyrotc)"
@@ -509,6 +529,12 @@
   "status": "new",
   "by": [
    "Alpha Xi (AΞ) Chapter of AΦA (@uwalphas)"
+  ]
+ },
+ "Seattle Sigma Gamma Rho": {
+  "status": "new",
+  "by": [
+   "University Of Washington Nupes (@gh_nupes)"
   ]
  },
  "SnoCoWoHo": {
