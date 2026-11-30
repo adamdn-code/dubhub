@@ -120,10 +120,12 @@
   "checked": "2026-11-20"
  },
  "Brady Battalion": {
-  "status": "new",
+  "status": "none",
   "by": [
    "University of Washington Army ROTC (@uwarmyrotc)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-11-29"
  },
  "Brothers of Zeta Pi Lambda Chapter": {
   "status": "none",

@@ -69,13 +69,11 @@
    "instagram": "https://www.instagram.com/alpfauw/",
    "website": "https://linktr.ee/alpfauw",
    "category": "Business",
-   "about": "Latino professional association empowering UW students.",
-   "description": "ALPFA UW connects Latine students with mentorship, networking, and leadership resources. The group hosts cultural celebrations, career‑focused events, and a supportive community for all majors.",
+   "about": "Latino professional network empowering students across majors.",
+   "description": "ALPFA UW provides mentorship, networking events with firms like Accenture, and a supportive community for Latine students to develop leadership skills. All majors and backgrounds are welcome.",
    "logo": "/ig/clubs/alpfauw.jpg",
-   "last_event": "2026-11-13",
-   "fields": [
-    "Business"
-   ]
+   "last_event": "2026-12-03",
+   "fields": []
   },
   {
    "name": "alpha Kappa Delta Phi at University of Washington",
@@ -443,9 +441,9 @@
    "handle": "asuwqsc",
    "instagram": "https://www.instagram.com/asuwqsc/",
    "website": "https://qsc.asuw.org/",
-   "category": "Cultural",
-   "about": "Advocate for queer culture at UW.",
-   "description": "ASUW Queer Student Commission champions LGBTQ+ visibility, support, and celebration on campus. We host events, workshops, and cultural nights that uplift queer voices and foster community. Join us to connect, learn, and celebrate queer identity.",
+   "category": "Social",
+   "about": "Queer student commission promoting LGBTQ+ empowerment and visibility.",
+   "description": "ASUW Queer Student Commission advocates for queer culture through events, media, and policy work, like drag shows and community projects. It aims to uplift and support UW’s LGBTQ+ members.",
    "logo": "/ig/clubs/asuwqsc.jpg",
    "last_event": "2026-11-20",
    "fields": []
@@ -1361,6 +1359,20 @@
    "fields": []
   },
   {
+   "name": "HOMEROOM",
+   "handle": "homeroomuw",
+   "instagram": "https://www.instagram.com/homeroomuw/",
+   "website": "https://linktr.ee/homeroomuw",
+   "category": "Arts",
+   "about": "Asian‑descent student collective creating art, design, and advocacy projects.",
+   "description": "HOMEROOM lets members design posters, stickers, and host events like Maker’s Fair while celebrating cultural food and stories. It blends creativity with community organizing for Asian‑heritage students.",
+   "logo": "/ig/clubs/homeroomuw.jpg",
+   "last_event": "2026-12-01",
+   "fields": [
+    "Arts & Humanities"
+   ]
+  },
+  {
    "name": "HOSA: Future Health Professionals, UW Chapter",
    "handle": "officialuwhosa",
    "instagram": "https://www.instagram.com/officialuwhosa/",
@@ -1413,15 +1425,14 @@
   },
   {
    "name": "Huskies for Opportunities in Prison Education",
-   "website": "https://hopeuw.org/",
-   "category": "Service",
-   "about": "We aim to pragmatically tackle barriers between imprisoned people and education through collaboration and activism in…",
-   "description": "We aim to pragmatically tackle barriers between imprisoned people and education through collaboration and activism in local prisons and on the University of Washington campus.",
-   "logo": "/ig/clubs/hope.uw.jpg",
    "handle": "hope.uw",
    "instagram": "https://www.instagram.com/hope.uw/",
-   "source": "huskylink",
-   "last_event": "2026-10-14",
+   "website": "https://hopeuw.org/prison-visits/",
+   "category": "Service",
+   "about": "Student group advocating prison education and criminal‑justice reform.",
+   "description": "HOPE meets weekly to discuss carceral‑system issues, host legislative‑advocacy talks, and raise awareness about prison‑labor furniture. It works to expand educational access for incarcerated individuals.",
+   "logo": "/ig/clubs/hope.uw.jpg",
+   "last_event": "2026-12-04",
    "fields": [
     "Social Sciences"
    ]
@@ -1731,14 +1742,12 @@
    "handle": "jsauw_career",
    "instagram": "https://www.instagram.com/jsauw_career/",
    "website": "https://www.facebook.com/groups/909379015800019/?ref=share",
-   "category": "Service",
-   "about": "Shares career and internship resources for Japanese and international UW students.",
-   "description": "JSA UW Career posts online career fairs and connects students with companies that actively recruit overseas talent, such as Bosch and Byside. The page provides links to events and information in both English and Japanese.",
+   "category": "Business",
+   "about": "Career hub for Japanese students offering job and internship resources.",
+   "description": "JSA UW Career shares job‑search tips, overseas internship info, and hosts online career fairs with companies like Bosch and Byside. It connects Japanese and international students to global career opportunities.",
    "logo": "/ig/clubs/jsauw_career.jpg",
-   "last_event": "2026-11-16",
-   "fields": [
-    "Business"
-   ]
+   "last_event": "2026-12-02",
+   "fields": []
   },
   {
    "name": "JSongs Club",
@@ -2207,10 +2216,10 @@
    "instagram": "https://www.instagram.com/uwpersiancircle/",
    "website": "https://linktr.ee/uwpersiancircle",
    "category": "Cultural",
-   "about": "Community celebrating Persian culture with events, panels, and social gatherings.",
-   "description": "The Persian Circle creates a vibrant cultural and social space for Persian students at UW, hosting panels, festivals, and networking events. Activities celebrate Persian heritage and provide career insights, especially in healthcare.",
+   "about": "Persian community fostering cultural, social, and academic connections.",
+   "description": "UW Persian Circle hosts potluck Yalda nights, healthcare panels, and cultural festivals, bringing together students to celebrate Persian heritage. It offers a vibrant space for socializing and learning.",
    "logo": "/ig/clubs/uwpersiancircle.jpg",
-   "last_event": "2026-11-24",
+   "last_event": "2026-12-08",
    "fields": []
   },
   {
