@@ -296,10 +296,12 @@
   "checked": "2026-11-15"
  },
  "Game Library": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW Q Center (@uwqcenter)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-01"
  },
  "Gamma Eta chapter of Kappa Alpha Psi fraternity inc.": {
   "status": "none",

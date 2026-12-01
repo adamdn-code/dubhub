@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:49",
+ "updated": "2026-12-01T06:37",
  "events": [
   {
    "id": "DgGdzOSyU1O-0",
@@ -513,6 +513,33 @@
    "comments": null,
    "post_counts": {
     "DgYRbe2xu_O": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYQ1ZhEohn-0",
+   "title": "Rise of Forward Deployed Engineering",
+   "type": "Club",
+   "host": "Product Space @ UW (@uwproductspace)",
+   "where": "PCAR 390",
+   "pos": [
+    47.65909,
+    -122.30867
+   ],
+   "date": "2026-12-01",
+   "start": "17:30",
+   "end": "18:30",
+   "url": "https://www.instagram.com/p/DgYQ1ZhEohn/",
+   "source": "instagram",
+   "description": "🚨Happening tomorrow🚨\n\nInterested in tech, consulting, AI, or product? This one’s for you 👀\n\nUW Product Space × @bitsatuw × @crosscountryconsulting present The Rise of Forward Deployed Engineering, one of the fastest-growing roles in tech. Hear from CCC consultants in person, watch sessions from their AI Lab, and bring your questions for Q&A.\n\n📅 Tues, Dec 1 · 5:30–6:30 PM\n📍 PCAR 390\n\nOpen to all students! RSVP at the link in bio 🔗",
+   "image": "/ig/posts/DgYQ1ZhEohn.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYQ1ZhEohn": [
      null,
      null
     ]
@@ -1272,6 +1299,30 @@
    "posts": 1
   },
   {
+   "id": "DgYmAVRv8x1-0",
+   "title": "Holiday Dinner",
+   "type": "Food",
+   "host": "The Purple Group (@uwpurplegroup)",
+   "where": "Chicano Room, Samuel E. Kelly Ethnic Cultural Center",
+   "pos": null,
+   "date": "2026-12-02",
+   "start": "17:00",
+   "end": "19:00",
+   "url": "https://www.instagram.com/p/DgYmAVRv8x1/",
+   "source": "instagram",
+   "description": "Join us this Wednesday on Dec. 2nd from 5-7 to eat and hang out! Can’t wait to see you there!🎄",
+   "image": "/ig/posts/DgYmAVRv8x1.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYmAVRv8x1": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "lm-evt-EnrCNE5SnAWt73x",
    "title": "End of Year Social",
    "type": "Hangout",
@@ -1757,6 +1808,30 @@
    "posts": 1
   },
   {
+   "id": "DgYLBdyEgIH-0",
+   "title": "Lessons & Carols",
+   "type": "Hangout",
+   "host": "Reformed University Fellowship | UW (@ruf_uw)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-02",
+   "start": "20:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgYLBdyEgIH/",
+   "source": "instagram",
+   "description": "Week Nine is here! We hope you had a great Thanksgiving break and are ready to finish out the quarter with us!\n\nThis week, we’re back with FYBS and Women’s Bible Study, and we’ll be having Lessons & Carols for Large Group on Wednesday at 8pm! We’re also celebrating the end of the quarter with our Christmas Party at Cross + Crown on Thursday at 6pm. Join us for dinner, games, and a White Elephant gift exchange for anyone who wants to participate (max $15 gift). We’d love to see you there!\n\nA quick reminder that Men’s and Coed Bible Studies have wrapped up for the quarter. See you this week! #reformeduniversityfellowship #universityofwashington",
+   "image": "/ig/posts/DgYLBdyEgIH.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYLBdyEgIH": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgDqB6ykl-6-0",
    "title": "Queer Holiday Film",
    "type": "Club",
@@ -2170,6 +2245,33 @@
    "rsvps": 2
   },
   {
+   "id": "DgZCYiOEaQP-0",
+   "title": "Maternal Health Panel",
+   "type": "Club",
+   "host": "MAPS @ Univ. of Washington (@mapsuw)",
+   "where": "HUB 250",
+   "pos": [
+    47.65537,
+    -122.3051
+   ],
+   "date": "2026-12-03",
+   "start": "17:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgZCYiOEaQP/",
+   "source": "instagram",
+   "description": "HEY HUSKIES!\n\nJoin us THIS THURSDAY at 5:30 PM for our final meeting of the quarter!",
+   "image": "/ig/posts/DgZCYiOEaQP.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgZCYiOEaQP": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgThOuPtB0R-0",
    "title": "Winter Night",
    "type": "Hangout",
@@ -2190,6 +2292,60 @@
    "comments": null,
    "post_counts": {
     "DgThOuPtB0R": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYLBdyEgIH-1",
+   "title": "Christmas Party",
+   "type": "Hangout",
+   "host": "Reformed University Fellowship | UW (@ruf_uw)",
+   "where": "Cross + Crown",
+   "pos": [
+    47.66285,
+    -122.31488
+   ],
+   "date": "2026-12-03",
+   "start": "18:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgYLBdyEgIH/",
+   "source": "instagram",
+   "description": "Week Nine is here! We hope you had a great Thanksgiving break and are ready to finish out the quarter with us!\n\nThis week, we’re back with FYBS and Women’s Bible Study, and we’ll be having Lessons & Carols for Large Group on Wednesday at 8pm! We’re also celebrating the end of the quarter with our Christmas Party at Cross + Crown on Thursday at 6pm. Join us for dinner, games, and a White Elephant gift exchange for anyone who wants to participate (max $15 gift). We’d love to see you there!\n\nA quick reminder that Men’s and Coed Bible Studies have wrapped up for the quarter. See you this week! #reformeduniversityfellowship #universityofwashington",
+   "image": "/ig/posts/DgYLBdyEgIH.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYLBdyEgIH": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgWP4CdJWnp-0",
+   "title": "MCAT Trivia Night",
+   "type": "Food",
+   "host": "Alpha Epsilon Delta at UW (@aed_uw)",
+   "where": "Savery Room 264",
+   "pos": [
+    47.65712,
+    -122.30842
+   ],
+   "date": "2026-12-03",
+   "start": "18:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgWP4CdJWnp/",
+   "source": "instagram",
+   "description": "Come and join us for the MCAT Trivia Night on Thursday, December 3rd. Food will be provided. We hope to see you all there!",
+   "image": "/ig/posts/DgWP4CdJWnp.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgWP4CdJWnp": [
      null,
      null
     ]
@@ -2368,6 +2524,33 @@
    "comments": null,
    "post_counts": {
     "DgWTHM1lHy6": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgVQChuG-MY-0",
+   "title": "Museum of Flight Trip",
+   "type": "Hangout",
+   "host": "Husky Flying Club (@huskyflying)",
+   "where": "Museum of Flight",
+   "pos": [
+    47.51823,
+    -122.29611
+   ],
+   "date": "2026-12-03",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgVQChuG-MY/",
+   "source": "instagram",
+   "description": "Join us for a trip to the @museumofflight! 🛬‼️\n\nFrom iconic aircraft to aviation history, come explore, discover, and spend an afternoon surrounded by all things flight with Husky Flying Club on December 3rd!\n\nThis outing is open to EVERYONE — members and non-members alike, and admission is FREE!\n\nInterested? Fill out the registration form by December 2nd at 11:59 PM (link in bio)! Not sure if you can make it yet? Fill it out anyway! Your response helps us gauge interest and coordinate logistics, even if you’re not 100% certain you can attend.\n\nQuestions? Reach out to Albert (albertosaurus. on Discord) or DM us here on Instagram. \nWe can’t wait to see you there!",
+   "image": "/ig/posts/DgVQChuG-MY.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgVQChuG-MY": [
      null,
      null
     ]
@@ -2928,6 +3111,33 @@
    "posts": 1
   },
   {
+   "id": "DgSpGcSpodc-0",
+   "title": "Volunteer at Mary's Place",
+   "type": "Club",
+   "host": "University of Washington CCM (@uwccm)",
+   "where": "Mary's Place",
+   "pos": [
+    47.6191,
+    -122.34283
+   ],
+   "date": "2026-12-05",
+   "start": "12:00",
+   "end": "15:00",
+   "url": "https://www.instagram.com/p/DgSpGcSpodc/",
+   "source": "instagram",
+   "description": "Hello everyone! Looking for a way to give back this December? \n\nCCM will be volunteering at Mary’s Place this upcoming weekend, and we’d love for you to join us! Make sure to sign up for a volunteer shift using the link in our Linktree bio. Stay tuned for updates on transportation to and from the shifts!\n\nCome out, give back to the community, and have some fun with us! We hope to see you there💜🩺🤲",
+   "image": "/ig/posts/DgSpGcSpodc.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgSpGcSpodc": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Dfq_m8jx75T-0",
    "title": "Fall Kesem Together",
    "type": "Hangout",
@@ -2996,6 +3206,57 @@
    "comments": null,
    "post_counts": {
     "DgGyh3CEYAB": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgZZtLKqakw-0",
+   "title": "Mandatory Weekly Meeting",
+   "type": "Club",
+   "host": "UW Global Medical & Dental Brigade (@uwbrigades)",
+   "where": "HSEB",
+   "pos": [
+    47.65164,
+    -122.31052
+   ],
+   "date": "2026-12-05",
+   "start": "17:00",
+   "end": "20:00",
+   "url": "https://www.instagram.com/p/DgZZtLKqakw/",
+   "source": "instagram",
+   "description": "HI GMDB!! Hope everyone had a great Thanksgiving! This Thursday we will be going over sign-up for the brigade as well as sending out emails to potential donors for our spring auction fundraiser 🎉 Make sure to bring an electronic device! See you all there!!",
+   "image": "/ig/posts/DgZZtLKqakw.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgZZtLKqakw": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgTGdxnE7cH-0",
+   "title": "Dance Workshop",
+   "type": "Club",
+   "host": "Hip Hop Student Association (@uwhhsa)",
+   "where": "All that Dance, Studio One",
+   "pos": null,
+   "date": "2026-12-05",
+   "start": "18:15",
+   "end": "21:00",
+   "url": "https://www.instagram.com/p/DgTGdxnE7cH/",
+   "source": "instagram",
+   "description": "ATTENTION SEATTLE DANCERS‼️\nHHSA is holding a dance workshop NEXT SATURDAY, 12/5, featuring some AMAZING teachers: Sierra and Ponorak! Biographies for the teachers and directions to the studio are featured in the second slide.\n\nRegistration is open NOW. The form for registration is available in the QR code on the flyer or featured in our LinkTree! Payment online is available but in person payment is also accepted on the day of the event! \n\nPayment Information:\nONE class : $10.00 per class \nTWO classes : $16.00 for both classes \n\n📆: Saturday, December 5th \n📍: All that Dance, Studio One \n⏰: 6:15pm - 9:00pm \n\nPlease arrive early in order to check in! We hope to see you there 🫵\n\n#dance #seattle #seattleworkshop #hiphop #community\n\nSierra’s bio: \n\n“Hi everyone!! My name is Sierra and I can’t wait to be back for another session. I have been dancing in Seattle for a little over four years now. A lot of what I do is jazz funk and just having fun with movement. I always want to prioritize dance over doing choreography and I was enjoying ourselves to be the primary goal. I am really excited to share something new and hope to see you all there!!!“\n\n@sierra.m \n\nPon’s bio:\n \n“Hi everyone! My name is Pon, I’ve been dancing & teaching for over 10 years and have had the privilege of performing & dancing in a variety of shows in Seattle, Vancouver and LA. Most recently performed at Vibe Dance Competition earlier this year, casted in the Mike Song Comission for the Dance This showcase alongside an amazing group of dancers & competed with RTHMZ Company at both Iconic in Seattle & The Release Dance Competition in Vancouver. I’m excited to share my experiences with everyone and I look forward to dancing with ya’ll!(:”\n\n@ponorak",
+   "image": "/ig/posts/DgTGdxnE7cH.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgTGdxnE7cH": [
      null,
      null
     ]
@@ -3201,6 +3462,33 @@
    "comments": null,
    "post_counts": {
     "DgYIZFjzMxT": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgSpGcSpodc-1",
+   "title": "Volunteer at Mary's Place",
+   "type": "Club",
+   "host": "University of Washington CCM (@uwccm)",
+   "where": "Mary's Place",
+   "pos": [
+    47.6191,
+    -122.34283
+   ],
+   "date": "2026-12-06",
+   "start": "12:00",
+   "end": "15:00",
+   "url": "https://www.instagram.com/p/DgSpGcSpodc/",
+   "source": "instagram",
+   "description": "Hello everyone! Looking for a way to give back this December? \n\nCCM will be volunteering at Mary’s Place this upcoming weekend, and we’d love for you to join us! Make sure to sign up for a volunteer shift using the link in our Linktree bio. Stay tuned for updates on transportation to and from the shifts!\n\nCome out, give back to the community, and have some fun with us! We hope to see you there💜🩺🤲",
+   "image": "/ig/posts/DgSpGcSpodc.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgSpGcSpodc": [
      null,
      null
     ]

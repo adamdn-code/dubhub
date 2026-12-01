@@ -76,6 +76,20 @@
    "fields": []
   },
   {
+   "name": "Alpha Epsilon Delta PreHealth Honor Society",
+   "handle": "aed_uw",
+   "instagram": "https://www.instagram.com/aed_uw/",
+   "website": "https://linktr.ee/aed_uw",
+   "category": "Academic",
+   "about": "Pre‑medical honor society for students pursuing medicine.",
+   "description": "Alpha Epsilon Delta is a pre‑medical honor society that brings together students passionate about medicine. It offers academic events such as MCAT trivia, review sessions, and hands‑on suturing clinics.",
+   "logo": "/ig/clubs/aed_uw.jpg",
+   "last_event": "2026-12-03",
+   "fields": [
+    "Health"
+   ]
+  },
+  {
    "name": "alpha Kappa Delta Phi at University of Washington",
    "handle": "uw_akdphi",
    "instagram": "https://www.instagram.com/uw_akdphi/",
@@ -1304,10 +1318,10 @@
    "instagram": "https://www.instagram.com/uwbrigades/",
    "website": "https://linktr.ee/uwbrigades",
    "category": "Service",
-   "about": "Student group organizing medical and dental volunteer trips abroad.",
-   "description": "The Global Medical & Dental Brigade connects UW students with sustainable volunteer trips to places like Panama, focusing on community health empowerment. Members prepare through fundraising, cultural workshops, and language practice, building skills for the upcoming brigade.",
+   "about": "Student group providing medical and dental volunteer services abroad.",
+   "description": "Global Medical & Dental Brigade mobilizes students to volunteer in international health projects, focusing on sustainable community empowerment. Members prepare through language workshops, fundraising, and training sessions.",
    "logo": "/ig/clubs/uwbrigades.jpg",
-   "last_event": "2026-11-19",
+   "last_event": "2026-12-03",
    "fields": [
     "Health"
    ]
@@ -1369,10 +1383,10 @@
    "instagram": "https://www.instagram.com/uwhhsa/",
    "website": "https://linktr.ee/uwhhsa",
    "category": "Arts",
-   "about": "Student organization celebrating hip‑hop dance and culture.",
-   "description": "Hip Hop Student Association offers workshops, like a beginner‑friendly breaking class, and social events such as movie nights. The club highlights its board and invites all levels to join the dance community. It’s a vibrant space for hip‑hop enthusiasts on campus.",
+   "about": "Student group promoting hip‑hop culture with dance workshops and events.",
+   "description": "The Hip Hop Student Association brings together UW students who love hip‑hop through dance workshops, break‑in sessions, and social events like movie nights. Whether you’re a beginner or seasoned dancer, the group offers a welcoming space to learn, practice, and celebrate the culture.",
    "logo": "/ig/clubs/uwhhsa.jpg",
-   "last_event": "2026-11-17",
+   "last_event": "2026-12-05",
    "fields": []
   },
   {
@@ -1479,6 +1493,22 @@
    "logo": "/ig/clubs/huskyculinaryclub.jpg",
    "last_event": "2026-11-20",
    "fields": []
+  },
+  {
+   "name": "Husky Flying Club",
+   "handle": "huskyflying",
+   "instagram": "https://www.instagram.com/huskyflying/",
+   "website": "http://linktr.ee/huskyflyingclub",
+   "category": "Engineering",
+   "about": "Student club exploring aviation and aerospace engineering.",
+   "description": "Husky Flying Club explores aviation, aerospace engineering, and innovation for UW students. Activities include museum trips, drone competitions, and a merch line for members.",
+   "logo": "/ig/clubs/huskyflying.jpg",
+   "discord": "https://discord.gg/CeXBGZyVRm",
+   "discord_server": "Husky Flying Club Official",
+   "last_event": "2026-12-03",
+   "fields": [
+    "Engineering"
+   ]
   },
   {
    "name": "Husky Furry Club",
@@ -2024,10 +2054,10 @@
    "instagram": "https://www.instagram.com/mapsuw/",
    "website": "https://linktr.ee/Mapsuw",
    "category": "Academic",
-   "about": "Supports minority pre‑medical students with meetings, mentorship, and shadowing.",
-   "description": "MAPS hosts weekly Thursday meetings where members hear from physicians, learn about specialties, and discuss medical careers. The group also runs a winter shadowing cohort and organizes tours of the UW School of Medicine.",
+   "about": "Minority-focused pre‑medical student association.",
+   "description": "MAPS supports minority pre‑medical students with meetings, physician panels, and shadowing opportunities. The group fosters community and provides resources for navigating medical careers.",
    "logo": "/ig/clubs/mapsuw.jpg",
-   "last_event": "2026-11-19",
+   "last_event": "2026-12-03",
    "fields": [
     "Health"
    ]
@@ -2421,12 +2451,12 @@
    "name": "Product Space @ UW",
    "handle": "uwproductspace",
    "instagram": "https://www.instagram.com/uwproductspace/",
-   "website": "https://www.productspace.org/",
-   "category": "Business",
-   "about": "Student group cultivating product leadership via competitions and retreats.",
-   "description": "Product Space connects students interested in product management. They run the Product Games, a hands‑on product‑a‑thon, and organize retreats for members to learn and bond.",
+   "website": "https://docs.google.com/document/d/1ygdqFs5zO052P20lyYbcLxsjXCGjzVycLry7ZfxJuQY/edit?tab=t.0",
+   "category": "Tech",
+   "about": "Student community focused on product management and tech leadership.",
+   "description": "Product Space connects UW students interested in product management, tech, consulting, and AI. It hosts workshops, product‑a‑thon events, and retreats that bring members together to learn from industry speakers and build product skills.",
    "logo": "/ig/clubs/uwproductspace.jpg",
-   "last_event": "2026-11-07",
+   "last_event": "2026-12-01",
    "fields": [
     "Business",
     "Computing & Math"
@@ -2543,12 +2573,12 @@
    "instagram": "https://www.instagram.com/ruf_uw/",
    "website": "https://linktr.ee/uw.ruf",
    "category": "Faith & Spirituality",
-   "about": "Christian fellowship, Bible study, and community events for UW students.",
-   "description": "Reformed University Fellowship provides Christian fellowship, Bible studies, and community events for UW students. Activities include potlucks, capture‑the‑flag games, and worship gatherings.",
+   "about": "Christian fellowship and Bible study community.",
+   "description": "Reformed University Fellowship provides a Christian community with Bible studies, worship gatherings, and fellowship events. It welcomes anyone interested in exploring faith and building relationships on campus.",
    "logo": "/ig/clubs/ruf_uw.jpg",
    "discord": "https://discord.gg/Z5gkJ4TUcB",
    "discord_server": "RUF UW",
-   "last_event": "2026-11-18",
+   "last_event": "2026-12-03",
    "fields": []
   },
   {
@@ -2948,9 +2978,9 @@
    "handle": "tedxuofw",
    "instagram": "https://www.instagram.com/tedxuofw/",
    "website": "https://linktr.ee/tedxuofw_",
-   "category": "Arts",
-   "about": "Student‑run TEDx chapter hosting talks and idea‑sharing events.",
-   "description": "TEDxUofW brings together students, faculty, and community members to share inspiring ideas through live talks and performances. The organization seeks speakers who can spark change and spark conversation. Participate as an audience member or presenter to engage with cutting‑edge perspectives.",
+   "category": "Social",
+   "about": "Student‑run TEDx event sharing ideas.",
+   "description": "TEDxUofW is a student‑run platform that invites speakers to share ideas that inspire change. The organization curates talks and events that spark conversation across campus.",
    "logo": "/ig/clubs/tedxuofw.jpg",
    "last_event": "2027-04-10",
    "fields": []
@@ -3015,8 +3045,8 @@
    "instagram": "https://www.instagram.com/uwfarmdirtydozen/",
    "website": "https://linktr.ee/uw_dirty_dozen",
    "category": "Outdoors",
-   "about": "Student farm group exploring the full food system cycle on campus.",
-   "description": "The Dirty Dozen is a UW student farm group that works the full food‑system cycle. Members meet for potlucks, plot work, and crafts while learning about sustainable agriculture.",
+   "about": "Student farm org engaging in the full food‑system cycle at UW.",
+   "description": "The Dirty Dozen is a UW student‑run farm that lets members experience every step of growing and sharing food. They host potlucks, craft nights, and optional plot work, welcoming anyone who wants to connect with the land and community.",
    "logo": "/ig/clubs/uwfarmdirtydozen.jpg",
    "last_event": "2026-11-20",
    "fields": [
@@ -3069,9 +3099,9 @@
    "website": "https://linktr.ee/purplegroupuw",
    "category": "Service",
    "about": "Peer support network for undocumented and DACA students at UW.",
-   "description": "The Purple Group offers a safe, peer‑led space for undocumented and DACA students to share resources, study together, and celebrate their cultures. Regular meet‑ups include scholarship workshops, study nights, and community‑building activities.",
+   "description": "The Purple Group provides a peer‑support community for undocumented and DACA students at UW, offering safe spaces to share resources and build solidarity. Meetings include scholarship talks, cultural activities like ofrenda making, and open invitations for allies to join.",
    "logo": "/ig/clubs/uwpurplegroup.jpg",
-   "last_event": "2026-11-18",
+   "last_event": "2026-12-02",
    "fields": []
   },
   {
