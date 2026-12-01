@@ -88,6 +88,18 @@
    "fields": []
   },
   {
+   "name": "Alpha Omicron Chapter of ΔΣΘ",
+   "handle": "ao_dst",
+   "instagram": "https://www.instagram.com/ao_dst/",
+   "website": "https://olvr.votewa.gov/OLVR2024/landing.aspx",
+   "category": "Greek Life",
+   "about": "A historic Black sorority chapter fostering sisterhood and service.",
+   "description": "Alpha Omicron is the first Delta Sigma Theta sorority chapter in the Pacific Northwest, founded in 1933. The chapter promotes sisterhood, leadership, and community service among its members.",
+   "logo": "/ig/clubs/ao_dst.jpg",
+   "last_event": "2026-12-02",
+   "fields": []
+  },
+  {
    "name": "Alpha Phi Alpha Fraternity Incorporated",
    "handle": "uwalphas",
    "instagram": "https://www.instagram.com/uwalphas/",
@@ -146,8 +158,8 @@
    "instagram": "https://www.instagram.com/uw_ama/",
    "website": "https://linktr.ee/uw.ama",
    "category": "Business",
-   "about": "Student chapter exploring marketing trends and networking with professionals.",
-   "description": "AMA brings students into the world of marketing with speaker series, networking mixers, and themed events like Marketing & Mocktails. It’s a place to explore the intersection of marketing and technology.",
+   "about": "Student chapter linking members with marketing professionals and events.",
+   "description": "The American Marketing Association chapter connects students with marketing professionals, especially in tech. They host speaker meetings, networking events, and social gatherings like Friendsgiving.",
    "logo": "/ig/clubs/uw_ama.jpg",
    "last_event": "2026-12-02",
    "fields": [
@@ -171,12 +183,12 @@
    "instagram": "https://www.instagram.com/uwaslclub/",
    "website": "https://linktr.ee/uwaslclub",
    "category": "Cultural",
-   "about": "Learns and practices American Sign Language together.",
-   "description": "The ASL Club meets Mondays for beginner lessons and a social hour in HUB 332. It's a welcoming space to practice signing and connect with fellow students.",
+   "about": "ASL club for learning and practicing American Sign Language.",
+   "description": "The ASL Club meets weekly to practice signing, host social events like bowling nights, and build an inclusive community for sign language enthusiasts.",
    "logo": "/ig/clubs/uwaslclub.jpg",
    "discord": "https://discord.gg/8j3Av2SMQd",
    "discord_server": "UW ASL Club",
-   "last_event": "2026-11-20",
+   "last_event": "2026-12-02",
    "fields": []
   },
   {
@@ -307,8 +319,8 @@
    "instagram": "https://www.instagram.com/uwaacf/",
    "website": "https://www.flowcode.com/page/uwaacf",
    "category": "Faith & Spirituality",
-   "about": "Asian American Christian Fellowship for UW students.",
-   "description": "Asian American Christian Fellowship gathers students for weekly worship and fellowship on campus. The group shares testimonies, offers devotional resources, and provides merch for members.",
+   "about": "Asian American Christian fellowship for UW students.",
+   "description": "AACF UW brings together Asian American students for worship, fellowship, and community. Weekly large groups and student spotlights celebrate faith and friendship.",
    "logo": "/ig/clubs/uwaacf.jpg",
    "last_event": "2027-01-10",
    "fields": []
@@ -591,8 +603,8 @@
    "instagram": "https://www.instagram.com/uw_bioexplore/",
    "website": "https://linktr.ee/bioexploreuw",
    "category": "Engineering",
-   "about": "Club for students interested in bioengineering and related careers.",
-   "description": "BioExplore offers workshops, mentorship, lab tours, and panels to help students explore bioengineering pathways. Events include career networking with researchers and professors, giving hands‑on insight into labs and industry.",
+   "about": "Club offering workshops, mentorship, and networking for bioengineering interests.",
+   "description": "BioExplore supports students interested in bioengineering through workshops, mentorship, lab tours, and career panels. Events include networking sessions with faculty and industry professionals.",
    "logo": "/ig/clubs/uw_bioexplore.jpg",
    "last_event": "2026-11-30",
    "fields": [
@@ -1537,6 +1549,18 @@
    "fields": []
   },
   {
+   "name": "Husky Taekwondo Club",
+   "handle": "uwhuskytkd",
+   "instagram": "https://www.instagram.com/uwhuskytkd/",
+   "website": "https://linktr.ee/uwtkd",
+   "category": "Sports",
+   "about": "Husky Taekwondo Club – university taekwondo team and training.",
+   "description": "The Husky Taekwondo Club trains members in martial arts and competes in tournaments. They host fundraisers for equipment and promote team spirit on campus.",
+   "logo": "/ig/clubs/uwhuskytkd.jpg",
+   "last_event": "2026-12-02",
+   "fields": []
+  },
+  {
    "name": "Husky Union Building",
    "handle": "hubatuw",
    "instagram": "https://www.instagram.com/hubatuw/",
@@ -1580,10 +1604,10 @@
    "name": "Ice Hockey Club at the UW",
    "handle": "uw_icehockey",
    "instagram": "https://www.instagram.com/uw_icehockey/",
-   "website": "https://www.tickettailor.com/events/washingtonicehockey",
+   "website": "https://www.krakencommunityiceplex.com/skating/public-skating/",
    "category": "Sports",
-   "about": "Men’s ice hockey team representing UW in collegiate competition.",
-   "description": "Washington Men’s Ice Hockey competes in the collegiate season, drawing fans to home games and celebrating player milestones. Catch the Huskies on the ice this winter.",
+   "about": "UW men’s ice hockey team competing in collegiate leagues.",
+   "description": "Washington Men’s Ice Hockey is UW’s varsity hockey program, competing in collegiate leagues. Fans can buy jerseys, attend games, and join holiday skating events.",
    "logo": "/ig/clubs/uw_icehockey.jpg",
    "last_event": "2026-12-12",
    "fields": []
@@ -1780,13 +1804,25 @@
    "fields": []
   },
   {
+   "name": "Kappa Delta Chi",
+   "handle": "uwkdchi",
+   "instagram": "https://www.instagram.com/uwkdchi/",
+   "website": "https://linktr.ee/Uwkdchi87",
+   "category": "Greek Life",
+   "about": "Kappa Delta Chi sorority – Alpha Pi chapter at UW.",
+   "description": "Kappa Delta Chi fosters sisterhood, leadership, and service on campus. Members host fundraisers like hot‑chocolate sales to support youth foster care programs.",
+   "logo": "/ig/clubs/uwkdchi.jpg",
+   "last_event": "2026-12-02",
+   "fields": []
+  },
+  {
    "name": "Khmer Student Association",
    "handle": "khsauw",
    "instagram": "https://www.instagram.com/khsauw/",
    "website": "https://linktr.ee/khsauw",
    "category": "Cultural",
-   "about": "Celebrates Khmer culture and builds community for students at UW.",
-   "description": "Khmer Student Association celebrates Khmer heritage through cultural events, food, and community advocacy. It provides a supportive network for Khmer students and allies on campus.",
+   "about": "Organization celebrating Khmer heritage and community on campus.",
+   "description": "The Khmer Student Association unites UW students of Khmer heritage through cultural events, meals, and advocacy gatherings. They host general meetings, friendsgiving, and community parties featuring Khmer food and traditions.",
    "logo": "/ig/clubs/khsauw.jpg",
    "discord": "https://discord.gg/4CxQxr2GWZ",
    "discord_server": "Khmer Student Association UW",
@@ -1798,9 +1834,9 @@
    "handle": "kpopclubuw",
    "instagram": "https://www.instagram.com/kpopclubuw/",
    "website": "http://linktr.ee/kpopclubuw",
-   "category": "Cultural",
-   "about": "UW K‑Pop fan club hosting weekly meet‑ups and fan‑led activities.",
-   "description": "UW’s K‑Pop Club meets weekly for fan‑led events, including show‑and‑tell sessions, debate nights, and group celebrations of new comebacks. It’s a lively community for students who love Korean pop music.",
+   "category": "Arts",
+   "about": "Campus club for K‑pop fans hosting events and sharing music.",
+   "description": "UW’s K‑pop Club is the official fan organization for Korean pop music on campus. Members meet weekly for fan‑led events, merchandise sales, and showcases like Show N Tell.",
    "logo": "/ig/clubs/kpopclubuw.jpg",
    "discord": "https://discord.gg/xU9Wad6PNT",
    "discord_server": "KPOP CLUB @ UW 🐾",
@@ -1879,8 +1915,8 @@
    "instagram": "https://www.instagram.com/uwluxvideo/",
    "website": "http://linktr.ee/uwluxvideo",
    "category": "Arts",
-   "about": "Student film club that meets weekly to make and screen movies.",
-   "description": "LUX is UW’s film production club where students collaborate to create short films and host screenings. Weekly meetings let members pitch ideas, shoot, and edit together.",
+   "about": "LUX film club – make and screen student movies at UW.",
+   "description": "LUX brings together aspiring filmmakers to collaborate on projects and showcase their work at weekly screenings. Meetings and events help students learn production skills.",
    "logo": "/ig/clubs/uwluxvideo.jpg",
    "last_event": "2026-12-02",
    "fields": [
@@ -2358,8 +2394,8 @@
    "instagram": "https://www.instagram.com/uwprepharmacy/",
    "website": "https://linktr.ee/uwprepharm",
    "category": "Academic",
-   "about": "Student group supporting pre‑pharmacy students with resources and networking.",
-   "description": "The UW Pre‑Pharmacy Club is an undergraduate group for students interested in pharmacy careers. It offers study sessions, CASPer exam prep, and volunteer opportunities like fundraising for health centres. Members connect to learn about the profession and build relevant skills.",
+   "about": "UW Pre‑Pharmacy Club supports students interested in pharmacy.",
+   "description": "The Pre‑Pharmacy Club connects undergraduates exploring pharmacy careers, offers networking, and organizes fundraisers for health‑related charities.",
    "logo": "/ig/clubs/uwprepharmacy.jpg",
    "discord": "https://discord.gg/VqS93CqrpA",
    "discord_server": "UW Pre-Pharmacy Club",
@@ -2520,11 +2556,11 @@
    "handle": "uwsalsa",
    "instagram": "https://www.instagram.com/uwsalsa/",
    "website": "https://linktr.ee/uwsalsaclub",
-   "category": "Arts",
-   "about": "Weekly salsa and bachata lessons for all levels, no partner needed.",
-   "description": "Salsa Club offers fun, inclusive dance classes each week, plus social events like themed photo nights. All skill levels are welcome to join the rhythm.",
+   "category": "Cultural",
+   "about": "Salsa Club – weekly salsa and bachata lessons for all levels.",
+   "description": "Salsa Club offers fun, partner‑free dance lessons and social events, welcoming beginners and experienced dancers alike. Sessions include socials, tea gatherings, and themed parties.",
    "logo": "/ig/clubs/uwsalsa.jpg",
-   "last_event": "2026-11-19",
+   "last_event": "2026-12-05",
    "fields": []
   },
   {
@@ -2810,10 +2846,10 @@
    "instagram": "https://www.instagram.com/super_uw/",
    "website": "https://linktr.ee/superuw",
    "category": "Social",
-   "about": "Student organization advocating for Palestinian equality.",
-   "description": "SUPER UW advocates for Palestinian equality and raises awareness through art, sports, and community actions. The group organizes events such as banner‑making sessions, football games, and cultural gatherings.",
+   "about": "Student group advocating for Palestinian equality and rights.",
+   "description": "SUPER UW brings together students advocating for Palestinian equality and the right of return. The group hosts teach‑ins, orientations, and shares statements to raise awareness.",
    "logo": "/ig/clubs/super_uw.jpg",
-   "last_event": "2026-12-05",
+   "last_event": "2026-12-06",
    "fields": []
   },
   {
@@ -3063,6 +3099,18 @@
    "fields": []
   },
   {
+   "name": "Traditional Chinese Dance",
+   "handle": "tcduw",
+   "instagram": "https://www.instagram.com/tcduw/",
+   "website": "https://linktr.ee/tcduw",
+   "category": "Arts",
+   "about": "Student team performing traditional Chinese dance at UW.",
+   "description": "Traditional Chinese Dance UW is a student team performing and preserving Chinese dance traditions. They welcome new members, hold practices, and share performances and community bonding activities.",
+   "logo": "/ig/clubs/tcduw.jpg",
+   "last_event": "2026-12-01",
+   "fields": []
+  },
+  {
    "name": "Triangle Fraternity",
    "handle": "uw_triangle",
    "instagram": "https://www.instagram.com/uw_triangle/",
@@ -3191,13 +3239,11 @@
    "instagram": "https://www.instagram.com/uwcounseling/",
    "website": "https://linktr.ee/uwcounseling",
    "category": "Service",
-   "about": "Provides mental health counseling services to UW Seattle students.",
-   "description": "The UW Counseling Center offers confidential mental‑health counseling and resources for Huskies. Their Instagram shares supportive reminders, holiday self‑care tips, and information about safe spaces for transgender and other students.",
+   "about": "UW Counseling Center offers mental health services to students.",
+   "description": "UWCC provides confidential counseling, workshops, and resources to support student well‑being. Their posts share wellness tips and announce seasonal closures.",
    "logo": "/ig/clubs/uwcounseling.jpg",
-   "last_event": "2026-11-19",
-   "fields": [
-    "Health"
-   ]
+   "last_event": "2026-12-03",
+   "fields": []
   },
   {
    "name": "UW GWSS RSO",

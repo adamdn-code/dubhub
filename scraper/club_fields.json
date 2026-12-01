@@ -316,7 +316,7 @@
 "fields": [
 "Business"
 ],
-"from": "American Marketing Association, UW Chapter|Student chapter exploring marketing trends and networking with professionals."
+"from": "American Marketing Association, UW Chapter|Student chapter linking members with marketing professionals and events."
 },
 "americanmedicalwomensassociationatuwsomgraduate": {
 "fields": [
@@ -348,7 +348,7 @@
 },
 "americansignlanguageclub": {
 "fields": [],
-"from": "American Sign Language Club at University of Washington|Learns and practices American Sign Language together."
+"from": "American Sign Language Club at University of Washington|ASL club for learning and practicing American Sign Language."
 },
 "americansocietyformicrobiology": {
 "fields": [
@@ -519,7 +519,7 @@
 },
 "asianamericanchristianfellowship": {
 "fields": [],
-"from": "Asian American Christian Fellowship|Asian American Christian Fellowship for UW students."
+"from": "Asian American Christian Fellowship|Asian American Christian fellowship for UW students."
 },
 "asianamericanintervarsitychristianfellowship": {
 "fields": [],
@@ -892,7 +892,7 @@
 "Engineering",
 "Sciences"
 ],
-"from": "BioExplore at UW|Club for students interested in bioengineering and related careers."
+"from": "BioExplore at UW|Club offering workshops, mentorship, and networking for bioengineering interests."
 },
 "biologystudentsforequity": {
 "fields": [
@@ -2740,7 +2740,7 @@
 },
 "huskytaekwondoclub": {
 "fields": [],
-"from": "Husky Taekwondo Club|We are a studentrun organization encouraging the teaching of the martial art of Taekwondo."
+"from": "Husky Taekwondo Club|Husky Taekwondo Club – university taekwondo team and training."
 },
 "huskytennisclub": {
 "fields": [],
@@ -2786,7 +2786,7 @@
 },
 "icehockeyclub": {
 "fields": [],
-"from": "Ice Hockey Club at the UW|Men’s ice hockey team representing UW in collegiate competition."
+"from": "Ice Hockey Club at the UW|UW men’s ice hockey team competing in collegiate leagues."
 },
 "ieee": {
 "fields": [
@@ -3096,7 +3096,7 @@
 },
 "kappadeltachi": {
 "fields": [],
-"from": "Kappa Delta Chi|To promote the values of Unity, Honesty, Integrity, and Leadership."
+"from": "Kappa Delta Chi|Kappa Delta Chi sorority – Alpha Pi chapter at UW."
 },
 "kappakappagamma": {
 "fields": [],
@@ -3134,7 +3134,7 @@
 },
 "khmerstudentassociation": {
 "fields": [],
-"from": "Khmer Student Association|Celebrates Khmer culture and builds community for students at UW."
+"from": "Khmer Student Association|Organization celebrating Khmer heritage and community on campus."
 },
 "kinspire": {
 "fields": [],
@@ -3179,7 +3179,7 @@
 },
 "kpopclub": {
 "fields": [],
-"from": "Kpop Club @ UW|UW K‑Pop fan club hosting weekly meet‑ups and fan‑led activities."
+"from": "Kpop Club @ UW|Campus club for K‑pop fans hosting events and sharing music."
 },
 "kungfuslashtaichiclub": {
 "fields": [],
@@ -3341,7 +3341,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "LUX: Film Production Club|Student film club that meets weekly to make and screen movies."
+"from": "LUX: Film Production Club|LUX film club – make and screen student movies at UW."
 },
 "machmotorcycleclub": {
 "fields": [],
@@ -4245,7 +4245,7 @@
 "fields": [
 "Health"
 ],
-"from": "PrePharmacy Club|Student group supporting pre‑pharmacy students with resources and networking."
+"from": "PrePharmacy Club|UW Pre‑Pharmacy Club supports students interested in pharmacy."
 },
 "prephysicianscientistclub": {
 "fields": [
@@ -4562,7 +4562,7 @@
 },
 "salsaclub": {
 "fields": [],
-"from": "Salsa Club at UW|Weekly salsa and bachata lessons for all levels, no partner needed."
+"from": "Salsa Club at UW|Salsa Club – weekly salsa and bachata lessons for all levels."
 },
 "sandsharkmusic": {
 "fields": [
@@ -5646,7 +5646,7 @@
 },
 "traditionalchinesedance": {
 "fields": [],
-"from": "Traditional Chinese Dance|Traditional Chinese Dance at UW aims to spread Chinese culture to the people of UW by building a community of…"
+"from": "Traditional Chinese Dance|Student team performing traditional Chinese dance at UW."
 },
 "transcollective": {
 "fields": [],
@@ -6362,10 +6362,8 @@
 "from": "JSA UW Career|Career hub for Japanese students offering job and internship resources."
 },
 "counselingcenter": {
-"fields": [
-"Health"
-],
-"from": "UW Counseling Center|Provides mental health counseling services to UW Seattle students."
+"fields": [],
+"from": "UW Counseling Center|UW Counseling Center offers mental health services to students."
 },
 "msavolunteercorps": {
 "fields": [],
@@ -6373,7 +6371,7 @@
 },
 "super": {
 "fields": [],
-"from": "SUPER UW|Student organization advocating for Palestinian equality."
+"from": "SUPER UW|Student group advocating for Palestinian equality and rights."
 },
 "sds": {
 "fields": [],
@@ -6395,5 +6393,9 @@
 "boxing": {
 "fields": [],
 "from": "UW BOXING|UW Husky Boxing Team competing and training together."
+},
+"alphaomicronof": {
+"fields": [],
+"from": "Alpha Omicron Chapter of ΔΣΘ|A historic Black sorority chapter fostering sisterhood and service."
 }
 }

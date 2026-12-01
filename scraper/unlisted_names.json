@@ -264,10 +264,12 @@
   "checked": "2026-11-19"
  },
  "FGLS": {
-  "status": "new",
+  "status": "none",
   "by": [
    "First Generation Leaders in Pre-Law Est. 2023 (@fgll.uw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-01"
  },
  "Figma": {
   "status": "known",
@@ -292,6 +294,12 @@
   ],
   "same_as": "@frameratuw",
   "checked": "2026-11-15"
+ },
+ "Game Library": {
+  "status": "new",
+  "by": [
+   "UW Q Center (@uwqcenter)"
+  ]
  },
  "Gamma Eta chapter of Kappa Alpha Psi fraternity inc.": {
   "status": "none",
@@ -381,6 +389,12 @@
   "status": "new",
   "by": [
    "Ethnic Cultural Center (ECC) (@uw_ecc)"
+  ]
+ },
+ "Let’s Talk": {
+  "status": "new",
+  "by": [
+   "UW Q Center (@uwqcenter)"
   ]
  },
  "LWB": {
