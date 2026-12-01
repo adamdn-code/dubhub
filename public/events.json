@@ -1,30 +1,6 @@
 {
- "updated": "2026-11-29T18:52",
+ "updated": "2026-11-30T18:31",
  "events": [
-  {
-   "id": "DgL_6CsyYIH-0",
-   "title": "All out for Falastin",
-   "type": "Hangout",
-   "host": "SUPER UW (@super_uw)",
-   "where": "Seattle Central College Plaza",
-   "pos": null,
-   "date": "2026-11-29",
-   "start": "12:00",
-   "end": null,
-   "url": "https://www.instagram.com/p/DgL_6CsyYIH/",
-   "source": "instagram",
-   "description": "All out for Falastin\n11.29.26 • 12pm\nSeattle Central College Plaza\n\nsee you there 🔻",
-   "image": "/ig/posts/DgL_6CsyYIH.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgL_6CsyYIH": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
   {
    "id": "DgL1SuIytGU-0",
    "title": "Down to Business: Sip, Snack & Study",
@@ -45,9 +21,13 @@
     "DgL1SuIytGU": [
      null,
      null
+    ],
+    "DgWU3yHuEdk": [
+     null,
+     null
     ]
    },
-   "posts": 1
+   "posts": 2
   },
   {
    "id": "DgMTws2yqXe-0",
@@ -879,6 +859,60 @@
    "posts": 1
   },
   {
+   "id": "DgYnCbuyzvy-0",
+   "title": "Elections Meeting",
+   "type": "Club",
+   "host": "UW LATINE STUDENT UNION (@uwlsu)",
+   "where": "Art 317",
+   "pos": [
+    47.65841,
+    -122.30669
+   ],
+   "date": "2026-12-01",
+   "start": "17:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgYnCbuyzvy/",
+   "source": "instagram",
+   "description": "ELECTIONS ARE HERE!!!\n\n Make sure to fill out the google form \n It closes on 12/1/26 at 5pm. \n\nThe meeting starts at 5:30pm!!\n\n Anyone can show up can’t wait to see you all there!!",
+   "image": "/ig/posts/DgYnCbuyzvy.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYnCbuyzvy": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYRbe2xu_O-0",
+   "title": "Final Fall General Meeting",
+   "type": "Club",
+   "host": "ITE University of Washington Student Chapter (@ite_uw)",
+   "where": "NOR 234",
+   "pos": [
+    47.65379,
+    -122.38863
+   ],
+   "date": "2026-12-01",
+   "start": "17:30",
+   "end": "19:00",
+   "url": "https://www.instagram.com/p/DgYRbe2xu_O/",
+   "source": "instagram",
+   "description": "Wrap up the year with ITE! Come relax before finals with a fun winter activity. We will also be discussing the logistics of the 2027 Student Leadership Summit at UC Berkeley. Snacks and drinks will be provided, and feel free to bring your friends!\n\nRSVP with the link in bio!",
+   "image": "/ig/posts/DgYRbe2xu_O.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYRbe2xu_O": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgRV9zxxmW8-0",
    "title": "Kpop Comeback Celebration",
    "type": "Hangout",
@@ -1131,6 +1165,57 @@
    "posts": 2
   },
   {
+   "id": "DgYy-XVhhYg-0",
+   "title": "Christmas Card Making",
+   "type": "Club",
+   "host": "UW LATINE STUDENT UNION (@uwlsu)",
+   "where": "Art 317",
+   "pos": [
+    47.65841,
+    -122.30669
+   ],
+   "date": "2026-12-01",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgYy-XVhhYg/",
+   "source": "instagram",
+   "description": "Come make Christmas card's with us for the kids at Seattle's Children. \n\nAnd help us elect the new Finance and Asuw Senator.\n@ Art 317\n12/1",
+   "image": "/ig/posts/DgYy-XVhhYg.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYy-XVhhYg": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYW4HjEg2e-0",
+   "title": "Gender Discussion Group",
+   "type": "Club",
+   "host": "UW Q Center (@uwqcenter)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-01",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgYW4HjEg2e/",
+   "source": "instagram",
+   "description": "Happy Week 10! We’ve got a jam-packed week full of resources and fun. 💜\n\nThis week:\nGender Discussion Group (12/1)\nLet’s Talk (12/2)\nColorMode (12/2)\nA-Spec Discussion Group (12/3)\n\nComing up:\nQ Book Club (Virtual Meeting 12/8; In-Person Meeting 12/10)\n\nServices/More:\nCall for Art & Stories: Land Relationality & Identity Zine (submissions due 12/6)\nEnGender\nMenstruation Station\nGame Library\nBeginning-of-year survey — help us continue making the Q Center yours!\n\nFor more information/access to request forms, click the link in bio.\n\nHave a great week Q-ties!",
+   "image": "/ig/posts/DgYW4HjEg2e.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYW4HjEg2e": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Df7xQxvvekF-1",
    "title": "Fall Makers Fair",
    "type": "Club",
@@ -1372,6 +1457,57 @@
    "posts": 1
   },
   {
+   "id": "dcm1577118784953520269-0",
+   "title": "End of Year Social",
+   "type": "Hangout",
+   "host": "cseed",
+   "where": "cse2 g01",
+   "pos": null,
+   "date": "2026-12-02",
+   "start": "17:00",
+   "end": "18:00",
+   "url": "https://discord.com/channels/1198896422221795338/1198896422221795342/1577118784953520269",
+   "source": "discord",
+   "description": "@everyone hey guys this is adam with cseed!!!\nimma keep it a stack with y'all if there is one thing i wouldn't want u to miss, its our end of the year social. its gonna be this wednesday, december 2nd from 5pm to 6pm at cse2 g01 and its gonna be lit. there's gonna be a ton of food, and our team has worked really hard to put together something cool for you all (we built a bunch of custom stuff), and we would really appreciate if u can rsvp and at least come for a little bit! \n\nif we get to 100 luma reservations, we will randomly choose 5 people to pie our president <@528744766524096522> because i think it'll be funny lol. but thats only if we get to 100 reservations!!! (and make sure u pull up too)\n\nhope to see you there!!! luma link below.\nadam \nhttps://luma.com/ob230jhm End of Year Social · Luma Open to current UW students only.\n✨ one last time before the end of this year, cseed!! ✨\nwe've made it to the end of 2026!! 🥹 from new ideas and crazy…",
+   "image": null,
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "dcm1577118784953520269": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgWjME1AMIp-0",
+   "title": "GeoClub Spring Trip Info Meeting",
+   "type": "Club",
+   "host": "UW ESS Geoclub (@uwessgeoclub)",
+   "where": "JHN 127",
+   "pos": [
+    47.65442,
+    -122.30875
+   ],
+   "date": "2026-12-02",
+   "start": "17:00",
+   "end": "18:00",
+   "url": "https://www.instagram.com/p/DgWjME1AMIp/",
+   "source": "instagram",
+   "description": "This Wednesday at 5pm we’ll be discussing our upcoming spring break trip! This meeting will be MANDATORY for anyone interested in going on the trip as we’ll have a lot of important information to go over, so please attend if you’re interested!! \n\nWe’ll also have a talk about the planetary evolution of Venus and terrestrial exoplanet habitability! See you there!",
+   "image": "/ig/posts/DgWjME1AMIp.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgWjME1AMIp": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "lm-evt-EnrCNE5SnAWt73x",
    "title": "End of Year Social",
    "type": "Hangout",
@@ -1385,7 +1521,7 @@
    "source": "luma",
    "description": "Open to current UW students only.\n✨ one last time before the end of this year, cseed!! ✨\nwe've made it to the end of 2026!! 🥹 from new ideas and crazy projects to new friendships and unforgettable memories, it's been quite the ride. before we head into winter break, let's get together one more time to celebrate everything we've accomplished and all the memories we've made along the way 💗\nwhat's happening:\n🍕 FREE food, snacks, and treats (because what's a social without food?)\n\n🎲 fun games, activities, and a little friendly competition\n\n💬 catching up with old friends and meeting new faces\n\n🫶 lots of time to hang out, relax, and just enjoy each other's company!\n\nwhether you've been part of cseed since day one or just joined us recently, we'd LOVE to see you there!! this community wouldn't be the same without you, so come celebrate with us before we wrap up the year 🥹\nno experience, projects, or big ideas needed — just bring yourself and a friend!! let's make our last cseed event of the year one to remember 💌\nDATE AND LOCATION: Wednesday, December 2nd, 5 PM-6 PM, CSE2 G01",
    "image": "https://images.lumacdn.com/uploads/ak/b80581a1-b34c-40c2-9ce4-bc3f30938603.jpg",
-   "rsvps": 10,
+   "rsvps": 41,
    "post_counts": {
     "DgMUIZglPg0": [
      null,
@@ -1565,6 +1701,30 @@
    "comments": null,
    "post_counts": {
     "DgOoUWFhs72": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYyeMHMay5-0",
+   "title": "Gingerbread House Competition",
+   "type": "Club",
+   "host": "First Nations @ UW (@firstnationsuw)",
+   "where": "ECC Native Room 208",
+   "pos": null,
+   "date": "2026-12-02",
+   "start": "18:00",
+   "end": "19:00",
+   "url": "https://www.instagram.com/p/DgYyeMHMay5/",
+   "source": "instagram",
+   "description": "We hope to see everyone this Wednesday 12/2 from 6-7 pm in the ECC Native Room (208) for a gingerbread house decorating competition!! This is our last meeting of fall quarter before we pick back up in January! ❄️",
+   "image": "/ig/posts/DgYyeMHMay5.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYyeMHMay5": [
      null,
      null
     ]
@@ -1781,6 +1941,54 @@
    "posts": 1
   },
   {
+   "id": "DgYW4HjEg2e-1",
+   "title": "Let’s Talk",
+   "type": "Club",
+   "host": "UW Q Center (@uwqcenter)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-02",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgYW4HjEg2e/",
+   "source": "instagram",
+   "description": "Happy Week 10! We’ve got a jam-packed week full of resources and fun. 💜\n\nThis week:\nGender Discussion Group (12/1)\nLet’s Talk (12/2)\nColorMode (12/2)\nA-Spec Discussion Group (12/3)\n\nComing up:\nQ Book Club (Virtual Meeting 12/8; In-Person Meeting 12/10)\n\nServices/More:\nCall for Art & Stories: Land Relationality & Identity Zine (submissions due 12/6)\nEnGender\nMenstruation Station\nGame Library\nBeginning-of-year survey — help us continue making the Q Center yours!\n\nFor more information/access to request forms, click the link in bio.\n\nHave a great week Q-ties!",
+   "image": "/ig/posts/DgYW4HjEg2e.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYW4HjEg2e": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYW4HjEg2e-2",
+   "title": "ColorMode",
+   "type": "Club",
+   "host": "UW Q Center (@uwqcenter)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-02",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgYW4HjEg2e/",
+   "source": "instagram",
+   "description": "Happy Week 10! We’ve got a jam-packed week full of resources and fun. 💜\n\nThis week:\nGender Discussion Group (12/1)\nLet’s Talk (12/2)\nColorMode (12/2)\nA-Spec Discussion Group (12/3)\n\nComing up:\nQ Book Club (Virtual Meeting 12/8; In-Person Meeting 12/10)\n\nServices/More:\nCall for Art & Stories: Land Relationality & Identity Zine (submissions due 12/6)\nEnGender\nMenstruation Station\nGame Library\nBeginning-of-year survey — help us continue making the Q Center yours!\n\nFor more information/access to request forms, click the link in bio.\n\nHave a great week Q-ties!",
+   "image": "/ig/posts/DgYW4HjEg2e.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYW4HjEg2e": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Df7xQxvvekF-2",
    "title": "Fall Makers Fair",
    "type": "Club",
@@ -1867,12 +2075,39 @@
    ],
    "date": "2026-12-03",
    "start": "13:00",
-   "end": "16:00",
+   "end": "14:00",
    "url": "https://huskylink.washington.edu/SAO/rsvp?id=375340",
    "source": "huskylink",
    "description": "The Student Activities Office (SAO) offers RSO Drop-In Advising hours in HUB 111B, located within the RSO Resource Center. These drop-in hours provide RSOs with an opportunity to connect with an SAO Advisor, ask questions, and receive guidance and support on a variety of topics.",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_599699_RSO_DropIn_Advising_760_x_380_px_2658fc33-3cfa-474a-9df2-4b99c30a1a5b_101413143.png",
    "rsvps": 0
+  },
+  {
+   "id": "DgUkS3eC6jf-0",
+   "title": "Raising Cane's Fundraiser",
+   "type": "Food",
+   "host": "Alpha Phi Omega • UW (@apoga)",
+   "where": "Raising Cane's 4345 University Way NE",
+   "pos": [
+    47.66114,
+    -122.31346
+   ],
+   "date": "2026-12-03",
+   "start": "14:00",
+   "end": "20:00",
+   "url": "https://www.instagram.com/p/DgUkS3eC6jf/",
+   "source": "instagram",
+   "description": "Take a study break, grab your friends, and satisfy those chicken cravings while supporting APO! 🍗\n\nJoin us at Raising Cane’s, where 15% of qualifying net sales will go toward supporting our chapter! \nWe’ll see you there! 🫶\n\nIMPORTANT: Make sure to mention our fundraiser to the cashier or use code RCFUND96 at checkout when ordering online or through the app. Orders placed at the self-service kiosks will NOT count toward the fundraiser!",
+   "image": "/ig/posts/DgUkS3eC6jf.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgUkS3eC6jf": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
   },
   {
    "id": "DfFkQk7vwLH-0",
@@ -2065,6 +2300,57 @@
    "comments": null,
    "post_counts": {
     "DgHfTNny64B": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYpPBEvfME-0",
+   "title": "Cru Connect",
+   "type": "Club",
+   "host": "Cru at UW Seattle (@uwcru)",
+   "where": "Dempsey 004",
+   "pos": [
+    47.65911,
+    -122.30781
+   ],
+   "date": "2026-12-03",
+   "start": "19:45",
+   "end": "21:15",
+   "url": "https://www.instagram.com/p/DgYpPBEvfME/",
+   "source": "instagram",
+   "description": "Join us this Thursday for Cru Connect.  If you haven't come out yet, it's not too late in the quarter to check us out. And if you've been before, we'd love to see you again! Our speaker, Andrew Enders, will be sharing about empowerment. You won't want to miss it!!!\n📍 Dempsey 004\n🕒 7:45–9:15 PM\n📅 Thursday, December 3rd",
+   "image": "/ig/posts/DgYpPBEvfME.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYpPBEvfME": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYW4HjEg2e-3",
+   "title": "A-Spec Discussion Group",
+   "type": "Club",
+   "host": "UW Q Center (@uwqcenter)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-03",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgYW4HjEg2e/",
+   "source": "instagram",
+   "description": "Happy Week 10! We’ve got a jam-packed week full of resources and fun. 💜\n\nThis week:\nGender Discussion Group (12/1)\nLet’s Talk (12/2)\nColorMode (12/2)\nA-Spec Discussion Group (12/3)\n\nComing up:\nQ Book Club (Virtual Meeting 12/8; In-Person Meeting 12/10)\n\nServices/More:\nCall for Art & Stories: Land Relationality & Identity Zine (submissions due 12/6)\nEnGender\nMenstruation Station\nGame Library\nBeginning-of-year survey — help us continue making the Q Center yours!\n\nFor more information/access to request forms, click the link in bio.\n\nHave a great week Q-ties!",
+   "image": "/ig/posts/DgYW4HjEg2e.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYW4HjEg2e": [
      null,
      null
     ]
@@ -2411,6 +2697,54 @@
    "posts": 1
   },
   {
+   "id": "DgVbJuzGALu-0",
+   "title": "Cozy Hanukkah Shabbat",
+   "type": "Hangout",
+   "host": "Hillel UW (@huskyhillel)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-04",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgVbJuzGALu/",
+   "source": "instagram",
+   "description": "Hanukkah starts this Friday, and we have so many ways to connect and celebrate throughout the holiday! Swipe through to see all the Hillel Hanukkah happenings! 🕎✨ Link in bio to sign up for everything!\n\nNeed a menorah and some candles? We’ve got you covered!\n\nJoin us for the first night of Hanukkah at our Cozy Hanukkah Shabbat! We’ll be singing Hanukkah songs at 5:45 before dinner.\n\nNight 2! Havdalah, candle lighting, and a movie night!\n\nNight 3 is an evening of spreading the light with service projects in collaboration with other Jewish UW campus groups.\n\nNight 5- candle lighting and treats!\n\nLight candles with us at Hillel on night 6\n\nFirst years, this one’s for you!\n\nHanukkah cocktails + a dreidel tournament for prizes, what could be better? 21+ undergrads, come join us!\n\nCandle lighting for night 7 with the Hillel UW broader community.\n\nCelebrate the last night of Hanukkah with Shabbat and special guests from UW!",
+   "image": "/ig/posts/DgVbJuzGALu.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgVbJuzGALu": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgUE2-0vpVl-0",
+   "title": "Sandwich Making",
+   "type": "Food",
+   "host": "MSA Volunteer Corps (@msauw.vc)",
+   "where": "The Islamic House",
+   "pos": null,
+   "date": "2026-12-04",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgUE2-0vpVl/",
+   "source": "instagram",
+   "description": "Join us to make sandwiches for neighbors in need! \n\nAfter Jummah on Friday, Dec 4 at the Community Room @ The Islamic House.\n\nBRING FRIENDS! This is our last event of the quarter, don't miss out! Open to all students. No RSVP needed!\n\nFollow @msauw.vc\nQuestions? Email: msauw.vc@gmail.com",
+   "image": "/ig/posts/DgUE2-0vpVl.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgUE2-0vpVl": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DflMTR1N-An-0",
    "title": "Blizzard Bash",
    "type": "Game night",
@@ -2502,7 +2836,7 @@
    "source": "huskylink",
    "description": "Emerald City Card Show – UW Seattle presented by the Washington Gaming Association at UW is bringing the ultimate collector experience to the heart of campus! Join us at the UW Husky Union Building (HUB) Ballrooms (2nd Floor) for a full day of buying, selling, trading, and connecting with the PNW community. This is a show built by collectors, for collectors.\nBrowse 145+ vendor tables featuring Pokémon, Magic: The Gathering, sports cards, Riftbound, custom art, handcrafted items, sealed products, slabs, accessories, and more. Whether you’re a student hobbyist, a seasoned collector, or brand new to the game, there’s something for everyone.\nWhat to expect:\nMassive Variety: A wide selection of trusted vendors, local artists, and exclusive finds.\nTrade-Friendly Environment: Bring your trade binders and find your next grail!\nVIP Early Entry: Get in at 10:00 AM — two hours before general admission—to get first dibs on the best inventory and be entered into our raffle for dozens of prizes!\nAccessible Location: Located right in the heart of campus in the spacious 2nd Floor Ballrooms.\nLocation: UW Husky Union Building (HUB)\nRoom: Ballrooms, 2nd Floor East Stevens Way Northeast, Seattle, WA",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_611982_posters1788672548435_5c6dc5a1-8d97-48c8-9b24-126db60ac986_11113250.png",
-   "rsvps": 4
+   "rsvps": 5
   },
   {
    "id": "DfuywrrgbBL-0",
@@ -2575,6 +2909,30 @@
     "Dfq_m8jx75T": [
      31,
      0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgY345Ckg45-0",
+   "title": "TSA Home Cafe",
+   "type": "Food",
+   "host": "TSAUW 🇹🇼 (@tsauw)",
+   "where": "The Standard North Rooftop (25F)",
+   "pos": null,
+   "date": "2026-12-05",
+   "start": "14:00",
+   "end": "18:00",
+   "url": "https://www.instagram.com/p/DgY345Ckg45/",
+   "source": "instagram",
+   "description": "Your next cozy weekend hangout idea is here: TSA Home Cafe! 🩷\n\n🍵🍪🍰 Reward yourself with a sweet treat, made with love by our officers. Satisfy your cravings with our homemade salt bread, cookies, cakes, matcha and more!\nCome chill with your friends over pastries and board games 🎲\n\n🗓️Date: Saturday, Dec 5\n⏰Time: 2pm-6pm\n📍Location: The Standard North Rooftop (25F)\n\nLimited quantities available! Come early to get your favorite treats 😋\n\n這個週末的聚會好去處來囉：TSA 居家咖啡廳！🩷\n\n🍵🍪🍰 來享用一份甜蜜的點心犒賞自己吧，全都是幹部們用心製作的喔！我們有自製鹽可頌、餅乾、蛋糕、抹茶等等，滿足你的甜點胃！\n快和朋友一起來邊吃甜點、邊玩桌遊放鬆一下吧 🎲\n\n🗓️日期：12 月 5 日（週六）\n⏰時間：下午 2:00 - 6:00\n📍地點：The Standard North 頂樓空間（25F）\n\n數量有限！早點來挑你最喜歡的點心喔 😋",
+   "image": "/ig/posts/DgY345Ckg45.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgY345Ckg45": [
+     null,
+     null
     ]
    },
    "posts": 1
@@ -2734,6 +3092,54 @@
    "posts": 1
   },
   {
+   "id": "DgVbJuzGALu-1",
+   "title": "Havdalah and Movie Night",
+   "type": "Hangout",
+   "host": "Hillel UW (@huskyhillel)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgVbJuzGALu/",
+   "source": "instagram",
+   "description": "Hanukkah starts this Friday, and we have so many ways to connect and celebrate throughout the holiday! Swipe through to see all the Hillel Hanukkah happenings! 🕎✨ Link in bio to sign up for everything!\n\nNeed a menorah and some candles? We’ve got you covered!\n\nJoin us for the first night of Hanukkah at our Cozy Hanukkah Shabbat! We’ll be singing Hanukkah songs at 5:45 before dinner.\n\nNight 2! Havdalah, candle lighting, and a movie night!\n\nNight 3 is an evening of spreading the light with service projects in collaboration with other Jewish UW campus groups.\n\nNight 5- candle lighting and treats!\n\nLight candles with us at Hillel on night 6\n\nFirst years, this one’s for you!\n\nHanukkah cocktails + a dreidel tournament for prizes, what could be better? 21+ undergrads, come join us!\n\nCandle lighting for night 7 with the Hillel UW broader community.\n\nCelebrate the last night of Hanukkah with Shabbat and special guests from UW!",
+   "image": "/ig/posts/DgVbJuzGALu.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgVbJuzGALu": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYIZFjzMxT-0",
+   "title": "Winter Day on Bainbridge",
+   "type": "Hangout",
+   "host": "Hillel UW (@huskyhillel)",
+   "where": "Bainbridge Island",
+   "pos": null,
+   "date": "2026-12-06",
+   "start": "09:30",
+   "end": "15:00",
+   "url": "https://www.instagram.com/p/DgYIZFjzMxT/",
+   "source": "instagram",
+   "description": "A VERY wintery day on Bainbridge is THIS SUNDAY, December 6th!! Sign up to explore the winter magic of the island, go bakery hopping, and see the gorgeous sights! Don’t miss out, sign up now!",
+   "image": "/ig/posts/DgYIZFjzMxT.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYIZFjzMxT": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgEW7wtkbew-0",
    "title": "Mini Husky Open",
    "type": "Game night",
@@ -2785,6 +3191,30 @@
    "posts": 1
   },
   {
+   "id": "DgVbJuzGALu-2",
+   "title": "Service Projects",
+   "type": "Club",
+   "host": "Hillel UW (@huskyhillel)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-06",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgVbJuzGALu/",
+   "source": "instagram",
+   "description": "Hanukkah starts this Friday, and we have so many ways to connect and celebrate throughout the holiday! Swipe through to see all the Hillel Hanukkah happenings! 🕎✨ Link in bio to sign up for everything!\n\nNeed a menorah and some candles? We’ve got you covered!\n\nJoin us for the first night of Hanukkah at our Cozy Hanukkah Shabbat! We’ll be singing Hanukkah songs at 5:45 before dinner.\n\nNight 2! Havdalah, candle lighting, and a movie night!\n\nNight 3 is an evening of spreading the light with service projects in collaboration with other Jewish UW campus groups.\n\nNight 5- candle lighting and treats!\n\nLight candles with us at Hillel on night 6\n\nFirst years, this one’s for you!\n\nHanukkah cocktails + a dreidel tournament for prizes, what could be better? 21+ undergrads, come join us!\n\nCandle lighting for night 7 with the Hillel UW broader community.\n\nCelebrate the last night of Hanukkah with Shabbat and special guests from UW!",
+   "image": "/ig/posts/DgVbJuzGALu.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgVbJuzGALu": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "hl-375445",
    "title": "Med Connect: Connecting You to Healthcare",
    "type": "Club",
@@ -2798,7 +3228,7 @@
    "source": "huskylink",
    "description": "Interested in healthcare? We can connect you!\nOur mission is to break down barriers to healthcare experiences at UW by connecting students with meaningful opportunities and equipping them with the skills to succeed in empathetic, compassionate healthcare.\nWhether you’re pre-med, pre-nursing, pre-PA, pre-pharmacy, or simply interested in getting involved in healthcare, we’re here to help guide you toward your goals.\nCome meet fellow students, learn about upcoming clinical, volunteering, shadowing, and research opportunities, and discover how MedConnect can help you take the next step in your healthcare journey!",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_601449_medconnect_15e58cb6-04f9-49b7-9718-e0f3c8577367_102610374.png",
-   "rsvps": 1
+   "rsvps": 2
   },
   {
    "id": "Df4BiVUte0x-0",
@@ -2916,6 +3346,54 @@
    "posts": 1
   },
   {
+   "id": "DgVbJuzGALu-3",
+   "title": "Candle Lighting and Treats",
+   "type": "Hangout",
+   "host": "Hillel UW (@huskyhillel)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-08",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgVbJuzGALu/",
+   "source": "instagram",
+   "description": "Hanukkah starts this Friday, and we have so many ways to connect and celebrate throughout the holiday! Swipe through to see all the Hillel Hanukkah happenings! 🕎✨ Link in bio to sign up for everything!\n\nNeed a menorah and some candles? We’ve got you covered!\n\nJoin us for the first night of Hanukkah at our Cozy Hanukkah Shabbat! We’ll be singing Hanukkah songs at 5:45 before dinner.\n\nNight 2! Havdalah, candle lighting, and a movie night!\n\nNight 3 is an evening of spreading the light with service projects in collaboration with other Jewish UW campus groups.\n\nNight 5- candle lighting and treats!\n\nLight candles with us at Hillel on night 6\n\nFirst years, this one’s for you!\n\nHanukkah cocktails + a dreidel tournament for prizes, what could be better? 21+ undergrads, come join us!\n\nCandle lighting for night 7 with the Hillel UW broader community.\n\nCelebrate the last night of Hanukkah with Shabbat and special guests from UW!",
+   "image": "/ig/posts/DgVbJuzGALu.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgVbJuzGALu": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYW4HjEg2e-4",
+   "title": "Q Book Club (Virtual)",
+   "type": "Club",
+   "host": "UW Q Center (@uwqcenter)",
+   "where": "Online",
+   "pos": null,
+   "date": "2026-12-08",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgYW4HjEg2e/",
+   "source": "instagram",
+   "description": "Happy Week 10! We’ve got a jam-packed week full of resources and fun. 💜\n\nThis week:\nGender Discussion Group (12/1)\nLet’s Talk (12/2)\nColorMode (12/2)\nA-Spec Discussion Group (12/3)\n\nComing up:\nQ Book Club (Virtual Meeting 12/8; In-Person Meeting 12/10)\n\nServices/More:\nCall for Art & Stories: Land Relationality & Identity Zine (submissions due 12/6)\nEnGender\nMenstruation Station\nGame Library\nBeginning-of-year survey — help us continue making the Q Center yours!\n\nFor more information/access to request forms, click the link in bio.\n\nHave a great week Q-ties!",
+   "image": "/ig/posts/DgYW4HjEg2e.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYW4HjEg2e": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Df74dyazr9e-0",
    "title": "MiT Study Date",
    "type": "Study",
@@ -2943,6 +3421,30 @@
    "posts": 1
   },
   {
+   "id": "DgVbJuzGALu-4",
+   "title": "Candle Lighting",
+   "type": "Club",
+   "host": "Hillel UW (@huskyhillel)",
+   "where": "Hillel",
+   "pos": null,
+   "date": "2026-12-09",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgVbJuzGALu/",
+   "source": "instagram",
+   "description": "Hanukkah starts this Friday, and we have so many ways to connect and celebrate throughout the holiday! Swipe through to see all the Hillel Hanukkah happenings! 🕎✨ Link in bio to sign up for everything!\n\nNeed a menorah and some candles? We’ve got you covered!\n\nJoin us for the first night of Hanukkah at our Cozy Hanukkah Shabbat! We’ll be singing Hanukkah songs at 5:45 before dinner.\n\nNight 2! Havdalah, candle lighting, and a movie night!\n\nNight 3 is an evening of spreading the light with service projects in collaboration with other Jewish UW campus groups.\n\nNight 5- candle lighting and treats!\n\nLight candles with us at Hillel on night 6\n\nFirst years, this one’s for you!\n\nHanukkah cocktails + a dreidel tournament for prizes, what could be better? 21+ undergrads, come join us!\n\nCandle lighting for night 7 with the Hillel UW broader community.\n\nCelebrate the last night of Hanukkah with Shabbat and special guests from UW!",
+   "image": "/ig/posts/DgVbJuzGALu.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgVbJuzGALu": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "hl-375556",
    "title": "Study and Snacks!",
    "type": "Club",
@@ -2957,6 +3459,54 @@
    "description": "Join us for a chill night of studying for finals! Snacks and drinks are provided, and upperclassmen will be there to help answer any questions about prerequisite classes, like Intro Bio, Gen Chem, OChem, Biochem, Physics, and more!",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_622074_APH_Logo_x_UW_e6872e8a-bef8-4fa5-8551-3e886b7801af_1124174650.png",
    "rsvps": 0
+  },
+  {
+   "id": "DgVbJuzGALu-5",
+   "title": "Hanukkah Cocktails and Dreidel",
+   "type": "Game night",
+   "host": "Hillel UW (@huskyhillel)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-10",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgVbJuzGALu/",
+   "source": "instagram",
+   "description": "Hanukkah starts this Friday, and we have so many ways to connect and celebrate throughout the holiday! Swipe through to see all the Hillel Hanukkah happenings! 🕎✨ Link in bio to sign up for everything!\n\nNeed a menorah and some candles? We’ve got you covered!\n\nJoin us for the first night of Hanukkah at our Cozy Hanukkah Shabbat! We’ll be singing Hanukkah songs at 5:45 before dinner.\n\nNight 2! Havdalah, candle lighting, and a movie night!\n\nNight 3 is an evening of spreading the light with service projects in collaboration with other Jewish UW campus groups.\n\nNight 5- candle lighting and treats!\n\nLight candles with us at Hillel on night 6\n\nFirst years, this one’s for you!\n\nHanukkah cocktails + a dreidel tournament for prizes, what could be better? 21+ undergrads, come join us!\n\nCandle lighting for night 7 with the Hillel UW broader community.\n\nCelebrate the last night of Hanukkah with Shabbat and special guests from UW!",
+   "image": "/ig/posts/DgVbJuzGALu.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgVbJuzGALu": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYW4HjEg2e-5",
+   "title": "Q Book Club (In-Person)",
+   "type": "Club",
+   "host": "UW Q Center (@uwqcenter)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-10",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgYW4HjEg2e/",
+   "source": "instagram",
+   "description": "Happy Week 10! We’ve got a jam-packed week full of resources and fun. 💜\n\nThis week:\nGender Discussion Group (12/1)\nLet’s Talk (12/2)\nColorMode (12/2)\nA-Spec Discussion Group (12/3)\n\nComing up:\nQ Book Club (Virtual Meeting 12/8; In-Person Meeting 12/10)\n\nServices/More:\nCall for Art & Stories: Land Relationality & Identity Zine (submissions due 12/6)\nEnGender\nMenstruation Station\nGame Library\nBeginning-of-year survey — help us continue making the Q Center yours!\n\nFor more information/access to request forms, click the link in bio.\n\nHave a great week Q-ties!",
+   "image": "/ig/posts/DgYW4HjEg2e.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYW4HjEg2e": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
   },
   {
    "id": "Df7-ABaj3WV-0",
@@ -3014,7 +3564,7 @@
    "url": "https://www.instagram.com/p/DgGDgkbGwog/",
    "source": "instagram",
    "description": "Tickets for Antigone are live!! Check out the link in our bio. \n\nWe can't wait to see you in Thebes! \n\nPoster by Lisa Chou @lisachou__ \n\n#undergraduatetheatresociety #uts #antigone #greektragedy #uw #ticketing #tickets #undergraduatetheatre",
-   "image": "/ig/posts/DgGDgkbGwog.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -3043,6 +3593,54 @@
    "comments": null,
    "post_counts": {
     "DgL-5ooks4f": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgVbJuzGALu-6",
+   "title": "Candle Lighting",
+   "type": "Club",
+   "host": "Hillel UW (@huskyhillel)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-11",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgVbJuzGALu/",
+   "source": "instagram",
+   "description": "Hanukkah starts this Friday, and we have so many ways to connect and celebrate throughout the holiday! Swipe through to see all the Hillel Hanukkah happenings! 🕎✨ Link in bio to sign up for everything!\n\nNeed a menorah and some candles? We’ve got you covered!\n\nJoin us for the first night of Hanukkah at our Cozy Hanukkah Shabbat! We’ll be singing Hanukkah songs at 5:45 before dinner.\n\nNight 2! Havdalah, candle lighting, and a movie night!\n\nNight 3 is an evening of spreading the light with service projects in collaboration with other Jewish UW campus groups.\n\nNight 5- candle lighting and treats!\n\nLight candles with us at Hillel on night 6\n\nFirst years, this one’s for you!\n\nHanukkah cocktails + a dreidel tournament for prizes, what could be better? 21+ undergrads, come join us!\n\nCandle lighting for night 7 with the Hillel UW broader community.\n\nCelebrate the last night of Hanukkah with Shabbat and special guests from UW!",
+   "image": "/ig/posts/DgVbJuzGALu.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgVbJuzGALu": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgVbJuzGALu-7",
+   "title": "Hanukkah Shabbat",
+   "type": "Hangout",
+   "host": "Hillel UW (@huskyhillel)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-11",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgVbJuzGALu/",
+   "source": "instagram",
+   "description": "Hanukkah starts this Friday, and we have so many ways to connect and celebrate throughout the holiday! Swipe through to see all the Hillel Hanukkah happenings! 🕎✨ Link in bio to sign up for everything!\n\nNeed a menorah and some candles? We’ve got you covered!\n\nJoin us for the first night of Hanukkah at our Cozy Hanukkah Shabbat! We’ll be singing Hanukkah songs at 5:45 before dinner.\n\nNight 2! Havdalah, candle lighting, and a movie night!\n\nNight 3 is an evening of spreading the light with service projects in collaboration with other Jewish UW campus groups.\n\nNight 5- candle lighting and treats!\n\nLight candles with us at Hillel on night 6\n\nFirst years, this one’s for you!\n\nHanukkah cocktails + a dreidel tournament for prizes, what could be better? 21+ undergrads, come join us!\n\nCandle lighting for night 7 with the Hillel UW broader community.\n\nCelebrate the last night of Hanukkah with Shabbat and special guests from UW!",
+   "image": "/ig/posts/DgVbJuzGALu.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgVbJuzGALu": [
      null,
      null
     ]
@@ -3086,7 +3684,7 @@
    "url": "https://www.instagram.com/p/DgGDgkbGwog/",
    "source": "instagram",
    "description": "Tickets for Antigone are live!! Check out the link in our bio. \n\nWe can't wait to see you in Thebes! \n\nPoster by Lisa Chou @lisachou__ \n\n#undergraduatetheatresociety #uts #antigone #greektragedy #uw #ticketing #tickets #undergraduatetheatre",
-   "image": "/ig/posts/DgGDgkbGwog.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -3158,11 +3756,35 @@
    "url": "https://www.instagram.com/p/DgGDgkbGwog/",
    "source": "instagram",
    "description": "Tickets for Antigone are live!! Check out the link in our bio. \n\nWe can't wait to see you in Thebes! \n\nPoster by Lisa Chou @lisachou__ \n\n#undergraduatetheatresociety #uts #antigone #greektragedy #uw #ticketing #tickets #undergraduatetheatre",
-   "image": "/ig/posts/DgGDgkbGwog.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
     "DgGDgkbGwog": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYg1J1ytR3-0",
+   "title": "For Tunes",
+   "type": "Food",
+   "host": "Food Systems Leadership Coalition (@uwfslc)",
+   "where": "Oxbow Bakery",
+   "pos": null,
+   "date": "2026-12-13",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgYg1J1ytR3/",
+   "source": "instagram",
+   "description": "Take a break from studying for finals and enjoy yummy pastries, coffee, and live fusion and jazz music from @uwunplugged, Hot Rod, and @clockd.inn ! We’re collaborating with the UW Food Pantry, so please bring a non-perishable/shelf stable food donation or donate directly to the Pantry Via a QR code that will be presented the day of the event.",
+   "image": "/ig/posts/DgYg1J1ytR3.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYg1J1ytR3": [
      null,
      null
     ]
@@ -3186,7 +3808,7 @@
    "source": "luma",
    "description": "Join Pack Ventures founders, LPs, and friends of the fund for a festive winter market social at UW! Come by for a relaxed afternoon of winter market activities, good company, live music, tasty food, and drinks.\nBring the whole family and enjoy activities for all ages. \n\nWhether you’re catching up with familiar faces or meeting someone new, there’ll be plenty of time to mingle and soak up the winter market atmosphere.\nWe are happy to partner with the UW Alumni Association on the event venue!\nLocation: University of Washington Club - 4020 E Stevens Way NE, Seattle, WA 98195\nParking: Padelford Garage or Central Garage have self paid parking.",
    "image": "https://images.lumacdn.com/uploads/qh/a5a99a77-45c9-4cc5-8ce8-548edb42f74c.png",
-   "rsvps": 36
+   "rsvps": 39
   },
   {
    "id": "DgGr5LAht1x-0",

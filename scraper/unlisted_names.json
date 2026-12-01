@@ -152,10 +152,12 @@
   "checked": "2026-11-29"
  },
  "BUILDSPACE": {
-  "status": "new",
+  "status": "none",
   "by": [
    "cseed"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-11-30"
  },
  "Canva": {
   "status": "none",
@@ -214,10 +216,12 @@
   "checked": "2026-11-23"
  },
  "CrossCountry Consulting": {
-  "status": "new",
+  "status": "none",
   "by": [
    "BITS at UW (@bitsatuw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-11-30"
  },
  "Cursor": {
   "status": "none",
@@ -537,6 +541,12 @@
   "status": "new",
   "by": [
    "University Of Washington Nupes (@gh_nupes)"
+  ]
+ },
+ "SHPE Puget Sound Professional": {
+  "status": "new",
+  "by": [
+   "SHPE University of Washington (@shpeuw)"
   ]
  },
  "SnoCoWoHo": {

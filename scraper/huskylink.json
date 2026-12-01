@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:00",
+ "updated": "2026-11-30T17:20",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -787,7 +787,7 @@
   },
   {
    "name": "Asian Business Student Association",
-   "website": "http://www.uwabsa.com",
+   "website": "https://uwabsa.org/",
    "category": "Cultural",
    "about": "ABSA is a student organization dedicated to empowering Asian American business students by providing a platform for…",
    "description": "ABSA is a student organization dedicated to empowering Asian American business students by providing a platform for resources and opportunities necessary to succeed in the professional world.",
@@ -1607,7 +1607,7 @@
    "category": "Business",
    "about": "Our goal is to promote the importance of ethical business practices so that the leaders of tomorrow will achieve…",
    "description": "Our goal is to promote the importance of ethical business practices so that the leaders of tomorrow will achieve success through integrity.",
-   "logo": null
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_636605_Screenshot_20260922_at_125749PM_88b618b6-8fca-4972-80b1-41959b92cc58_1130193828.png"
   },
   {
    "name": "Business Impact Group at UW",
@@ -3207,7 +3207,7 @@
    "category": "Greek Life",
    "about": "We are a multicultural organization that exists to increase the number of women with a college education and to…",
    "description": "We are a multicultural organization that exists to increase the number of women with a college education and to enhance the individual leader in each member. Volunteerism, both short and longterm, is a cornerstone of our organization.\n​",
-   "logo": null
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_629955_Screenshot_20261129_162104_8920d098-850c-4c7a-810c-93e99629038d_1129192220.png"
   },
   {
    "name": "Gamma Phi Beta, Lambda Chapter",
@@ -3368,6 +3368,14 @@
    "about": "Google Developer Groups on Campus at UW is a student-led developer community focused on making technology accessible…",
    "description": "Google Developer Groups on Campus at UW is a student-led developer community focused on making technology accessible through hands-on learning, collaboration, and networking. Our mission is to provide an inclusive environment where UW Seattle students of all majors and experience levels can develop technical skills, collaborate on projects, explore emerging technologies, and connect with the broader developer community.",
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_611864_Copy_of_Copy_of_GDG_On_Campus_Stacked_Lightjpg_2c023856-5d0c-4e61-8b58-7f7e57ea9aeb_117145156.jpeg"
+  },
+  {
+   "name": "GPSS Elections Committee",
+   "website": "https://huskylink.washington.edu/gpsselections/",
+   "category": "Service",
+   "about": "This is the GPSS Elections Committee.",
+   "description": "This is the GPSS Elections Committee. We use this account to manage elections for the Graduate and Professional Student Senate",
+   "logo": null
   },
   {
    "name": "Graduate and Professional Student Senate of the University of Washington",
@@ -9653,7 +9661,7 @@
    ],
    "date": "2026-12-03",
    "start": "13:00",
-   "end": "16:00",
+   "end": "14:00",
    "url": "https://huskylink.washington.edu/SAO/rsvp?id=375340",
    "source": "huskylink",
    "description": "The Student Activities Office (SAO) offers RSO Drop-In Advising hours in HUB 111B, located within the RSO Resource Center. These drop-in hours provide RSOs with an opportunity to connect with an SAO Advisor, ask questions, and receive guidance and support on a variety of topics.",
@@ -9763,7 +9771,7 @@
    "source": "huskylink",
    "description": "Emerald City Card Show – UW Seattle presented by the Washington Gaming Association at UW is bringing the ultimate collector experience to the heart of campus! Join us at the UW Husky Union Building (HUB) Ballrooms (2nd Floor) for a full day of buying, selling, trading, and connecting with the PNW community. This is a show built by collectors, for collectors.\nBrowse 145+ vendor tables featuring Pokémon, Magic: The Gathering, sports cards, Riftbound, custom art, handcrafted items, sealed products, slabs, accessories, and more. Whether you’re a student hobbyist, a seasoned collector, or brand new to the game, there’s something for everyone.\nWhat to expect:\nMassive Variety: A wide selection of trusted vendors, local artists, and exclusive finds.\nTrade-Friendly Environment: Bring your trade binders and find your next grail!\nVIP Early Entry: Get in at 10:00 AM — two hours before general admission—to get first dibs on the best inventory and be entered into our raffle for dozens of prizes!\nAccessible Location: Located right in the heart of campus in the spacious 2nd Floor Ballrooms.\nLocation: UW Husky Union Building (HUB)\nRoom: Ballrooms, 2nd Floor East Stevens Way Northeast, Seattle, WA",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_611982_posters1788672548435_5c6dc5a1-8d97-48c8-9b24-126db60ac986_11113250.png",
-   "rsvps": 4
+   "rsvps": 5
   },
   {
    "id": "hl-375445",
@@ -9779,7 +9787,7 @@
    "source": "huskylink",
    "description": "Interested in healthcare? We can connect you!\nOur mission is to break down barriers to healthcare experiences at UW by connecting students with meaningful opportunities and equipping them with the skills to succeed in empathetic, compassionate healthcare.\nWhether you’re pre-med, pre-nursing, pre-PA, pre-pharmacy, or simply interested in getting involved in healthcare, we’re here to help guide you toward your goals.\nCome meet fellow students, learn about upcoming clinical, volunteering, shadowing, and research opportunities, and discover how MedConnect can help you take the next step in your healthcare journey!",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_601449_medconnect_15e58cb6-04f9-49b7-9718-e0f3c8577367_102610374.png",
-   "rsvps": 1
+   "rsvps": 2
   },
   {
    "id": "hl-375102",

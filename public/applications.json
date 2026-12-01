@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:51",
+ "updated": "2026-11-30T18:26",
  "applications": [
   {
    "id": "DffZ6ComXPt",
@@ -74,6 +74,18 @@
    "category": "Arts"
   },
   {
+   "id": "DgYUNIZksef",
+   "host": "Costume Club at UW (@uwcostumeclub)",
+   "for": "Volunteer at Sweetheart Saloon",
+   "kind": "Team & staff",
+   "deadline": "2026-12-06",
+   "link": "https://linktr.ee/uwcostumeclub",
+   "post": "https://www.instagram.com/p/DgYUNIZksef/",
+   "posted": "2026-11-30",
+   "logo": "/ig/clubs/uwcostumeclub.jpg",
+   "category": "Arts"
+  },
+  {
    "id": "DgGHS9HTFuY",
    "host": "Minorities In Tech @ UW (@minoritiesintech)",
    "for": "First Year Representative",
@@ -144,18 +156,6 @@
    "posted": "2026-11-18",
    "logo": "/ig/clubs/uw_sao.jpg",
    "category": "Other"
-  },
-  {
-   "id": "DfI0NsIj4S6",
-   "host": "Kappa Delta Chi Sorority, Inc. (@uwkdchi)",
-   "for": "join Kappa Delta Chi",
-   "kind": "Membership",
-   "deadline": null,
-   "link": null,
-   "post": "https://www.instagram.com/p/DfI0NsIj4S6/",
-   "posted": "2026-10-30",
-   "logo": "/ig/clubs/uwkdchi.jpg",
-   "category": "Greek Life"
   },
   {
    "id": "DfQDO3iBmaP",

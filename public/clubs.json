@@ -104,9 +104,9 @@
    "handle": "apoga",
    "instagram": "https://www.instagram.com/apoga/",
    "website": "http://linktr.ee/uwapoga",
-   "category": "Service",
-   "about": "Co‑ed service fraternity focused on leadership and community aid.",
-   "description": "Alpha Phi Omega is a co‑ed service fraternity dedicated to leadership and community service. Members run bake sales, blood drives, and service fairs to give back to the UW community.",
+   "category": "Greek Life",
+   "about": "Co‑ed service fraternity at UW focusing on leadership and community service.",
+   "description": "Alpha Phi Omega is a co‑ed service fraternity at UW that focuses on leadership and community service. Members organize fundraisers, bake sales, and blood drives while building friendships.",
    "logo": "/ig/clubs/apoga.jpg",
    "last_event": "2026-11-20",
    "fields": []
@@ -644,8 +644,8 @@
    "instagram": "https://www.instagram.com/bricolageuw/",
    "website": "http://linktr.ee/bricolageuw",
    "category": "Arts",
-   "about": "Student‑run literary and visual arts journal.",
-   "description": "Bricolage is a student‑run literary and visual arts journal showcasing poetry, prose, and artwork from the UW community. The editorial team curates submissions and publishes an annual issue celebrating creative expression.",
+   "about": "Student‑run literary and visual arts journal publishing creative work at UW.",
+   "description": "Bricolage is the long‑standing literary and visual arts journal at UW, publishing original prose, poetry, and artwork. They call for submissions each year and host events for creators.",
    "logo": "/ig/clubs/bricolageuw.jpg",
    "discord": "https://discord.gg/y24aJH3b5C",
    "discord_server": "Bricolage Literary & Visual Arts Journal",
@@ -726,11 +726,13 @@
    "instagram": "https://www.instagram.com/uwcircle/",
    "website": "https://linktr.ee/uwcircle",
    "category": "Cultural",
-   "about": "UW department encouraging cultural engagement and global awareness for students.",
-   "description": "UW CIRCLE promotes cultural engagement and global perspectives through events like holiday dinners and DIY craft nights. It offers resources for students to thrive in an interconnected world.",
+   "about": "Campus hub encouraging cultural engagement and global awareness.",
+   "description": "UW CIRCLE organizes events like Thanksgiving dinner, DIY ornament workshops, and guides students to explore campus organizations.",
    "logo": "/ig/clubs/uwcircle.jpg",
    "last_event": "2026-12-01",
-   "fields": []
+   "fields": [
+    "Social Sciences"
+   ]
   },
   {
    "name": "Ceramics Club at the University of Washington",
@@ -888,13 +890,15 @@
    "instagram": "https://www.instagram.com/uwcostumeclub/",
    "website": "https://linktr.ee/uwcostumeclub",
    "category": "Arts",
-   "about": "Club for sewing, crafting, and sharing costumes and cosplay creations.",
-   "description": "Costume Club meets Thursdays in the HUT 135 Costume Shop for sewing and chat, and organizes cosplay contests, meetups at events like Kumoricon, and volunteer opportunities for themed productions. It’s a creative hub for costume enthusiasts.",
+   "about": "Costume Club for sewing, crafting, and cosplay enthusiasts.",
+   "description": "Members meet to create costumes, compete in contests, and volunteer at events, fostering creativity and friendship.",
    "logo": "/ig/clubs/uwcostumeclub.jpg",
    "discord": "https://discord.gg/9FGhppagYs",
    "discord_server": "UW Costume Club",
    "last_event": "2027-02-13",
-   "fields": []
+   "fields": [
+    "Arts & Humanities"
+   ]
   },
   {
    "name": "Cru at UW",
@@ -902,12 +906,12 @@
    "instagram": "https://www.instagram.com/uwcru/",
    "website": "https://linktr.ee/uwcru",
    "category": "Faith & Spirituality",
-   "about": "Multicultural Christian community focused on worship, fellowship, and service.",
-   "description": "Cru at UW offers gatherings for worship, spiritual gifts, and community building, including events like whittling nights, waffles, and Friendsgiving. It strives to connect people to Jesus in a caring, diverse environment.",
+   "about": "Multicultural Christian community connecting students to faith.",
+   "description": "CRU hosts weekly gatherings, worship nights, and fun activities like whittling and waffles, welcoming newcomers.",
    "logo": "/ig/clubs/uwcru.jpg",
    "discord": "https://discord.gg/q92uGaj3Fr",
    "discord_server": "Cru Seattle Metro Server",
-   "last_event": "2026-11-12",
+   "last_event": "2026-12-03",
    "fields": []
   },
   {
@@ -916,14 +920,15 @@
    "instagram": "https://www.instagram.com/cseeduw/",
    "website": "http://cseed.co",
    "category": "Engineering",
-   "about": "Inspires UW engineering and design students to innovate via workshops and demos.",
-   "description": "cseed helps engineering and design students turn ideas into projects. They host demo days, Buildspace showcases, and workshops led by women and non‑binary mentors across hardware and AI.",
+   "about": "Student group inspiring engineering and design innovators at UW.",
+   "description": "cseed inspires UW engineering and design students to become innovators. They host build projects, demo days, and a supportive community for creators.",
    "logo": "/ig/clubs/cseeduw.jpg",
    "discord": "https://discord.gg/mRZ3v7XE5k",
    "discord_server": "🌱cseed🚀",
    "last_event": "2026-12-02",
    "fields": [
-    "Engineering"
+    "Engineering",
+    "Computing & Math"
    ]
   },
   {
@@ -1071,9 +1076,9 @@
    "handle": "uwessgeoclub",
    "instagram": "https://www.instagram.com/uwessgeoclub/",
    "website": "https://linktr.ee/essgeoclub",
-   "category": "Academic",
-   "about": "Student geoscience club offering hikes, events, and fundraisers.",
-   "description": "The ESS Geoclub brings together students interested in geology through hikes, social events, and fundraisers. Members meet weekly, explore local terrain, and raise money for trips and activities.",
+   "category": "Outdoors",
+   "about": "Geology club offering talks, trips, and outdoor adventures.",
+   "description": "ESS Geoclub meets for planetary evolution discussions, winter parties, and hikes like Lake 22, supporting spring field trips.",
    "logo": "/ig/clubs/uwessgeoclub.jpg",
    "last_event": "2026-12-04",
    "fields": [
@@ -1195,10 +1200,10 @@
    "instagram": "https://www.instagram.com/firstnationsuw/",
    "website": "https://forms.cloud.microsoft/r/XUqDvqgjXA",
    "category": "Cultural",
-   "about": "Largest inter‑tribal Native student group at UW, fostering community and culture.",
-   "description": "First Nations @ UW brings together Native students across tribes, preserving heritage and building community. They host meetings, cultural events, and share resources like book recommendations.",
+   "about": "Inter‑tribal Native student organization preserving and sharing Indigenous culture.",
+   "description": "First Nations @ UW is the largest inter‑tribal Native student group on campus, fostering Indigenous community through meetings, cultural activities, and leadership.",
    "logo": "/ig/clubs/firstnationsuw.jpg",
-   "last_event": "2026-11-24",
+   "last_event": "2026-12-02",
    "fields": []
   },
   {
@@ -1207,8 +1212,8 @@
    "instagram": "https://www.instagram.com/uwfslc/",
    "website": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=W9229i_wGkSZoBYqxQYL0g-1luRnWlJOmAHj6j-RGAlUOEhHQjdWTUFMNkJTM0pGMVRVVDg2QzhOMy4u",
    "category": "Service",
-   "about": "Student coalition addressing food system challenges at UW.",
-   "description": "The Food Systems Leadership Coalition unites students to improve the UW food system. Through workshops, discussions, and events they highlight topics like Black farmers’ challenges and campus nutrition. Get involved to advocate for equitable and sustainable food practices.",
+   "about": "Student coalition addressing UW food system issues and promoting community action.",
+   "description": "The Food Systems Leadership Coalition is a student‑run group that amplifies student voices around the UW food system. They host events with food donations, discussions on farming challenges, and community gatherings.",
    "logo": "/ig/clubs/uwfslc.jpg",
    "last_event": "2026-11-19",
    "fields": [
@@ -1340,10 +1345,10 @@
    "instagram": "https://www.instagram.com/huskyhillel/",
    "website": "http://linktr.ee/HillelUW",
    "category": "Faith & Spirituality",
-   "about": "Jewish student organization offering community, events, and Israel trips.",
-   "description": "Hillel UW creates a welcoming space for Jewish students with Shabbat meals, cultural events, and trips like Birthright to Israel. They also host speakers and fitness sessions.",
+   "about": "Jewish student organization offering community events, holiday celebrations, and trips.",
+   "description": "Hillel UW provides a welcoming space for Jewish students, offering holiday celebrations, trips, and community events throughout the year.",
    "logo": "/ig/clubs/huskyhillel.jpg",
-   "last_event": "2026-11-30",
+   "last_event": "2026-12-10",
    "fields": []
   },
   {
@@ -1658,8 +1663,8 @@
    "instagram": "https://www.instagram.com/ite_uw/",
    "website": "http://linktr.ee/ite_uw",
    "category": "Engineering",
-   "about": "Connect students to transportation engineering through talks and tours.",
-   "description": "The ITE UW Student Chapter links students with the transportation engineering field through talks, tours, and networking events. Members hear from industry professionals and learn about projects like waterfront development and design competitions.",
+   "about": "Student chapter connecting UW students with transportation industry professionals.",
+   "description": "The ITE Student Chapter links UW students with the transportation profession through tours, speaker sessions, and networking events.",
    "logo": "/ig/clubs/ite_uw.jpg",
    "discord": "https://discord.gg/NpyNGNJfmP",
    "discord_server": "ITE at UW",
@@ -1820,12 +1825,12 @@
    "instagram": "https://www.instagram.com/uwlsu/",
    "website": "https://linktr.ee/uwlatine",
    "category": "Cultural",
-   "about": "Latinx student union hosting cultural events, meetings, and community projects.",
-   "description": "The UW Latine Student Union meets weekly in the Chicano room for activities like Jeopardy nights, DIY Ofrenda building, and board elections. It provides a space for students to celebrate Latinx heritage and get involved in cultural programming.",
+   "about": "Latine student union building community and service.",
+   "description": "UW LSU meets for cultural projects, elections, and fun nights like Jeopardy, supporting local charities and student involvement.",
    "logo": "/ig/clubs/uwlsu.jpg",
    "discord": "https://discord.gg/kJmQbKJgWM",
    "discord_server": "UW Latine Student Union's server",
-   "last_event": "2026-11-17",
+   "last_event": "2026-12-01",
    "fields": []
   },
   {
@@ -1997,12 +2002,12 @@
    "instagram": "https://www.instagram.com/msauw.vc/",
    "website": "http://linktr.ee/msauw.vc",
    "category": "Service",
-   "about": "Volunteer group organizing charitable projects for the Muslim Student Association.",
-   "description": "MSA Volunteer Corps is the service arm of the UW Muslim Student Association, coordinating community‑service projects like hygiene‑kit drives, food collections, and health‑training events. They welcome all students to help with hands‑on volunteering and outreach, and provide contact info for involvement.",
+   "about": "Volunteer group of the Muslim Student Association serving the Seattle community.",
+   "description": "MSA Volunteer Corps is the Seattle volunteer branch of the Muslim Student Association, organizing charitable actions like sandwich making, hygiene kits, and overdose training for all students.",
    "logo": "/ig/clubs/msauw.vc.jpg",
    "discord": "https://discord.gg/YafNBsfCQd",
    "discord_server": "MSA Volunteer Corps",
-   "last_event": "2026-11-17",
+   "last_event": "2026-12-04",
    "fields": []
   },
   {
@@ -2453,11 +2458,11 @@
    "handle": "uwqcenter",
    "instagram": "https://www.instagram.com/uwqcenter/",
    "website": "https://linktr.ee/uwqcenter1",
-   "category": "Cultural",
-   "about": "Affirming space for queer, trans, and allied UW students.",
-   "description": "The Q Center provides a brave, affirming space for queer, trans, and allied students, offering resources like a game library and gender‑affirming services. Their posts highlight courses, community art projects, and inclusive events.",
+   "category": "Service",
+   "about": "A welcoming hub with resources, discussions, and community for queer and trans students.",
+   "description": "The UW Q Center provides a safe, affirming space where queer, trans, and allied students can connect and find support. They host discussion groups, a game library, art calls, and resources like a menstruation station to foster community and well‑being. It's a welcoming hub for anyone looking to celebrate and explore queer identities on campus.",
    "logo": "/ig/clubs/uwqcenter.jpg",
-   "last_event": "2026-11-19",
+   "last_event": "2026-12-10",
    "fields": []
   },
   {
@@ -2606,7 +2611,7 @@
    "website": "https://linktr.ee/saseuw",
    "category": "Engineering",
    "about": "Community for Asian students in science and engineering.",
-   "description": "SASE UW brings together Asian-identifying students in STEM through events, bake sales, and networking. Connect with peers, share experiences, and celebrate cultural heritage.",
+   "description": "SASE UW brings together Asian‑heritage students for networking, conferences like STEM Connect, and fun fundraisers such as bake sales.",
    "logo": "/ig/clubs/saseuw.jpg",
    "last_event": "2026-12-01",
    "fields": [
@@ -2867,10 +2872,10 @@
    "instagram": "https://www.instagram.com/tsauw/",
    "website": "https://docs.google.com/forms/d/e/1FAIpQLSdPqJ9kXFMTrgtS2UtALPDrW-42abLKW4la44c-LumNvOCQLg/viewform",
    "category": "Cultural",
-   "about": "Taiwanese student association celebrating culture with events and night markets.",
-   "description": "TSAUW promotes Taiwanese culture on campus with social events, night markets, and themed parties. Students gather to enjoy music, food, and celebrations that highlight Taiwan’s heritage.",
+   "about": "Taiwanese student association celebrating culture and community.",
+   "description": "TSAUW hosts cultural gatherings, a cozy Home Café with treats and board games, and lively events like the Thrillest night out.",
    "logo": "/ig/clubs/tsauw.jpg",
-   "last_event": "2026-11-20",
+   "last_event": "2026-12-05",
    "fields": []
   },
   {
@@ -3092,8 +3097,8 @@
    "instagram": "https://www.instagram.com/ubc.uw/",
    "website": "https://linktr.ee/uwubc",
    "category": "Business",
-   "about": "Student council promoting leadership and collaboration in business.",
-   "description": "Undergraduate Business Council energizes the UW business community with study sessions, wellness breaks, and networking events. They partner with campus resources to support inclusive leadership.",
+   "about": "Student council promoting business leadership and collaboration.",
+   "description": "UBC offers study‑sessions, networking snacks, and connections with campus business resources to empower future leaders.",
    "logo": "/ig/clubs/ubc.uw.jpg",
    "last_event": "2026-12-03",
    "fields": [

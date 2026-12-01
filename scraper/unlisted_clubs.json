@@ -47,6 +47,12 @@
    "post by @uwhackysack"
   ]
  },
+ "528744766524096522": {
+  "status": "new",
+  "found": [
+   "a club's post"
+  ]
+ },
  "7": {
   "status": "new",
   "found": [
@@ -6588,7 +6594,8 @@
   "status": "not",
   "found": [
    "post by @washingtonmensgymnastics",
-   "post by @uwalphachi"
+   "post by @uwalphachi",
+   "post by @uwtheta"
   ],
   "name": "Washington Football",
   "why": "doesn't say UW",

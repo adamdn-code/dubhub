@@ -239,7 +239,7 @@
 },
 "alphaphiomegagammaalpha": {
 "fields": [],
-"from": "Alpha Phi Omega Gamma Alpha|Co‑ed service fraternity focused on leadership and community aid."
+"from": "Alpha Phi Omega Gamma Alpha|Co‑ed service fraternity at UW focusing on leadership and community service."
 },
 "alphasigmaphi": {
 "fields": [],
@@ -1010,7 +1010,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Bricolage: Literary and Visual Arts Journal|Student‑run literary and visual arts journal."
+"from": "Bricolage: Literary and Visual Arts Journal|Student‑run literary and visual arts journal publishing creative work at UW."
 },
 "bridgesinternational": {
 "fields": [],
@@ -1122,8 +1122,10 @@
 "from": "Catholic Newman Center at the UW|Catholic community for worship, fellowship, and service at UW."
 },
 "centerforinternationalrelationsandculturalleadershipexchange": {
-"fields": [],
-"from": "Center for International Relations and Cultural Leadership Exchange|UW department encouraging cultural engagement and global awareness for students."
+"fields": [
+"Social Sciences"
+],
+"from": "Center for International Relations and Cultural Leadership Exchange|Campus hub encouraging cultural engagement and global awareness."
 },
 "centralasianstudentassociation": {
 "fields": [],
@@ -1429,8 +1431,10 @@
 "from": "Corporate Law and Business Association|Student organization exploring business and law through simulations and workshops."
 },
 "costumeclub": {
-"fields": [],
-"from": "Costume Club|Club for sewing, crafting, and sharing costumes and cosplay creations."
+"fields": [
+"Arts & Humanities"
+],
+"from": "Costume Club|Costume Club for sewing, crafting, and cosplay enthusiasts."
 },
 "crafticians": {
 "fields": [],
@@ -1450,13 +1454,14 @@
 },
 "cru": {
 "fields": [],
-"from": "Cru at UW|Multicultural Christian community focused on worship, fellowship, and service."
+"from": "Cru at UW|Multicultural Christian community connecting students to faith."
 },
 "cseed": {
 "fields": [
-"Engineering"
+"Engineering",
+"Computing & Math"
 ],
-"from": "cseed|Inspires UW engineering and design students to innovate via workshops and demos."
+"from": "cseed|Student group inspiring engineering and design innovators at UW."
 },
 "cseeduw": {
 "fields": [],
@@ -1835,7 +1840,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "ESS GeoClub at UW|Student geoscience club offering hikes, events, and fundraisers."
+"from": "ESS GeoClub at UW|Geology club offering talks, trips, and outdoor adventures."
 },
 "esteam": {
 "fields": [
@@ -1974,7 +1979,7 @@
 },
 "firstnations": {
 "fields": [],
-"from": "First Nations at UW|Largest inter‑tribal Native student group at UW, fostering community and culture."
+"from": "First Nations at UW|Inter‑tribal Native student organization preserving and sharing Indigenous culture."
 },
 "fishandturtleclub": {
 "fields": [
@@ -2396,7 +2401,7 @@
 },
 "hilleljewishcenterforcampuslife": {
 "fields": [],
-"from": "Hillel at the UW: Jewish Center for Campus Life|Jewish student organization offering community, events, and Israel trips."
+"from": "Hillel at the UW: Jewish Center for Campus Life|Jewish student organization offering community events, holiday celebrations, and trips."
 },
 "hinduyuva": {
 "fields": [],
@@ -2921,7 +2926,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "Institute of Transportation Engineers at the University of Washington|Connect students to transportation engineering through talks and tours."
+"from": "Institute of Transportation Engineers at the University of Washington|Student chapter connecting UW students with transportation industry professionals."
 },
 "institutionalclimateaction": {
 "fields": [],
@@ -3198,7 +3203,7 @@
 },
 "latinestudentunion": {
 "fields": [],
-"from": "Latine Student Union at the University of Washington|Latinx student union hosting cultural events, meetings, and community projects."
+"from": "Latine Student Union at the University of Washington|Latine student union building community and service."
 },
 "latinesunitedforcommunityhealthadvancement": {
 "fields": [
@@ -4397,7 +4402,7 @@
 },
 "qcenter": {
 "fields": [],
-"from": "Q Center|Affirming space for queer, trans, and allied UW students."
+"from": "Q Center|A welcoming hub with resources, discussions, and community for queer and trans students."
 },
 "qplusplus": {
 "fields": [],
@@ -5267,7 +5272,7 @@
 },
 "taiwanesestudentassociation": {
 "fields": [],
-"from": "Taiwanese Student Association|Taiwanese student association celebrating culture with events and night markets."
+"from": "Taiwanese Student Association|Taiwanese student association celebrating culture and community."
 },
 "taiwaneseyouthallianceofpacificnorthwest": {
 "fields": [],
@@ -5682,7 +5687,7 @@
 "fields": [
 "Business"
 ],
-"from": "Undergraduate Business Council|Student council promoting leadership and collaboration in business."
+"from": "Undergraduate Business Council|Student council promoting business leadership and collaboration."
 },
 "undergraduatelinguisticssociety": {
 "fields": [
@@ -6333,7 +6338,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "Food Systems Leadership Coalition|Student coalition addressing food system challenges at UW."
+"from": "Food Systems Leadership Coalition|Student coalition addressing UW food system issues and promoting community action."
 },
 "bits": {
 "fields": [
@@ -6364,7 +6369,7 @@
 },
 "msavolunteercorps": {
 "fields": [],
-"from": "MSA Volunteer Corps|Volunteer group organizing charitable projects for the Muslim Student Association."
+"from": "MSA Volunteer Corps|Volunteer group of the Muslim Student Association serving the Seattle community."
 },
 "super": {
 "fields": [],

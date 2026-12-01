@@ -461,7 +461,7 @@
  "@ao_dst": {
   "invite": null,
   "from": null,
-  "checked": "2026-11-22"
+  "checked": "2026-11-30"
  },
  "Applied Mathematics Club": {
   "invite": null,
@@ -951,7 +951,7 @@
  "@bitsatuw": {
   "invite": null,
   "from": null,
-  "checked": "2026-11-22"
+  "checked": "2026-11-30"
  },
  "BJD Heaven Club": {
   "invite": null,
@@ -2344,6 +2344,11 @@
   "from": null,
   "checked": "2026-11-29"
  },
+ "GPSS Elections Committee": {
+  "invite": null,
+  "from": null,
+  "checked": "2026-11-30"
+ },
  "Graduate and Professional Student Senate of the University of Washington": {
   "invite": null,
   "from": null,
@@ -2392,7 +2397,7 @@
  "@greenevans.uw": {
   "invite": null,
   "from": null,
-  "checked": "2026-11-22"
+  "checked": "2026-11-30"
  },
  "Grey Matters Journal": {
   "invite": "https://discord.gg/4rvZtsQFdW",
@@ -2407,10 +2412,10 @@
   "invite": "https://discord.gg/aEQEx6bUQM",
   "guild_id": "1235271130646843444",
   "server": "GRID",
-  "members": 98,
+  "members": 99,
   "icon": "https://cdn.discordapp.com/icons/1235271130646843444/0ef7cd08ab9d1b4737b98bc650f684ac.png?size=128",
   "from": "instagram-link",
-  "checked": "2026-11-22"
+  "checked": "2026-11-30"
  },
  "GRIT LIFT Bodybuilding Club @UW": {
   "invite": null,
@@ -2968,7 +2973,7 @@
  "@huskyboxing": {
   "invite": null,
   "from": null,
-  "checked": "2026-11-22"
+  "checked": "2026-11-30"
  },
  "@huskypowerliftingclub": {
   "invite": "https://discord.gg/Z9ayZz6EUn",
@@ -6051,7 +6056,7 @@
  "@uw.mib": {
   "invite": null,
   "from": null,
-  "checked": "2026-11-22"
+  "checked": "2026-11-30"
  },
  "@uw_csf": {
   "invite": null,
@@ -6066,7 +6071,7 @@
  "@uw_seed": {
   "invite": null,
   "from": null,
-  "checked": "2026-11-22"
+  "checked": "2026-11-30"
  },
  "@uwaephi": {
   "invite": null,
@@ -6076,12 +6081,12 @@
  "@uwalphasig": {
   "invite": null,
   "from": null,
-  "checked": "2026-11-22"
+  "checked": "2026-11-30"
  },
  "@uwccm": {
   "invite": null,
   "from": null,
-  "checked": "2026-11-22"
+  "checked": "2026-11-30"
  },
  "@uwdawgdaze": {
   "invite": null,
@@ -6091,7 +6096,7 @@
  "@uwequestrian": {
   "invite": null,
   "from": null,
-  "checked": "2026-11-22"
+  "checked": "2026-11-30"
  },
  "@uwfarm": {
   "invite": null,
@@ -6106,7 +6111,7 @@
  "@uwfslc": {
   "invite": null,
   "from": null,
-  "checked": "2026-11-22"
+  "checked": "2026-11-30"
  },
  "@uwgwssrso": {
   "invite": null,
@@ -6144,18 +6149,14 @@
   "checked": "2026-11-23"
  },
  "@uwseha": {
-  "invite": "https://discord.gg/bJDsF44b8",
-  "guild_id": "1561476719771132018",
-  "server": "UW SEHA",
-  "members": 11,
-  "icon": "https://cdn.discordapp.com/icons/1561476719771132018/0e1fad572671d04f353b1c485b6fac23.png?size=128",
-  "from": "instagram",
-  "checked": "2026-11-22"
+  "invite": null,
+  "from": "expired",
+  "checked": "2026-11-30"
  },
  "@uwtekes": {
   "invite": null,
   "from": null,
-  "checked": "2026-11-22"
+  "checked": "2026-11-30"
  },
  "@uwundivided": {
   "invite": null,
