@@ -199,6 +199,12 @@
   "handle": null,
   "checked": "2026-11-16"
  },
+ "Coed Bible Studies": {
+  "status": "new",
+  "by": [
+   "Reformed University Fellowship | UW (@ruf_uw)"
+  ]
+ },
  "ColorMode": {
   "status": "none",
   "by": [
@@ -295,6 +301,12 @@
   "same_as": "@frameratuw",
   "checked": "2026-11-15"
  },
+ "FYBS": {
+  "status": "new",
+  "by": [
+   "Reformed University Fellowship | UW (@ruf_uw)"
+  ]
+ },
  "Game Library": {
   "status": "none",
   "by": [
@@ -312,10 +324,12 @@
   "checked": "2026-11-15"
  },
  "Gender Discussion Group": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW Q Center (@uwqcenter)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-01"
  },
  "Girls Who Code UW": {
   "status": "new",
@@ -415,6 +429,12 @@
   "status": "new",
   "by": [
    "UW Q Center (@uwqcenter)"
+  ]
+ },
+ "Men’s Bible Studies": {
+  "status": "new",
+  "by": [
+   "Reformed University Fellowship | UW (@ruf_uw)"
   ]
  },
  "Microsoft Learn Student Ambassadors": {
@@ -763,6 +783,12 @@
   "status": "new",
   "by": [
    "an event on Luma, on the UW campus"
+  ]
+ },
+ "Women’s Bible Study": {
+  "status": "new",
+  "by": [
+   "Reformed University Fellowship | UW (@ruf_uw)"
   ]
  },
  "WWU Sailing": {
