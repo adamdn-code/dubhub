@@ -304,10 +304,12 @@
   "checked": "2026-11-15"
  },
  "FYBS": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Reformed University Fellowship | UW (@ruf_uw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-02"
  },
  "Game Library": {
   "status": "none",
