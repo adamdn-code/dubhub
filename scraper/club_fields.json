@@ -816,7 +816,7 @@
 },
 "barbellclub": {
 "fields": [],
-"from": "Barbell Club at the University of Washington|Social lifting club that meets Tuesdays for group workouts and spotting."
+"from": "Barbell Club at the University of Washington|Social lifting club for UW students to work out together weekly."
 },
 "barteringclub": {
 "fields": [],
@@ -830,7 +830,7 @@
 },
 "beautifyudub": {
 "fields": [],
-"from": "BeautifyUdub|Organizes weekly campus clean‑ups to keep UW beautiful."
+"from": "BeautifyUdub|Student-led campus cleanup group encouraging regular beautification efforts."
 },
 "beekeepingclub": {
 "fields": [
@@ -1122,10 +1122,8 @@
 "from": "Catholic Newman Center at the UW|Catholic community for worship, fellowship, and service at UW."
 },
 "centerforinternationalrelationsandculturalleadershipexchange": {
-"fields": [
-"Social Sciences"
-],
-"from": "Center for International Relations and Cultural Leadership Exchange|Campus hub encouraging cultural engagement and global awareness."
+"fields": [],
+"from": "Center for International Relations and Cultural Leadership Exchange|Cultural group fostering global engagement for queer and international students."
 },
 "centralasianstudentassociation": {
 "fields": [],
@@ -1266,7 +1264,7 @@
 "fields": [
 "Business"
 ],
-"from": "Christian Business Leaders|Our mission is to help students navigate their faith and profession by building community with business professionals…"
+"from": "Christian Business Leaders|Christian organization linking faith and business leadership for UW students."
 },
 "christianstudentsassociation": {
 "fields": [],
@@ -1458,10 +1456,9 @@
 },
 "cseed": {
 "fields": [
-"Engineering",
-"Computing & Math"
+"Engineering"
 ],
-"from": "cseed|Student group inspiring engineering and design innovators at UW."
+"from": "cseed|Inspires UW engineering and design students to create innovative projects."
 },
 "cseeduw": {
 "fields": [],
@@ -1559,7 +1556,7 @@
 "fields": [
 "Health"
 ],
-"from": "Delta Delta Sigma PreDental Society|Pre‑dental society connecting students, hosting info sessions and community circles."
+"from": "Delta Delta Sigma PreDental Society|Pre‑dental society supporting students interested in dental school."
 },
 "deltaepsilonmuincalphakappa": {
 "fields": [
@@ -1935,7 +1932,7 @@
 },
 "filipinoamericanstudentassociation": {
 "fields": [],
-"from": "Filipino American Student Association|Filipino American Student Association fostering cultural events and community."
+"from": "Filipino American Student Association|Filipino American Student Association fostering culture and community at UW."
 },
 "filipinxassociationforhealthcareers": {
 "fields": [
@@ -2015,7 +2012,7 @@
 "Engineering",
 "Computing & Math"
 ],
-"from": "Formula Motorsports|Formula SAE team designing, building, and racing a formula‑style car with specialized subteams."
+"from": "Formula Motorsports|Student Formula SAE team designing, building, and racing a formula car."
 },
 "fosteraerospaceassociation": {
 "fields": [
@@ -2183,7 +2180,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Girls Who Code College Loops UW Chapter|We are a college campus organization that strives to form a community for women who have attended Girls Who Code…"
+"from": "Girls Who Code College Loops UW Chapter|Student group teaching coding and tech skills to UW students."
 },
 "girlzgonewildwomxnsoutdoorscollective": {
 "fields": [],
@@ -2401,7 +2398,7 @@
 },
 "hilleljewishcenterforcampuslife": {
 "fields": [],
-"from": "Hillel at the UW: Jewish Center for Campus Life|Jewish student organization offering community events, holiday celebrations, and trips."
+"from": "Hillel at the UW: Jewish Center for Campus Life|Jewish student community fostering connection, culture, and celebration at UW."
 },
 "hinduyuva": {
 "fields": [],
@@ -3786,7 +3783,7 @@
 "fields": [
 "Business"
 ],
-"from": "Net Impact UW Undergraduate Chapter|Sustainable business club connecting students with eco‑focused careers."
+"from": "Net Impact UW Undergraduate Chapter|Student group promoting sustainable business practices and career development."
 },
 "networkai": {
 "fields": [
@@ -4062,7 +4059,7 @@
 "fields": [
 "Social Sciences"
 ],
-"from": "Phi Alpha Delta PreLaw Fraternity|Pre‑law fraternity offering academic and social activities for UW students."
+"from": "Phi Alpha Delta PreLaw Fraternity|Pre‑law academic fraternity providing networking and professional development."
 },
 "phibetasigmafraternityincorporatedkappalambda": {
 "fields": [],
@@ -4424,8 +4421,10 @@
 "from": "Quantum Understanding and Architecture Club|Inspired by Vikram Prakash’s Arch 498 Seminar, Quantum Mechanics and Architectural Thinking."
 },
 "queercinemahistory": {
-"fields": [],
-"from": "Queer Cinema History at the University of Washington|Screenings of queer films and related media for all students."
+"fields": [
+"Arts & Humanities"
+],
+"from": "Queer Cinema History at the University of Washington|Queer film club showcasing LGBTQ+ movies and series for UW students."
 },
 "queertranssportsclub": {
 "fields": [],
@@ -4580,7 +4579,7 @@
 },
 "sapphicsocialclub": {
 "fields": [],
-"from": "Sapphic Social Club|Social club for sapphic‑identifying students at UW."
+"from": "Sapphic Social Club|Social club for sapphic-identifying students offering relaxed gatherings."
 },
 "saudistudentassociation": {
 "fields": [],
@@ -6164,7 +6163,7 @@
 },
 "womensrugby": {
 "fields": [],
-"from": "Women’s Rugby at UW|Official UW women’s rugby club welcoming all who want to play."
+"from": "Women’s Rugby at UW|Official UW womxn’s rugby club, open to all players."
 },
 "womensrunclub": {
 "fields": [],
@@ -6376,8 +6375,10 @@
 "from": "SUPER UW|Student group advocating for Palestinian equality and rights."
 },
 "sds": {
-"fields": [],
-"from": "University of Washington SDS|Student group promoting progressive politics and activism on campus."
+"fields": [
+"Social Sciences"
+],
+"from": "University of Washington SDS|Student group promoting democratic discussion and activism on campus."
 },
 "gwssrso": {
 "fields": [

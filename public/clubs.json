@@ -535,10 +535,10 @@
    "instagram": "https://www.instagram.com/barbellclubuw/",
    "website": "https://discord.gg/6MmpCFWCE",
    "category": "Sports",
-   "about": "Social lifting club that meets Tuesdays for group workouts and spotting.",
-   "description": "Barbell Club offers a supportive environment for students to lift together, practice key lifts, and safely attempt maxes. Meet every Tuesday for group workouts and free pre‑workout snacks.",
+   "about": "Social lifting club for UW students to work out together weekly.",
+   "description": "The Barbell Club offers a friendly environment for UW students to lift together each week. Group workouts focus on technique, spotting, and reaching personal strength goals.",
    "logo": "/ig/clubs/barbellclubuw.jpg",
-   "last_event": "2026-12-01",
+   "last_event": "2026-12-03",
    "fields": []
   },
   {
@@ -563,8 +563,8 @@
    "instagram": "https://www.instagram.com/beautifyudub/",
    "website": "https://open.spotify.com/show/6UK4oBgPw86rsbbr6d0w7a?si=2Lyd3REySUOhuzfxgxuxvg",
    "category": "Service",
-   "about": "Organizes weekly campus clean‑ups to keep UW beautiful.",
-   "description": "BeautifyUdub coordinates regular campus clean‑up events where students spend a half hour each week picking up trash. They partner with groups like EPSA and the Greek Row community, and also run print‑drive initiatives to keep the campus looking its best.",
+   "about": "Student-led campus cleanup group encouraging regular beautification efforts.",
+   "description": "BeautifyUdub organizes campus clean‑ups, inviting students to spend time picking up trash and improving the environment. They partner with other groups for larger events.",
    "logo": "/ig/clubs/beautifyudub.jpg",
    "last_event": "2026-11-18",
    "fields": []
@@ -752,13 +752,11 @@
    "instagram": "https://www.instagram.com/uwcircle/",
    "website": "https://linktr.ee/uwcircle",
    "category": "Cultural",
-   "about": "Campus hub encouraging cultural engagement and global awareness.",
-   "description": "UW CIRCLE organizes events like Thanksgiving dinner, DIY ornament workshops, and guides students to explore campus organizations.",
+   "about": "Cultural group fostering global engagement for queer and international students.",
+   "description": "UW CIRCLE hosts movie nights, international food tastings, and community events that celebrate diversity and create a supportive space for queer, trans, and allied students. Activities encourage cultural exchange and friendship.",
    "logo": "/ig/clubs/uwcircle.jpg",
-   "last_event": "2026-12-01",
-   "fields": [
-    "Social Sciences"
-   ]
+   "last_event": "2026-12-04",
+   "fields": []
   },
   {
    "name": "Ceramics Club at the University of Washington",
@@ -797,6 +795,20 @@
    "last_event": "2026-12-11",
    "fields": [
     "Arts & Humanities"
+   ]
+  },
+  {
+   "name": "Christian Business Leaders",
+   "handle": "cbluw",
+   "instagram": "https://www.instagram.com/cbluw/",
+   "website": "https://linktr.ee/cbltree",
+   "category": "Faith & Spirituality",
+   "about": "Christian organization linking faith and business leadership for UW students.",
+   "description": "Christian Business Leaders provides a space for UW students to explore faith in the workplace. Activities include study groups, networking events, and service projects.",
+   "logo": "/ig/clubs/cbluw.jpg",
+   "last_event": "2026-12-02",
+   "fields": [
+    "Business"
    ]
   },
   {
@@ -946,15 +958,14 @@
    "instagram": "https://www.instagram.com/cseeduw/",
    "website": "http://cseed.co",
    "category": "Engineering",
-   "about": "Student group inspiring engineering and design innovators at UW.",
-   "description": "cseed inspires UW engineering and design students to become innovators. They host build projects, demo days, and a supportive community for creators.",
+   "about": "Inspires UW engineering and design students to create innovative projects.",
+   "description": "cseed encourages UW engineering and design students to build innovative projects, from dorm delivery robots to video games. They share creators’ work and celebrate student achievements.",
    "logo": "/ig/clubs/cseeduw.jpg",
    "discord": "https://discord.gg/mRZ3v7XE5k",
    "discord_server": "🌱cseed🚀",
    "last_event": "2026-12-02",
    "fields": [
-    "Engineering",
-    "Computing & Math"
+    "Engineering"
    ]
   },
   {
@@ -989,12 +1000,12 @@
    "instagram": "https://www.instagram.com/uw.dds/",
    "website": "https://linktr.ee/uwdds",
    "category": "Academic",
-   "about": "Pre‑dental society connecting students, hosting info sessions and community circles.",
-   "description": "Delta Delta Sigma brings together UW pre‑dental students through regular meetings and DDS Circles, a smaller‑group setting for networking and support. Members can hear from dental school admissions leaders and help shape the community.",
+   "about": "Pre‑dental society supporting students interested in dental school.",
+   "description": "Delta Delta Sigma offers meetings, DAT prep sessions, and fundraisers like portrait events to build community among future dental professionals. All majors are welcome to learn about the dental career path.",
    "logo": "/ig/clubs/uw.dds.jpg",
    "discord": "https://discord.gg/9KPMer8tDf",
    "discord_server": "DDS ʚ🦷ɞ",
-   "last_event": "2026-11-18",
+   "last_event": "2026-12-04",
    "fields": [
     "Health"
    ]
@@ -1141,10 +1152,10 @@
    "instagram": "https://www.instagram.com/fasasauw/",
    "website": "https://linktr.ee/fasasauw",
    "category": "Cultural",
-   "about": "Filipino American Student Association fostering cultural events and community.",
-   "description": "FASA sa UW is the Filipino American Student Association, fostering community through cultural events, study sessions, and creative projects. Members can enjoy workshops, merch, and a quarterly magazine.",
+   "about": "Filipino American Student Association fostering culture and community at UW.",
+   "description": "FASA connects Filipino American students through cultural events, study sessions, and community gatherings. They host mixers, art activities, and share merchandise.",
    "logo": "/ig/clubs/fasasauw.jpg",
-   "last_event": "2026-11-27",
+   "last_event": "2026-12-03",
    "fields": []
   },
   {
@@ -1252,8 +1263,8 @@
    "instagram": "https://www.instagram.com/uwformula/",
    "website": "https://linktr.ee/uwfsae",
    "category": "Engineering",
-   "about": "Formula SAE team designing, building, and racing a formula‑style car with specialized subteams.",
-   "description": "UWashington Formula Motorsports designs and builds a formula‑style race car, with subteams for aerodynamics, drivetrain, suspension, and electronics. The team competes in national competitions in Michigan and Germany, gaining hands‑on engineering experience.",
+   "about": "Student Formula SAE team designing, building, and racing a formula car.",
+   "description": "UWashington Formula Motorsports develops a competition car through subteams like Aerodynamics, Suspension, and Electronics. The team runs crowdfunding campaigns and shares member experiences as they prepare for races in Michigan and Germany.",
    "logo": "/ig/clubs/uwformula.jpg",
    "last_event": "2026-11-15",
    "fields": [
@@ -1311,6 +1322,20 @@
    "source": "huskylink",
    "last_event": "2026-10-08",
    "fields": []
+  },
+  {
+   "name": "Girls Who Code College Loops UW Chapter",
+   "handle": "gwc.uw",
+   "instagram": "https://www.instagram.com/gwc.uw/",
+   "website": "https://paa.ge/gwc.uw",
+   "category": "Tech",
+   "about": "Student group teaching coding and tech skills to UW students.",
+   "description": "Girls Who Code at UW offers coding workshops, game nights, and certification guidance in an inclusive setting. Members learn new tech skills and build community.",
+   "logo": "/ig/clubs/gwc.uw.jpg",
+   "last_event": "2026-12-03",
+   "fields": [
+    "Computing & Math"
+   ]
   },
   {
    "name": "Global Medical and Dental Brigades UW Chapter",
@@ -1371,8 +1396,8 @@
    "instagram": "https://www.instagram.com/huskyhillel/",
    "website": "http://linktr.ee/HillelUW",
    "category": "Faith & Spirituality",
-   "about": "Jewish student organization offering community events, holiday celebrations, and trips.",
-   "description": "Hillel UW provides a welcoming space for Jewish students, offering holiday celebrations, trips, and community events throughout the year.",
+   "about": "Jewish student community fostering connection, culture, and celebration at UW.",
+   "description": "Hillel hosts events like Hanukkah celebrations, guest speakers, and community outings such as winter trips to Bainbridge. It offers a welcoming space for students to explore Jewish identity and build friendships.",
    "logo": "/ig/clubs/huskyhillel.jpg",
    "last_event": "2026-12-10",
    "fields": []
@@ -2126,8 +2151,8 @@
    "instagram": "https://www.instagram.com/netimpactuw/",
    "website": "https://linktr.ee/netimpactuw",
    "category": "Business",
-   "about": "Sustainable business club connecting students with eco‑focused careers.",
-   "description": "Net Impact UW blends sustainability with business by hosting speaker panels, career workshops, and networking events. All majors are welcome to explore eco‑focused career paths and activism.",
+   "about": "Student group promoting sustainable business practices and career development.",
+   "description": "Net Impact UW brings together students and sustainability professionals for workshops, speaker series, and social events like holiday gatherings. Members learn about green careers and activism across all majors.",
    "logo": "/ig/clubs/netimpactuw.jpg",
    "last_event": "2026-11-17",
    "fields": [
@@ -2329,8 +2354,8 @@
    "instagram": "https://www.instagram.com/uw_pad/",
    "website": "http://linktr.ee/uwphialphadelta",
    "category": "Academic",
-   "about": "Pre‑law fraternity offering academic and social activities for UW students.",
-   "description": "Phi Alpha Delta is a pre‑law academic fraternity that supports undergraduate students interested in law. They host philanthropy nights, social gatherings, and fundraisers like pie sales.",
+   "about": "Pre‑law academic fraternity providing networking and professional development.",
+   "description": "Phi Alpha Delta organizes panels on legal rights, philanthropy drives, and social gatherings with pie and cider. Members gain insight into law school preparation and connect with practicing attorneys.",
    "logo": "/ig/clubs/uw_pad.jpg",
    "last_event": "2026-11-13",
    "fields": [
@@ -2565,11 +2590,13 @@
    "instagram": "https://www.instagram.com/queercinemaclubuw/",
    "website": "https://www.instagram.com/queercinemaclubuw/",
    "category": "Arts",
-   "about": "Screenings of queer films and related media for all students.",
-   "description": "Queer Cinema Club hosts weekly film nights showcasing classic and contemporary LGBTQ+ movies. Join fellow students and allies for discussions and a welcoming atmosphere.",
+   "about": "Queer film club showcasing LGBTQ+ movies and series for UW students.",
+   "description": "The Queer Cinema Club meets weekly to screen a variety of queer movies and shows, from holiday romances to popular series like Killing Eve. It provides a relaxed space to enjoy and discuss LGBTQ+ storytelling.",
    "logo": "/ig/clubs/queercinemaclubuw.jpg",
    "last_event": "2026-12-02",
-   "fields": []
+   "fields": [
+    "Arts & Humanities"
+   ]
   },
   {
    "name": "RAVISHING Rho Lambda Zeta 💙",
@@ -2615,8 +2642,8 @@
    "instagram": "https://www.instagram.com/sapphicsocialclubuw/",
    "website": "https://linktr.ee/sapphicsocialclubuw",
    "category": "Social",
-   "about": "Social club for sapphic‑identifying students at UW.",
-   "description": "The Sapphic Social Club creates a welcoming space for queer‑identified students to connect through games, movies, and crafts. Bi‑weekly meetings feature board games, film screenings, and creative workshops. Come share, relax, and build community with fellow sapphics.",
+   "about": "Social club for sapphic-identifying students offering relaxed gatherings.",
+   "description": "Sapphic Social Club hosts biweekly meet‑ups with activities like board games, movie nights, and cozy tea sessions. It’s a friendly spot for members to connect, share crafts, and enjoy community.",
    "logo": "/ig/clubs/sapphicsocialclubuw.jpg",
    "last_event": "2026-11-17",
    "fields": []
@@ -3246,11 +3273,13 @@
    "instagram": "https://www.instagram.com/uw_sds/",
    "website": null,
    "category": "Social",
-   "about": "Student group promoting progressive politics and activism on campus.",
-   "description": "UW SDS is a chapter of Students for a Democratic Society, focusing on democratic reforms, anti‑racist work, and campus activism. They organize teach‑ins, protests against trans‑phobic speakers, and campaigns like divestment from fossil‑fuel‑linked companies.",
+   "about": "Student group promoting democratic discussion and activism on campus.",
+   "description": "Students for a Democratic Society brings together UW students to discuss social and political issues. Meetings feature talks, protests, and collaborative learning.",
    "logo": "/ig/clubs/uw_sds.jpg",
-   "last_event": "2026-11-18",
-   "fields": []
+   "last_event": "2026-12-02",
+   "fields": [
+    "Social Sciences"
+   ]
   },
   {
    "name": "Urban Accessibility Group",
@@ -3577,8 +3606,8 @@
    "instagram": "https://www.instagram.com/uwwomxnsrugby/",
    "website": "http://linktr.ee/uwwomxnsrugby",
    "category": "Sports",
-   "about": "Official UW women’s rugby club welcoming all who want to play.",
-   "description": "Womxn’s Husky Rugby Club offers a welcoming space for anyone interested in playing rugby. They share game highlights and connect members through social media.",
+   "about": "Official UW womxn’s rugby club, open to all players.",
+   "description": "The Womxn’s Husky Rugby Club is UW’s official rugby team for womxn. They welcome players of any skill level and invite anyone interested to DM with questions. Join to learn, train, and enjoy the sport together.",
    "logo": "/ig/clubs/uwwomxnsrugby.jpg",
    "last_event": "2026-11-21",
    "fields": []

@@ -336,10 +336,12 @@
   "checked": "2026-12-01"
  },
  "Girls Who Code UW": {
-  "status": "new",
+  "status": "found",
   "by": [
    "Product Management Club at UW (@pmclubuw)"
-  ]
+  ],
+  "handle": "gwc.uw",
+  "checked": "2026-12-02"
  },
  "GitHub": {
   "status": "none",

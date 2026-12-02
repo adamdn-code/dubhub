@@ -2647,6 +2647,17 @@
   "why": "doesn't say UW",
   "checked": "2026-11-15"
  },
+ "gwc.uw": {
+  "status": "huskylink",
+  "found": [
+   "named as 'Girls Who Code UW' by Product Management Club at UW (@pmclubuw)"
+  ],
+  "name": "Girls Who Code @ UW",
+  "bio": "GWC College Loop\n@University of Washington Seattle \n📧 uwcollegeloops@gmail.com  \nJoin HQ w/code CL63666",
+  "latest": "2026-12-02",
+  "checked": "2026-12-02",
+  "why": "Girls Who Code College Loops UW Chapter"
+ },
  "gwrfxj": {
   "status": "new",
   "found": [
