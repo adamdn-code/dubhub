@@ -200,10 +200,12 @@
   "checked": "2026-11-16"
  },
  "Coed Bible Studies": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Reformed University Fellowship | UW (@ruf_uw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-02"
  },
  "ColorMode": {
   "status": "none",

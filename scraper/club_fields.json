@@ -360,7 +360,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "American Society of Civil Engineers UW Student Chapter|UW civil engineering student chapter connecting members with industry."
+"from": "American Society of Civil Engineers UW Student Chapter|Civil engineering student chapter offering networking, workshops, and competitions."
 },
 "americansocietyofhealthsystempharmacists": {
 "fields": [
@@ -440,7 +440,7 @@
 },
 "animenation": {
 "fields": [],
-"from": "Anime Nation at the University of Washington|UW community for anime, manga, and gaming fans to connect and have fun."
+"from": "Anime Nation at the University of Washington|Brings together UW’s anime, manga, and gaming fans."
 },
 "anticinemacinemaclub": {
 "fields": [
@@ -734,7 +734,7 @@
 },
 "asuwqueerstudentcommission": {
 "fields": [],
-"from": "ASUW Queer Student Commission|Queer student commission promoting LGBTQ+ empowerment and visibility."
+"from": "ASUW Queer Student Commission|Queer student commission advocating, empowering, and supporting LGBTQ+ community at UW."
 },
 "asuwrainydawgradio": {
 "fields": [],
@@ -1079,7 +1079,7 @@
 },
 "campkesem": {
 "fields": [],
-"from": "Camp Kesem at UW Seattle|Provides free summer camps and peer support for kids affected by a parent's cancer."
+"from": "Camp Kesem at UW Seattle|Offers free summer camps and peer support for kids affected by a parent’s cancer."
 },
 "cannaclub": {
 "fields": [
@@ -1565,7 +1565,7 @@
 "fields": [
 "Health"
 ],
-"from": "Delta Epsilon Mu, Inc. Alpha Kappa Chapter|Professional pre‑health fraternity for UW students."
+"from": "Delta Epsilon Mu, Inc. Alpha Kappa Chapter|Professional pre‑health fraternity supporting students pursuing health careers."
 },
 "deltagammasorority": {
 "fields": [],
@@ -1953,7 +1953,7 @@
 "fields": [
 "Business"
 ],
-"from": "First Generation Business Leaders|First‑generation UW students focused on business leadership and community."
+"from": "First Generation Business Leaders|First‑generation student group fostering business leadership and community."
 },
 "firstgenerationdentalstudentassociation": {
 "fields": [
@@ -3830,7 +3830,7 @@
 },
 "nikkeistudentunion": {
 "fields": [],
-"from": "Nikkei Student Union at UW|To foster a sense of community and cultural unity for Nikkei students and to honor our shared history through cultural…"
+"from": "Nikkei Student Union at UW|Fosters community and cultural unity for Japanese‑American students."
 },
 "nmdp": {
 "fields": [
@@ -3929,8 +3929,10 @@
 "from": "Oriental Orthodox Christian Student Assocation|The Oriental Orthodox Christian Student Association (OCSA) serves Oriental Orthodox students from Ethiopian, Syrian,…"
 },
 "origamiclub": {
-"fields": [],
-"from": "Origami Club|Teaches origami folding to all UW students, no experience needed."
+"fields": [
+"Arts & Humanities"
+],
+"from": "Origami Club|Campus origami club welcoming all skill levels to learn paper folding arts."
 },
 "originslifeinuniverse": {
 "fields": [
@@ -4215,7 +4217,7 @@
 },
 "polynesianstudentalliance": {
 "fields": [],
-"from": "Polynesian Student Alliance|Fosters Pacific Islander pride through cultural events, community service, and gatherings."
+"from": "Polynesian Student Alliance|Empowers Pacific Islander students through cultural pride and community."
 },
 "portraitsofhumanity": {
 "fields": [
@@ -4239,7 +4241,7 @@
 "fields": [
 "Health"
 ],
-"from": "PrePA Club at UW|Supports students pursuing PA careers with networking, events, and resources."
+"from": "PrePA Club at UW|Pre‑PA network providing resources, Q&A sessions, and fundraising for aspiring physician assistants."
 },
 "prepharmacyclub": {
 "fields": [
@@ -4926,7 +4928,7 @@
 },
 "southasianstudentassociation": {
 "fields": [],
-"from": "South Asian Student Association at UW|Celebrates South Asian heritage with food, festivals, and community activities."
+"from": "South Asian Student Association at UW|Celebrates South Asian culture and community at UW."
 },
 "spanishclub": {
 "fields": [],
@@ -4965,7 +4967,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Stage Notes|Student‑run musical theatre club producing shows and workshops."
+"from": "Stage Notes|Student‑run musical theatre club producing shows and offering performance opportunities."
 },
 "starwarsclub": {
 "fields": [],
@@ -5669,7 +5671,7 @@
 },
 "tzuchicollegiateassociationseattle": {
 "fields": [],
-"from": "Tzu Chi Collegiate Association Seattle Chapter|Volunteer group focused on humanitarian service in Seattle."
+"from": "Tzu Chi Collegiate Association Seattle Chapter|Student humanitarian group volunteering on community projects and animal welfare."
 },
 "ultrasoundinterestgroup": {
 "fields": [
@@ -5756,7 +5758,7 @@
 "fields": [
 "Business"
 ],
-"from": "Investment Group at the University of Washington|Student club focused on investing and finance education."
+"from": "Investment Group at the University of Washington|Student club focused on finance and investing education."
 },
 "unleashedacappella": {
 "fields": [],
@@ -6359,7 +6361,7 @@
 },
 "jsacareer": {
 "fields": [],
-"from": "JSA UW Career|Career hub for Japanese students offering job and internship resources."
+"from": "JSA UW Career|Provides career resources and job‑search support for Japanese‑American students."
 },
 "counselingcenter": {
 "fields": [],

@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-01T18:17",
+ "updated": "2026-12-02T05:13",
  "applications": [
-  {
-   "id": "DevbqCqFMXr",
-   "host": "Circle K International at UW Seattle (@uwcki)",
-   "for": "Official membership",
-   "kind": "Membership",
-   "deadline": "2026-12-01",
-   "link": null,
-   "post": "https://www.instagram.com/p/DevbqCqFMXr/",
-   "posted": "2026-10-20",
-   "logo": "/ig/clubs/uwcki.jpg",
-   "category": "Social"
-  },
-  {
-   "id": "Dfk3-FPkrol",
-   "host": "UW LATINE STUDENT UNION (@uwlsu)",
-   "for": "Officer positions",
-   "kind": "Officer & board",
-   "deadline": "2026-12-01",
-   "link": "https://linktr.ee/uwlatine",
-   "post": "https://www.instagram.com/p/Dfk3-FPkrol/",
-   "posted": "2026-11-10",
-   "logo": "/ig/clubs/uwlsu.jpg",
-   "category": "Cultural"
-  },
   {
    "id": "DgLgd7JSnUs",
    "host": "UW Stage Notes (@uwstagenotes)",

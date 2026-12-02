@@ -1,906 +1,6 @@
 {
- "updated": "2026-12-01T18:18",
+ "updated": "2026-12-02T05:15",
  "events": [
-  {
-   "id": "DgGdzOSyU1O-0",
-   "title": "Mini Conchas Fundraiser",
-   "type": "Food",
-   "host": "Sigma Lambda Gamma (@uwgammas)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-01",
-   "start": "10:00",
-   "end": "14:00",
-   "url": "https://www.instagram.com/p/DgGdzOSyU1O/",
-   "source": "instagram",
-   "description": "Stop by, treat yourself, and support our chapter next Tuesday 💗😊",
-   "image": "/ig/posts/DgGdzOSyU1O.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgGdzOSyU1O": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgWSzLpB3o9-0",
-   "title": "Muffin Fundraiser",
-   "type": "Food",
-   "host": "Traditional Chinese Dance @ UW (@tcduw)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-01",
-   "start": "10:30",
-   "end": "15:00",
-   "url": "https://www.instagram.com/p/DgWSzLpB3o9/",
-   "source": "instagram",
-   "description": "COME VISIT US FOR A SWEET TREAT BETWEEN YOUR CLASSES!!! \n\n🧁 Muffins: 1 for $3 or 2 for $5\n📅 Tuesday, Dec 1, 2026\n🕖 10:30 AM–3 PM PST\n\nYou are one in a krillion if you come ;)",
-   "image": "/ig/posts/DgWSzLpB3o9.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgWSzLpB3o9": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Df7xQxvvekF-0",
-   "title": "Fall Makers Fair",
-   "type": "Club",
-   "host": "Husky Union Building (@hubatuw)",
-   "where": "HUB Street & Lyceum",
-   "pos": [
-    47.65537,
-    -122.3051
-   ],
-   "date": "2026-12-01",
-   "start": "11:00",
-   "end": "15:00",
-   "url": "https://www.instagram.com/p/Df7xQxvvekF/",
-   "source": "instagram",
-   "description": "What’s that just around the corner? It’s the Fall Makers Fair!! Better yet, there’s not one, but THREE days of creativity, community, and unique finds. There will be a selection of artists and vendors each day, so there’s always something exciting for you to discover. We can’t wait to see you there!",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Df7xQxvvekF": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgI1M_nzrn5-0",
-   "title": "Maker’s Fair",
-   "type": "Hangout",
-   "host": "HOMEROOM (@homeroomuw)",
-   "where": "HUB",
-   "pos": [
-    47.65537,
-    -122.3051
-   ],
-   "date": "2026-12-01",
-   "start": "11:00",
-   "end": "15:00",
-   "url": "https://www.instagram.com/p/DgI1M_nzrn5/",
-   "source": "instagram",
-   "description": "NEW DESIGNS ARE HERE! 🌟\n\n-\nJoin HOMEROOM at the Maker’s Fair next Tuesday (12/01) from 11am-3pm in the HUB! We will be selling posters, prints, stickers, and more, all designed by our talented design team! See you there!\n\ndesigned by @nev.sunday",
-   "image": "/ig/posts/DgI1M_nzrn5.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgI1M_nzrn5": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgYdXfvSrxh-0",
-   "title": "Maker's Fair Booth",
-   "type": "Club",
-   "host": "Kpop Club @ UW (@kpopclubuw)",
-   "where": "The HUB",
-   "pos": [
-    47.65537,
-    -122.3051
-   ],
-   "date": "2026-12-01",
-   "start": "11:00",
-   "end": "15:00",
-   "url": "https://www.instagram.com/p/DgYdXfvSrxh/",
-   "source": "instagram",
-   "description": "We'll be at this quarter's Maker's Fair tomorrow from 11 to 3 at The HUB!! We're selling all sorts of merchandise made by our own officers so we hope to see you there 🫶💕✨",
-   "image": "/ig/posts/DgYdXfvSrxh.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgYdXfvSrxh": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgK-ZpHPseS-0",
-   "title": "Cookie Decorating Social",
-   "type": "Food",
-   "host": "Women in Chemical Engineering (@wcheuw)",
-   "where": "Benson Lobby",
-   "pos": null,
-   "date": "2026-12-01",
-   "start": "12:00",
-   "end": "14:00",
-   "url": "https://www.instagram.com/p/DgK-ZpHPseS/",
-   "source": "instagram",
-   "description": "Hello everyone! ☃️❄️\n\nWChE and NOBCChE are hosting a Cookie Decorating Social on Tuesday, December 1st from 12–2 PM!\n\nStop by to take a break from classes, and decorate some cookies with us! We hope to see you there! 😆🍪😋\n\n#winter #cookiedecorating",
-   "image": "/ig/posts/DgK-ZpHPseS.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgK-ZpHPseS": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgRLKzPJdCo-1",
-   "title": "Hot Chocolate Capsule Selling",
-   "type": "Club",
-   "host": "UW Pre-Pharmacy Club (@uwprepharmacy)",
-   "where": "SLC Marketplace",
-   "pos": null,
-   "date": "2026-12-01",
-   "start": "12:00",
-   "end": "15:00",
-   "url": "https://www.instagram.com/p/DgRLKzPJdCo/",
-   "source": "instagram",
-   "description": "✨LOOKING FOR EXTRACURRICULAR VOLUNTEER HOURS✨\n\nWe’re fundraising for the Sanguen Health Centre and we’re looking for volunteers to help make and sell hot chocolate capsules this holiday season :)\n\nShift timing/dates TBA but interested volunteers must be available for at least a capsule making and/or selling shift. \n\n‼️IMPORTANT DATES‼️\nCapsule making - November 30, 2026 in ML 246 (7pm)\nCapsule selling - December 1st and 2nd in SLC Marketplace (12-3pm)\n\nSign up link in bio!🎄☕️",
-   "image": "/ig/posts/DgRLKzPJdCo.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgRLKzPJdCo": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgVip3anZi6-0",
-   "title": "Cocoa Capsules Fundraiser",
-   "type": "Food",
-   "host": "UW Pre-Pharmacy Club (@uwprepharmacy)",
-   "where": "SLC Marketplace",
-   "pos": null,
-   "date": "2026-12-01",
-   "start": "12:00",
-   "end": "15:00",
-   "url": "https://www.instagram.com/p/DgVip3anZi6/",
-   "source": "instagram",
-   "description": "Join us this week as we’re selling Cocoa Capsules and fundraising for Sanguen Healthcare, a community-based agency. Fundraiser will run Dec 1 & 2 from 12-3pm in the SLC Marketplace! 🎄",
-   "image": "/ig/posts/DgVip3anZi6.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgVip3anZi6": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgLlYcpy3yk-0",
-   "title": "Foster Free Food & Info",
-   "type": "Food",
-   "host": "Undergraduate Business Council (UBC) (@ubc.uw)",
-   "where": "Founders Commons",
-   "pos": null,
-   "date": "2026-12-01",
-   "start": "12:30",
-   "end": "13:30",
-   "url": "https://www.instagram.com/p/DgLlYcpy3yk/",
-   "source": "instagram",
-   "description": "finals are coming, so grab a bite and recharge with Foster! 🍜\n\nstop by Founders Commons to enjoy free food from Little Saigon while you learn about upcoming programs from Undergraduate Diversity Services (UDS) and the Consulting & Business Development Center (CBDC), plus UBC events and other opportunities. rsvp with your friends and drop by anytime! all business and prospective business students are welcome! 📚\n\nrsvp link in bio!\n\n📅 Tuesday, December 1 & Thursday, December 3\n⏰ 12:30 to 1:30 PM\n📍 Founders Commons\n\n#uofwa #uw #studentwellness\n#fosterschoolofbusiness #ubc_uw",
-   "image": "/ig/posts/DgLlYcpy3yk.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgLlYcpy3yk": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgI4aDKSVdc-0",
-   "title": "Fuel Up for Finals",
-   "type": "Food",
-   "host": "Undergraduate Business Council (UBC) (@ubc.uw)",
-   "where": "Founders Commons 180",
-   "pos": null,
-   "date": "2026-12-01",
-   "start": "12:30",
-   "end": "13:30",
-   "url": "https://www.instagram.com/p/DgI4aDKSVdc/",
-   "source": "instagram",
-   "description": "You’re invited to Fuel Up for Finals! 🍜✨\nHosted by CBDC, UDS & UBC, join us for free food from CID/Little Saigon while connecting with others and learning about upcoming programs, events, and opportunities!\n📅 December 1st & 3rd 🕐 12:30–1:30 PM 📍 Founders Commons 180\nDon’t forget to RSVP through the Linktree in our bio! 💜",
-   "image": "/ig/posts/DgI4aDKSVdc.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgI4aDKSVdc": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "hl-375406",
-   "title": "Video Game Party",
-   "type": "Game night",
-   "host": "New Student & Transfer Programs",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-01",
-   "start": "14:00",
-   "end": "15:00",
-   "url": "https://huskylink.washington.edu/NSTP/rsvp?id=375406",
-   "source": "huskylink",
-   "description": "Get your game on with the CTC!\nMario Kart\nSuper Smash Bros\nJust Dance\nAnd free popcorn!\nWe play every Tuesday from 2-4PM!",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_653212_CTC_Logo_2024_1_a5fc6d82-db30-4bcf-bf00-75f099054d15_102017438.png",
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375526",
-   "title": "Cafe Social",
-   "type": "Hangout",
-   "host": "Afghanistan Student Union at the University of Washington",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-01",
-   "start": "15:30",
-   "end": "17:00",
-   "url": "https://huskylink.washington.edu/asuatuwseattle/rsvp?id=375526",
-   "source": "huskylink",
-   "description": "Social gathering to bring students together in a relaxed cafe setting, providing an opportunity to connect, network, and build meaningful friendships.",
-   "image": null,
-   "rsvps": 1
-  },
-  {
-   "id": "DfVLDgfTAiN-0",
-   "title": "Computing Bee",
-   "type": "Club",
-   "host": "Association for Computing Education (@ace_uw)",
-   "where": "Gates Common (CSE1 691)",
-   "pos": [
-    47.65323,
-    -122.3059
-   ],
-   "date": "2026-12-01",
-   "start": "16:00",
-   "end": "18:30",
-   "url": "https://www.instagram.com/p/DfVLDgfTAiN/",
-   "source": "instagram",
-   "description": "BEE bold, BEE ready, BEE the champion of Computing Bee 🐝 Everyone is welcome! \n\n📅 Date: Tuesday, December 1st\n🕔 Time: 4:00 PM to 6:30 PM\n📍 Location: Gates Common (CSE1 691)\n*Please remember to RSVP at the link in our bio!*\n\nVideo Description:\nA woman stands on a walking path in front of large sculptures of yellow and green flowers and bright blue butterflies. On screen stickers appear for swarming bees, a goodie bag, a pie, and a bee waving goodbye.",
-   "image": "/ig/posts/DfVLDgfTAiN.jpg",
-   "likes": 33,
-   "comments": null,
-   "post_counts": {
-    "DfVLDgfTAiN": [
-     17,
-     null
-    ],
-    "DfA85MuhM0V": [
-     16,
-     null
-    ],
-    "Df0F73Gzjzz": [
-     null,
-     null
-    ],
-    "Df2wtDWNvRn": [
-     null,
-     null
-    ],
-    "DgJCbgmutsP": [
-     null,
-     null
-    ]
-   },
-   "posts": 5,
-   "aliases": [
-    "DfA85MuhM0V-0"
-   ]
-  },
-  {
-   "id": "DfiC3kAgrp_-0",
-   "title": "BEE there or BEE square",
-   "type": "Club",
-   "host": "Association for Computing Education (@ace_uw)",
-   "where": "Gates Common (CSE1 691)",
-   "pos": [
-    47.65323,
-    -122.3059
-   ],
-   "date": "2026-12-01",
-   "start": "16:00",
-   "end": "18:30",
-   "url": "https://www.instagram.com/p/DfiC3kAgrp_/",
-   "source": "instagram",
-   "description": "BEE there or BEE square 🐝 Everyone is welcome! \n\n📅 Date: Tuesday, December 1st\n🕔 Time: 4:00 PM to 6:30 PM\n📍 Location: Gates Common (CSE1 691)\n*Please remember to RSVP at the link in our bio!*\n\nVideo Description:\nA woman standing inside an indoor terrarium holds a plastic tube with a black butterfly with orange spots resting on top of it. Throughout the entire video, she has a Minecraft bee sticker covering her face, giving the appearance that she is a bee. At times throughout the video, butterflies can be seen flying around in the background. After she finishes talking, the camera moves to zoom in on the butterfly before transitioning into the ACE Computing Bee event flyer.",
-   "image": "/ig/posts/DfiC3kAgrp_.jpg",
-   "likes": 41,
-   "comments": 3,
-   "post_counts": {
-    "DfiC3kAgrp_": [
-     41,
-     3
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Df5MumctFec-0",
-   "title": "Paint & Meditate",
-   "type": "Hangout",
-   "host": "@uwischoolaims",
-   "where": "HUB 334",
-   "pos": [
-    47.65537,
-    -122.3051
-   ],
-   "date": "2026-12-01",
-   "start": "17:00",
-   "end": "18:30",
-   "url": "https://www.instagram.com/p/Df5MumctFec/",
-   "source": "instagram",
-   "description": "This quarter’s been a lot 😮‍💨 Deadlines, projects, and everything in between. Come take a breather with us 🎨🧘\n\nAIMS presents Paint & Meditate: a chance to slow down, get creative, and hang out with your cohort before the end-of-quarter push.\n\n📅 Tuesday, Dec 1\n⏰ 5:00–6:30 PM\n📍 HUB 334\n\n✨ 15-minute guided meditation\n🖌️ All painting supplies provided\n🍊 Light snacks and refreshments\n\nNew to meditation, skeptical, or already a pro? You’re welcome either way. You’ll leave with breathwork techniques you can actually use when things get stressful.\n\nSpace is limited, so RSVP here: https://partiful.com/e/fQUucIYJA75IY6MNnIBu?c=x39C-Wva",
-   "image": "/ig/posts/Df5MumctFec.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Df5MumctFec": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "hl-375163",
-   "title": "Graphic Novels Club Meeting",
-   "type": "Club",
-   "host": "Graphic Novels Club at UW",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-01",
-   "start": "17:00",
-   "end": "19:00",
-   "url": "https://huskylink.washington.edu/gnc/rsvp?id=375163",
-   "source": "huskylink",
-   "description": "Want to talk about comics, learn how to draw them, or just hang out in a chill and artsy space to draw and make friends? Then this club is for you! Art supplies is available, and we provide free snacks at the first and last meeting of the quarter. :)",
-   "image": null,
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375527",
-   "title": "Winter Snowcial",
-   "type": "Hangout",
-   "host": "AWS Cloud Club at the University of Washington",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-01",
-   "start": "17:00",
-   "end": "18:00",
-   "url": "https://huskylink.washington.edu/awscloudclubatuw/rsvp?id=375527",
-   "source": "huskylink",
-   "description": "Let’s get creative before cramming season! ❄️\nBefore the finals freeze takes over, join us for our Winter Snowcial! Bring your friends, get crafty, and spend an hour making something other than another study guide.\nTake a break from your study grind and spend an hour getting crafty with us!",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_633611_finalized_snowcial_post_79b3da68-cdb8-4d1e-91e9-0412f14d3c21_111123454.png",
-   "rsvps": 0
-  },
-  {
-   "id": "Dfk3-FPkrol-0",
-   "title": "LSU Board Elections",
-   "type": "Club",
-   "host": "UW LATINE STUDENT UNION (@uwlsu)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-01",
-   "start": "17:30",
-   "end": null,
-   "url": "https://www.instagram.com/p/Dfk3-FPkrol/",
-   "source": "instagram",
-   "description": "ELECTIONS ARE HERE!! Are you interested in in getting more involved with LSU and becoming a member of the board or know someone who is?\n\nAPPLICATION LINK IN BIO!!\n\nElections will be held at 5:30 during our regular meeting time. Each applicant will have the opportunity to present a speech to our members on their interest in running for a particular position. UP TO 2 POSITIONS\n\nAPPLICATIONS DUE AT 5:00 DECEMBER 1ST\n\nIf unable to come in person, please dm us!",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dfk3-FPkrol": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgRs9SkMDvV-0",
-   "title": "FDE Speaker Panel",
-   "type": "Club",
-   "host": "BITS at UW (@bitsatuw)",
-   "where": "PCAR 390",
-   "pos": [
-    47.65909,
-    -122.30867
-   ],
-   "date": "2026-12-01",
-   "start": "17:30",
-   "end": "18:30",
-   "url": "https://www.instagram.com/p/DgRs9SkMDvV/",
-   "source": "instagram",
-   "description": "Come join BITS, Product Space, and CrossCountry Consulting for an FDE Speaker Panel! This hot emerging field is where consultants work directly with clients to implement real solutions. \n\nPlease note that the location will be different for this week’s meeting. RSVP through the link in bio and we hope to see you there!\n\n📅 Tuesday, December 1st\n⏰ 5:30 – 6:30 PM\n📍 PCAR 390",
-   "image": "/ig/posts/DgRs9SkMDvV.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgRs9SkMDvV": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgYnCbuyzvy-0",
-   "title": "Elections Meeting",
-   "type": "Club",
-   "host": "UW LATINE STUDENT UNION (@uwlsu)",
-   "where": "Art 317",
-   "pos": [
-    47.65841,
-    -122.30669
-   ],
-   "date": "2026-12-01",
-   "start": "17:30",
-   "end": null,
-   "url": "https://www.instagram.com/p/DgYnCbuyzvy/",
-   "source": "instagram",
-   "description": "ELECTIONS ARE HERE!!!\n\n Make sure to fill out the google form \n It closes on 12/1/26 at 5pm. \n\nThe meeting starts at 5:30pm!!\n\n Anyone can show up can’t wait to see you all there!!",
-   "image": "/ig/posts/DgYnCbuyzvy.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgYnCbuyzvy": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgYRbe2xu_O-0",
-   "title": "Final Fall General Meeting",
-   "type": "Club",
-   "host": "ITE University of Washington Student Chapter (@ite_uw)",
-   "where": "NOR 234",
-   "pos": [
-    47.65379,
-    -122.38863
-   ],
-   "date": "2026-12-01",
-   "start": "17:30",
-   "end": "19:00",
-   "url": "https://www.instagram.com/p/DgYRbe2xu_O/",
-   "source": "instagram",
-   "description": "Wrap up the year with ITE! Come relax before finals with a fun winter activity. We will also be discussing the logistics of the 2027 Student Leadership Summit at UC Berkeley. Snacks and drinks will be provided, and feel free to bring your friends!\n\nRSVP with the link in bio!",
-   "image": "/ig/posts/DgYRbe2xu_O.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgYRbe2xu_O": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgYQ1ZhEohn-0",
-   "title": "Rise of Forward Deployed Engineering",
-   "type": "Club",
-   "host": "Product Space @ UW (@uwproductspace)",
-   "where": "PCAR 390",
-   "pos": [
-    47.65909,
-    -122.30867
-   ],
-   "date": "2026-12-01",
-   "start": "17:30",
-   "end": "18:30",
-   "url": "https://www.instagram.com/p/DgYQ1ZhEohn/",
-   "source": "instagram",
-   "description": "🚨Happening tomorrow🚨\n\nInterested in tech, consulting, AI, or product? This one’s for you 👀\n\nUW Product Space × @bitsatuw × @crosscountryconsulting present The Rise of Forward Deployed Engineering, one of the fastest-growing roles in tech. Hear from CCC consultants in person, watch sessions from their AI Lab, and bring your questions for Q&A.\n\n📅 Tues, Dec 1 · 5:30–6:30 PM\n📍 PCAR 390\n\nOpen to all students! RSVP at the link in bio 🔗",
-   "image": "/ig/posts/DgYQ1ZhEohn.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgYQ1ZhEohn": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgRV9zxxmW8-0",
-   "title": "Kpop Comeback Celebration",
-   "type": "Hangout",
-   "host": "Kpop Club @ UW (@kpopclubuw)",
-   "where": "SIEG 224",
-   "pos": [
-    47.65489,
-    -122.30649
-   ],
-   "date": "2026-12-01",
-   "start": "17:45",
-   "end": null,
-   "url": "https://www.instagram.com/p/DgRV9zxxmW8/",
-   "source": "instagram",
-   "description": "Come celebrate your fav groups' November comebacks with us next Tuesday 12/1 at 5:45 pm at SIEG 224!! 🎤🎉✨",
-   "image": "/ig/posts/DgRV9zxxmW8.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgRV9zxxmW8": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Df82GBZxMzY-0",
-   "title": "Navigating the Job Market Panel",
-   "type": "Club",
-   "host": "SWE UW (@uwswe)",
-   "where": "THO 125",
-   "pos": [
-    47.6565,
-    -122.30575
-   ],
-   "date": "2026-12-01",
-   "start": "18:00",
-   "end": "19:00",
-   "url": "https://www.instagram.com/p/Df82GBZxMzY/",
-   "source": "instagram",
-   "description": "✨ Standing out in today’s tech market takes more than just a strong resume\n\n💻 Join UW SWE for an interactive evening panel with industry professionals and a university recruiter from Expedia Group as they share insights on navigating the transition from college to industry\n\n🎤 Our panelists will discuss what helps candidates stand out beyond their resume, how to own your voice during interviews and networking, and how to build credibility and advocate for yourself once you land the role\n\n🍪 Stick around for networking, recruiter chats, cookies, and hot cocoa!\n\n📆 Tuesday, December 1st! 6-7 pm in THO 125",
-   "image": "/ig/posts/Df82GBZxMzY.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Df82GBZxMzY": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgMGmtbMIks-0",
-   "title": "CIRCLE of Friends DIY Night",
-   "type": "Hangout",
-   "host": "UW CIRCLE (@uwcircle)",
-   "where": "Schmitz Hall 250",
-   "pos": [
-    47.65647,
-    -122.31271
-   ],
-   "date": "2026-12-01",
-   "start": "18:00",
-   "end": "20:00",
-   "url": "https://www.instagram.com/p/DgMGmtbMIks/",
-   "source": "instagram",
-   "description": "Get into the holiday spirit with CIRCLE of Friends! Join us for a cozy and creative evening of DIY ornaments, Christmas decorations, and making new friends! 🎁\nExplore different crafting stations and create your own festive decorations to take home!\n\nDIY Ornaments: Decorate wooden and clear glass ornaments with your own creative designs!🎨\n\nPipe Cleaner Crafts: Twist and shape colorful pipe cleaners into fun holiday decorations!🌟 \n\nPaper Cutting & Holiday Crafts: Create paper snowflakes, Christmas decorations, and other festive designs! ✂️ \n\nDate: Tuesday, December 1\nTime: 6:00–8:00 PM\nLocation: CIRCLE Office | Schmitz Hall 250\nRegistration link: https://forms.gle/uNrA41U6VVTGVhQR8",
-   "image": "/ig/posts/DgMGmtbMIks.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgMGmtbMIks": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgOjsS1kdbM-0",
-   "title": "Break the Ice GM #4",
-   "type": "Hangout",
-   "host": "@vsauw",
-   "where": "Denny Room",
-   "pos": [
-    47.65929,
-    -122.30555
-   ],
-   "date": "2026-12-01",
-   "start": "18:00",
-   "end": "20:00",
-   "url": "https://www.instagram.com/p/DgOjsS1kdbM/",
-   "source": "instagram",
-   "description": "Break the Ice with us at GM #4! ❄️ ✨ \n\nGet cozy and join us for a night filled with holiday cheer, winter magic, and festive fun!\n\n📍 Location: Denny Room 📅 Date: December 1st ⏰ Time: 6–8 PM\n\n⛄️ WHAT TO WEAR: Christmas PJs + VSA T-shirts!\n\n🥫 FOOD DRIVE: Spread some holiday cheer by bringing a food donation! Donations will count toward ACCE points.\n\nLet’s break the ice and kick off the holiday season together! See you there! 💙❄️\n\n#vsauw #holidays",
-   "image": "/ig/posts/DgOjsS1kdbM.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgOjsS1kdbM": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DePafArhcs1-2",
-   "title": "General Meeting #4",
-   "type": "Club",
-   "host": "@vsauw",
-   "where": "Denny Room",
-   "pos": [
-    47.65929,
-    -122.30555
-   ],
-   "date": "2026-12-01",
-   "start": "18:00",
-   "end": "20:00",
-   "url": "https://www.instagram.com/p/DePafArhcs1/",
-   "source": "instagram",
-   "description": "OPEN UP UR CALENDARS… FALL QUARTER GMS ARE HERE! 🍂\n\nFour GMs. Four chances to pull up, make friends, and stay connected with VSAUW ⋆｡°✩\n\n🗓️ General Meeting #1\nOctober 20th • 6–8 PM\n📍 HUB South Ballroom\n\n🗓️ General Meeting #2\nNovember 3rd • 6–8 PM\n📍 Denny Room\n\n🗓️ General Meeting #3 + ACCE Fam Reveal\nNovember 17th • 6–8 PM\n📍 Denny Room\n\n🗓️ General Meeting #4\nDecember 1st • 6–8 PM\n📍 Denny Room\n\nOpen up your calendars, mark the dates, and we hope to see you there! \n\nGraphic By: Thu Nguyen\n#vsauw",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DePafArhcs1": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "hl-375302",
-   "title": "Barbell Club Last Group Lift for Fall 2026",
-   "type": "Hangout",
-   "host": "Barbell Club at the University of Washington",
-   "where": "IMA",
-   "pos": [
-    47.65374,
-    -122.30123
-   ],
-   "date": "2026-12-01",
-   "start": "18:00",
-   "end": "19:30",
-   "url": "https://huskylink.washington.edu/barbellclub/rsvp?id=375302",
-   "source": "huskylink",
-   "description": "Join members and club officers at the Intramural Activities Building (IMA) for a group lift.\nWe typically break into pairs or groups of three and spread out to work on our own routines. It’s a great opportunity to meet new people, find a lifting partner, and get mentorship from more experienced lifters.",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_637045_Copy_of_QR_CODES_1_26f94d8c-8f5b-4917-b5a2-463622791ca6_109193954.png",
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375500",
-   "title": "Weekly Smash Club Tournament",
-   "type": "Game night",
-   "host": "Smash Club",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-01",
-   "start": "18:00",
-   "end": "22:00",
-   "url": "https://huskylink.washington.edu/smashuw/rsvp?id=375500",
-   "source": "huskylink",
-   "description": "Come play Super Smash Bros. Melee with us every Tuesday!",
-   "image": null,
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375561",
-   "title": "Holiday Card Making for EGH Guests",
-   "type": "Club",
-   "host": "Women Empowerment through Collaborations, Awareness, and Resources for Education",
-   "where": "Savery Hall, Room 138",
-   "pos": [
-    47.65712,
-    -122.30842
-   ],
-   "date": "2026-12-01",
-   "start": "18:00",
-   "end": "19:00",
-   "url": "https://huskylink.washington.edu/wecareuw/rsvp?id=375561",
-   "source": "huskylink",
-   "description": "Join WECARE in making holiday cards for women experiencing economic or housing insecurity in Seattle. Cards will go to the Elizabeth Gregory Home (EGH) guests.\nTuesday, 12/1 | 6:00-7:00PM | SAV 138\nAll UW students are welcome! All hands on deck are needed to spread more love and warmth for the holidays within our community.\nT",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_616457_3_4e962a49-0d07-451b-9c84-a763df1620d2_12125946.png",
-   "rsvps": 0,
-   "post_counts": {
-    "DgInJMxlBME": [
-     null,
-     null
-    ]
-   },
-   "likes": null,
-   "comments": null,
-   "posts": 1
-  },
-  {
-   "id": "Dfz1-FRxXP1-0",
-   "title": "Health Tech Panel",
-   "type": "Club",
-   "host": "SASE UW (@saseuw)",
-   "where": "SAV 264",
-   "pos": [
-    47.65712,
-    -122.30842
-   ],
-   "date": "2026-12-01",
-   "start": "18:30",
-   "end": "20:30",
-   "url": "https://www.instagram.com/p/Dfz1-FRxXP1/",
-   "source": "instagram",
-   "description": "🩺💻 Interested in exploring careers in health tech?\n\nJoin us for our Health Tech Panel to hear from industry professionals about their experiences, career paths, and insights into the intersection of healthcare and technology! \n\nCome ready to ask questions, gain new perspectives, and connect with professionals in the field.🌟 \n\n🍽️ Food will be provided! Please RSVP using the form linked in our bio by November 29th! \n\n📅 Tuesday, December 1st\n🕐 6:30-8:30 PM\n📍 SAV 264 \n📚 Anyone is welcome !! \n\nWe can’t wait to see you there!",
-   "image": "/ig/posts/Dfz1-FRxXP1.jpg",
-   "likes": 30,
-   "comments": 0,
-   "post_counts": {
-    "Dfz1-FRxXP1": [
-     30,
-     0
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgYSwh0yS_J-1",
-   "title": "Tea at Stevens Court",
-   "type": "Hangout",
-   "host": "Salsa Club at UW (@uwsalsa)",
-   "where": "Stevens Court",
-   "pos": [
-    47.65435,
-    -122.316
-   ],
-   "date": "2026-12-01",
-   "start": "21:00",
-   "end": null,
-   "url": "https://www.instagram.com/p/DgYSwh0yS_J/",
-   "source": "instagram",
-   "description": "Here is our social calendar for December! After our salsa party on Tuesday, we will have tea in Stevens Court, walking over together at 9pm. Bring a mug if you want tea, and yourself otherwise :) On FRIDAY, we will be having a Just Dance & karaoke night from 8-10pm in the HUB.\n\n¡Aquí está nuestro calendario social de Diciembre! Después de nuestra fiesta de salsa el martes, tendremos té en Stevens Court, caminando juntos a las nueve de la noche. Trae una taza de café si quieres té, y solamente tu mismo en el otro caso :) En el VIERNES, tendremos una noche de Just Dance y karaoke entre las ocho y diez de la noche en el HUB.",
-   "image": "/ig/posts/DgYSwh0yS_J.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgYSwh0yS_J": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Df3iQFKGu-W-0",
-   "title": "Giving Tuesday",
-   "type": "Club",
-   "host": "Kesem at The University of Washington (@kesem_uw)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-01",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/Df3iQFKGu-W/",
-   "source": "instagram",
-   "description": "✌️ WEEKS UNTIL GIVING TUESDAY! \n\nGiving Tuesday is just around the corner, and there are so many ways YOU can make a difference! ✨\n\nWhether it’s making a donation, sharing our mission with friends and family, or helping spread the word on social media, every act of generosity helps us plant the seeds of Kesem magic to more kids impacted by a parent’s cancer. \n\nMark your calendars for DECEMBER 1st and join us in making this Giving Tuesday one to remember! Every share, donation, and show of support makes a difference. 💙\n\n🔗 https://donate.kesem.org/team/843658 \n\n#GivingTuesday #Kesem #KesemUW",
-   "image": "/ig/posts/Df3iQFKGu-W.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Df3iQFKGu-W": [
-     null,
-     null
-    ],
-    "DgJuYJNxEIL": [
-     null,
-     null
-    ]
-   },
-   "posts": 2
-  },
-  {
-   "id": "DgYy-XVhhYg-0",
-   "title": "Christmas Card Making",
-   "type": "Club",
-   "host": "UW LATINE STUDENT UNION (@uwlsu)",
-   "where": "Art 317",
-   "pos": [
-    47.65841,
-    -122.30669
-   ],
-   "date": "2026-12-01",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DgYy-XVhhYg/",
-   "source": "instagram",
-   "description": "Come make Christmas card's with us for the kids at Seattle's Children. \n\nAnd help us elect the new Finance and Asuw Senator.\n@ Art 317\n12/1",
-   "image": "/ig/posts/DgYy-XVhhYg.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgYy-XVhhYg": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgYW4HjEg2e-0",
-   "title": "Gender Discussion Group",
-   "type": "Club",
-   "host": "UW Q Center (@uwqcenter)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-01",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DgYW4HjEg2e/",
-   "source": "instagram",
-   "description": "Happy Week 10! We’ve got a jam-packed week full of resources and fun. 💜\n\nThis week:\nGender Discussion Group (12/1)\nLet’s Talk (12/2)\nColorMode (12/2)\nA-Spec Discussion Group (12/3)\n\nComing up:\nQ Book Club (Virtual Meeting 12/8; In-Person Meeting 12/10)\n\nServices/More:\nCall for Art & Stories: Land Relationality & Identity Zine (submissions due 12/6)\nEnGender\nMenstruation Station\nGame Library\nBeginning-of-year survey — help us continue making the Q Center yours!\n\nFor more information/access to request forms, click the link in bio.\n\nHave a great week Q-ties!",
-   "image": "/ig/posts/DgYW4HjEg2e.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgYW4HjEg2e": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgYSwh0yS_J-0",
-   "title": "Salsa Party",
-   "type": "Hangout",
-   "host": "Salsa Club at UW (@uwsalsa)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-01",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DgYSwh0yS_J/",
-   "source": "instagram",
-   "description": "Here is our social calendar for December! After our salsa party on Tuesday, we will have tea in Stevens Court, walking over together at 9pm. Bring a mug if you want tea, and yourself otherwise :) On FRIDAY, we will be having a Just Dance & karaoke night from 8-10pm in the HUB.\n\n¡Aquí está nuestro calendario social de Diciembre! Después de nuestra fiesta de salsa el martes, tendremos té en Stevens Court, caminando juntos a las nueve de la noche. Trae una taza de café si quieres té, y solamente tu mismo en el otro caso :) En el VIERNES, tendremos una noche de Just Dance y karaoke entre las ocho y diez de la noche en el HUB.",
-   "image": "/ig/posts/DgYSwh0yS_J.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgYSwh0yS_J": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
   {
    "id": "Df7xQxvvekF-1",
    "title": "Fall Makers Fair",
@@ -1336,7 +436,7 @@
    "source": "luma",
    "description": "Open to current UW students only.\n✨ one last time before the end of this year, cseed!! ✨\nwe've made it to the end of 2026!! 🥹 from new ideas and crazy projects to new friendships and unforgettable memories, it's been quite the ride. before we head into winter break, let's get together one more time to celebrate everything we've accomplished and all the memories we've made along the way 💗\nwhat's happening:\n🍕 FREE food, snacks, and treats (because what's a social without food?)\n\n🎲 fun games, activities, and a little friendly competition\n\n💬 catching up with old friends and meeting new faces\n\n🫶 lots of time to hang out, relax, and just enjoy each other's company!\n\nwhether you've been part of cseed since day one or just joined us recently, we'd LOVE to see you there!! this community wouldn't be the same without you, so come celebrate with us before we wrap up the year 🥹\nno experience, projects, or big ideas needed — just bring yourself and a friend!! let's make our last cseed event of the year one to remember 💌\nDATE AND LOCATION: Wednesday, December 2nd, 5 PM-6 PM, CSE2 G01",
    "image": "https://images.lumacdn.com/uploads/ak/b80581a1-b34c-40c2-9ce4-bc3f30938603.jpg",
-   "rsvps": 54,
+   "rsvps": 61,
    "post_counts": {
     "DgMUIZglPg0": [
      null,
@@ -1594,6 +694,33 @@
    "comments": null,
    "post_counts": {
     "DgVz6iLS1qI": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYDsOAyM0l-0",
+   "title": "WILS Philanthropy Event",
+   "type": "Club",
+   "host": "Women in Law Society @ UW (@wils.uw)",
+   "where": "Savery Hall 155",
+   "pos": [
+    47.65712,
+    -122.30842
+   ],
+   "date": "2026-12-02",
+   "start": "18:00",
+   "end": "19:00",
+   "url": "https://www.instagram.com/p/DgYDsOAyM0l/",
+   "source": "instagram",
+   "description": "Welcome to WILS first Philanthropy event of the quarter!\n\nThere are kids all across the country who are in need of support, and this is a chance for our community to come together and make a real impact.\n\nWe hope to see you there!!",
+   "image": "/ig/posts/DgYDsOAyM0l.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYDsOAyM0l": [
      null,
      null
     ]
@@ -2027,6 +1154,30 @@
    "posts": 1
   },
   {
+   "id": "DgX569XRJIc-0",
+   "title": "BlackRock Speaker Event",
+   "type": "Club",
+   "host": "University of Washington Investment Group (@uw_investmentgroup)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-02",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgX569XRJIc/",
+   "source": "instagram",
+   "description": "Hi everyone! Hope you all had a great Thanksgiving break! This Wednesday, UWIG will be hosting a speaker event with BlackRock. Please note that this event is open to UWIG members only, and the dress code is business professional. We look forward to seeing you there!",
+   "image": "/ig/posts/DgX569XRJIc.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgX569XRJIc": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Df7xQxvvekF-2",
    "title": "Fall Makers Fair",
    "type": "Club",
@@ -2217,7 +1368,7 @@
    "url": "https://www.instagram.com/p/DgIuN6rTRhb/",
    "source": "instagram",
    "description": "Join UW HEF and UW SCPH for Immigrant Health in Greater Seattle, a panel discussion with Dr. India Ornelas, Dr. Roxanne Kerani, and Dr. Raima Amin! Learn about the barriers immigrant\ncommunities face in accessing healthcare, hear from professionals working with these communities, and bring your questions for the Q&A.\n\nDr. India Ornelas, PhD, MPH is a professor at the UW School of Public Health. She studies how social and cultural factors influence health and well-being. As director of the MPH Core Curriculum, she teaches and mentors graduate students in social determinants of health, health equity, and community engagement.\n\nDr. Roxanne Kerani, PhD, MPH, is a research associate professor in the Division of Allergy and Infectious Disease in the Department of Medicine at the University of Washington. She has a longstanding affiliation with Public Health – Seattle & King County’s HIV/STI/Hepatitis C Program. Dr. Kerani earned her MPH and PhD in epidemiology at the University of Minnesota and completed postdoctoral training at UW. Her research focuses on HIV and STI prevention and control, including HIV and STI epidemiology, HIV in immigrant populations, STI partner services, and HIV cluster detection and response.\n\nDr. Raima Amin, MD, is a clinical assistant professor and movement disorders neurologist at UW. She studies racial and ethnic disparities in Parkinson’s disease care. With funding from the Michael J. Fox Foundation, she leads a study on how King County’s Somali community understands Parkinson’s disease and what barriers people face in accessing care. Outside the clinic, she has volunteered with Seattle-area Muslim community health organizations for over a decade, serving as a free clinic physician and running a support group for youth with special needs. She also mentors pre-med students from underrepresented backgrounds. Born and raised in Montana, she earned her bachelor’s degree at Montana State University and completed her medical training at UW.\n\nThursd",
-   "image": "/ig/posts/DgIuN6rTRhb.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -2265,6 +1416,30 @@
    "comments": null,
    "post_counts": {
     "DgZCYiOEaQP": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgZipwjG6wB-0",
+   "title": "PSA General Meeting",
+   "type": "Hangout",
+   "host": "UW Polynesian Student Alliance (@psa_uw)",
+   "where": "Samuel E. Kelly Ethnic Cultural Center - Pacific Islander Room",
+   "pos": null,
+   "date": "2026-12-03",
+   "start": "17:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgZipwjG6wB/",
+   "source": "instagram",
+   "description": "HIII HUSKIES!! 🐾 💜\n\nHappy late Thanksgiving! Hopefully this quarter is slowing down nicely for everyone and hasn’t been too stressful. Come hang out with us at our general meeting this Thursday! \n\n📅 Thursday, December 3rd\n⏰ 5:30 PM\n📍 Samuel E. Kelly Ethnic Cultural Center - Pacific Islander Room\n\nOur PR chairs, Nel and Terina, are hosting a cozy wind-down meeting with hot cocoa and paper snowflakes, hopefully keeping everyone warm in the cold. Feel free to stop by and join in on the festivities before the quarter ends! ☃️\n\nCan’t wait to see you all there! 🌺🌨️\n\n#UWPSA2027 #PolynesianStudentAlliance #UWSeattle #ASUWPISC",
+   "image": "/ig/posts/DgZipwjG6wB.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgZipwjG6wB": [
      null,
      null
     ]
@@ -2346,6 +1521,33 @@
    "comments": null,
    "post_counts": {
     "DgWP4CdJWnp": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgWevZoBWtS-0",
+   "title": "Origami General Meeting",
+   "type": "Club",
+   "host": "Origami Club at UW (@uw_origamiclub)",
+   "where": "Warren G. Magnuson Health Sciences Center, T-Wing, 5th Floor, Room T530",
+   "pos": [
+    47.65164,
+    -122.31052
+   ],
+   "date": "2026-12-03",
+   "start": "18:00",
+   "end": "20:00",
+   "url": "https://www.instagram.com/p/DgWevZoBWtS/",
+   "source": "instagram",
+   "description": "Hey UW students! Join us on our upcoming general meeting on Thursday, December 3rd from 6:00pm to 8:00pm 💜\nWe will be hosting fun activities such as making cards, blankets and origami! \n\nA link with a guide to navigate the meeting location will be provided on @officialuwhosa ‘s bio! ⬆️\n\nSee you all there 👋",
+   "image": "/ig/posts/DgWevZoBWtS.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgWevZoBWtS": [
      null,
      null
     ]
@@ -2446,6 +1648,30 @@
    "comments": null,
    "post_counts": {
     "DgHfTNny64B": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dgasm84yPaW-0",
+   "title": "UW Pre-PA Club Meeting",
+   "type": "Club",
+   "host": "UW Pre-PA Club 🩺 (@uwprepa)",
+   "where": "Online",
+   "pos": null,
+   "date": "2026-12-03",
+   "start": "19:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/Dgasm84yPaW/",
+   "source": "instagram",
+   "description": "Join us this Thursday for the last meeting of the quarter featuring current MEDEX students! We’ll be going over the didactic and clinical phases of PA school, coursework, and the overall PA student experience. We’ll also have a Q&A session, so bring your questions!\n\nThe Zoom link is in our bio, we hope to see you there as we wrap up the quarter! 🤍",
+   "image": "/ig/posts/Dgasm84yPaW.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgasm84yPaW": [
      null,
      null
     ]
@@ -2795,6 +2021,30 @@
    "posts": 1
   },
   {
+   "id": "DgbdiN3oWug-0",
+   "title": "TCCA Study Session",
+   "type": "Study",
+   "host": "Seattle Tzu Ching (TCCA) 🐾💜💛 (@tzuching_seattle)",
+   "where": "Boba Up on the Ave",
+   "pos": null,
+   "date": "2026-12-04",
+   "start": "17:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgbdiN3oWug/",
+   "source": "instagram",
+   "description": "We are entering the last stretch! Join us at the Boba Up on the Ave around 5:30pm to study for finals!\n\nSign up with the link in our bio to let us know you're coming or just swing by!\n\nBoba Up: 4213 University Way NE, Seattle, WA 98105",
+   "image": "/ig/posts/DgbdiN3oWug.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgbdiN3oWug": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DfyPnWMBwO_-0",
    "title": "Ski & Snowboard Waxing",
    "type": "Hangout",
@@ -2815,6 +2065,57 @@
    "comments": null,
    "post_counts": {
     "DfyPnWMBwO_": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYKoGgSRzr-0",
+   "title": "MOD Social Fundraiser",
+   "type": "Food",
+   "host": "Delta Epsilon Mu at UW (@dem_alphakappa)",
+   "where": "1414 NE 42nd St Apt 103B, Seattle, WA 98105",
+   "pos": null,
+   "date": "2026-12-04",
+   "start": "18:00",
+   "end": "20:00",
+   "url": "https://www.instagram.com/p/DgYKoGgSRzr/",
+   "source": "instagram",
+   "description": "🍕MOD Social x Fundraiser🍕\n\nJoin DEM at MOD on Friday, December 4th from 6-8PM to support our Fundraiser! We’ll be heading to the Standard 6th Floor Lounge to enjoy food, music, and games afterwards 😋\n\n🗓️Friday, December 4th\n⏰6 PM - 8 PM\n📍 1414 NE 42nd St Apt 103B, Seattle, WA 98105 (MOD on the Ave!), then the Standard Apts !\n\nSee you all there !! 🍕😋",
+   "image": "/ig/posts/DgYKoGgSRzr.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYKoGgSRzr": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYSwh0yS_J-1",
+   "title": "Just Dance & Karaoke Night",
+   "type": "Hangout",
+   "host": "Salsa Club at UW (@uwsalsa)",
+   "where": "HUB",
+   "pos": [
+    47.65537,
+    -122.3051
+   ],
+   "date": "2026-12-04",
+   "start": "20:00",
+   "end": "22:00",
+   "url": "https://www.instagram.com/p/DgYSwh0yS_J/",
+   "source": "instagram",
+   "description": "Here is our social calendar for December! After our salsa party on Tuesday, we will have tea in Stevens Court, walking over together at 9pm. Bring a mug if you want tea, and yourself otherwise :) On FRIDAY, we will be having a Just Dance & karaoke night from 8-10pm in the HUB.\n\n¡Aquí está nuestro calendario social de Diciembre! Después de nuestra fiesta de salsa el martes, tendremos té en Stevens Court, caminando juntos a las nueve de la noche. Trae una taza de café si quieres té, y solamente tu mismo en el otro caso :) En el VIERNES, tendremos una noche de Just Dance y karaoke entre las ocho y diez de la noche en el HUB.",
+   "image": "/ig/posts/DgYSwh0yS_J.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYSwh0yS_J": [
      null,
      null
     ]
@@ -3346,33 +2647,6 @@
    "posts": 1
   },
   {
-   "id": "DgYSwh0yS_J-2",
-   "title": "Just Dance & Karaoke Night",
-   "type": "Hangout",
-   "host": "Salsa Club at UW (@uwsalsa)",
-   "where": "HUB",
-   "pos": [
-    47.65537,
-    -122.3051
-   ],
-   "date": "2026-12-05",
-   "start": "20:00",
-   "end": "22:00",
-   "url": "https://www.instagram.com/p/DgYSwh0yS_J/",
-   "source": "instagram",
-   "description": "Here is our social calendar for December! After our salsa party on Tuesday, we will have tea in Stevens Court, walking over together at 9pm. Bring a mug if you want tea, and yourself otherwise :) On FRIDAY, we will be having a Just Dance & karaoke night from 8-10pm in the HUB.\n\n¡Aquí está nuestro calendario social de Diciembre! Después de nuestra fiesta de salsa el martes, tendremos té en Stevens Court, caminando juntos a las nueve de la noche. Trae una taza de café si quieres té, y solamente tu mismo en el otro caso :) En el VIERNES, tendremos una noche de Just Dance y karaoke entre las ocho y diez de la noche en el HUB.",
-   "image": "/ig/posts/DgYSwh0yS_J.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgYSwh0yS_J": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
    "id": "DgL-5ooks4f-1",
    "title": "Ice Hockey vs Western Washington – Greek & Student Night",
    "type": "Game night",
@@ -3496,6 +2770,33 @@
    "posts": 1
   },
   {
+   "id": "Dga7YozsiMz-0",
+   "title": "ASCE vs ASME Volleyball",
+   "type": "Game night",
+   "host": "@uw_asce",
+   "where": "IMA Gym C",
+   "pos": [
+    47.65374,
+    -122.30123
+   ],
+   "date": "2026-12-06",
+   "start": "13:30",
+   "end": "15:30",
+   "url": "https://www.instagram.com/p/Dga7YozsiMz/",
+   "source": "instagram",
+   "description": "HEY HUSKIES!!! Bring your spirit and get ready for battle in our ASCE versus ASME student chapter face off!!!! Pizza will be provided. Along with  prize for our winners!\n\nSign up with the link in our bio. \nWhen: Sunday, Dec 6th, 1:30pm-3:30pm\nWhere: IMA Gym C\nBring: Athletic shoes/clothes, water, yourself and friends, and good vibes\n\nWe look forward to seeing you there!!",
+   "image": "/ig/posts/Dga7YozsiMz.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dga7YozsiMz": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgEW7wtkbew-0",
    "title": "Mini Husky Open",
    "type": "Game night",
@@ -3591,6 +2892,30 @@
    "comments": null,
    "post_counts": {
     "DgYWndISHYZ": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgVioXlhhGu-0",
+   "title": "NSU x MSU Potluck",
+   "type": "Food",
+   "host": "Nikkei Student Union at UW (@nsu_uw)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-06",
+   "start": "18:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgVioXlhhGu/",
+   "source": "instagram",
+   "description": "You know what’s better than Thanksgiving food? More food! Join Nikkei Student Union and Mixed Student Union this upcoming Sunday, Dec. 6th at 6 PM for a potluck. Come learn about our RSOs, make connections, and de-stress before finals week. \n\nMore details for food sign-ups and location are found in the club Discords (link in bio). We hope to see you there!",
+   "image": "/ig/posts/DgVioXlhhGu.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgVioXlhhGu": [
      null,
      null
     ]
@@ -4265,7 +3590,7 @@
    "url": "https://www.instagram.com/p/DgGr5LAht1x/",
    "source": "instagram",
    "description": "One week left! Gift your son an unforgettable experience this holiday season!",
-   "image": "/ig/posts/DgGr5LAht1x.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -4313,7 +3638,7 @@
    "url": "https://www.instagram.com/p/DgGr5LAht1x/",
    "source": "instagram",
    "description": "One week left! Gift your son an unforgettable experience this holiday season!",
-   "image": "/ig/posts/DgGr5LAht1x.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -4361,7 +3686,7 @@
    "url": "https://www.instagram.com/p/DgGr5LAht1x/",
    "source": "instagram",
    "description": "One week left! Gift your son an unforgettable experience this holiday season!",
-   "image": "/ig/posts/DgGr5LAht1x.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
