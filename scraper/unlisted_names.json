@@ -360,10 +360,12 @@
   "checked": "2026-11-19"
  },
  "Gurmat Kirtan Association of UW": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Sikh Student Association @ UW (@ssa_uw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-02"
  },
  "HWSC": {
   "status": "new",

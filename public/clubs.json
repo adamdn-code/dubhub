@@ -90,6 +90,18 @@
    ]
   },
   {
+   "name": "Alpha Kappa Alpha Sorority, Incorporated Beta Theta Chapter",
+   "handle": "aka_betatheta1933",
+   "instagram": "https://www.instagram.com/aka_betatheta1933/",
+   "website": "https://linktr.ee/aka_betatheta1933",
+   "category": "Greek Life",
+   "about": "Alpha Kappa Alpha sorority chapter fostering sisterhood and service.",
+   "description": "Beta Theta Chapter of Alpha Kappa Alpha shares sisterhood through events like Pink Table Talks and self‑care evenings. They celebrate achievements such as leadership conferences and community bonding activities.",
+   "logo": "/ig/clubs/aka_betatheta1933.jpg",
+   "last_event": "2026-12-07",
+   "fields": []
+  },
+  {
    "name": "alpha Kappa Delta Phi at University of Washington",
    "handle": "uw_akdphi",
    "instagram": "https://www.instagram.com/uw_akdphi/",
@@ -172,8 +184,8 @@
    "instagram": "https://www.instagram.com/uw_ama/",
    "website": "https://linktr.ee/uw.ama",
    "category": "Business",
-   "about": "Student chapter linking members with marketing professionals and events.",
-   "description": "The American Marketing Association chapter connects students with marketing professionals, especially in tech. They host speaker meetings, networking events, and social gatherings like Friendsgiving.",
+   "about": "American Marketing Association connects students with marketing trends and professionals.",
+   "description": "AMA hosts Trend Talk Tuesdays, speaker panels on tech‑marketing, and social gatherings like Friendsgiving to build marketing skills.",
    "logo": "/ig/clubs/uw_ama.jpg",
    "last_event": "2026-12-02",
    "fields": [
@@ -647,10 +659,10 @@
    "instagram": "https://www.instagram.com/uwseattlebsu/",
    "website": "https://linktr.ee/UWBSU",
    "category": "Cultural",
-   "about": "Student organization celebrating Black culture and fostering dialogue.",
-   "description": "The UW Black Student Union creates space for dialogue and community among students of the African diaspora. Weekly meetings feature discussions, cultural events, and collaborations with other groups.",
+   "about": "Fosters community and support for Black students at UW.",
+   "description": "UW Black Student Union offers study hangouts, cultural nights like Diaspora Night, and collaborations with campus organizations. The group creates a welcoming space for academic and social connection.",
    "logo": "/ig/clubs/uwseattlebsu.jpg",
-   "last_event": "2026-11-18",
+   "last_event": "2026-12-02",
    "fields": []
   },
   {
@@ -740,8 +752,8 @@
    "instagram": "https://www.instagram.com/uwnewman/",
    "website": "http://uwnewman.org",
    "category": "Faith & Spirituality",
-   "about": "Catholic community for worship, fellowship, and service at UW.",
-   "description": "The Catholic Newman Center offers prayer, fellowship, and service activities for students of all backgrounds. Participate in events like spelling bees, retreats, and weekly gatherings.",
+   "about": "Catholic community for prayer, fellowship, and service.",
+   "description": "The Catholic Newman Center provides a space for worship, Mass, and spiritual growth, while also organizing social events like gatherings and a spelling bee. All are welcome to join and explore faith together.",
    "logo": "/ig/clubs/uwnewman.jpg",
    "last_event": "2026-11-22",
    "fields": []
@@ -829,12 +841,12 @@
    "instagram": "https://www.instagram.com/christiansinseattleatuw/",
    "website": "http://cisuw.com",
    "category": "Faith & Spirituality",
-   "about": "Faith community for Christian students and seekers at UW.",
-   "description": "Christians in Seattle offers worship gatherings, dinner fellowship, and open discussions for believers and those exploring faith. Meetings are held on weekdays and weekends in campus spaces, welcoming all.",
+   "about": "Christian fellowship, Bible study, and worship for UW students.",
+   "description": "Christians in Seattle at UW offers Bible study breaks during finals, weekly worship gatherings, and dinner fellowship in campus spaces. They welcome anyone to join in a relaxed, supportive environment.",
    "logo": "/ig/clubs/christiansinseattleatuw.jpg",
    "discord": "https://discord.gg/KaU6RJ3ZWE",
    "discord_server": "Christians in Seattle UW",
-   "last_event": "2026-11-22",
+   "last_event": "2026-12-03",
    "fields": []
   },
   {
@@ -843,8 +855,8 @@
    "instagram": "https://www.instagram.com/uwcki/",
    "website": "https://linktr.ee/circlkuw",
    "category": "Service",
-   "about": "Student‑run volunteer club serving UW and Seattle community.",
-   "description": "Circle K International organizes service projects, social gatherings, and fundraisers like making paper snowflakes for Ronald McDonald House. Members meet weekly to plan events and build community.",
+   "about": "Student-led service club volunteering in UW and Seattle communities.",
+   "description": "Circle K International organizes regular meetings, social hangouts, and community service projects. Members meet to plan events, enjoy snacks, and make a positive impact locally.",
    "logo": "/ig/clubs/uwcki.jpg",
    "discord": "https://discord.gg/qAUGa3m8Mg",
    "discord_server": "Circle K International - UW",
@@ -900,8 +912,8 @@
    "instagram": "https://www.instagram.com/uwconsultingassociation/",
    "website": "https://linktr.ee/uwconsultingassociation",
    "category": "Business",
-   "about": "Student consulting club offering mentorship and professional development.",
-   "description": "UW Consulting Association connects students with mentors, hosts panels on consulting and private equity, and welcomes new members each semester.",
+   "about": "Student consulting club providing professional development and networking.",
+   "description": "UW Consulting Association hosts info sessions with top firms, mentorship coffee chats, and volunteer events. It helps members build consulting skills and connect with industry professionals.",
    "logo": "/ig/clubs/uwconsultingassociation.jpg",
    "last_event": "2026-11-06",
    "fields": [
@@ -914,8 +926,8 @@
    "instagram": "https://www.instagram.com/uw_clba/",
    "website": "https://linktr.ee/uwclba",
    "category": "Business",
-   "about": "Student organization exploring business and law through simulations and workshops.",
-   "description": "The Corporate Law & Business Association blends business and legal education with hands‑on activities like contract simulations and case studies. Open to all majors, it builds well‑rounded leaders.",
+   "about": "Corporate Law & Business Association explores the blend of law and business.",
+   "description": "CLBA runs workshops on contracts, elevator pitches, and social mixers, helping members bridge business and law expertise.",
    "logo": "/ig/clubs/uw_clba.jpg",
    "last_event": "2026-11-23",
    "fields": [
@@ -1113,9 +1125,9 @@
    "handle": "uwessgeoclub",
    "instagram": "https://www.instagram.com/uwessgeoclub/",
    "website": "https://linktr.ee/essgeoclub",
-   "category": "Outdoors",
-   "about": "Geology club offering talks, trips, and outdoor adventures.",
-   "description": "ESS Geoclub meets for planetary evolution discussions, winter parties, and hikes like Lake 22, supporting spring field trips.",
+   "category": "Academic",
+   "about": "Geology club for ESS students with talks, trips, and social events.",
+   "description": "UW ESS Geoclub meets weekly for discussions on planetary science and plans field trips. The group also hosts a winter party to fundraise for a spring excursion.",
    "logo": "/ig/clubs/uwessgeoclub.jpg",
    "last_event": "2026-12-04",
    "fields": [
@@ -1178,12 +1190,12 @@
    "instagram": "https://www.instagram.com/filmclubuw/",
    "website": "http://linktr.ee/uwfilmclub",
    "category": "Arts",
-   "about": "Weekly Thursday film screenings and discussions for cinephiles.",
-   "description": "The UW Film Club meets each Thursday to screen a variety of movies and hold discussions. It's a great place for cinephiles to share their love of film and explore different genres together.",
+   "about": "Weekly film screenings and discussions for UW cinephiles.",
+   "description": "UW Film Club meets every Thursday evenings to watch and discuss movies like Funny Games and Y Tu Mamá También. Members gather in PAA rooms to enjoy cinema together.",
    "logo": "/ig/clubs/filmclubuw.jpg",
    "discord": "https://discord.gg/bdCuHxTC5w",
    "discord_server": "UW Film Club",
-   "last_event": "2026-11-19",
+   "last_event": "2026-12-03",
    "fields": [
     "Arts & Humanities"
    ]
@@ -1391,6 +1403,22 @@
    "fields": []
   },
   {
+   "name": "Grey Matters Journal",
+   "handle": "greymattersjournal",
+   "instagram": "https://www.instagram.com/greymattersjournal/",
+   "website": "https://linktr.ee/GreyMattersJournal",
+   "category": "Academic",
+   "about": "Student‑run neuroscience journal creating accessible content.",
+   "description": "Grey Matters Journal publishes neuroscience articles written by UW undergraduates, covering topics from circadian rhythms to outreach events. They host fundraisers and highlight members passionate about the field.",
+   "logo": "/ig/clubs/greymattersjournal.jpg",
+   "discord": "https://discord.gg/4rvZtsQFdW",
+   "discord_server": "Grey Matters",
+   "last_event": "2026-12-03",
+   "fields": [
+    "Sciences"
+   ]
+  },
+  {
    "name": "Hillel at the UW: Jewish Center for Campus Life",
    "handle": "huskyhillel",
    "instagram": "https://www.instagram.com/huskyhillel/",
@@ -1448,8 +1476,8 @@
    "instagram": "https://www.instagram.com/uwhounds/",
    "website": "https://www.tiktok.com/@hounds.of.music?_t=8qVJUwebwD8&_r=1",
    "category": "Arts",
-   "about": "Co‑ed a cappella group performing concerts and booking campus gigs.",
-   "description": "Hounds of Music is a co‑ed a cappella group that performs concerts and welcomes bookings for campus events. They share updates about performances and invite friends to join the fun.",
+   "about": "Co‑ed a cappella group performing concerts and offering event bookings.",
+   "description": "Hounds of Music brings lively a cappella performances to campus venues and private events. The group shares new music, celebrates holidays, and welcomes new members.",
    "logo": "/ig/clubs/uwhounds.jpg",
    "last_event": "2026-12-05",
    "fields": [
@@ -1620,11 +1648,11 @@
    "handle": "hubatuw",
    "instagram": "https://www.instagram.com/hubatuw/",
    "website": "https://linktr.ee/hubatuw",
-   "category": "Service",
-   "about": "The HUB supports student life with events, resources, and community spaces.",
-   "description": "Husky Union Building offers a dynamic event center, scholarships, and programs like the Fall Makers Fair to enhance the Husky experience. It serves as a hub for creativity, inclusion, and student engagement.",
+   "category": "Social",
+   "about": "Student hub for events, makers fairs, and community engagement.",
+   "description": "The Husky Union Building (HUB) supports the Husky Experience with makers fairs, art vendors, and scholarship opportunities for the disability community. It serves as a dynamic center for student creativity and connection.",
    "logo": "/ig/clubs/hubatuw.jpg",
-   "last_event": "2026-11-12",
+   "last_event": "2026-12-03",
    "fields": []
   },
   {
@@ -1644,9 +1672,9 @@
    "handle": "huskyadapt",
    "instagram": "https://www.instagram.com/huskyadapt/",
    "website": "https://linktr.ee/huskyadapt",
-   "category": "Tech",
-   "about": "Student group designing accessible toys and technology for inclusive play.",
-   "description": "HuskyADAPT brings together designers, engineers, and volunteers to adapt toys and create inclusive play experiences. Projects include workshops, toy drives for clinics, and design competitions for merch.",
+   "category": "Service",
+   "about": "Adapting toys and designs for accessibility through student projects.",
+   "description": "HuskyADAPT runs toy‑adaptation workshops, teaches soldering, and collects adapted toys for clinics in the Northwest. Their inclusive, multidisciplinary community focuses on accessible design and play technology.",
    "logo": "/ig/clubs/huskyadapt.jpg",
    "discord": "https://discord.gg/Mu3Puhz7eD",
    "discord_server": "HuskyADAPT",
@@ -1661,8 +1689,8 @@
    "instagram": "https://www.instagram.com/uw_icehockey/",
    "website": "https://www.krakencommunityiceplex.com/skating/public-skating/",
    "category": "Sports",
-   "about": "UW men’s ice hockey team competing in collegiate leagues.",
-   "description": "Washington Men’s Ice Hockey is UW’s varsity hockey program, competing in collegiate leagues. Fans can buy jerseys, attend games, and join holiday skating events.",
+   "about": "Washington Men's Ice Hockey shares games, tickets, and fan events.",
+   "description": "Washington Ice Hockey promotes home games, themed nights, and ticket info, inviting students to cheer on the Huskies on the ice.",
    "logo": "/ig/clubs/uw_icehockey.jpg",
    "last_event": "2026-12-12",
    "fields": []
@@ -1689,8 +1717,8 @@
    "instagram": "https://www.instagram.com/uwisa/",
    "website": "https://linktr.ee/UWISA",
    "category": "Cultural",
-   "about": "Student organization celebrating Indian culture and community at UW.",
-   "description": "The Indian Student Association celebrates Indian heritage with cultural events, music, and dance nights. It welcomes all students to experience traditions and community gatherings.",
+   "about": "Celebrates Indian culture and community for UW students.",
+   "description": "The Indian Student Association hosts cultural events like Diwali celebrations, board introductions, and social gatherings. Members share Indian traditions, music, and food while connecting with fellow students.",
    "logo": "/ig/clubs/uwisa.jpg",
    "last_event": "2026-11-13",
    "fields": []
@@ -1876,8 +1904,8 @@
    "instagram": "https://www.instagram.com/khsauw/",
    "website": "https://linktr.ee/khsauw",
    "category": "Cultural",
-   "about": "Organization celebrating Khmer heritage and community on campus.",
-   "description": "The Khmer Student Association unites UW students of Khmer heritage through cultural events, meals, and advocacy gatherings. They host general meetings, friendsgiving, and community parties featuring Khmer food and traditions.",
+   "about": "Khmer student community celebrating culture and leadership at UW.",
+   "description": "KhSA hosts cultural gatherings like heritage parties, friendsgiving, and regular meetings where members connect and celebrate Khmer traditions.",
    "logo": "/ig/clubs/khsauw.jpg",
    "discord": "https://discord.gg/4CxQxr2GWZ",
    "discord_server": "Khmer Student Association UW",
@@ -1970,8 +1998,8 @@
    "instagram": "https://www.instagram.com/uwluxvideo/",
    "website": "http://linktr.ee/uwluxvideo",
    "category": "Arts",
-   "about": "LUX film club – make and screen student movies at UW.",
-   "description": "LUX brings together aspiring filmmakers to collaborate on projects and showcase their work at weekly screenings. Meetings and events help students learn production skills.",
+   "about": "Student‑run club making and screening films.",
+   "description": "LUX brings together UW students interested in film production, offering weekly meetings and opportunities to create short films. The club also hosts regular screenings of student‑made movies.",
    "logo": "/ig/clubs/uwluxvideo.jpg",
    "last_event": "2026-12-02",
    "fields": [
@@ -2166,7 +2194,7 @@
    "website": "http://linktr.ee/uwfyp",
    "category": "Service",
    "about": "Supports first‑year and transfer students transitioning to UW life.",
-   "description": "New Student and Transfer Programs posts about community events like a hot cocoa bar and guides for holiday campus resources. They highlight activities that help new Huskies connect and navigate campus services.",
+   "description": "New Student and Transfer Programs offers fun campus activities such as craft snowflake sessions and hot‑cocoa socials to help newcomers feel at home. They also share practical information about holidays and campus resources.",
    "logo": "/ig/clubs/uwnstp.jpg",
    "last_event": "2026-12-08",
    "fields": []
@@ -2340,8 +2368,8 @@
    "instagram": "https://www.instagram.com/personalfinanceuw/",
    "website": "https://linktr.ee/uwpersonalfinance",
    "category": "Business",
-   "about": "Offers financial education and career insights in wealth management.",
-   "description": "Personal Finance UW empowers students with workshops, career panels, and site visits to firms like Edward Jones, helping them explore finance careers and improve money management.",
+   "about": "Student group teaching personal finance and wealth‑management careers.",
+   "description": "Personal Finance UW offers workshops, game nights, and site visits to help students master budgeting, investing, and finance careers.",
    "logo": "/ig/clubs/personalfinanceuw.jpg",
    "last_event": "2026-11-23",
    "fields": [
@@ -2397,8 +2425,8 @@
    "instagram": "https://www.instagram.com/uwpoetryclub/",
    "website": "https://tinyurl.com/yk6banfw",
    "category": "Arts",
-   "about": "Student‑run poetry group meeting weekly to write, share, and publish poems.",
-   "description": "The UW Poetry Club is a student‑run space where anyone can write, share, and enjoy poetry. They meet every Tuesday in Smith Hall for informal writing sessions and host open‑mic nights and zine releases. All are welcome to drop by and bring a friend.",
+   "about": "Student‑run group sharing poetry and open‑mic evenings.",
+   "description": "UW Poetry Club meets weekly for relaxed writing sessions, open‑mic nights, and the release of a student‑created zine. No sign‑up is required, making it easy for anyone to join.",
    "logo": "/ig/clubs/uwpoetryclub.jpg",
    "last_event": "2026-11-24",
    "fields": [
@@ -2411,12 +2439,12 @@
    "instagram": "https://www.instagram.com/uwpkmn/",
    "website": "http://linktr.ee/uwpkmn",
    "category": "Gaming",
-   "about": "Club for Pokémon fans hosting tournaments, meetups, and art showcases.",
-   "description": "The Pokémon Trainer Club gathers fans for tournaments, game nights, and creative art showcases. Activities include live concerts, board‑game sessions, and community art features.",
+   "about": "Brings together UW students who love Pokémon for games and events.",
+   "description": "The Pokémon Trainer Club hosts tournaments, meetups, and showcases fan art at campus fairs. Members enjoy sharing creativity and trading cards while building a vibrant community.",
    "logo": "/ig/clubs/uwpkmn.jpg",
    "discord": "https://discord.gg/PHgz2hWk8C",
    "discord_server": "Pokemon Trainer Club @ UW",
-   "last_event": "2026-11-14",
+   "last_event": "2026-12-02",
    "fields": []
   },
   {
@@ -2649,6 +2677,20 @@
    "fields": []
   },
   {
+   "name": "Scholars of Finance at UW",
+   "handle": "uw.sof",
+   "instagram": "https://www.instagram.com/uw.sof/",
+   "website": "https://linktr.ee/scholarsoffinanceuw",
+   "category": "Business",
+   "about": "Scholars of Finance develop character and integrity in future finance leaders.",
+   "description": "Scholars of Finance features member spotlights, speaker sessions with industry leaders, and LDP cohorts to nurture future finance professionals.",
+   "logo": "/ig/clubs/uw.sof.jpg",
+   "last_event": "2026-12-03",
+   "fields": [
+    "Business"
+   ]
+  },
+  {
    "name": "SherePunjab Society at University of Washington",
    "handle": "spsuw",
    "instagram": "https://www.instagram.com/spsuw/",
@@ -2798,10 +2840,10 @@
    "instagram": "https://www.instagram.com/uw_ssa/",
    "website": "https://www.uwssa.org/",
    "category": "Cultural",
-   "about": "Connects Somali students and promotes cultural dialogue and social events.",
-   "description": "Somali Student Association creates a space for Somali students to share culture, debate topics, and host social gatherings. Events feature discussions, snacks, and networking opportunities.",
+   "about": "Celebrates Somali culture and community for UW students.",
+   "description": "The Somali Student Association hosts fun events like games, debates, and cultural gatherings. Members enjoy snacks, socializing, and opportunities to connect with fellow students.",
    "logo": "/ig/clubs/uw_ssa.jpg",
-   "last_event": "2026-11-20",
+   "last_event": "2026-12-04",
    "fields": []
   },
   {
@@ -2917,8 +2959,8 @@
    "instagram": "https://www.instagram.com/super_uw/",
    "website": "https://linktr.ee/superuw",
    "category": "Social",
-   "about": "Student group advocating for Palestinian equality and rights.",
-   "description": "SUPER UW brings together students advocating for Palestinian equality and the right of return. The group hosts teach‑ins, orientations, and shares statements to raise awareness.",
+   "about": "Advocating for Palestinian equality and return.",
+   "description": "SUPER UW unites students to promote Palestinian rights, issuing statements on raids and hosting teach‑ins and new‑member orientations. Their posts highlight solidarity with global resistance conferences.",
    "logo": "/ig/clubs/super_uw.jpg",
    "last_event": "2026-12-06",
    "fields": []
@@ -2979,8 +3021,8 @@
    "instagram": "https://www.instagram.com/tsauw/",
    "website": "https://docs.google.com/forms/d/e/1FAIpQLSdPqJ9kXFMTrgtS2UtALPDrW-42abLKW4la44c-LumNvOCQLg/viewform",
    "category": "Cultural",
-   "about": "Taiwanese student association celebrating culture and community.",
-   "description": "TSAUW hosts cultural gatherings, a cozy Home Café with treats and board games, and lively events like the Thrillest night out.",
+   "about": "Taiwanese student association sharing culture, food, and campus events.",
+   "description": "TSAUW organizes home cafés, lantern nights, and market events, offering tasty treats and a space for students to enjoy Taiwanese culture together.",
    "logo": "/ig/clubs/tsauw.jpg",
    "last_event": "2026-12-05",
    "fields": []
@@ -3216,10 +3258,10 @@
    "instagram": "https://www.instagram.com/ubc.uw/",
    "website": "https://linktr.ee/uwubc",
    "category": "Business",
-   "about": "Student council promoting business leadership and collaboration.",
-   "description": "UBC offers study‑sessions, networking snacks, and connections with campus business resources to empower future leaders.",
+   "about": "Undergraduate Business Council builds leadership and collaboration for UW students.",
+   "description": "UBC provides leadership programs, AI bootcamps, and study‑social events, fostering collaboration among Foster School students.",
    "logo": "/ig/clubs/ubc.uw.jpg",
-   "last_event": "2026-12-03",
+   "last_event": "2027-01-05",
    "fields": [
     "Business"
    ]
@@ -3244,10 +3286,10 @@
    "instagram": "https://www.instagram.com/uw_uwib/",
    "website": "https://linktr.ee/uwuwib",
    "category": "Business",
-   "about": "Women‑focused business club with networking, philanthropy, and case study events.",
-   "description": "UWiB empowers undergraduate women in business through philanthropy events, case‑study workshops, and speaker series. It fosters networking and professional growth across disciplines.",
+   "about": "Supports undergraduate women pursuing business careers at UW.",
+   "description": "UWiB offers mentorship pairings, networking socials, and panels with industry leaders. Members also engage in philanthropy projects to give back to the community.",
    "logo": "/ig/clubs/uw_uwib.jpg",
-   "last_event": "2026-11-24",
+   "last_event": "2026-12-03",
    "fields": [
     "Business"
    ]
@@ -3312,11 +3354,13 @@
    "instagram": "https://www.instagram.com/uwcounseling/",
    "website": "https://linktr.ee/uwcounseling",
    "category": "Service",
-   "about": "UW Counseling Center offers mental health services to students.",
-   "description": "UWCC provides confidential counseling, workshops, and resources to support student well‑being. Their posts share wellness tips and announce seasonal closures.",
+   "about": "Offers mental health services, workshops, and resources for UW students.",
+   "description": "The UW Counseling Center shares workshops on stress, neurodiversity, and self‑care, plus community events. It aims to support student wellbeing throughout the semester.",
    "logo": "/ig/clubs/uwcounseling.jpg",
    "last_event": "2026-12-03",
-   "fields": []
+   "fields": [
+    "Health"
+   ]
   },
   {
    "name": "UW GWSS RSO",
@@ -3485,8 +3529,8 @@
    "instagram": "https://www.instagram.com/uwelement/",
    "website": "http://grouprai.se/krispykreme91958s",
    "category": "Sports",
-   "about": "UW women's ultimate frisbee team competing in collegiate leagues.",
-   "description": "Element Ultimate is UW’s women’s ultimate frisbee team, competing at the Division 1 level and hosting round‑robin tournaments. The club also runs fundraising drives, like donut sales, to support the team.",
+   "about": "Women's ultimate frisbee team competing nationally and fundraising for travel.",
+   "description": "Element Ultimate fields a competitive D‑I women’s team and hosts games and fundraisers. Players raise money for travel, lodging, and tournament fees while promoting the sport.",
    "logo": "/ig/clubs/uwelement.jpg",
    "last_event": "2026-12-05",
    "fields": []
@@ -3524,8 +3568,8 @@
    "instagram": "https://www.instagram.com/womeninux_uw/",
    "website": "https://womeninux.framer.website",
    "category": "Tech",
-   "about": "Community linking women in UX and related fields via events, newsletters, and workshops.",
-   "description": "Women in User Experience creates a supportive network for women pursuing UX design, research, and related careers. They offer a monthly newsletter, panels with industry professionals, and workshops on portfolio building and personal branding. Join to grow skills, connect with peers, and explore career paths.",
+   "about": "Empowers and connects women in UX and related fields.",
+   "description": "Women in User Experience (WiUX) is a UW community that supports and connects women studying or working in UX and related fields. They host panels, workshops, and a monthly newsletter to share resources, career insights, and networking opportunities. Join to grow your skills and meet fellow designers and researchers.",
    "logo": "/ig/clubs/womeninux_uw.jpg",
    "last_event": "2026-11-20",
    "fields": [
@@ -3552,8 +3596,8 @@
    "instagram": "https://www.instagram.com/wcheuw/",
    "website": "https://linktr.ee/WChEUW",
    "category": "Engineering",
-   "about": "Community for women in chemical engineering with mentorship and events.",
-   "description": "Women in Chemical Engineering builds community for female chemical engineers with mentorship, research showcases, and social events. Their posts feature undergraduate research talks and fun gatherings like cookie decorating.",
+   "about": "Supports women in chemical engineering through mentorship and events.",
+   "description": "Women in Chemical Engineering hosts social gatherings like cookie‑decorating socials and professional development events such as CHEM‑UPS. Members network, learn about research, and build community within STEM.",
    "logo": "/ig/clubs/wcheuw.jpg",
    "last_event": "2026-12-01",
    "fields": [

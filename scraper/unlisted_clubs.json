@@ -1164,6 +1164,12 @@
    "post by @uwsigep"
   ]
  },
+ "brendyn_m_i_4": {
+  "status": "new",
+  "found": [
+   "post by @uwzetapsi"
+  ]
+ },
  "brittnxyvn": {
   "status": "new",
   "found": [
@@ -3576,6 +3582,12 @@
    "post by @uwequestrian"
   ]
  },
+ "kole_dickson": {
+  "status": "new",
+  "found": [
+   "post by @uwzetapsi"
+  ]
+ },
  "kpopclubuw": {
   "status": "huskylink",
   "found": [
@@ -5120,6 +5132,12 @@
    "post by @ecobuilduw"
   ]
  },
+ "remember.bibas": {
+  "status": "new",
+  "found": [
+   "post by @huskyhillel"
+  ]
+ },
  "remi__vernon": {
   "status": "not",
   "found": [
@@ -5230,6 +5248,12 @@
   "status": "new",
   "found": [
    "post by @uwalphasig"
+  ]
+ },
+ "roneygrady": {
+  "status": "new",
+  "found": [
+   "post by @uwzetapsi"
   ]
  },
  "roseeventanddecor": {
@@ -6422,10 +6446,12 @@
   "checked": "2026-11-14"
  },
  "university": {
-  "status": "new",
+  "status": "missing",
   "found": [
-   "post by @jsauw_career"
-  ]
+   "post by @jsauw_career",
+   "bio of @gwc.uw"
+  ],
+  "checked": "2026-12-02"
  },
  "univmiami": {
   "status": "new",

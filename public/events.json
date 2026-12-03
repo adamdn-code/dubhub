@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:55",
+ "updated": "2026-12-02T22:32",
  "events": [
   {
    "id": "Df7xQxvvekF-1",
@@ -17,16 +17,23 @@
    "url": "https://www.instagram.com/p/Df7xQxvvekF/",
    "source": "instagram",
    "description": "What’s that just around the corner? It’s the Fall Makers Fair!! Better yet, there’s not one, but THREE days of creativity, community, and unique finds. There will be a selection of artists and vendors each day, so there’s always something exciting for you to discover. We can’t wait to see you there!",
-   "image": null,
+   "image": "/ig/posts/DgYUgqMkqTg.jpg",
    "likes": null,
    "comments": null,
    "post_counts": {
     "Df7xQxvvekF": [
      null,
      null
+    ],
+    "DgYUgqMkqTg": [
+     null,
+     null
     ]
    },
-   "posts": 1
+   "posts": 2,
+   "aliases": [
+    "DgYUgqMkqTg-0"
+   ]
   },
   {
    "id": "DgGfi2cB8nM-0",
@@ -243,6 +250,33 @@
    "posts": 2
   },
   {
+   "id": "DgbDW-UEr_A-0",
+   "title": "Bible Study",
+   "type": "Study",
+   "host": "Christians in Seattle At UW (@christiansinseattleatuw)",
+   "where": "Suzzallo Library",
+   "pos": [
+    47.65581,
+    -122.30805
+   ],
+   "date": "2026-12-02",
+   "start": "16:30",
+   "end": "17:30",
+   "url": "https://www.instagram.com/p/DgbDW-UEr_A/",
+   "source": "instagram",
+   "description": "A little room to breathe 🤍\n\nFinals can feel overwhelming. Take a study break and join us for Bible study—a chance to slow down, open God’s Word, and find encouragement together.\n\n📅 Wednesday & Thursday\n🕟 4:30–5:30 PM\n📍 Suzzallo Library\n\nCome as you are. DM us for the room and more details!",
+   "image": "/ig/posts/DgbDW-UEr_A.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgbDW-UEr_A": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Der0ZxinaXk-1",
    "title": "General Senate Meeting",
    "type": "Club",
@@ -450,10 +484,37 @@
    "posts": 1
   },
   {
+   "id": "DgalN6QhRNS-0",
+   "title": "Fakeons Meeting",
+   "type": "Club",
+   "host": "Pokemon Trainer Club at UW (@uwpkmn)",
+   "where": "MOR 221",
+   "pos": [
+    47.65249,
+    -122.30482
+   ],
+   "date": "2026-12-02",
+   "start": "17:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgalN6QhRNS/",
+   "source": "instagram",
+   "description": "Greetings Pokémon Trainers! 👋 We hope you had a delightful Thanksgiving break 🥰 We're going to be hopping straight back into club This Wednesday, 12/2 with a meeting we'd like to call Fakémons 🤗 \n\nIn this meeting, you'll be given a prompt/theme and will be tasked with making a new, never-before-seen Pokémon 🥰 If you would like as well, you may show off your creation for the club to see, or simply admire your peers' artwork. Stop by MOR 221 at 5 PM if you want to try your hand at making some brand new Pokémon!",
+   "image": "/ig/posts/DgalN6QhRNS.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgalN6QhRNS": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "lm-evt-EnrCNE5SnAWt73x",
    "title": "End of Year Social",
    "type": "Hangout",
-   "host": "cseed (@cseeduw)",
+   "host": "cseed",
    "where": "CSE2 G01",
    "pos": null,
    "date": "2026-12-02",
@@ -463,7 +524,7 @@
    "source": "luma",
    "description": "Open to current UW students only.\n✨ one last time before the end of this year, cseed!! ✨\nwe've made it to the end of 2026!! 🥹 from new ideas and crazy projects to new friendships and unforgettable memories, it's been quite the ride. before we head into winter break, let's get together one more time to celebrate everything we've accomplished and all the memories we've made along the way 💗\nwhat's happening:\n🍕 FREE food, snacks, and treats (because what's a social without food?)\n\n🎲 fun games, activities, and a little friendly competition\n\n💬 catching up with old friends and meeting new faces\n\n🫶 lots of time to hang out, relax, and just enjoy each other's company!\n\nwhether you've been part of cseed since day one or just joined us recently, we'd LOVE to see you there!! this community wouldn't be the same without you, so come celebrate with us before we wrap up the year 🥹\nno experience, projects, or big ideas needed — just bring yourself and a friend!! let's make our last cseed event of the year one to remember 💌\nDATE AND LOCATION: Wednesday, December 2nd, 5 PM-6 PM, CSE2 G01",
    "image": "https://images.lumacdn.com/uploads/ak/b80581a1-b34c-40c2-9ce4-bc3f30938603.jpg",
-   "rsvps": 67,
+   "rsvps": 80,
    "post_counts": {
     "DgMUIZglPg0": [
      null,
@@ -836,6 +897,84 @@
    "posts": 1
   },
   {
+   "id": "DgV41ogBPwL-0",
+   "title": "Pretty Wednesday Slime Making",
+   "type": "Hangout",
+   "host": "Beta Theta Chapter (@aka_betatheta1933)",
+   "where": "Denny Hall 210",
+   "pos": [
+    47.6584,
+    -122.30882
+   ],
+   "date": "2026-12-02",
+   "start": "18:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgV41ogBPwL/",
+   "source": "instagram",
+   "description": "Join the Beta Theta Chapter for Pretty Wednesday! \n\nTake a break from the end-of-quarter stress and enjoy an evening of slime making and self-care with our guest speaker, Grace Mussa, LICSW, from the UW Counseling Center.\n\nDate: December 2nd, 2026\nTime: 6:00 PM\nLocation: Denny Hall, Room 210\nRSVP form Link in bio!  We hope to see you there!\n\n#AKA1908  #AKAUG #AKAΒΘ",
+   "image": "/ig/posts/DgV41ogBPwL.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgV41ogBPwL": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYbPqTyfQy-0",
+   "title": "BSU Study Session",
+   "type": "Study",
+   "host": "UW Black Student Union (@uwseattlebsu)",
+   "where": "ECC Unity Suite",
+   "pos": null,
+   "date": "2026-12-02",
+   "start": "18:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgYbPqTyfQy/",
+   "source": "instagram",
+   "description": "Need a little study time? Come hang out with BSU for a chill evening of homework, good energy, and community. \nBring your assignments, grab your essentials, and let’s get through the quarter together!\n\nECC Unity Suite\nWednesday | 6 PM\n\nYour new favorite study spot is waiting for you! 🫶🏾",
+   "image": "/ig/posts/DgYbPqTyfQy.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYbPqTyfQy": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgdlnhkPA0C-0",
+   "title": "Film Screening",
+   "type": "Club",
+   "host": "LUX: Film Production Club (@uwluxvideo)",
+   "where": "Regal Thornton Place",
+   "pos": [
+    47.70279,
+    -122.32533
+   ],
+   "date": "2026-12-02",
+   "start": "18:00",
+   "end": "20:30",
+   "url": "https://www.instagram.com/p/DgdlnhkPA0C/",
+   "source": "instagram",
+   "description": "Here is the Lineup for our screening tonight! We hope to see you there!",
+   "image": "/ig/posts/DgdlnhkPA0C.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgdlnhkPA0C": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "hl-375056",
    "title": "UNA UW Chapter Meeting",
    "type": "Club",
@@ -941,9 +1080,13 @@
     "DgQwyRGx_ol": [
      null,
      null
+    ],
+    "Dga_dYZh45c": [
+     null,
+     null
     ]
    },
-   "posts": 1
+   "posts": 2
   },
   {
    "id": "DgQTNqHp1wV-0",
@@ -1340,6 +1483,30 @@
    "posts": 1
   },
   {
+   "id": "DgauORKvISA-0",
+   "title": "Paramnesia Screening",
+   "type": "Club",
+   "host": "LUX: Film Production Club (@uwluxvideo)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-02",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgauORKvISA/",
+   "source": "instagram",
+   "description": "Come see Paramnesia directed by Ada Hogue at our fall screening this Wednesday! Ticket link is in our bio!\n\n\"Logline: In a place where Della still exists, does it matter if she’s not quite the same? Hazel can’t remember the real Della, but what makes someone real?\"",
+   "image": "/ig/posts/DgauORKvISA.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgauORKvISA": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Df7xQxvvekF-2",
    "title": "Fall Makers Fair",
    "type": "Club",
@@ -1355,16 +1522,23 @@
    "url": "https://www.instagram.com/p/Df7xQxvvekF/",
    "source": "instagram",
    "description": "What’s that just around the corner? It’s the Fall Makers Fair!! Better yet, there’s not one, but THREE days of creativity, community, and unique finds. There will be a selection of artists and vendors each day, so there’s always something exciting for you to discover. We can’t wait to see you there!",
-   "image": null,
+   "image": "/ig/posts/DgYUgqMkqTg.jpg",
    "likes": null,
    "comments": null,
    "post_counts": {
     "Df7xQxvvekF": [
      null,
      null
+    ],
+    "DgYUgqMkqTg": [
+     null,
+     null
     ]
    },
-   "posts": 1
+   "posts": 2,
+   "aliases": [
+    "DgYUgqMkqTg-1"
+   ]
   },
   {
    "id": "DgLlYcpy3yk-1",
@@ -1432,6 +1606,33 @@
    "description": "The Student Activities Office (SAO) offers RSO Drop-In Advising hours in HUB 111B, located within the RSO Resource Center. These drop-in hours provide RSOs with an opportunity to connect with an SAO Advisor, ask questions, and receive guidance and support on a variety of topics.",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_599699_RSO_DropIn_Advising_760_x_380_px_2658fc33-3cfa-474a-9df2-4b99c30a1a5b_101413143.png",
    "rsvps": 0
+  },
+  {
+   "id": "Df8CPMWvrUE-0",
+   "title": "Board Game Break",
+   "type": "Game night",
+   "host": "New Student and Transfer Programs (@uwnstp)",
+   "where": "HUB 141",
+   "pos": [
+    47.65537,
+    -122.3051
+   ],
+   "date": "2026-12-03",
+   "start": "13:30",
+   "end": "15:30",
+   "url": "https://www.instagram.com/p/Df8CPMWvrUE/",
+   "source": "instagram",
+   "description": "It’s board game time! Feeling like you could use some fun as we approach finals? Come to the Commuter Transfer Commons, HUB room 141 from 1:30 to 3:30pm, and play a few games with some friends to give your brain a break!\n\n#uofwa #universityofwashington #uwctc #uwnstp #boardgames",
+   "image": "/ig/posts/Df8CPMWvrUE.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Df8CPMWvrUE": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
   },
   {
    "id": "DgUkS3eC6jf-0",
@@ -1556,6 +1757,33 @@
    "description": "UAG welcomes any and all interested students to join us for our Accessibility (Walk) Audit of the Wallingford neighborhood of Seattle. We will be convening in the parking lot of the Burke museum at the start time, then we will travel as a group to the start location.\nWe will be using an app to record the infrastructure accessibility of a section of the neighborhood. This data can then be used for awareness and advocacy purposes, as well as being integrated into a tool that allows people with mobility impairments plan urban routes that accommodate their specific accessibility needs.\nMostly, these audits are about raising awareness about urban accessibility and enjoying a walk with other great people. Volunteer hours are provided to all participants.",
    "image": null,
    "rsvps": 2
+  },
+  {
+   "id": "DgbDW-UEr_A-1",
+   "title": "Bible Study",
+   "type": "Study",
+   "host": "Christians in Seattle At UW (@christiansinseattleatuw)",
+   "where": "Suzzallo Library",
+   "pos": [
+    47.65581,
+    -122.30805
+   ],
+   "date": "2026-12-03",
+   "start": "16:30",
+   "end": "17:30",
+   "url": "https://www.instagram.com/p/DgbDW-UEr_A/",
+   "source": "instagram",
+   "description": "A little room to breathe 🤍\n\nFinals can feel overwhelming. Take a study break and join us for Bible study—a chance to slow down, open God’s Word, and find encouragement together.\n\n📅 Wednesday & Thursday\n🕟 4:30–5:30 PM\n📍 Suzzallo Library\n\nCome as you are. DM us for the room and more details!",
+   "image": "/ig/posts/DgbDW-UEr_A.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgbDW-UEr_A": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
   },
   {
    "id": "Dgde7gqy5QL-0",
@@ -1795,6 +2023,60 @@
    "posts": 1
   },
   {
+   "id": "DgbBsiwS90j-0",
+   "title": "Boba with Mentors",
+   "type": "Hangout",
+   "host": "UWiB (UW) (@uw_uwib)",
+   "where": "Boba Up, University Way",
+   "pos": [
+    47.65804,
+    -122.31338
+   ],
+   "date": "2026-12-03",
+   "start": "18:00",
+   "end": "19:00",
+   "url": "https://www.instagram.com/p/DgbBsiwS90j/",
+   "source": "instagram",
+   "description": "Calling our mentors and mentees 📢\n\nIf you are a mentee, join us this Thursday at Boba up for a fun social to get to know your mentor. This is also a chance to meet and mingle with other mentor and mentee pairs. Make the most of your mentorship 🩵💜\n\n🗓️ Thurs Dec 3rd, 6:00-7:00pm\n📍Boba Up, University Way\n👗Casual",
+   "image": "/ig/posts/DgbBsiwS90j.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgbBsiwS90j": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYDK1OKOFt-0",
+   "title": "Jack Hellmann Talk",
+   "type": "Club",
+   "host": "University of Washington Scholars of Finance (@uw.sof)",
+   "where": "PCAR 294",
+   "pos": [
+    47.65909,
+    -122.30867
+   ],
+   "date": "2026-12-03",
+   "start": "18:00",
+   "end": "19:00",
+   "url": "https://www.instagram.com/p/DgYDK1OKOFt/",
+   "source": "instagram",
+   "description": "How often do you get to hear directly from an Executive Chairman and former CEO with decades of experience as a leader in finance?\n\nCome join SOF and IBA as we welcome Jack Hellmann to campus, who brings a unique background within investment banking, asset management, C-suite leadership, and more.\n\n📆Thursday, December 3rd from 6:00-7:00PM\n📍PCAR 294\n💼Business Professional Attire\n\nThis event is open to all Foster undergraduates and light refreshments will be provided; please use the link in our bio to RSVP if you are not a current SOF or IBA member.\n\nWe look forward to seeing you there!🌟",
+   "image": "/ig/posts/DgYDK1OKOFt.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYDK1OKOFt": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "hl-375553",
    "title": "Jeopardy Night",
    "type": "Hangout",
@@ -1834,6 +2116,30 @@
    "comments": null,
    "post_counts": {
     "DgQrKphTwz3": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgWkvDQG_Cg-0",
+   "title": "Our Lady of Guadalupe Celebration",
+   "type": "Food",
+   "host": "Catholic Newman Center @ Univ. of Washington (@uwnewman)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-03",
+   "start": "18:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgWkvDQG_Cg/",
+   "source": "instagram",
+   "description": "🌹 Join us this week for our 3rd Annual Celebration of Our Lady of Guadalupe! 🌹\n\nWe warmly invite you, your family, and friends to join us for a special Mass at 6:30 PM, followed by a joyful celebration with food and a performance. \n\nLet us come together to honor Our Blessed Mother and celebrate this beautiful tradition.",
+   "image": "/ig/posts/DgWkvDQG_Cg.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgWkvDQG_Cg": [
      null,
      null
     ]
@@ -1912,6 +2218,33 @@
    "comments": null,
    "post_counts": {
     "Dgasm84yPaW": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgVxCAzSMdK-0",
+   "title": "Funny Games Screening",
+   "type": "Club",
+   "host": "UW Film Club (@filmclubuw)",
+   "where": "PAA 118",
+   "pos": [
+    47.6536,
+    -122.31131
+   ],
+   "date": "2026-12-03",
+   "start": "19:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgVxCAzSMdK/",
+   "source": "instagram",
+   "description": "We will be showing Funny Games (1997) this Thursday 12/3 at 7:30PM in PAA 118, hope to see you there😆",
+   "image": "/ig/posts/DgVxCAzSMdK.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgVxCAzSMdK": [
      null,
      null
     ]
@@ -2017,6 +2350,54 @@
    "comments": null,
    "post_counts": {
     "DgVQChuG-MY": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dgax1F9SA1P-0",
+   "title": "Film Club Event",
+   "type": "Club",
+   "host": "UW Film Club (@filmclubuw)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-03",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/Dgax1F9SA1P/",
+   "source": "instagram",
+   "description": "This Thursday!",
+   "image": "/ig/posts/Dgax1F9SA1P.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgax1F9SA1P": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgYDUT6jznZ-0",
+   "title": "MOD Pizza Fundraiser",
+   "type": "Food",
+   "host": "GREY MATTERS JOURNAL (@greymattersjournal)",
+   "where": "1414 42nd st NE, ste 103-8, Seattle WA 98105",
+   "pos": null,
+   "date": "2026-12-03",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgYDUT6jznZ/",
+   "source": "instagram",
+   "description": "Join us this Thursday, December 3rd, for our MOD Pizza Fundraiser! 🍕\n\nMention Grey Matters or use code MODGIVES20 for all in-person and online orders, and 20% of all proceeds will go towards our mission of creating accessible educational content in the field of neuroscience!",
+   "image": "/ig/posts/DgYDUT6jznZ.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgYDUT6jznZ": [
      null,
      null
     ]
@@ -2135,9 +2516,16 @@
     "DgTKwocThIt": [
      null,
      null
+    ],
+    "Dgbh54eM8jh": [
+     null,
+     null
     ]
    },
-   "posts": 1
+   "posts": 2,
+   "aliases": [
+    "Dgbh54eM8jh-0"
+   ]
   },
   {
    "id": "DgGJ2UkPCty-0",
@@ -2390,6 +2778,33 @@
    "posts": 1
   },
   {
+   "id": "DgbynxwCnzD-0",
+   "title": "Somali Family Feud",
+   "type": "Game night",
+   "host": "Somali Student Association UW (@uw_ssa)",
+   "where": "HUB 334",
+   "pos": [
+    47.65537,
+    -122.3051
+   ],
+   "date": "2026-12-04",
+   "start": "18:00",
+   "end": "20:00",
+   "url": "https://www.instagram.com/p/DgbynxwCnzD/",
+   "source": "instagram",
+   "description": "Come join us this Friday for Somali Family Feud! Bring your friends, have some fun, and enjoy free snacks! We hope to see you there! 🎉",
+   "image": "/ig/posts/DgbynxwCnzD.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgbynxwCnzD": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgYSwh0yS_J-1",
    "title": "Just Dance & Karaoke Night",
    "type": "Hangout",
@@ -2410,6 +2825,33 @@
    "comments": null,
    "post_counts": {
     "DgYSwh0yS_J": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dgbgz7nhxpE-0",
+   "title": "Game vs Western Washington",
+   "type": "Game night",
+   "host": "Washington Ice Hockey (@uw_icehockey)",
+   "where": "Husky Stadium",
+   "pos": [
+    47.65037,
+    -122.30198
+   ],
+   "date": "2026-12-04",
+   "start": "20:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/Dgbgz7nhxpE/",
+   "source": "instagram",
+   "description": "It’s finally GAME WEEK @ home again ☔️\n\nFriday - 8:30 2000’s NIGHT\nSaturday - 8:45 GREEK/STUDENT NIGHT",
+   "image": "/ig/posts/Dgbgz7nhxpE.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgbgz7nhxpE": [
      null,
      null
     ]
@@ -2540,6 +2982,33 @@
    "posts": 1
   },
   {
+   "id": "DgeAfBNG_kY-0",
+   "title": "2000s Night",
+   "type": "Hangout",
+   "host": "Washington Ice Hockey (@uw_icehockey)",
+   "where": "Kraken Community Iceplex",
+   "pos": [
+    47.70626,
+    -122.32523
+   ],
+   "date": "2026-12-04",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgeAfBNG_kY/",
+   "source": "instagram",
+   "description": "Some of our B1G Classic favorites ☔️\n\nCome catch the dawgs in action this Friday and Saturday back at home @ kraken community iceplex for 2000s night on Friday and GREEK/STUDENT Night on Saturday where all UW students are FREE.",
+   "image": "/ig/posts/DgeAfBNG_kY.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgeAfBNG_kY": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DflMTR1N-An-0",
    "title": "Blizzard Bash",
    "type": "Game night",
@@ -2610,6 +3079,30 @@
     "DfpxxicGz8G": [
      13,
      0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgdeIS1m5Ej-0",
+   "title": "Toy Adaptation Workshop",
+   "type": "Club",
+   "host": "@huskyadapt",
+   "where": "Nanoengineering Bldg, Room 181",
+   "pos": null,
+   "date": "2026-12-05",
+   "start": "10:00",
+   "end": "12:00",
+   "url": "https://www.instagram.com/p/DgdeIS1m5Ej/",
+   "source": "instagram",
+   "description": "Our biggest toy adaptation workshop of the year!\n\n📍Nanoengineering Bldg, Room 181\n🕐 Pick a shift: Saturday, 12/5 10 AM–12 PM or 12–2 PM\n🍏 Snacks will be provided\n\nLink is in our bio to sign up! Many spots are still open, so be sure to register. Join us in learning how to solder, adapt real toys, and make new friends.",
+   "image": "/ig/posts/DgdeIS1m5Ej.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgdeIS1m5Ej": [
+     null,
+     null
     ]
    },
    "posts": 1
@@ -2784,6 +3277,30 @@
    "posts": 1
   },
   {
+   "id": "DgeC_eRT-xJ-0",
+   "title": "Home Cafe",
+   "type": "Food",
+   "host": "TSAUW 🇹🇼 (@tsauw)",
+   "where": "The Standard North Rooftop (25F)",
+   "pos": null,
+   "date": "2026-12-05",
+   "start": "14:00",
+   "end": "18:00",
+   "url": "https://www.instagram.com/p/DgeC_eRT-xJ/",
+   "source": "instagram",
+   "description": "🌊 Don’t get splashed! Take a study break and come to TSA’s Home Cafe happening this Saturday! Expect delectable bakes, fun drinks and a good time with your friends 😋\n\n🗓️Date: Saturday, Dec 5\n⏰Time: 2pm-6pm\n📍Location: The Standard North Rooftop (25F)\n🍪Limited quantities available \n\nWe can’t wait to see you all at our cozy cafe! ☕",
+   "image": "/ig/posts/DgeC_eRT-xJ.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgeC_eRT-xJ": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgGyh3CEYAB-1",
    "title": "UO vs UBC Alumni Game",
    "type": "Game night",
@@ -2859,6 +3376,30 @@
    "posts": 1
   },
   {
+   "id": "Dgdh4L2hLwc-0",
+   "title": "E-Truck Potluck",
+   "type": "Food",
+   "host": "E-Truck (@uwetruck)",
+   "where": "The Here Apartment SkyLounge",
+   "pos": null,
+   "date": "2026-12-05",
+   "start": "18:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/Dgdh4L2hLwc/",
+   "source": "instagram",
+   "description": "E-Truck members! 🚛⚡️\n\nJoin us for an end-of-quarter potluck to celebrate all we accomplished! Please bring a dish to share. \n\nWe hope to see you there! 🥳",
+   "image": "/ig/posts/Dgdh4L2hLwc.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgdh4L2hLwc": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgCZqpWRjTD-0",
    "title": "Warm Tones Concert",
    "type": "Club",
@@ -2912,9 +3453,13 @@
     "DgQWSm5D3hA": [
      null,
      null
+    ],
+    "DgbP-G-RBwu": [
+     null,
+     null
     ]
    },
-   "posts": 2
+   "posts": 3
   },
   {
    "id": "DgQxS-kSOVa-0",
@@ -2934,6 +3479,33 @@
    "comments": null,
    "post_counts": {
     "DgQxS-kSOVa": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dgbgz7nhxpE-1",
+   "title": "Game vs Western Washington",
+   "type": "Game night",
+   "host": "Washington Ice Hockey (@uw_icehockey)",
+   "where": "Husky Stadium",
+   "pos": [
+    47.65037,
+    -122.30198
+   ],
+   "date": "2026-12-05",
+   "start": "20:45",
+   "end": null,
+   "url": "https://www.instagram.com/p/Dgbgz7nhxpE/",
+   "source": "instagram",
+   "description": "It’s finally GAME WEEK @ home again ☔️\n\nFriday - 8:30 2000’s NIGHT\nSaturday - 8:45 GREEK/STUDENT NIGHT",
+   "image": "/ig/posts/Dgbgz7nhxpE.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgbgz7nhxpE": [
      null,
      null
     ]
@@ -3006,6 +3578,33 @@
    "comments": null,
    "post_counts": {
     "DgVbJuzGALu": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgeAfBNG_kY-1",
+   "title": "Greek/Student Night",
+   "type": "Hangout",
+   "host": "Washington Ice Hockey (@uw_icehockey)",
+   "where": "Kraken Community Iceplex",
+   "pos": [
+    47.70626,
+    -122.32523
+   ],
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgeAfBNG_kY/",
+   "source": "instagram",
+   "description": "Some of our B1G Classic favorites ☔️\n\nCome catch the dawgs in action this Friday and Saturday back at home @ kraken community iceplex for 2000s night on Friday and GREEK/STUDENT Night on Saturday where all UW students are FREE.",
+   "image": "/ig/posts/DgeAfBNG_kY.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgeAfBNG_kY": [
      null,
      null
     ]
@@ -3255,6 +3854,33 @@
    "description": "Interested in healthcare? We can connect you!\nOur mission is to break down barriers to healthcare experiences at UW by connecting students with meaningful opportunities and equipping them with the skills to succeed in empathetic, compassionate healthcare.\nWhether you’re pre-med, pre-nursing, pre-PA, pre-pharmacy, or simply interested in getting involved in healthcare, we’re here to help guide you toward your goals.\nCome meet fellow students, learn about upcoming clinical, volunteering, shadowing, and research opportunities, and discover how MedConnect can help you take the next step in your healthcare journey!",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_601449_medconnect_15e58cb6-04f9-49b7-9718-e0f3c8577367_102610374.png",
    "rsvps": 3
+  },
+  {
+   "id": "DgaoZzSpptI-0",
+   "title": "Pink Table Talk",
+   "type": "Club",
+   "host": "Beta Theta Chapter (@aka_betatheta1933)",
+   "where": "Denny 210",
+   "pos": [
+    47.61867,
+    -122.3525
+   ],
+   "date": "2026-12-07",
+   "start": "18:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgaoZzSpptI/",
+   "source": "instagram",
+   "description": "Join us at our Pink Table Talk on Monday, December 7th, to learn more about Alpha Kappa Alpha Sorority, Incorporated® and the Beta Theta Chapter.\n\nCome dressed in business attire and be prepared to ask any questions you may have as you learn more about our sisterhood, history, and commitment to service.\n\nWe look forward to seeing you!\n\nDate: December 7th, 2026\nTime: 6:30 PM\nLocation: Denny 210 UW Seattle Campus \nRequired Attire: Business\nRSVP LINK IN BIO\n\n#AKA1908 #AKABΘ #AKAUG",
+   "image": "/ig/posts/DgaoZzSpptI.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgaoZzSpptI": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
   },
   {
    "id": "hl-375009",
@@ -3621,6 +4247,33 @@
    "posts": 1
   },
   {
+   "id": "Dga3r4mv7oG-0",
+   "title": "Jol Ruom",
+   "type": "Hangout",
+   "host": "Khmer Student Association UW (@khsauw)",
+   "where": "Beacon Hill Library",
+   "pos": [
+    47.578,
+    -122.31143
+   ],
+   "date": "2026-12-11",
+   "start": "17:00",
+   "end": "21:00",
+   "url": "https://www.instagram.com/p/Dga3r4mv7oG/",
+   "source": "instagram",
+   "description": "If you enjoyed the sets during the Mariners Cambodian Heritage pre- and post-game parties, come ចូលរួម Jol Ruom with @savekhmeratuw and DJ @iamtecksavvy! \n\nSeattle native Teck Savvy is a Khmer American open-format DJ, producer, and self-taught pianist. She was Event Lead for Cambodian Heritage Night at the Seattle Mariners, where she also DJed the Victory Hall pre-game and the Trinity after-party. Beyond R&Beach and Questloop, she brings the community together with KhmeR&Beach, alongside Lil Crazed and Hella Chluy, and KHMR NY AFTR DRK, where she brought on the Khmer dance group Srey Selepak and Khmer American R&B singer Verich. Her sets lean soulful and easygoing, meshing R&B and hip hop with soul, funk, and Asian flair, plus Khmer and English tracks that run from traditional to modern, and she’s bringing that warmth to Jol Ruom to celebrate the community working to keep Khmer at UW. 🔊\n\nTICKETS AVAILABLE IN LINK IN BIO, or GiveButter.com/savekhmeratuw\n\npicture credit: @monimedia__",
+   "image": "/ig/posts/Dga3r4mv7oG.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dga3r4mv7oG": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "lm-evt-gVayyqDlZwQg6yl",
    "title": "WiB End-of-Year Happy Hour",
    "type": "Club",
@@ -3896,7 +4549,7 @@
    "source": "luma",
    "description": "Join Pack Ventures founders, LPs, and friends of the fund for a festive winter market social at UW! Come by for a relaxed afternoon of winter market activities, good company, live music, tasty food, and drinks.\nBring the whole family and enjoy activities for all ages. \n\nWhether you’re catching up with familiar faces or meeting someone new, there’ll be plenty of time to mingle and soak up the winter market atmosphere.\nWe are happy to partner with the UW Alumni Association on the event venue!\nLocation: University of Washington Club - 4020 E Stevens Way NE, Seattle, WA 98195\nParking: Padelford Garage or Central Garage have self paid parking.",
    "image": "https://images.lumacdn.com/uploads/qh/a5a99a77-45c9-4cc5-8ce8-548edb42f74c.png",
-   "rsvps": 40
+   "rsvps": 41
   },
   {
    "id": "DgGr5LAht1x-0",
@@ -4043,6 +4696,30 @@
    "posts": 1
   },
   {
+   "id": "DgbMtPtGDkS-0",
+   "title": "FLAxAI Kick-Off",
+   "type": "Club",
+   "host": "Undergraduate Business Council (UBC) (@ubc.uw)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-05",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgbMtPtGDkS/",
+   "source": "instagram",
+   "description": "Build your AI and leadership skills this winter! 🐾\n\nThe Foster Leadership Academy x AI is a winter quarter program for Foster students who want to build practical AI and leadership skills.\n\nWhat’s involved:\n- 5 in-person events, including an AI Bootcamp and Demo Day\n- 3 AI activities of your choice\n- Certificate and LinkedIn badge when you finish\n\nKick-off: Tuesday, Jan 5\nOpen to undergraduate Foster majors and minors\n\n⭐️ Apply through the link in our bio!",
+   "image": "/ig/posts/DgbMtPtGDkS.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgbMtPtGDkS": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DfWlu4XG2mW-0",
    "title": "AACF 2027 WINTER RETREAT",
    "type": "Club",
@@ -4142,6 +4819,30 @@
    "posts": 1
   },
   {
+   "id": "DgbMtPtGDkS-2",
+   "title": "Demo Day",
+   "type": "Club",
+   "host": "Undergraduate Business Council (UBC) (@ubc.uw)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-12",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgbMtPtGDkS/",
+   "source": "instagram",
+   "description": "Build your AI and leadership skills this winter! 🐾\n\nThe Foster Leadership Academy x AI is a winter quarter program for Foster students who want to build practical AI and leadership skills.\n\nWhat’s involved:\n- 5 in-person events, including an AI Bootcamp and Demo Day\n- 3 AI activities of your choice\n- Certificate and LinkedIn badge when you finish\n\nKick-off: Tuesday, Jan 5\nOpen to undergraduate Foster majors and minors\n\n⭐️ Apply through the link in our bio!",
+   "image": "/ig/posts/DgbMtPtGDkS.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgbMtPtGDkS": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DfNoe-CzN0--1",
    "title": "Husky House Team Game",
    "type": "Game night",
@@ -4162,6 +4863,30 @@
    "comments": null,
    "post_counts": {
     "DfNoe-CzN0-": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgbMtPtGDkS-1",
+   "title": "AI Bootcamp",
+   "type": "Club",
+   "host": "Undergraduate Business Council (UBC) (@ubc.uw)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-19",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgbMtPtGDkS/",
+   "source": "instagram",
+   "description": "Build your AI and leadership skills this winter! 🐾\n\nThe Foster Leadership Academy x AI is a winter quarter program for Foster students who want to build practical AI and leadership skills.\n\nWhat’s involved:\n- 5 in-person events, including an AI Bootcamp and Demo Day\n- 3 AI activities of your choice\n- Certificate and LinkedIn badge when you finish\n\nKick-off: Tuesday, Jan 5\nOpen to undergraduate Foster majors and minors\n\n⭐️ Apply through the link in our bio!",
+   "image": "/ig/posts/DgbMtPtGDkS.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgbMtPtGDkS": [
      null,
      null
     ]
