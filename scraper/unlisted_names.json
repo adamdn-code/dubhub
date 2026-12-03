@@ -368,10 +368,12 @@
   "checked": "2026-12-02"
  },
  "HWSC": {
-  "status": "new",
+  "status": "none",
   "by": [
    "an event on Luma, on the UW campus"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-03"
  },
  "ICA": {
   "status": "new",

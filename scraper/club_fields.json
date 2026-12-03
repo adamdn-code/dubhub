@@ -469,7 +469,7 @@
 },
 "arabstudentassociation": {
 "fields": [],
-"from": "Arab Student Association at The University of Washington|Connect Arab students through games, sports, and social events."
+"from": "Arab Student Association at The University of Washington|Arab student community sharing culture, games, and socials."
 },
 "arabiclanguageandcultureassociation": {
 "fields": [],
@@ -607,7 +607,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Association for Computing Education|Explore computing education with fun events like the Computing Bee."
+"from": "Association for Computing Education|Explores computing education via book clubs and events."
 },
 "associationforresearchonracialjustice": {
 "fields": [
@@ -712,7 +712,7 @@
 "fields": [
 "Social Sciences"
 ],
-"from": "ASUW Office of Government Relations|Student‑run office advocating for UW interests in government."
+"from": "ASUW Office of Government Relations|Advocates for UW students in government and voter engagement."
 },
 "asuwofficeofinclusivedesign": {
 "fields": [],
@@ -1236,7 +1236,7 @@
 },
 "chinesestudentassociation": {
 "fields": [],
-"from": "Chinese Student Association at the University of Washington|Chinese Student Association connecting UW students with Chinese culture."
+"from": "Chinese Student Association at the University of Washington|Chinese student association celebrating culture and crafts."
 },
 "chinesestudentsandscholarsassociation": {
 "fields": [],
@@ -2206,7 +2206,7 @@
 "fields": [
 "Health"
 ],
-"from": "Global Medical and Dental Brigades UW Chapter|Student group providing medical and dental volunteer services abroad."
+"from": "Global Medical and Dental Brigades UW Chapter|Organizes sustainable medical and dental volunteer trips abroad."
 },
 "globalmedicalmissionsalliance": {
 "fields": [
@@ -2464,7 +2464,7 @@
 },
 "huihoalohaulanahawaiiclub": {
 "fields": [],
-"from": "Hui Hoaloha ’Ulana Hawai’i Club|UW Hawai‘i Club celebrating Hawaiian heritage and community."
+"from": "Hui Hoaloha ’Ulana Hawai’i Club|UW Hawai‘i Club sharing culture through mixers and celebrations."
 },
 "humancentereddesignandengineeringstudentassociationforundergraduates": {
 "fields": [
@@ -2765,7 +2765,7 @@
 },
 "huskywintersports": {
 "fields": [],
-"from": "Husky Winter Sports|Club teaching skiing, snowboarding, and other outdoor recreation."
+"from": "Husky Winter Sports|Teaches skiing, snowboarding, and other winter sports to UW students."
 },
 "huskywrestlingclub": {
 "fields": [],
@@ -3188,7 +3188,7 @@
 },
 "lambdathetaalphalatinsororityincorporated": {
 "fields": [],
-"from": "Lambda Theta Alpha Latin Sorority, Incorporated.|To provide a Sisterhood based on Unity, Love, and Respect."
+"from": "Lambda Theta Alpha Latin Sorority, Incorporated.|Latin sorority fostering unity, love, and respect among members."
 },
 "lambdathetaphilatinfraternityincdeltamu": {
 "fields": [],
@@ -3627,7 +3627,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Muse|Muse Media is a studentled style magazine and collaborative outlet for creatives at the University of Washington."
+"from": "Muse|Student‑run media group creating publications and visual content."
 },
 "museologyunionforstudenteventsandresources": {
 "fields": [
@@ -3909,7 +3909,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "Organic Steps|Organic chemistry tutoring club offering study sessions and workshops."
+"from": "Organic Steps|Provides organic chemistry tutoring and study sessions for UW students."
 },
 "organizationofhuaclassmates": {
 "fields": [],
@@ -4298,7 +4298,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "Project IF|Student‑run indoor hydroponic farm at UW."
+"from": "Project IF|Student‑run indoor hydroponic farm growing fresh produce."
 },
 "projectlink": {
 "fields": [
@@ -5432,7 +5432,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "The Dirty Dozen Student Farm Club|Student farm org engaging in the full food‑system cycle at UW."
+"from": "The Dirty Dozen Student Farm Club|Student‑run farm engaging in the full food system cycle."
 },
 "dwellingplace": {
 "fields": [],
@@ -5517,8 +5517,10 @@
 "from": "The Pink Club|Our mission at The Pink Club is to encourage women to be comfortable speaking in maledominated spaces."
 },
 "purplegroup": {
-"fields": [],
-"from": "The Purple Group|Peer support network for undocumented and DACA students at UW."
+"fields": [
+"Social Sciences"
+],
+"from": "The Purple Group|Peer support network for undocumented/DACA students at UW"
 },
 "pursuitnwyoungadults": {
 "fields": [],
@@ -5646,8 +5648,10 @@
 "from": "Traces|The purpose of Traces is to provide a reflective and inclusive space for the sharing, archiving, and uplifting of…"
 },
 "traditionalchinesedance": {
-"fields": [],
-"from": "Traditional Chinese Dance|Student team performing traditional Chinese dance at UW."
+"fields": [
+"Arts & Humanities"
+],
+"from": "Traditional Chinese Dance|Traditional Chinese dance team performing and sharing Chinese culture."
 },
 "transcollective": {
 "fields": [],
@@ -5959,7 +5963,7 @@
 },
 "washingtonmensgymnastics": {
 "fields": [],
-"from": "Washington Men’s Gymnastics|Men’s gymnastics team competing and training at UW."
+"from": "Washington Men’s Gymnastics|University of Washington men's gymnastics team"
 },
 "washingtonmensultimatefrisbee": {
 "fields": [],
@@ -6393,7 +6397,7 @@
 "Engineering",
 "Computing & Math"
 ],
-"from": "Claude Builder Club @ UW Seattle|Build AI projects and host hackathons for students."
+"from": "Claude Builder Club @ UW Seattle|Learn AI and build projects with Claude."
 },
 "boxing": {
 "fields": [],
@@ -6402,5 +6406,11 @@
 "alphaomicronof": {
 "fields": [],
 "from": "Alpha Omicron Chapter of ΔΣΘ|A historic Black sorority chapter fostering sisterhood and service."
+},
+"ccm": {
+"fields": [
+"Health"
+],
+"from": "University of Washington CCM|Improving community health through service and education."
 }
 }

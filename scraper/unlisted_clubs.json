@@ -63,7 +63,8 @@
   "status": "private",
   "found": [
    "bio of @uwccm",
-   "post by @uwbestbuddies"
+   "post by @uwbestbuddies",
+   "post by @uwhounds"
   ],
   "name": "Saoud Sultan Alsulaiti",
   "checked": "2026-11-23"
@@ -2445,6 +2446,18 @@
    "post by @cseeduw"
   ]
  },
+ "geeky.stop": {
+  "status": "new",
+  "found": [
+   "post by @uwpkmn"
+  ]
+ },
+ "gelatomoon": {
+  "status": "new",
+  "found": [
+   "post by @uwpkmn"
+  ]
+ },
  "genesis_garibay": {
   "status": "new",
   "found": [
@@ -2858,6 +2871,12 @@
   "status": "new",
   "found": [
    "post by @homeroomuw"
+  ]
+ },
+ "iamtecksavvy": {
+  "status": "new",
+  "found": [
+   "post by @khsauw"
   ]
  },
  "ian.haga": {
@@ -4103,7 +4122,8 @@
   "status": "not",
   "found": [
    "post by @jsauw",
-   "post by @tosauw"
+   "post by @tosauw",
+   "post by @tsauw"
   ],
   "name": "Meitu🪄",
   "why": "doesn't say UW",
@@ -4255,6 +4275,12 @@
   "status": "new",
   "found": [
    "post by @climbuw"
+  ]
+ },
+ "monimedia__": {
+  "status": "new",
+  "found": [
+   "post by @khsauw"
   ]
  },
  "monique_copado": {
@@ -5074,6 +5100,12 @@
    "post by @uwnphc"
   ]
  },
+ "ravenfirealchemy": {
+  "status": "new",
+  "found": [
+   "post by @uwpkmn"
+  ]
+ },
  "rbsprink": {
   "status": "new",
   "found": [
@@ -5417,6 +5449,17 @@
   "found": [
    "post by @muse_uw"
   ]
+ },
+ "savekhmeratuw": {
+  "status": "not",
+  "found": [
+   "post by @khsauw"
+  ],
+  "name": null,
+  "bio": "Community-led campaign to preserve the Khmer language program at the University of Washington",
+  "latest": "2026-12-01",
+  "checked": "2026-12-03",
+  "why": "a second account of Khmer Student Association (@khsauw)"
  },
  "scholarsoffinance": {
   "status": "new",

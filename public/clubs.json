@@ -280,8 +280,8 @@
    "instagram": "https://www.instagram.com/asa.uw/",
    "website": "https://linktr.ee/asauw",
    "category": "Cultural",
-   "about": "Connect Arab students through games, sports, and social events.",
-   "description": "The Arab Student Association hosts game nights, sports outings, and social gatherings for Arab students at UW. Activities include trivia, pizza, and soccer tournaments.",
+   "about": "Arab student community sharing culture, games, and socials.",
+   "description": "The Arab Student Association creates a community for Arab students through game nights, cultural events, and social gatherings like sports viewings.",
    "logo": "/ig/clubs/asa.uw.jpg",
    "last_event": "2026-11-30",
    "fields": []
@@ -370,8 +370,8 @@
    "instagram": "https://www.instagram.com/ace_uw/",
    "website": "https://linktr.ee/ACE_UW",
    "category": "Academic",
-   "about": "Explore computing education with fun events like the Computing Bee.",
-   "description": "ACE focuses on computing education with fun, interactive events such as the Computing Bee. Members get to blend learning with friendly competition.",
+   "about": "Explores computing education via book clubs and events.",
+   "description": "ACE brings together students interested in computing education for book discussions and fun events like a Computing Bee. Meetings provide a welcoming space to explore research and share ideas.",
    "logo": "/ig/clubs/ace_uw.jpg",
    "discord": "https://discord.gg/Fy9DfTxaTK",
    "discord_server": "Association for Computing Education (ACE)",
@@ -454,8 +454,8 @@
    "instagram": "https://www.instagram.com/asuwogr/",
    "website": "https://linktr.ee/asuwogr",
    "category": "Service",
-   "about": "Student‑run office advocating for UW interests in government.",
-   "description": "The Office of Government Relations represents UW students in legislative matters, organizing receptions and voter‑engagement events. It connects students with policymakers and promotes civic participation on campus.",
+   "about": "Advocates for UW students in government and voter engagement.",
+   "description": "The Office of Government Relations advocates for UW students by lobbying government and hosting legislative receptions. They also organize voter engagement events to amplify student voices.",
    "logo": "/ig/clubs/asuwogr.jpg",
    "last_event": "2026-11-18",
    "fields": [
@@ -790,8 +790,8 @@
    "instagram": "https://www.instagram.com/csauw/",
    "website": "https://linktr.ee/csauw",
    "category": "Cultural",
-   "about": "Chinese Student Association connecting UW students with Chinese culture.",
-   "description": "CSA UW promotes Chinese culture through social gatherings, seasonal events, and member perks like discount cards for local eateries. It offers a welcoming space for students to share traditions and make friends.",
+   "about": "Chinese student association celebrating culture and crafts.",
+   "description": "CSA UW celebrates Chinese culture with events like winter soirées, maker fairs, and craft booths. Members share food, traditions, and community activities on campus.",
    "logo": "/ig/clubs/csauw.jpg",
    "last_event": "2026-12-03",
    "fields": []
@@ -869,8 +869,8 @@
    "instagram": "https://www.instagram.com/claude.uofwa/",
    "website": "https://discord.gg/ggZrNu55F",
    "category": "Tech",
-   "about": "Build AI projects and host hackathons for students.",
-   "description": "The Claude Builder Club helps students learn and build AI tools, from recruiting kits to hackathons. Join workshops, collaborate on projects, and connect with mentors and sponsors.",
+   "about": "Learn AI and build projects with Claude.",
+   "description": "The Claude Builder Club lets students learn AI tools and build projects with Claude. They host workshops, hackathon planning, and collaborative building nights with free drinks.",
    "logo": "/ig/clubs/claude.uofwa.jpg",
    "last_event": "2026-11-30",
    "fields": [
@@ -1355,8 +1355,8 @@
    "instagram": "https://www.instagram.com/uwbrigades/",
    "website": "https://linktr.ee/uwbrigades",
    "category": "Service",
-   "about": "Student group providing medical and dental volunteer services abroad.",
-   "description": "Global Medical & Dental Brigade mobilizes students to volunteer in international health projects, focusing on sustainable community empowerment. Members prepare through language workshops, fundraising, and training sessions.",
+   "about": "Organizes sustainable medical and dental volunteer trips abroad.",
+   "description": "UW Global Medical & Dental Brigade coordinates sustainable volunteer trips for medical and dental service abroad. Students meet to learn about sign‑ups, fundraising, and upcoming brigade opportunities.",
    "logo": "/ig/clubs/uwbrigades.jpg",
    "last_event": "2026-12-03",
    "fields": [
@@ -1490,8 +1490,8 @@
    "instagram": "https://www.instagram.com/hawaiiclubatuw/",
    "website": "https://linktr.ee/hawaiiclubatuw",
    "category": "Cultural",
-   "about": "UW Hawai‘i Club celebrating Hawaiian heritage and community.",
-   "description": "The Hawai‘i Club at UW celebrates Hawaiian culture with events such as Independence Day celebrations and community watch parties. Members also get exclusive merch and enjoy shared meals and activities.",
+   "about": "UW Hawai‘i Club sharing culture through mixers and celebrations.",
+   "description": "Hui Hoaloha Ulana is the UW Hawai‘i Club that hosts mixers, friendsgiving watch parties, and cultural celebrations of Hawaiian independence.",
    "logo": "/ig/clubs/hawaiiclubatuw.jpg",
    "last_event": "2026-11-14",
    "fields": []
@@ -1660,11 +1660,11 @@
    "handle": "huskywintersports",
    "instagram": "https://www.instagram.com/huskywintersports/",
    "website": "https://linktr.ee/huskywintersports",
-   "category": "Outdoors",
-   "about": "Club teaching skiing, snowboarding, and other outdoor recreation.",
-   "description": "Husky Winter Sports offers lessons in skiing and snowboarding during the winter quarter and organizes year‑round outdoor activities like Wheels Day. Join to learn new skills, have fun on the slopes, or explore bike riding with fellow students.",
+   "category": "Sports",
+   "about": "Teaches skiing, snowboarding, and other winter sports to UW students.",
+   "description": "Husky Winter Sports teaches skiing and snowboarding during the winter quarter and keeps the community active year‑round with events like wheels day. Join to learn on‑snow skills or share your passion for outdoor sports.",
    "logo": "/ig/clubs/huskywintersports.jpg",
-   "last_event": "2026-11-19",
+   "last_event": "2026-12-07",
    "fields": []
   },
   {
@@ -1756,7 +1756,7 @@
    "website": "https://uwiise.weebly.com/",
    "category": "Engineering",
    "about": "Official page for UW's Industrial & Systems Engineering department.",
-   "description": "The UW Industrial & Systems Engineering page shares news, events, and community activities for the department’s students and faculty. It highlights fundraisers, holiday gatherings, and opportunities to connect within the ISE community.",
+   "description": "UW Industrial & Systems Engineering shares news and events for the department, including holiday gatherings and fundraising activities. It connects ISE students and highlights achievements within the program.",
    "logo": "/ig/clubs/uwisengineering.jpg",
    "last_event": "2026-12-04",
    "fields": [
@@ -1924,6 +1924,18 @@
    "discord": "https://discord.gg/xU9Wad6PNT",
    "discord_server": "KPOP CLUB @ UW 🐾",
    "last_event": "2026-12-01",
+   "fields": []
+  },
+  {
+   "name": "Lambda Theta Alpha Latin Sorority, Incorporated.",
+   "handle": "lta_gammaomicron",
+   "instagram": "https://www.instagram.com/lta_gammaomicron/",
+   "website": "https://lnk.bio/gammaomicron",
+   "category": "Greek Life",
+   "about": "Latin sorority fostering unity, love, and respect among members.",
+   "description": "Lambda Theta Alpha Latin Sorority, Inc. is a Greek‑life organization that celebrates Latin heritage, unity, love, and respect. Members host cultural games, holiday gatherings, and honor their founders.",
+   "logo": "/ig/clubs/lta_gammaomicron.jpg",
+   "last_event": "2026-12-03",
    "fields": []
   },
   {
@@ -2130,6 +2142,20 @@
    "fields": []
   },
   {
+   "name": "Muse",
+   "handle": "muse_uw",
+   "instagram": "https://www.instagram.com/muse_uw/",
+   "website": "https://musemediauw.com",
+   "category": "Arts",
+   "about": "Student‑run media group creating publications and visual content.",
+   "description": "Muse Media is a student‑run creative collective that produces calendars, magazines, and visual projects. They regularly seek models and stylists and showcase behind‑the‑scenes work at campus events.",
+   "logo": "/ig/clubs/muse_uw.jpg",
+   "last_event": "2026-12-03",
+   "fields": [
+    "Arts & Humanities"
+   ]
+  },
+  {
    "name": "Music for Charity at the University of Washington",
    "handle": "musicforcharityatuw",
    "instagram": "https://www.instagram.com/musicforcharityatuw/",
@@ -2272,8 +2298,8 @@
    "instagram": "https://www.instagram.com/ostepsuw/",
    "website": "https://discord.gg/nNk6pq92Pa",
    "category": "Academic",
-   "about": "Organic chemistry tutoring club offering study sessions and workshops.",
-   "description": "Organic Steps UW is a tutoring club focused on organic chemistry, hosting study sessions and workshops in the General Chemistry Study Center. Students can ask questions, review reactions, and get help from peers via Discord.",
+   "about": "Provides organic chemistry tutoring and study sessions for UW students.",
+   "description": "Organic Steps UW offers tutoring and workshops focused on organic chemistry topics, helping students master challenging concepts. Sessions are announced via Discord and held in the Bagley chemistry spaces.",
    "logo": "/ig/clubs/ostepsuw.jpg",
    "discord": "https://discord.gg/nNk6pq92Pa",
    "discord_server": "Organic Steps",
@@ -2551,8 +2577,8 @@
    "instagram": "https://www.instagram.com/projectindoorfarm/",
    "website": "https://linktr.ee/projectindoorfarm",
    "category": "Outdoors",
-   "about": "Student‑run indoor hydroponic farm at UW.",
-   "description": "Project Indoor Farm runs a campus hydroponic garden where members grow fresh produce. They host regular potlucks and harvest gatherings to share crops and community.",
+   "about": "Student‑run indoor hydroponic farm growing fresh produce.",
+   "description": "Project Indoor Farm runs a student‑run indoor hydroponic farm that grows fresh produce on campus. Members meet weekly to tend the farm, share harvests at potlucks, and enjoy relaxed activities together.",
    "logo": "/ig/clubs/projectindoorfarm.jpg",
    "discord": "https://discord.gg/B3m5Cp3Zgy",
    "discord_server": "ProjectIF",
@@ -2882,7 +2908,7 @@
    "handle": "uw_sao",
    "instagram": "https://www.instagram.com/uw_sao/",
    "source": "huskylink",
-   "last_event": "2026-12-10",
+   "last_event": "2027-01-14",
    "fields": []
   },
   {
@@ -3128,10 +3154,10 @@
    "instagram": "https://www.instagram.com/uwfarmdirtydozen/",
    "website": "https://linktr.ee/uw_dirty_dozen",
    "category": "Outdoors",
-   "about": "Student farm org engaging in the full food‑system cycle at UW.",
-   "description": "The Dirty Dozen is a UW student‑run farm that lets members experience every step of growing and sharing food. They host potlucks, craft nights, and optional plot work, welcoming anyone who wants to connect with the land and community.",
+   "about": "Student‑run farm engaging in the full food system cycle.",
+   "description": "The Dirty Dozen is a UW student farm that engages members in the entire food system, from planting to harvest and community meals. They host plotwork meetings, potlucks, and seasonal celebrations.",
    "logo": "/ig/clubs/uwfarmdirtydozen.jpg",
-   "last_event": "2026-11-20",
+   "last_event": "2026-12-04",
    "fields": [
     "Sciences"
    ]
@@ -3181,11 +3207,13 @@
    "instagram": "https://www.instagram.com/uwpurplegroup/",
    "website": "https://linktr.ee/purplegroupuw",
    "category": "Service",
-   "about": "Peer support network for undocumented and DACA students at UW.",
-   "description": "The Purple Group provides a peer‑support community for undocumented and DACA students at UW, offering safe spaces to share resources and build solidarity. Meetings include scholarship talks, cultural activities like ofrenda making, and open invitations for allies to join.",
+   "about": "Peer support network for undocumented/DACA students at UW",
+   "description": "The Purple Group provides a safe community for undocumented and DACA students at the University of Washington. Allies are always welcome, and the group hosts events like book clubs and scholarship info sessions. Established in 2008, they focus on sharing stories and building connections.",
    "logo": "/ig/clubs/uwpurplegroup.jpg",
    "last_event": "2026-12-02",
-   "fields": []
+   "fields": [
+    "Social Sciences"
+   ]
   },
   {
    "name": "The Women’s Network at UW",
@@ -3216,12 +3244,14 @@
    "handle": "tcduw",
    "instagram": "https://www.instagram.com/tcduw/",
    "website": "https://linktr.ee/tcduw",
-   "category": "Arts",
-   "about": "Student team performing traditional Chinese dance at UW.",
-   "description": "Traditional Chinese Dance UW is a student team performing and preserving Chinese dance traditions. They welcome new members, hold practices, and share performances and community bonding activities.",
+   "category": "Cultural",
+   "about": "Traditional Chinese dance team performing and sharing Chinese culture.",
+   "description": "Traditional Chinese Dance @ UW performs and promotes Chinese cultural dance, sharing performances and community activities. The team also hosts fundraisers like muffin sales and welcomes new members.",
    "logo": "/ig/clubs/tcduw.jpg",
    "last_event": "2026-12-01",
-   "fields": []
+   "fields": [
+    "Arts & Humanities"
+   ]
   },
   {
    "name": "Triangle Fraternity",
@@ -3307,6 +3337,20 @@
    "last_event": "2026-12-09",
    "fields": [
     "Social Sciences"
+   ]
+  },
+  {
+   "name": "University of Washington CCM",
+   "handle": "uwccm",
+   "instagram": "https://www.instagram.com/uwccm/",
+   "website": "https://linktr.ee/CCMUW",
+   "category": "Service",
+   "about": "Improving community health through service and education.",
+   "description": "UW CCM focuses on improving community health through service and education. They organize fundraisers, volunteer at local shelters, and host guest speakers on health topics.",
+   "logo": "/ig/clubs/uwccm.jpg",
+   "last_event": "2026-12-06",
+   "fields": [
+    "Health"
    ]
   },
   {
@@ -3489,8 +3533,8 @@
    "instagram": "https://www.instagram.com/washingtonmensgymnastics/",
    "website": "http://wagives.org/organization/wmgf",
    "category": "Sports",
-   "about": "Men’s gymnastics team competing and training at UW.",
-   "description": "Washington Men’s Gymnastics showcases student athletes, welcoming new freshmen such as Jae Newman, and trains at facilities like Pacific Reign. The team shares updates on workouts and seasonal highlights.",
+   "about": "University of Washington men's gymnastics team",
+   "description": "The Washington Men’s Gymnastics Team is a self‑funded varsity program that keeps athlete costs free. Members train year‑round and welcome new talent, such as incoming freshman Jae Newman. The team encourages community support through donations and showcases their dedication on social media.",
    "logo": "/ig/clubs/washingtonmensgymnastics.jpg",
    "last_event": "2026-12-31",
    "fields": []

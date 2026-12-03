@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:27",
+ "updated": "2026-12-03T00:25",
  "applications": [
   {
    "id": "DgLgd7JSnUs",
@@ -36,6 +36,18 @@
    "posted": "2026-11-23",
    "logo": "/ig/clubs/minoritiesintech.jpg",
    "category": "Engineering"
+  },
+  {
+   "id": "DgdbhSmh2GM",
+   "host": "The Purple Group (@uwpurplegroup)",
+   "for": "Winter Quarter Book Club",
+   "kind": "Membership",
+   "deadline": "2026-12-18",
+   "link": "https://linktr.ee/purplegroupuw",
+   "post": "https://www.instagram.com/p/DgdbhSmh2GM/",
+   "posted": "2026-12-02",
+   "logo": "/ig/clubs/uwpurplegroup.jpg",
+   "category": "Cultural"
   },
   {
    "id": "DgL7MgjoY6X",
@@ -108,18 +120,6 @@
    "posted": "2026-11-18",
    "logo": "/ig/clubs/uw_sao.jpg",
    "category": "Other"
-  },
-  {
-   "id": "DfQDO3iBmaP",
-   "host": "Washington iGEM (@washington_igem)",
-   "for": "2026-2027 Applications",
-   "kind": "Team & staff",
-   "deadline": null,
-   "link": "https://drive.google.com/file/d/1KrXHjzd5A1JXgHz7DJQ_9xqIDkReQ2qF/view?usp=sharing",
-   "post": "https://www.instagram.com/p/DfQDO3iBmaP/",
-   "posted": "2026-11-02",
-   "logo": "/ig/clubs/washington_igem.jpg",
-   "category": "Engineering"
   },
   {
    "id": "DfSjmzBmy0X",
