@@ -635,7 +635,7 @@
 },
 "associationoflatinoprofessionalsforamerica": {
 "fields": [],
-"from": "Association of Latino Professionals for America|Latino professional network empowering students across majors."
+"from": "Association of Latino Professionals for America|Latino professional association empowering future leaders across all majors."
 },
 "associationofmedicalspecialties": {
 "fields": [
@@ -734,7 +734,7 @@
 },
 "asuwqueerstudentcommission": {
 "fields": [],
-"from": "ASUW Queer Student Commission|Queer student commission advocating, empowering, and supporting LGBTQ+ community at UW."
+"from": "ASUW Queer Student Commission|Advocacy group uplifting queer students at UW."
 },
 "asuwrainydawgradio": {
 "fields": [],
@@ -1079,7 +1079,7 @@
 },
 "campkesem": {
 "fields": [],
-"from": "Camp Kesem at UW Seattle|Offers free summer camps and peer support for kids affected by a parent’s cancer."
+"from": "Camp Kesem at UW Seattle|Student group supporting children impacted by parental cancer via camps and fundraising."
 },
 "cannaclub": {
 "fields": [
@@ -1309,7 +1309,7 @@
 },
 "climbingteam": {
 "fields": [],
-"from": "Climbing Team at the University of Washington|The Climbing Team at UW is a community where student climbers of any level can connect, coordinate, and compete in the…"
+"from": "Climbing Team at the University of Washington|Competitive university rock climbing team offering practices and competitions."
 },
 "collectiveyouthprogram": {
 "fields": [],
@@ -1380,7 +1380,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Computing Community @ the University of Washington|Computing community offering social events and support for Allen School students."
+"from": "Computing Community @ the University of Washington|Computing community building a supportive home for Allen School students."
 },
 "computingforenvironmentalandsocialadvocacy": {
 "fields": [
@@ -1708,8 +1708,10 @@
 "from": "DubHacks NEXT|Student‑run startup incubator offering a 16‑week growth program."
 },
 "dubshotphotographyclub": {
-"fields": [],
-"from": "Dubshot Photography Club|Calling all aspiring and passionate photographers!"
+"fields": [
+"Arts & Humanities"
+],
+"from": "Dubshot Photography Club|Student photography club hosting meetings on ethics and photojournalism."
 },
 "dubstech": {
 "fields": [
@@ -1864,7 +1866,7 @@
 },
 "ethnicculturalcenter": {
 "fields": [],
-"from": "Ethnic Cultural Center|Campus center promoting kindness, inclusion, and cultural exchange through events."
+"from": "Ethnic Cultural Center|Campus center fostering inclusion, cultural events, and student wellbeing since 1972."
 },
 "ethnomusicologysociety": {
 "fields": [
@@ -2244,7 +2246,7 @@
 },
 "graduateandprofessionalstudentsenateof": {
 "fields": [],
-"from": "Graduate and Professional Student Senate of the University of Washington|Graduate student government representing UW graduate students."
+"from": "Graduate and Professional Student Senate of the University of Washington|Graduate student government representing UW graduate community."
 },
 "graduatechristianfellowship": {
 "fields": [],
@@ -2683,7 +2685,7 @@
 },
 "huskyrunningclub": {
 "fields": [],
-"from": "Husky Running Club|We are dedicated to helping runners improve their running abilities and to provide a fun and encouraging atmosphere…"
+"from": "Husky Running Club|Campus running club organizing regular group runs and social events."
 },
 "huskysailingteam": {
 "fields": [],
@@ -3547,7 +3549,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Minorities in Tech|Tech community supporting underrepresented students in computing."
+"from": "Minorities in Tech|Community for underrepresented tech students offering networking, resources, and events."
 },
 "minorityassociationofpremedicalstudents": {
 "fields": [
@@ -3679,7 +3681,7 @@
 },
 "muslimstudentsassociation": {
 "fields": [],
-"from": "Muslim Students Association at the University of Washington|Muslim Student Association fostering community and cultural events."
+"from": "Muslim Students Association at the University of Washington|Muslim Student Association building community through worship, cultural events, and service."
 },
 "muslimsatfoster": {
 "fields": [],
@@ -3997,7 +3999,7 @@
 "fields": [
 "Health"
 ],
-"from": "Partners in Health Engage at UW|Advocates for global health equity and raises funds for health projects."
+"from": "Partners in Health Engage at UW|Student group advocating health equity, community building, and fundraising for global causes."
 },
 "peaksandprofessors": {
 "fields": [],
@@ -4927,7 +4929,7 @@
 },
 "southasianstudentassociation": {
 "fields": [],
-"from": "South Asian Student Association at UW|Celebrates South Asian culture and community at UW."
+"from": "South Asian Student Association at UW|Celebrates South Asian culture with events, speakers, and community gatherings."
 },
 "spanishclub": {
 "fields": [],
@@ -4966,7 +4968,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Stage Notes|Student‑run musical theatre club producing shows and offering performance opportunities."
+"from": "Stage Notes|Student‑run musical theatre club producing shows on campus."
 },
 "starwarsclub": {
 "fields": [],
@@ -5311,7 +5313,7 @@
 },
 "teaclub": {
 "fields": [],
-"from": "Tea Club|Hosts relaxed tea gatherings for students to connect and share."
+"from": "Tea Club|Student tea club hosting relaxed gatherings to share tea and conversation."
 },
 "teambao": {
 "fields": [],
@@ -5420,7 +5422,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "The Collective Improv Troupe|Founded in 1998, The Collective Improv Troupe is a studentled comedy improv troupe that produces fully original…"
+"from": "The Collective Improv Troupe|Student improv troupe delivering comedy workshops and performances."
 },
 "diabeteslink": {
 "fields": [
@@ -5491,8 +5493,10 @@
 "from": "The Husky Business Journal|The Husky Business Journal enhances UW students' understanding of business in Seattle through a YT channel featuring…"
 },
 "kompany": {
-"fields": [],
-"from": "THE KOMPANY|UW K‑Pop dance cover group creating choreography and performances."
+"fields": [
+"Arts & Humanities"
+],
+"from": "THE KOMPANY|UW’s first K‑Pop dance crew producing cover videos, performances, and original choreography."
 },
 "lettuceeatingclub": {
 "fields": [],
@@ -5655,7 +5659,7 @@
 },
 "transcollective": {
 "fields": [],
-"from": "Trans Collective at University of Washington|Trans Collective at University of Washington aims to center trans joy and resilience through community building and to…"
+"from": "Trans Collective at University of Washington|Community group supporting trans, nonbinary, and gender‑nonconforming students."
 },
 "trianglefraternity": {
 "fields": [
@@ -5791,7 +5795,7 @@
 },
 "recreation": {
 "fields": [],
-"from": "UW Recreation|University recreation offering classes and activities for student wellbeing."
+"from": "UW Recreation|Offers diverse recreation programs to support student health, fitness, and wellbeing."
 },
 "cbc": {
 "fields": [],
@@ -6007,7 +6011,7 @@
 },
 "washingtonyachtclub": {
 "fields": [],
-"from": "Washington Yacht Club|Student‑run sailing club teaching sailing and organizing on‑water events."
+"from": "Washington Yacht Club|Student‑run sailing club teaching sailing and hosting events."
 },
 "wasiancultureclub": {
 "fields": [],
@@ -6109,7 +6113,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Women in Informatics|Supports women in tech with events, hackathons, and entrepreneurship."
+"from": "Women in Informatics|Diversity org empowering women and allies in technology."
 },
 "womeninlawsociety": {
 "fields": [
@@ -6157,7 +6161,7 @@
 },
 "womensicehockeyclub": {
 "fields": [],
-"from": "Women’s Ice Hockey Club UW Chapter|Women's ice hockey team competing in collegiate leagues."
+"from": "Women’s Ice Hockey Club UW Chapter|University women's ice hockey team and community."
 },
 "womenslawcaucus": {
 "fields": [

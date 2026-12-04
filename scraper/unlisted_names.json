@@ -376,16 +376,20 @@
   "checked": "2026-12-03"
  },
  "ICA": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Environmental Policy Student Association at UW (@epsauw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-03"
  },
  "Informatics Undergradudate Associatiomn": {
-  "status": "new",
+  "status": "none",
   "by": [
    "an event on Luma, on the UW campus"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-03"
  },
  "iStartup Lab": {
   "status": "new",
@@ -409,6 +413,12 @@
   "status": "new",
   "by": [
    "University of Washington Army ROTC (@uwarmyrotc)"
+  ]
+ },
+ "Lambda Theta Phi Latin Fraternity, Inc.": {
+  "status": "new",
+  "by": [
+   "Lambda Theta Alpha Latin Sorority, Inc (@lta_gammaomicron)"
   ]
  },
  "Leadership Without Borders": {
@@ -555,6 +565,18 @@
   "status": "new",
   "by": [
    "Phi Alpha Delta | UW (@uw_pad)"
+  ]
+ },
+ "recoverED project": {
+  "status": "new",
+  "by": [
+   "Active Minds @ UW Seattle (@activeminds.uw)"
+  ]
+ },
+ "RecoverED Project": {
+  "status": "new",
+  "by": [
+   "Active Minds @ UW Seattle (@activeminds.uw)"
   ]
  },
  "Replit": {

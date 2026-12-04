@@ -1541,10 +1541,14 @@
   ]
  },
  "clockd.inn": {
-  "status": "new",
+  "status": "not",
   "found": [
-   "post by @uwfslc"
-  ]
+   "post by @uwfslc",
+   "post by @uwfoodpantry"
+  ],
+  "name": "Clocked Inn",
+  "why": "only says Seattle",
+  "checked": "2026-12-03"
  },
  "cloudy_skies2": {
   "status": "new",
@@ -4469,6 +4473,12 @@
   "status": "new",
   "found": [
    "post by @homeroomuw"
+  ]
+ },
+ "neha.dharma": {
+  "status": "new",
+  "found": [
+   "post by @sasauw"
   ]
  },
  "neo.agent.3": {
@@ -7700,7 +7710,8 @@
  "uwunplugged": {
   "status": "huskylink",
   "found": [
-   "post by @uwfslc"
+   "post by @uwfslc",
+   "post by @uwfoodpantry"
   ],
   "name": "Unplugged",
   "why": "Unplugged",
@@ -7779,6 +7790,12 @@
   "status": "new",
   "found": [
    "post by @uwzeta"
+  ]
+ },
+ "vrjohns": {
+  "status": "new",
+  "found": [
+   "post by @kesem_uw"
   ]
  },
  "vsa": {

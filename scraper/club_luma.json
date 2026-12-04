@@ -46,6 +46,17 @@
    "why": "Insufficient info to confirm student ownership",
    "checked": "2026-11-14"
   },
+  "cal-Ud9Jbp0xsicmHF1": {
+   "name": "MSA",
+   "slug": null,
+   "found": [
+    "linked by MSA UW (@msauw)"
+   ],
+   "status": "club",
+   "club": "MSA",
+   "why": "likely Muslim Students Association, a student org",
+   "checked": "2026-12-03"
+  },
   "cal-1Hp3nj8BootOVXd": {
    "name": "MUG Seattle - MongoDB User Group",
    "slug": "mug-seattle",
@@ -337,6 +348,16 @@
    "by": [
     "cseed",
     "cseed (@cseeduw)"
+   ]
+  },
+  "y7esm67f": {
+   "kind": "event",
+   "event": "evt-ggFNBZhKERghTWh",
+   "calendar": "cal-Ud9Jbp0xsicmHF1",
+   "personal": false,
+   "start": "2026-12-05",
+   "by": [
+    "MSA UW (@msauw)"
    ]
   }
  }

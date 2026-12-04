@@ -69,10 +69,10 @@
    "instagram": "https://www.instagram.com/alpfauw/",
    "website": "https://linktr.ee/alpfauw",
    "category": "Business",
-   "about": "Latino professional network empowering students across majors.",
-   "description": "ALPFA UW provides mentorship, networking events with firms like Accenture, and a supportive community for Latine students to develop leadership skills. All majors and backgrounds are welcome.",
+   "about": "Latino professional association empowering future leaders across all majors.",
+   "description": "ALPFA UW connects Latino and Latinx students and professionals across all majors. They host networking socials, career‑focused panels with companies like Accenture, and community service projects such as holiday toy drives.",
    "logo": "/ig/clubs/alpfauw.jpg",
-   "last_event": "2026-12-03",
+   "last_event": "2026-12-09",
    "fields": []
   },
   {
@@ -479,9 +479,9 @@
    "handle": "asuwqsc",
    "instagram": "https://www.instagram.com/asuwqsc/",
    "website": "https://qsc.asuw.org/",
-   "category": "Social",
-   "about": "Queer student commission advocating, empowering, and supporting LGBTQ+ community at UW.",
-   "description": "ASUW Queer Student Commission works to uplift and empower LGBTQ+ students through advocacy, surveys, and events. They organize community celebrations and promote policy changes to improve campus inclusion.",
+   "category": "Service",
+   "about": "Advocacy group uplifting queer students at UW.",
+   "description": "ASUW Queer Student Commission works to empower and support queer students through events, policy work, and outreach. They host surveys, prom opportunities, and a dedicated intern team.",
    "logo": "/ig/clubs/asuwqsc.jpg",
    "last_event": "2026-11-20",
    "fields": []
@@ -712,8 +712,8 @@
    "instagram": "https://www.instagram.com/kesem_uw/",
    "website": "https://linktr.ee/uwashington",
    "category": "Service",
-   "about": "Offers free summer camps and peer support for kids affected by a parent’s cancer.",
-   "description": "Kesem UW runs free summer camps and year‑round peer support for children whose parents have cancer, and engages the campus community through fundraising campaigns like Giving Tuesday.",
+   "about": "Student group supporting children impacted by parental cancer via camps and fundraising.",
+   "description": "Kesem UW raises funds and awareness for free summer camps that support children whose parents have cancer. Members host events such as pie sales and campus gatherings to meet fundraising goals.",
    "logo": "/ig/clubs/kesem_uw.jpg",
    "last_event": "2026-12-05",
    "fields": []
@@ -879,6 +879,20 @@
    ]
   },
   {
+   "name": "Climbing Team at the University of Washington",
+   "handle": "climbuw",
+   "instagram": "https://www.instagram.com/climbuw/",
+   "website": "https://linktr.ee/climbuw",
+   "category": "Sports",
+   "about": "Competitive university rock climbing team offering practices and competitions.",
+   "description": "The UW Climbing Team trains together on Mondays and Thursdays and competes in local climbing competitions. All skill levels are welcome to join practices at campus crags and support the team.",
+   "logo": "/ig/clubs/climbuw.jpg",
+   "discord": "https://discord.gg/MreE7CJFRA",
+   "discord_server": "2026 - 2027 UW Climbing Team",
+   "last_event": "2026-12-07",
+   "fields": []
+  },
+  {
    "name": "Community Engagement and Leadership Education Center",
    "handle": "uwcelecenter",
    "instagram": "https://www.instagram.com/uwcelecenter/",
@@ -896,8 +910,8 @@
    "instagram": "https://www.instagram.com/uwcom2/",
    "website": "https://linktr.ee/uwcom2",
    "category": "Tech",
-   "about": "Computing community offering social events and support for Allen School students.",
-   "description": "COM² aims to make the Allen School feel like home, hosting officer introductions and relaxed gatherings like craft nights. It provides a welcoming space for students to connect beyond coursework.",
+   "about": "Computing community building a supportive home for Allen School students.",
+   "description": "COM² is the official computing community at UW, continuing the legacy of UW ACM. It aims to make the Allen School feel like home and promotes events such as the UNIFY case competition that blend business, technology, and consulting.",
    "logo": "/ig/clubs/uwcom2.jpg",
    "discord": "https://discord.gg/TyHTz6gtX8",
    "discord_server": "Computing Community (COM2) @ the University of Washington",
@@ -1073,6 +1087,22 @@
    "fields": []
   },
   {
+   "name": "Dubshot Photography Club",
+   "handle": "dubshot_uw",
+   "instagram": "https://www.instagram.com/dubshot_uw/",
+   "website": "https://linktr.ee/dubshot",
+   "category": "Arts",
+   "about": "Student photography club hosting meetings on ethics and photojournalism.",
+   "description": "Dubshot Photography Club welcomes photographers of any experience to explore ethics, photojournalism, and campus projects. Meetings feature guest speakers and opportunities to share work using the #uwdubshot tag.",
+   "logo": "/ig/clubs/dubshot_uw.jpg",
+   "discord": "https://discord.gg/yHb9Ra4rsA",
+   "discord_server": "Dubshot @ UW",
+   "last_event": "2026-12-03",
+   "fields": [
+    "Arts & Humanities"
+   ]
+  },
+  {
    "name": "DubsTech",
    "handle": "dubstechuw",
    "instagram": "https://www.instagram.com/dubstechuw/",
@@ -1140,10 +1170,10 @@
    "instagram": "https://www.instagram.com/uw_ecc/",
    "website": "https://linktr.ee/uw_ecc",
    "category": "Cultural",
-   "about": "Campus center promoting kindness, inclusion, and cultural exchange through events.",
-   "description": "The Ethnic Cultural Center cultivates kindness and inclusion with panels, RSO spotlights, and workshops like balanced meals. It serves as a hub for diverse student organizations on campus.",
+   "about": "Campus center fostering inclusion, cultural events, and student wellbeing since 1972.",
+   "description": "The Ethnic Cultural Center (ECC) provides a welcoming space for kindness and inclusion, offering self‑care resources, holiday hours, and programs like Fuel 4 Finals Power Hours to help students de‑stress during exams.",
    "logo": "/ig/clubs/uw_ecc.jpg",
-   "last_event": "2026-11-30",
+   "last_event": "2026-12-11",
    "fields": []
   },
   {
@@ -1319,7 +1349,7 @@
    "website": "https://www.uw-wga.org",
    "category": "Gaming",
    "about": "Campus hub for esports, trading card games, and pop‑culture events.",
-   "description": "The Gaming Association at UW organizes TCG tournaments, free Pokémon pack giveaways, and other gaming gatherings. It brings together students who love esports, card games, and broader pop‑culture activities.",
+   "description": "The Gaming Association at UW connects gamers through esports tournaments, TCG meet‑ups, and pop‑culture gatherings. Follow for updates on events, card shows, and community activities.",
    "logo": "/ig/clubs/wgauw.jpg",
    "last_event": "2027-04-24",
    "fields": []
@@ -1369,8 +1399,8 @@
    "instagram": "https://www.instagram.com/gpssuw/",
    "website": "http://linktr.ee/gpssuw",
    "category": "Service",
-   "about": "Graduate student government representing UW graduate students.",
-   "description": "GPSS advocates for grad student interests, from dining options to campus policy. They host events like craft nights and advocacy days to build community.",
+   "about": "Graduate student government representing UW graduate community.",
+   "description": "UW GPSS serves as the graduate student government, advocating for graduate student needs and campus policies. Members can get involved as senators, liaisons, or committee volunteers to shape graduate life.",
    "logo": "/ig/clubs/gpssuw.jpg",
    "last_event": "2027-02-24",
    "fields": []
@@ -1603,6 +1633,20 @@
    "description": "The Husky Roundnet Club meets weekly for casual spikeball games at Denny Field. Anyone can drop by on Wednesdays at 5 pm or Sundays at 2 pm for a fun, inclusive pickup session. Bring a costume for themed games or just enjoy the sport.",
    "logo": "/ig/clubs/huskyroundnetclub.jpg",
    "last_event": "2026-11-14",
+   "fields": []
+  },
+  {
+   "name": "Husky Running Club",
+   "handle": "huskyrunningclub",
+   "instagram": "https://www.instagram.com/huskyrunningclub/",
+   "website": "http://linktr.ee/huskyrunningclub/",
+   "category": "Sports",
+   "about": "Campus running club organizing regular group runs and social events.",
+   "description": "Husky Running Club organizes group runs throughout the week and social gatherings like potlucks and fun runs. Whether you’re training for a race or just want a supportive running community, all levels are invited.",
+   "logo": "/ig/clubs/huskyrunningclub.jpg",
+   "discord": "https://discord.gg/QkTvC542Cs",
+   "discord_server": "Husky Running Club",
+   "last_event": "2026-12-04",
    "fields": []
   },
   {
@@ -2103,8 +2147,8 @@
    "instagram": "https://www.instagram.com/minoritiesintech/",
    "website": "http://linktr.ee/minoritiesintech",
    "category": "Tech",
-   "about": "Tech community supporting underrepresented students in computing.",
-   "description": "Minorities In Tech at UW builds an inclusive space for diverse CS students through mixers, leadership opportunities, and study dates during finals. They provide resources and networking for first‑year engineers.",
+   "about": "Community for underrepresented tech students offering networking, resources, and events.",
+   "description": "Minorities In Tech creates a supportive space for underrepresented students in the Allen School, offering mixers, study dates, and leadership opportunities. The group focuses on community building and professional development in tech.",
    "logo": "/ig/clubs/minoritiesintech.jpg",
    "discord": "https://discord.gg/CycEJpjsbT",
    "discord_server": "Minorities In Tech",
@@ -2177,12 +2221,12 @@
    "instagram": "https://www.instagram.com/msauw/",
    "website": "https://linktr.ee/msauw",
    "category": "Faith & Spirituality",
-   "about": "Muslim Student Association fostering community and cultural events.",
-   "description": "MSA UW connects Muslim students through volunteer work, cultural festivals, and leadership roles like freshman representatives. They host events with food, games, and discussions to celebrate diversity.",
+   "about": "Muslim Student Association building community through worship, cultural events, and service.",
+   "description": "MSA UW brings Muslim students together for worship, cultural programming, and community service. Events include a dawah table with free refreshments, game nights, and leadership roles for sisters.",
    "logo": "/ig/clubs/msauw.jpg",
    "discord": "https://discord.gg/wb56SYhaF6",
    "discord_server": "MSA UW Seattle",
-   "last_event": "2026-11-21",
+   "last_event": "2026-12-04",
    "fields": []
   },
   {
@@ -2352,10 +2396,10 @@
    "name": "Partners in Health Engage at UW",
    "handle": "pihengageuw",
    "instagram": "https://www.instagram.com/pihengageuw/",
-   "website": "http://linktr.ee/pihe_uw",
+   "website": "https://act.pih.org/help-mothers-thrive?form=FUNNNANXNQZ&fundraiser=NPHEASMN&designationId=EL5A7ZYC&member=SVRNUJNK",
    "category": "Service",
-   "about": "Advocates for global health equity and raises funds for health projects.",
-   "description": "Partners in Health Engage focuses on advocacy and fundraising for global health causes, such as maternal‑child health in Malawi. Members host screenings, community‑building events, and learn about fundraising within the global health curriculum.",
+   "about": "Student group advocating health equity, community building, and fundraising for global causes.",
+   "description": "Partners in Health Engage UW is the UW chapter of the global PIH network. Members organize advocacy, community‑building events and fundraisers such as Giving Tuesday and maternal‑child health drives for Malawi. They also host screenings and educational gatherings.",
    "logo": "/ig/clubs/pihengageuw.jpg",
    "discord": "https://discord.gg/XSu5jjxpCp",
    "discord_server": "PIH Engage 🧡",
@@ -2878,20 +2922,20 @@
    "instagram": "https://www.instagram.com/sasauw/",
    "website": "https://linktr.ee/sasauw",
    "category": "Cultural",
-   "about": "Celebrates South Asian culture and community at UW.",
-   "description": "SASA UW celebrates South Asian culture with events, sweet treats, and board introductions, creating a vibrant community for students to share traditions.",
+   "about": "Celebrates South Asian culture with events, speakers, and community gatherings.",
+   "description": "SASA UW brings South Asian heritage to campus through speaker series, cultural events and social gatherings. Recent posts highlight a creator‑economy talk with Neha Dharma and a bake‑sale featuring student‑made treats. The group welcomes all who want to explore South Asian traditions.",
    "logo": "/ig/clubs/sasauw.jpg",
-   "last_event": "2026-11-12",
+   "last_event": "2026-12-08",
    "fields": []
   },
   {
    "name": "Stage Notes",
    "handle": "uwstagenotes",
    "instagram": "https://www.instagram.com/uwstagenotes/",
-   "website": "https://docs.google.com/forms/d/e/1FAIpQLSehQJT10oNbnfpTgx4H0ph8WGdYulalFueAEXY9PXS2nw0AOw/viewform",
+   "website": "https://docs.google.com/forms/d/e/1FAIpQLSclG8QvkMxJ6s2xlKxYjd3Fp-wQCt6Py8aKr8Mag7KoF_BIHQ/viewform",
    "category": "Arts",
-   "about": "Student‑run musical theatre club producing shows and offering performance opportunities.",
-   "description": "UW Stage Notes is the campus’s only student‑run musical theatre group, staging productions like the Rocky Horror Shadowcast. Members collaborate on all aspects of performance, from acting to backstage work.",
+   "about": "Student‑run musical theatre club producing shows on campus.",
+   "description": "UW Stage Notes brings students together to create and perform musical theatre productions. It's the university's first and only club of its kind, offering opportunities to act, direct, design, and build a production team.",
    "logo": "/ig/clubs/uwstagenotes.jpg",
    "last_event": "2026-12-04",
    "fields": [
@@ -3059,12 +3103,12 @@
    "instagram": "https://www.instagram.com/teaclubuw/",
    "website": "https://linktr.ee/teaclubuw",
    "category": "Social",
-   "about": "Hosts relaxed tea gatherings for students to connect and share.",
-   "description": "Tea Club invites anyone to enjoy relaxed tea gatherings, sharing food, conversation, and tea knowledge. Members meet regularly, share custom blends, and stay connected via a Discord community.",
+   "about": "Student tea club hosting relaxed gatherings to share tea and conversation.",
+   "description": "The Tea Club at UW offers regular meet‑ups where members enjoy tea, discuss projects, and celebrate community. Meetings are announced on Instagram and Discord, with events ranging from study‑break tea sessions to themed celebrations.",
    "logo": "/ig/clubs/teaclubuw.jpg",
    "discord": "https://discord.gg/vcTYXYSgaP",
    "discord_server": "Tea Club",
-   "last_event": "2026-11-19",
+   "last_event": "2026-12-04",
    "fields": []
   },
   {
@@ -3149,6 +3193,20 @@
    ]
   },
   {
+   "name": "The Collective Improv Troupe",
+   "handle": "uwimprov",
+   "instagram": "https://www.instagram.com/uwimprov/",
+   "website": "https://linktr.ee/TheCollectiveUW",
+   "category": "Arts",
+   "about": "Student improv troupe delivering comedy workshops and performances.",
+   "description": "The Collective is UW’s improv group, inviting members to develop comedic skills through regular rehearsals and shows. Posts introduce new members and highlight their creative approaches to improv.",
+   "logo": "/ig/clubs/uwimprov.jpg",
+   "last_event": "2026-12-04",
+   "fields": [
+    "Arts & Humanities"
+   ]
+  },
+  {
    "name": "The Dirty Dozen Student Farm Club",
    "handle": "uwfarmdirtydozen",
    "instagram": "https://www.instagram.com/uwfarmdirtydozen/",
@@ -3193,13 +3251,15 @@
    "instagram": "https://www.instagram.com/thekompanyuw/",
    "website": "https://linktr.ee/thekompanyuw",
    "category": "Arts",
-   "about": "UW K‑Pop dance cover group creating choreography and performances.",
-   "description": "THE KOMPANY is UW’s first K‑Pop dance cover crew, creating YouTube videos, performances, and original choreography. They offer workshops for all skill levels and host fun events like cookie‑decorating nights. Join to dance, learn, and share the K‑Pop vibe.",
+   "about": "UW’s first K‑Pop dance crew producing cover videos, performances, and original choreography.",
+   "description": "The Kompany is UW’s inaugural K‑Pop dance cover company, creating YouTube dance covers and original routines. Members share behind‑the‑scenes posts, officer introductions, and fun activities like cookie‑decorating nights.",
    "logo": "/ig/clubs/thekompanyuw.jpg",
    "discord": "https://discord.gg/XwmBVCXvzU",
    "discord_server": "THE KOMPANY",
    "last_event": "2026-11-19",
-   "fields": []
+   "fields": [
+    "Arts & Humanities"
+   ]
   },
   {
    "name": "The Purple Group",
@@ -3252,6 +3312,18 @@
    "fields": [
     "Arts & Humanities"
    ]
+  },
+  {
+   "name": "Trans Collective at University of Washington",
+   "handle": "uwtranscollective",
+   "instagram": "https://www.instagram.com/uwtranscollective/",
+   "website": "http://linktr.ee/uwtranscollective",
+   "category": "Service",
+   "about": "Community group supporting trans, nonbinary, and gender‑nonconforming students.",
+   "description": "The Trans Collective at UW creates a welcoming space for trans, nonbinary, and GNC folks in Seattle. Weekly meetings feature potlucks, film screenings, and informational sessions like HRT 101.",
+   "logo": "/ig/clubs/uwtranscollective.jpg",
+   "last_event": "2026-12-04",
+   "fields": []
   },
   {
    "name": "Triangle Fraternity",
@@ -3426,8 +3498,8 @@
    "instagram": "https://www.instagram.com/uwrecreation/",
    "website": "http://linktr.ee/uwrecreation",
    "category": "Outdoors",
-   "about": "University recreation offering classes and activities for student wellbeing.",
-   "description": "UW Recreation offers a wide range of activities to support student wellbeing, from yoga teacher training to belay technique classes. Join to learn new skills and stay active on campus.",
+   "about": "Offers diverse recreation programs to support student health, fitness, and wellbeing.",
+   "description": "UW Recreation provides safe, accessible activities ranging from yoga teacher training to rock‑climbing belay workshops. The program encourages students to take breaks, recharge, and prioritize wellbeing during the semester.",
    "logo": "/ig/clubs/uwrecreation.jpg",
    "last_event": "2027-01-09",
    "fields": []
@@ -3585,12 +3657,12 @@
    "instagram": "https://www.instagram.com/washingtonyachtclub/",
    "website": "https://linktr.ee/washingtonyachtclub",
    "category": "Outdoors",
-   "about": "Student‑run sailing club teaching sailing and organizing on‑water events.",
-   "description": "Washington Yacht Club, operating since 1948, teaches students to sail and runs boat‑move events, grilling gatherings, and officer‑led lessons. It highlights its nonprofit status and community of sailors.",
+   "about": "Student‑run sailing club teaching sailing and hosting events.",
+   "description": "Washington Yacht Club offers UW students the chance to learn to sail and enjoy on‑water activities. They host classes, general meetings, and seasonal celebrations like Christmas Ships.",
    "logo": "/ig/clubs/washingtonyachtclub.jpg",
    "discord": "https://discord.gg/G7mmRPa6U7",
    "discord_server": "Washington Yacht Club",
-   "last_event": "2026-11-20",
+   "last_event": "2026-12-20",
    "fields": []
   },
   {
@@ -3668,8 +3740,8 @@
    "instagram": "https://www.instagram.com/uwwinfo/",
    "website": "http://linktr.ee/uwwinfo",
    "category": "Tech",
-   "about": "Supports women in tech with events, hackathons, and entrepreneurship.",
-   "description": "Women in Informatics empowers women to lead in technology through workshops, hackathons, and entrepreneurship talks. Their feed showcases partnerships with Seattle startups and highlights past events.",
+   "about": "Diversity org empowering women and allies in technology.",
+   "description": "Women in Informatics (WINFO) at UW encourages women to lead in tech through hackathons, workshops, and entrepreneurship events. All majors and genders are welcome to join and learn.",
    "logo": "/ig/clubs/uwwinfo.jpg",
    "last_event": "2027-01-31",
    "fields": [
@@ -3682,8 +3754,8 @@
    "instagram": "https://www.instagram.com/womenshockeyuw/",
    "website": "https://linktr.ee/whockeyuw",
    "category": "Sports",
-   "about": "Women's ice hockey team competing in collegiate leagues.",
-   "description": "The UW Women's Ice Hockey Club fields a competitive team, hosts games at Kraken Community Iceplex, and runs a merch store for fans.",
+   "about": "University women's ice hockey team and community.",
+   "description": "UW Women's Ice Hockey Club fields a competitive team and engages fans with merch and fundraising. Join to support the Huskies on the ice or cheer them at games.",
    "logo": "/ig/clubs/womenshockeyuw.jpg",
    "last_event": "2026-11-21",
    "fields": []
