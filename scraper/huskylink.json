@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:00",
+ "updated": "2026-12-04T00:53",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -7877,8 +7877,8 @@
    "name": "Students of Color in LIS at the University of Washington",
    "website": "https://huskylink.washington.edu/soclisuw/",
    "category": "Academic",
-   "about": "The purpose of this organization shall be to help support students of color in the Masters of Library",
-   "description": "The purpose of this organization shall be to help support students of color in the Masters of Library\nand Information Science program at the University of Washington iSchool.",
+   "about": "The purpose of this organization shall be to help support students of color in the Master of Library and Information…",
+   "description": "The purpose of this organization shall be to help support students of color in the Master of Library and Information Science program at the University of Washington iSchool.",
    "logo": null
   },
   {
@@ -9452,60 +9452,6 @@
  ],
  "events": [
   {
-   "id": "hl-375340",
-   "title": "RSO Drop-In Advising",
-   "type": "Study",
-   "host": "Student Activities Office",
-   "where": "HUB",
-   "pos": [
-    47.65537,
-    -122.3051
-   ],
-   "date": "2026-12-03",
-   "start": "13:00",
-   "end": "14:00",
-   "url": "https://huskylink.washington.edu/SAO/rsvp?id=375340",
-   "source": "huskylink",
-   "description": "The Student Activities Office (SAO) offers RSO Drop-In Advising hours in HUB 111B, located within the RSO Resource Center. These drop-in hours provide RSOs with an opportunity to connect with an SAO Advisor, ask questions, and receive guidance and support on a variety of topics.",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_599699_RSO_DropIn_Advising_760_x_380_px_2658fc33-3cfa-474a-9df2-4b99c30a1a5b_101413143.png",
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375495",
-   "title": "Accessibility Audit - Wallingford",
-   "type": "Study",
-   "host": "Urban Accessibility Group",
-   "where": "Parking Lot N1",
-   "pos": null,
-   "date": "2026-12-03",
-   "start": "16:00",
-   "end": "18:00",
-   "url": "https://huskylink.washington.edu/uag/rsvp?id=375495",
-   "source": "huskylink",
-   "description": "UAG welcomes any and all interested students to join us for our Accessibility (Walk) Audit of the Wallingford neighborhood of Seattle. We will be convening in the parking lot of the Burke museum at the start time, then we will travel as a group to the start location.\nWe will be using an app to record the infrastructure accessibility of a section of the neighborhood. This data can then be used for awareness and advocacy purposes, as well as being integrated into a tool that allows people with mobility impairments plan urban routes that accommodate their specific accessibility needs.\nMostly, these audits are about raising awareness about urban accessibility and enjoying a walk with other great people. Volunteer hours are provided to all participants.",
-   "image": null,
-   "rsvps": 2
-  },
-  {
-   "id": "hl-375553",
-   "title": "Jeopardy Night",
-   "type": "Hangout",
-   "host": "Asians in Pre Health",
-   "where": "HUB 337",
-   "pos": [
-    47.65537,
-    -122.3051
-   ],
-   "date": "2026-12-03",
-   "start": "18:00",
-   "end": "19:00",
-   "url": "https://huskylink.washington.edu/aph/rsvp?id=375553",
-   "source": "huskylink",
-   "description": "Come join us for a fun night of Jeopardy and trivia about health sciences!",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_622074_APH_Logo_x_UW_e6872e8a-bef8-4fa5-8551-3e886b7801af_1124174650.png",
-   "rsvps": 0
-  },
-  {
    "id": "hl-375552",
    "title": "EOQ Seattle Public Library Study Date",
    "type": "Hangout",
@@ -9694,22 +9640,6 @@
    "rsvps": 0
   },
   {
-   "id": "hl-375501",
-   "title": "Weekly Smash Club Tournament",
-   "type": "Game night",
-   "host": "Smash Club",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-08",
-   "start": "18:00",
-   "end": "22:00",
-   "url": "https://huskylink.washington.edu/smashuw/rsvp?id=375501",
-   "source": "huskylink",
-   "description": "Come play Super Smash Bros. Melee with us every Tuesday!",
-   "image": null,
-   "rsvps": 0
-  },
-  {
    "id": "hl-375102",
    "title": "General Meeting",
    "type": "Club",
@@ -9723,6 +9653,22 @@
    "source": "huskylink",
    "description": "General club meeting discussing upcoming club events, icebreakers, and training for new volunteers. Snacks will be provided!",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_643287_Screenshot_20260928_182241_06deb2ab-c655-430a-bc8a-e2e8bf3041cc_928212314.png",
+   "rsvps": 0
+  },
+  {
+   "id": "hl-375501",
+   "title": "Weekly Smash Club Tournament",
+   "type": "Game night",
+   "host": "Smash Club",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-08",
+   "start": "18:00",
+   "end": "22:00",
+   "url": "https://huskylink.washington.edu/smashuw/rsvp?id=375501",
+   "source": "huskylink",
+   "description": "Come play Super Smash Bros. Melee with us every Tuesday!",
+   "image": null,
    "rsvps": 0
   },
   {
@@ -9755,6 +9701,25 @@
    "source": "huskylink",
    "description": "Weekly gathering that brings together the entire community of AACF for worship, teaching, and community-building activities.\nCheck our Instagram @uwaacf for details! Locations may be subject to change each week.",
    "image": null,
+   "rsvps": 0
+  },
+  {
+   "id": "hl-375341",
+   "title": "RSO Drop-In Advising",
+   "type": "Study",
+   "host": "Student Activities Office",
+   "where": "HUB",
+   "pos": [
+    47.65537,
+    -122.3051
+   ],
+   "date": "2026-12-10",
+   "start": "13:00",
+   "end": "16:00",
+   "url": "https://huskylink.washington.edu/SAO/rsvp?id=375341",
+   "source": "huskylink",
+   "description": "The Student Activities Office (SAO) offers RSO Drop-In Advising hours in HUB 111B, located within the RSO Resource Center. These drop-in hours provide RSOs with an opportunity to connect with an SAO Advisor, ask questions, and receive guidance and support on a variety of topics.",
+   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_599699_RSO_DropIn_Advising_760_x_380_px_2658fc33-3cfa-474a-9df2-4b99c30a1a5b_101413143.png",
    "rsvps": 0
   },
   {

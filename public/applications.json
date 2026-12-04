@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:26",
+ "updated": "2026-12-04T01:07",
  "applications": [
   {
    "id": "DgLgd7JSnUs",
@@ -156,18 +156,6 @@
    "posted": "2026-11-18",
    "logo": "/ig/clubs/uw_sao.jpg",
    "category": "Other"
-  },
-  {
-   "id": "DfSjmzBmy0X",
-   "host": "UW Delta Tau Delta | ΔΤΔ (@uwdelts)",
-   "for": "Winter Rush interest",
-   "kind": "Membership",
-   "deadline": null,
-   "link": "https://docs.google.com/forms/d/e/1FAIpQLScPiPOWRacdf5gRRQKtZi6_WfYZyq5ZjwHlaHKgKynaqQ4Q-Q/viewform",
-   "post": "https://www.instagram.com/p/DfSjmzBmy0X/",
-   "posted": "2026-11-03",
-   "logo": "/ig/clubs/uwdelts.jpg",
-   "category": "Greek Life"
   },
   {
    "id": "DfWFYlKm2yG",
@@ -420,6 +408,18 @@
    "posted": "2026-12-01",
    "logo": "/ig/clubs/gpssuw.jpg",
    "category": "Service"
+  },
+  {
+   "id": "Dgb5wb-pN-r",
+   "host": "AVELA UW (@avela_uw)",
+   "for": "Volunteer",
+   "kind": "Team & staff",
+   "deadline": null,
+   "link": "https://tinyurl.com/afe-avela-26",
+   "post": "https://www.instagram.com/p/Dgb5wb-pN-r/",
+   "posted": "2026-12-01",
+   "logo": "/ig/clubs/avela_uw.jpg",
+   "category": "Engineering"
   }
  ]
 }

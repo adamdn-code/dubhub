@@ -515,11 +515,11 @@
    "handle": "avela_uw",
    "instagram": "https://www.instagram.com/avela_uw/",
    "website": "https://linktr.ee/avelauw",
-   "category": "Engineering",
-   "about": "Advances engineering literacy and access for underrepresented students.",
-   "description": "AVELA UW runs workshops, study jams, and panels to bridge the opportunity gap in STEM. Events include study sessions, Friendsgiving potlucks, and career panels with industry partners like Amazon.",
+   "category": "Service",
+   "about": "Promotes engineering literacy and access through workshops, panels, and volunteer programs.",
+   "description": "AVELA UW works to close the engineering opportunity gap by offering workshops, camps, and panels. Members volunteer at local high schools to guide students through college applications and scholarships. Their events also include study jams and graduate‑school discussions.",
    "logo": "/ig/clubs/avela_uw.jpg",
-   "last_event": "2026-11-24",
+   "last_event": "2027-01-05",
    "fields": [
     "Engineering"
    ]
@@ -574,9 +574,9 @@
    "handle": "beautifyudub",
    "instagram": "https://www.instagram.com/beautifyudub/",
    "website": "https://open.spotify.com/show/6UK4oBgPw86rsbbr6d0w7a?si=2Lyd3REySUOhuzfxgxuxvg",
-   "category": "Service",
-   "about": "Student-led campus cleanup group encouraging regular beautification efforts.",
-   "description": "BeautifyUdub organizes campus clean‑ups, inviting students to spend time picking up trash and improving the environment. They partner with other groups for larger events.",
+   "category": "Outdoors",
+   "about": "Organizes campus clean‑up events encouraging students to spend 30 min weekly.",
+   "description": "BeautifyUdub mobilizes students for regular campus clean‑ups, encouraging a 30‑minute weekly commitment. Events are held at popular campus spots like Spratlen and Oliver, often in partnership with other student groups. Join the pickups to keep the UW grounds beautiful.",
    "logo": "/ig/clubs/beautifyudub.jpg",
    "last_event": "2026-11-18",
    "fields": []
@@ -764,10 +764,10 @@
    "instagram": "https://www.instagram.com/uwcircle/",
    "website": "https://linktr.ee/uwcircle",
    "category": "Cultural",
-   "about": "Cultural group fostering global engagement for queer and international students.",
-   "description": "UW CIRCLE hosts movie nights, international food tastings, and community events that celebrate diversity and create a supportive space for queer, trans, and allied students. Activities encourage cultural exchange and friendship.",
+   "about": "Cultivates cultural engagement and a global community for Huskies.",
+   "description": "UW CIRCLE promotes cultural exchange and global awareness across campus. It hosts snack stations, international movie nights for queer and allied students, and interactive food‑passport tastings. The program aims to help Huskies thrive in a globally connected future.",
    "logo": "/ig/clubs/uwcircle.jpg",
-   "last_event": "2026-12-04",
+   "last_event": "2026-12-10",
    "fields": []
   },
   {
@@ -1454,8 +1454,8 @@
    "instagram": "https://www.instagram.com/huskyhillel/",
    "website": "http://linktr.ee/HillelUW",
    "category": "Faith & Spirituality",
-   "about": "Jewish student community fostering connection, culture, and celebration at UW.",
-   "description": "Hillel hosts events like Hanukkah celebrations, guest speakers, and community outings such as winter trips to Bainbridge. It offers a welcoming space for students to explore Jewish identity and build friendships.",
+   "about": "Fosters Jewish community and cultural events for students at UW Seattle.",
+   "description": "Hillel UW creates a welcoming space for Jewish students through holiday celebrations, cultural meals, and community talks. Recent events featured Hanukkah foods and a talk by a Jewish fitness coach. They also organize trips, such as a winter visit to Bainbridge Island.",
    "logo": "/ig/clubs/huskyhillel.jpg",
    "last_event": "2026-12-10",
    "fields": []
@@ -1621,6 +1621,22 @@
    "last_event": "2026-09-27",
    "fields": [
     "Arts & Humanities"
+   ]
+  },
+  {
+   "name": "Husky Math Club",
+   "handle": "huskymathclub",
+   "instagram": "https://www.instagram.com/huskymathclub/",
+   "website": "https://linktr.ee/huskymathclub.uw",
+   "category": "Academic",
+   "about": "Math‑focused student organization offering study sessions, talks, and games.",
+   "description": "The Husky Math Club brings together math enthusiasts for collaborative study sessions, guest talks, and fun competitions. Activities include a festive winter study chill, a combinatorial game theory talk, and a math‑jeopardy night with prizes. All events are open to anyone who loves math.",
+   "logo": "/ig/clubs/huskymathclub.jpg",
+   "discord": "https://discord.gg/yjxsgpTvnP",
+   "discord_server": "Husky Math Club",
+   "last_event": "2026-12-10",
+   "fields": [
+    "Computing & Math"
    ]
   },
   {

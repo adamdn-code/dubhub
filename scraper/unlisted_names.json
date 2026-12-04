@@ -367,6 +367,12 @@
   "handle": null,
   "checked": "2026-12-02"
  },
+ "Husky SafeT": {
+  "status": "new",
+  "by": [
+   "UW Husky Gaming Nation (@hgnuw)"
+  ]
+ },
  "HWSC": {
   "status": "none",
   "by": [
@@ -392,10 +398,12 @@
   "checked": "2026-12-03"
  },
  "iStartup Lab": {
-  "status": "new",
+  "status": "found",
   "by": [
    "an event on Luma, on the UW campus"
-  ]
+  ],
+  "handle": "uwistartuplab",
+  "checked": "2026-12-04"
  },
  "Kappa Lambda Chapter of Phi Beta Sigma Fraternity, Inc.": {
   "status": "new",
