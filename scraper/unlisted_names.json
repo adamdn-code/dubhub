@@ -127,6 +127,12 @@
   "handle": null,
   "checked": "2026-11-29"
  },
+ "Brothers Jiu Jitsu": {
+  "status": "new",
+  "by": [
+   "MSA UW (@msauw)"
+  ]
+ },
  "Brothers of Zeta Pi Lambda Chapter": {
   "status": "none",
   "by": [
@@ -407,6 +413,12 @@
   "handle": "uwistartuplab",
   "checked": "2026-12-04"
  },
+ "Jummah Squad": {
+  "status": "new",
+  "by": [
+   "MSA UW (@msauw)"
+  ]
+ },
  "Kappa Lambda Chapter of Phi Beta Sigma Fraternity, Inc.": {
   "status": "none",
   "by": [
@@ -424,10 +436,12 @@
   "checked": "2026-12-05"
  },
  "Kinnear Husky Battalion": {
-  "status": "new",
+  "status": "none",
   "by": [
    "University of Washington Army ROTC (@uwarmyrotc)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-05"
  },
  "Lambda Theta Phi Latin Fraternity, Inc.": {
   "status": "new",
@@ -629,6 +643,12 @@
   "status": "new",
   "by": [
    "SHPE University of Washington (@shpeuw)"
+  ]
+ },
+ "Sisters Pilates": {
+  "status": "new",
+  "by": [
+   "MSA UW (@msauw)"
   ]
  },
  "SnoCoWoHo": {
