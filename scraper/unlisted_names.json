@@ -416,10 +416,12 @@
   "checked": "2026-12-05"
  },
  "KHB": {
-  "status": "new",
+  "status": "none",
   "by": [
    "University of Washington Army ROTC (@uwarmyrotc)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-05"
  },
  "Kinnear Husky Battalion": {
   "status": "new",

@@ -69,8 +69,8 @@
    "instagram": "https://www.instagram.com/alpfauw/",
    "website": "https://linktr.ee/alpfauw",
    "category": "Business",
-   "about": "Latino professional association empowering future leaders across all majors.",
-   "description": "ALPFA UW connects Latino and Latinx students and professionals across all majors. They host networking socials, career‑focused panels with companies like Accenture, and community service projects such as holiday toy drives.",
+   "about": "Latino professional association fostering leadership and networking.",
+   "description": "ALPFA UW is the Association of Latino Professionals at UW, offering leadership development and networking for all majors. They host socials, board game nights, and community service like holiday toy drives.",
    "logo": "/ig/clubs/alpfauw.jpg",
    "last_event": "2026-12-09",
    "fields": []
@@ -313,13 +313,14 @@
    "name": "Artificial Intelligence Student Collective @ UW",
    "handle": "aic.uw",
    "instagram": "https://www.instagram.com/aic.uw/",
-   "website": "http://linktr.ee/aiscuw",
+   "website": "https://luma.com/2h2q1qrc?tk=liTByJ",
    "category": "Tech",
-   "about": "Student network offering AI workshops and interdisciplinary projects.",
-   "description": "AI Collective is a student‑run nonprofit that makes AI accessible across disciplines via project cycles, workshops, and events. It connects members with industry professionals, like the recent panel on AI in marketing, to explore real‑world applications.",
+   "about": "Student network democratizing AI across disciplines.",
+   "description": "The AI Collective is a global nonprofit student network that brings AI to all fields through project cycles, workshops, and events. Members showcase demos, network with industry professionals, and explore AI’s impact on marketing and enterprise.",
    "logo": "/ig/clubs/aic.uw.jpg",
    "last_event": "2026-11-09",
    "fields": [
+    "Engineering",
     "Computing & Math"
    ]
   },
@@ -587,8 +588,8 @@
    "instagram": "https://www.instagram.com/bsa.uw/",
    "website": "https://linktr.ee/bsa_uw",
    "category": "Cultural",
-   "about": "Bengali student community.",
-   "description": "Bengali Students Association celebrates Bengali culture, language, and traditions at UW. Through cultural events, food gatherings, and community outreach, we create a vibrant space for Bengali students and friends. Join us to connect, celebrate, and share your heritage.",
+   "about": "Promotes Bengali culture and community through events and student leadership.",
+   "description": "The Bengali Students Association brings together students to celebrate Bengali heritage through events and cultural activities. They showcase leadership boards and plan upcoming programs for the 2026-2027 year.",
    "logo": "/ig/clubs/bsa.uw.jpg",
    "last_event": "2026-11-26",
    "fields": []
@@ -712,10 +713,10 @@
    "instagram": "https://www.instagram.com/kesem_uw/",
    "website": "https://linktr.ee/uwashington",
    "category": "Service",
-   "about": "Student group supporting children impacted by parental cancer via camps and fundraising.",
-   "description": "Kesem UW raises funds and awareness for free summer camps that support children whose parents have cancer. Members host events such as pie sales and campus gatherings to meet fundraising goals.",
+   "about": "Supports children affected by parental cancer through camps and peer aid.",
+   "description": "Kesem UW runs free summer camps and year‑round peer support for kids whose parents have cancer. The club raises funds through events like pie sales and alumni volleyball tournaments.",
    "logo": "/ig/clubs/kesem_uw.jpg",
-   "last_event": "2026-12-05",
+   "last_event": "2026-12-06",
    "fields": []
   },
   {
@@ -724,13 +725,11 @@
    "instagram": "https://www.instagram.com/uwcareercenter/",
    "website": "http://linktr.ee/uwcic",
    "category": "Service",
-   "about": "Provides career resources, coaching, headshots, and interview spaces for UW students.",
-   "description": "The UW Career & Internship Center supports undergrad and graduate students with free headshot booths, private interview rooms, and personalized career coaching. It shares alumni success stories and highlights resources for various majors.",
+   "about": "Career counseling, internship guidance, and free professional attire resources.",
+   "description": "The UW Career & Internship Center helps students with career counseling, internship searches, and professional development. Their Husky Career Closet offers gently-used workplace clothing, and they share alumni advice on building extracurricular experience.",
    "logo": "/ig/clubs/uwcareercenter.jpg",
    "last_event": "2026-11-27",
-   "fields": [
-    "Business"
-   ]
+   "fields": []
   },
   {
    "name": "Case Club at The University of Washington",
@@ -1646,7 +1645,7 @@
    "website": "https://sites.google.com/a/uw.edu/uwspike/",
    "category": "Sports",
    "about": "Student club for playing roundnet (spikeball) on campus.",
-   "description": "The Husky Roundnet Club meets weekly for casual spikeball games at Denny Field. Anyone can drop by on Wednesdays at 5 pm or Sundays at 2 pm for a fun, inclusive pickup session. Bring a costume for themed games or just enjoy the sport.",
+   "description": "The Husky Roundnet Club meets at Denny Field for weekly pick‑up games of spikeball. Everyone is welcome to join the Wednesday and Sunday sessions.",
    "logo": "/ig/clubs/huskyroundnetclub.jpg",
    "last_event": "2026-11-14",
    "fields": []
@@ -2246,13 +2245,27 @@
    ]
   },
   {
+   "name": "Muslim in Business at the University of Washington",
+   "handle": "uw.mib",
+   "instagram": "https://www.instagram.com/uw.mib/",
+   "website": "https://docs.google.com/forms/d/e/1FAIpQLSf_e1qPm907RlGYr-3lcMXENAkRvp9PWG-YooY8KMa2BaIPOw/viewform?usp=publish-editor",
+   "category": "Business",
+   "about": "Community for Muslim students interested in business.",
+   "description": "Muslim in Business creates a welcoming space for Muslim students interested in business topics. Events include halal investing workshops, free food, and information about campus prayer spaces.",
+   "logo": "/ig/clubs/uw.mib.jpg",
+   "last_event": "2026-12-09",
+   "fields": [
+    "Business"
+   ]
+  },
+  {
    "name": "Muslim Students Association at the University of Washington",
    "handle": "msauw",
    "instagram": "https://www.instagram.com/msauw/",
    "website": "https://linktr.ee/msauw",
    "category": "Faith & Spirituality",
-   "about": "Muslim Student Association building community through worship, cultural events, and service.",
-   "description": "MSA UW brings Muslim students together for worship, cultural programming, and community service. Events include a dawah table with free refreshments, game nights, and leadership roles for sisters.",
+   "about": "Muslim Student Association building community and offering events.",
+   "description": "MSA UW is the Muslim Student Association that connects students through worship, community groups, and social events like game nights and dawah tables with free treats.",
    "logo": "/ig/clubs/msauw.jpg",
    "discord": "https://discord.gg/wb56SYhaF6",
    "discord_server": "MSA UW Seattle",
@@ -2346,8 +2359,8 @@
    "instagram": "https://www.instagram.com/uwknights/",
    "website": "https://forms.gle/RNYziT7ZHn9mXSieA",
    "category": "Greek Life",
-   "about": "Brotherhood focused on unity, service, leadership, and community involvement.",
-   "description": "Omega Delta Phi’s Lambda Chapter at UW emphasizes unity, honesty, integrity, and leadership while honoring its legacy. The fraternity hosts tailgate events, veterans‑day recognitions, and community service activities.",
+   "about": "Brotherhood emphasizing unity, leadership, integrity, and community service.",
+   "description": "Omega Delta Phi’s Lambda Chapter at UW fosters a brotherhood built on unity, honesty, integrity, and leadership. The fraternity emphasizes service to the community and hosts social events like tailgate gatherings for game days.",
    "logo": "/ig/clubs/uwknights.jpg",
    "last_event": "2027-04-18",
    "fields": []
@@ -2456,8 +2469,8 @@
    "instagram": "https://www.instagram.com/uwpersiancircle/",
    "website": "https://linktr.ee/uwpersiancircle",
    "category": "Cultural",
-   "about": "Persian community fostering cultural, social, and academic connections.",
-   "description": "UW Persian Circle hosts potluck Yalda nights, healthcare panels, and cultural festivals, bringing together students to celebrate Persian heritage. It offers a vibrant space for socializing and learning.",
+   "about": "Social hub celebrating Persian culture with events, food, and community.",
+   "description": "The UW Persian Circle creates a vibrant Persian community with fundraisers, potluck gatherings, and cultural celebrations like Shab-e Yalda. Members share food, music, and traditions while thanking local sponsors.",
    "logo": "/ig/clubs/uwpersiancircle.jpg",
    "last_event": "2026-12-08",
    "fields": []
@@ -2964,10 +2977,10 @@
    "instagram": "https://www.instagram.com/uwstagenotes/",
    "website": "https://docs.google.com/forms/d/e/1FAIpQLSclG8QvkMxJ6s2xlKxYjd3Fp-wQCt6Py8aKr8Mag7KoF_BIHQ/viewform",
    "category": "Arts",
-   "about": "Student‑run musical theatre club producing shows on campus.",
-   "description": "UW Stage Notes brings students together to create and perform musical theatre productions. It's the university's first and only club of its kind, offering opportunities to act, direct, design, and build a production team.",
+   "about": "Student-run musical theatre club offering productions, workshops, and creative events.",
+   "description": "UW Stage Notes is the campus’s first student-run musical theatre club, producing shows such as Rocky Horror and offering behind-the-scenes opportunities. They host production team applications and fun arts-and-crafts events for members.",
    "logo": "/ig/clubs/uwstagenotes.jpg",
-   "last_event": "2026-12-04",
+   "last_event": "2026-12-05",
    "fields": [
     "Arts & Humanities"
    ]
@@ -3017,9 +3030,9 @@
    "handle": "scphuw",
    "instagram": "https://www.instagram.com/scphuw/",
    "website": "https://linktr.ee/uwscph",
-   "category": "Service",
-   "about": "Provide academic and professional support for students of color in public health.",
-   "description": "Students of Color for Public Health offers academic, professional, and social support for students of color interested in public health. They host study sessions, panels, and collaborative events.",
+   "category": "Academic",
+   "about": "Provides support for students of color in public health.",
+   "description": "Students of Color for Public Health supports UW students of color pursuing public health with academic resources, panels, and study groups. They host events on immigrant health and collaborative study sessions.",
    "logo": "/ig/clubs/scphuw.jpg",
    "last_event": "2026-12-02",
    "fields": [

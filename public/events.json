@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:24",
+ "updated": "2026-12-05T07:18",
  "events": [
   {
    "id": "DflMTR1N-An-0",
@@ -555,16 +555,23 @@
    "url": "https://www.instagram.com/p/DgQxS-kSOVa/",
    "source": "instagram",
    "description": "Just one week until our annual Rocky Horror Picture Show Shadowcast production! Tickets are at the door only, and doors open at 7PM. Stay tuned for cast/crew announcements!",
-   "image": null,
+   "image": "/ig/posts/Dgi738nEvyu.jpg",
    "likes": null,
    "comments": null,
    "post_counts": {
     "DgQxS-kSOVa": [
      null,
      null
+    ],
+    "Dgi738nEvyu": [
+     null,
+     null
     ]
    },
-   "posts": 1
+   "posts": 2,
+   "aliases": [
+    "Dgi738nEvyu-0"
+   ]
   },
   {
    "id": "DgYSwh0yS_J-2",
@@ -761,6 +768,33 @@
    "comments": null,
    "post_counts": {
     "Dgf-bxmElW0": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dgg_rAkx1bZ-0",
+   "title": "Alumni Volleyball Tournament",
+   "type": "Game night",
+   "host": "Kesem at The University of Washington (@kesem_uw)",
+   "where": "UW IMA Volleyball Court C",
+   "pos": [
+    47.65374,
+    -122.30123
+   ],
+   "date": "2026-12-06",
+   "start": "09:00",
+   "end": "13:00",
+   "url": "https://www.instagram.com/p/Dgg_rAkx1bZ/",
+   "source": "instagram",
+   "description": "CALLING ALL KESEM ALUMNI!! 🐛💚🏐\n\nJoin us this Sunday for our Alumni Volleyball Tournament! Come reconnect with old camp friends, meet our current Kesem members, and enjoy some friendly competition!\n\n📅 Sunday, December 6th ⏰ 9 AM - 1 PM 📍 UW IMA Volleyball Court C 💸 $15 IMA entry fee, $5 non-alumni buy in\n🔗 Link to RSVP: https://docs.google.com/forms/d/e/1FAIpQLSeAhs5Jfw2PR-LU3sM3m6iYnwVzp5xmS1khiKFVg5FYOMFCvw/viewform?usp=dialog\n\nWhether you’re coming to play or cheer everyone on, we can’t wait to see our Kesem family back together again! 💙💚",
+   "image": "/ig/posts/Dgg_rAkx1bZ.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgg_rAkx1bZ": [
      null,
      null
     ]
@@ -1491,6 +1525,30 @@
    "posts": 1
   },
   {
+   "id": "Dgiw5RzPMmp-0",
+   "title": "UW GTA Greek Community Meeting",
+   "type": "Club",
+   "host": "Greeks Take Action (@greekstakeactionuw)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-08",
+   "start": "17:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/Dgiw5RzPMmp/",
+   "source": "instagram",
+   "description": "Follow the link in our bio to submit any and all questions for our upcoming UW GTA Greek Community Meeting with none other than UW’s very own Dr. Nicole McNichols! We could not be more excited to meet with everyone’s favorite professor and talk about relationships, sexual safety, and anything on our community’s minds.",
+   "image": "/ig/posts/Dgiw5RzPMmp.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgiw5RzPMmp": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Dgiq0bOBRY7-0",
    "title": "K-Pop Club Study Night",
    "type": "Study",
@@ -1569,9 +1627,13 @@
     "DgWBqYTAa6u": [
      null,
      null
+    ],
+    "DggpSZkhdF_": [
+     null,
+     null
     ]
    },
-   "posts": 1
+   "posts": 2
   },
   {
    "id": "DgDRMvbPSEx-0",
@@ -1800,6 +1862,37 @@
     ]
    },
    "posts": 1
+  },
+  {
+   "id": "DgipzxvSmh8-0",
+   "title": "Halal Investing Workshop",
+   "type": "Food",
+   "host": "Muslim in Business at the University of Washington (@uw.mib)",
+   "where": "Paccar 393",
+   "pos": [
+    47.65909,
+    -122.30867
+   ],
+   "date": "2026-12-09",
+   "start": "18:00",
+   "end": "19:00",
+   "url": "https://www.instagram.com/p/DgipzxvSmh8/",
+   "source": "instagram",
+   "description": "Learn how to invest your money in a halal way on December 9th in Paccar 393 at 6PM!!! 💵💜📈\n\nAll majors welcome, free food and pizza! 🍕",
+   "image": "/ig/posts/DgipzxvSmh8.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgipzxvSmh8": [
+     null,
+     null
+    ],
+    "DgiY_Pyxt9H": [
+     null,
+     null
+    ]
+   },
+   "posts": 2
   },
   {
    "id": "hl-375057",
@@ -2543,7 +2636,7 @@
    "url": "https://www.instagram.com/p/DgYg1J1ytR3/",
    "source": "instagram",
    "description": "Take a break from studying for finals and enjoy yummy pastries, coffee, and live fusion and jazz music from @uwunplugged, Hot Rod, and @clockd.inn ! We’re collaborating with the UW Food Pantry, so please bring a non-perishable/shelf stable food donation or donate directly to the Pantry Via a QR code that will be presented the day of the event.",
-   "image": "/ig/posts/DgYg1J1ytR3.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
