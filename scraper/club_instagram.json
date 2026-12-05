@@ -3684,6 +3684,11 @@
   "from": null,
   "checked": "2026-10-24"
  },
+ "Off Leash News": {
+  "handle": "offleashnews",
+  "from": "website-checked",
+  "checked": "2026-12-05"
+ },
  "Office of Fraternity and Sorority Life": {
   "handle": "uwgreeklife",
   "from": "manual",

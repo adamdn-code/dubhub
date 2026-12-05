@@ -408,10 +408,12 @@
   "checked": "2026-12-04"
  },
  "Kappa Lambda Chapter of Phi Beta Sigma Fraternity, Inc.": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW Black Student Union (@uwseattlebsu)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-05"
  },
  "KHB": {
   "status": "new",

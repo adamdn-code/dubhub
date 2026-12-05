@@ -1,25 +1,6 @@
 {
- "updated": "2026-12-04T16:50",
+ "updated": "2026-12-05T00:04",
  "events": [
-  {
-   "id": "lm-evt-ggFNBZhKERghTWh",
-   "title": "Brother's Roblox Horror Night",
-   "type": "Club",
-   "host": "MSA UW (@msauw)",
-   "where": "Islamic House at the UW",
-   "pos": [
-    47.66262,
-    -122.30471
-   ],
-   "date": "2026-12-04",
-   "start": "19:00",
-   "end": "21:00",
-   "url": "https://luma.com/y7esm67f",
-   "source": "luma",
-   "description": "Must RVSP for Daves. \nMake sure to bring your own computer. \nExcited to see everyone there!",
-   "image": "https://images.lumacdn.com/uploads/ek/4f350e48-291d-46c3-9a75-ad71d473f839.png",
-   "rsvps": null
-  },
   {
    "id": "lm-evt-gVayyqDlZwQg6yl",
    "title": "WiB End-of-Year Happy Hour",
@@ -56,7 +37,7 @@
    "source": "luma",
    "description": "Join Pack Ventures founders, LPs, and friends of the fund for a festive winter market social at UW! Come by for a relaxed afternoon of winter market activities, good company, live music, tasty food, and drinks.\nBring the whole family and enjoy activities for all ages. \n\nWhether you’re catching up with familiar faces or meeting someone new, there’ll be plenty of time to mingle and soak up the winter market atmosphere.\nWe are happy to partner with the UW Alumni Association on the event venue!\nLocation: University of Washington Club - 4020 E Stevens Way NE, Seattle, WA 98195\nParking: Padelford Garage or Central Garage have self paid parking.",
    "image": "https://images.lumacdn.com/uploads/qh/a5a99a77-45c9-4cc5-8ce8-548edb42f74c.png",
-   "rsvps": 43
+   "rsvps": 46
   }
  ]
 }

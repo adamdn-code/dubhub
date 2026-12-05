@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:53",
+ "updated": "2026-12-05T00:02",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -119,14 +119,6 @@
    "category": "Faith & Spirituality",
    "about": "To promote the faith of Christianity among young adults by encouraging the members to meditate on the word of God and…",
    "description": "To promote the faith of Christianity among young adults by encouraging the members to meditate on the word of God and have fellowship in Christ.",
-   "logo": null
-  },
-  {
-   "name": "Advanced Robotics at the University of Washington",
-   "website": "https://www.aruw.org",
-   "category": "Engineering",
-   "about": "We do not accept applications from this website (HuskyLink).",
-   "description": "We do not accept applications from this website (HuskyLink). For inquiries or to apply, please visit aruw.org.\nARUW is a competitive robotics team of over 70 students designing, building, and programming robots for the RoboMaster competition.",
    "logo": null
   },
   {
@@ -2506,14 +2498,6 @@
    "logo": null
   },
   {
-   "name": "Design, Build, Fly at the University of Washington",
-   "website": "https://dbfuw.com",
-   "category": "Engineering",
-   "about": "To design, construct, and fly a remote controlled aircraft at an annual AIAA competition and educate our members to be…",
-   "description": "To design, construct, and fly a remote controlled aircraft at an annual AIAA competition and educate our members to be better engineers",
-   "logo": null
-  },
-  {
    "name": "Developpe Dance Club",
    "website": "https://huskylink.washington.edu/developpedanceclub/",
    "category": "Arts",
@@ -2818,14 +2802,6 @@
    "logo": null
   },
   {
-   "name": "ETruck",
-   "website": "https://etruck.webflow.io/",
-   "category": "Engineering",
-   "about": "Our goal is to convert a class 7 diesel truck into a batterypowered electric truck.",
-   "description": "Our goal is to convert a class 7 diesel truck into a batterypowered electric truck.",
-   "logo": null
-  },
-  {
    "name": "Evans Student Organization",
    "website": "http://evans.uw.edu/myevans/students/sigs/eso/evansschoolstudentorganization",
    "category": "Academic",
@@ -3023,14 +2999,6 @@
    "category": "Social",
    "about": "Our aim is to create a support group for students at UW who have been justiceimpacted.",
    "description": "Our aim is to create a support group for students at UW who have been justiceimpacted. It will be a place where students can lean on one another, and share resources.",
-   "logo": null
-  },
-  {
-   "name": "Formula Motorsports",
-   "website": "http://uwformula.com/",
-   "category": "Engineering",
-   "about": "At Formula Motorsports, we design, build, and compete an electric formulastyle racecar as part of the Formula SAE…",
-   "description": "At Formula Motorsports, we design, build, and compete an electric formulastyle racecar as part of the Formula SAE competition. Our team is composed of students from every department seeking to learn and grow in a fast pace environment.",
    "logo": null
   },
   {
@@ -3746,14 +3714,6 @@
    "logo": null
   },
   {
-   "name": "Human Powered Submarine Team",
-   "website": "http://uwhps.com",
-   "category": "Engineering",
-   "about": "HPS is an engineering RSO that designs, builds, and races human powered submarines.",
-   "description": "HPS is an engineering RSO that designs, builds, and races human powered submarines. Every year we compete against teams from around the world in the International Submarine Races.",
-   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_618527_HPSLOGOFINALsvg_bf1173d5-e864-45b1-9c76-73c5d87d1099_101420337.jpeg"
-  },
-  {
    "name": "Humans vs. Zombies Tag",
    "website": "https://www.uwhvzt.com/",
    "category": "Sports",
@@ -3914,14 +3874,6 @@
    "logo": null
   },
   {
-   "name": "Husky Flying Club",
-   "website": "https://discord.gg/CeXBGZyVRm",
-   "category": "Sports",
-   "about": "To promote and assist future and current aviation enthusiasts through education and experience.",
-   "description": "To promote and assist future and current aviation enthusiasts through education and experience.",
-   "logo": null
-  },
-  {
    "name": "Husky Free and Open Source Software and Linux users group",
    "website": "https://huskyfoss.github.io",
    "category": "Engineering",
@@ -4042,14 +3994,6 @@
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_648223_2_691b510a-7b70-4ae6-ae58-7fd4e10a942a_102813369.png"
   },
   {
-   "name": "Husky Robotics Team",
-   "website": "https://huskyrobotics.me",
-   "category": "Engineering",
-   "about": "Husky Robotics Team designs and builds robots to compete in the Rover Challenge Series, including URC and CIRC.",
-   "description": "Husky Robotics Team designs and builds robots to compete in the Rover Challenge Series, including URC and CIRC.\nMore info at https://uwrobots.org\n[NOTE: WE DO NOT ACCEPT APPLICATIONS FROM THIS PAGE. APPLY ONLINE AT OUR WEBSITE LISTED ABOVE.]",
-   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_603545_Husky_Logo_White_Outline_3c16a1b5-2855-420a-849c-a5b4cb7eaaa6_104151429.png"
-  },
-  {
    "name": "Husky Roundnet Club",
    "website": "https://www.instagram.com/huskyroundnetclub/",
    "category": "Sports",
@@ -4087,14 +4031,6 @@
    "category": "Business",
    "about": "Husky Sales Club is a registered student organization at the University of Washington that connects prospective…",
    "description": "Husky Sales Club is a registered student organization at the University of Washington that connects prospective students with various companies & potential employers. Our mission is to connect exceptional students with exceptional business leaders.",
-   "logo": null
-  },
-  {
-   "name": "Husky Satellite Lab",
-   "website": "https://huskysat.org",
-   "category": "Engineering",
-   "about": "Our mission is to foster interdisciplinary student participation in space systems research, inspire and train future…",
-   "description": "Our mission is to foster interdisciplinary student participation in space systems research, inspire and train future space scientists and engineers, and advance spacecraft capabilities at the University of Washington.",
    "logo": null
   },
   {
@@ -5882,6 +5818,14 @@
    "logo": null
   },
   {
+   "name": "Off Leash News",
+   "website": "https://www.offleashnews.com/",
+   "category": "Social",
+   "about": "Off Leash News is the only University of Washington satire publication, providing news, articles, opinions, and…",
+   "description": "Off Leash News is the only University of Washington satire publication, providing news, articles, opinions, and more--all with absolutely zero bounds. It was founded on the belief that this University takes itself too seriously. The writers and artists of this club hope that it can be passed down for student enjoyment for many years to come, and ultimately make this whole school just a little funnier.​",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_603379_Offleash_Logo_circle_copy_3cf677ee-bae7-43bb-abb1-9b7e4ac7d0a2_113164054.png"
+  },
+  {
    "name": "Office of Fraternity and Sorority Life",
    "website": "https://www.washington.edu/ofsl/",
    "category": "Greek Life",
@@ -6590,7 +6534,7 @@
    "website": "https://huskylink.washington.edu/psychatuw/",
    "category": "Academic",
    "about": "Psych at UW is a student-led organization dedicated to building an inclusive and diverse community, and enriching the…",
-   "description": "Psych at UW is a student-led organization dedicated to building an inclusive and diverse community, and enriching the academic journeys of interested, prospective, and current psychology students at the University of Washington.",
+   "description": "Psych at UW is a student-led organization dedicated to building an inclusive and diverse community, and enriching the academic journeys of interested, prospective, and current psychology students at the University of Washington. To stay up to date on future events and announcements, visit our linktree: https://linktr.ee/psychatuw",
    "logo": null
   },
   {
@@ -7106,14 +7050,6 @@
    "logo": null
   },
   {
-   "name": "SEDS @ UW Seattle",
-   "website": "https://sites.uw.edu/seds/",
-   "category": "Engineering",
-   "about": "SEDS believes in a spacefaring civilization and that focusing the enthusiasm of students is the key to humankind’s…",
-   "description": "SEDS believes in a spacefaring civilization and that focusing the enthusiasm of students is the key to humankind’s future in space.",
-   "logo": null
-  },
-  {
    "name": "Sekai Beyond 彼世界",
    "website": "https://huskylink.washington.edu/sekaibeyond/",
    "category": "Social",
@@ -7298,14 +7234,6 @@
    "logo": null
   },
   {
-   "name": "Society for Advanced Rocket Propulsion",
-   "website": "https://www.sarpuw.com",
-   "category": "Engineering",
-   "about": "SARP’s mission is to provide students at the University of Washington the opportunity to expand beyond their classroom…",
-   "description": "SARP’s mission is to provide students at the University of Washington the opportunity to expand beyond their classroom learning by designing and building a high powered rocket and develop technical and professional skills.",
-   "logo": null
-  },
-  {
    "name": "Society for continual humanities open lectures and accompanying reading",
    "website": "https://huskylink.washington.edu/scholar/",
    "category": "Academic",
@@ -7447,14 +7375,6 @@
    "category": "Engineering",
    "about": "The Solar Decathlon is a Department of Energy competition to design and build highperformance, low carbon buildings…",
    "description": "The Solar Decathlon is a Department of Energy competition to design and build highperformance, low carbon buildings that mitigate climate change, and improve quality of life based on affordability, resilience and energy efficiency.",
-   "logo": null
-  },
-  {
-   "name": "Solar Vehicle Team at University of Washington",
-   "website": "https://www.svtuw.com/",
-   "category": "Engineering",
-   "about": "The Solar Vehicle Team designs, builds, and races solarpowered cars in national competitions each summer.",
-   "description": "The Solar Vehicle Team designs, builds, and races solarpowered cars in national competitions each summer. We welcome students from all majors, with applications opening every Fall and Spring.",
    "logo": null
   },
   {
@@ -9013,16 +8933,8 @@
    "name": "Washington Student Association UW Chapter",
    "website": "http://wastudents.org",
    "category": "Service",
-   "about": "The Washington Student Association advocates for students in Washington state to the state legislature in Olympia.",
-   "description": "The Washington Student Association advocates for students in Washington state to the state legislature in Olympia. Some historic victories include the creation of the Washington College Grant, large expansions of voting rights, and tuition freezes.",
-   "logo": null
-  },
-  {
-   "name": "Washington Superbike",
-   "website": "https://sites.uw.edu/superbke/",
-   "category": "Engineering",
-   "about": "Washington Superbike is an engineering RSO with the ultimate goal to compete in the MotoStudent competition.",
-   "description": "Washington Superbike is an engineering RSO with the ultimate goal to compete in the MotoStudent competition. We offer opportunities in engineering design, research, manufacturing, business, marketing and personal growth in students.",
+   "about": "This RSO funds the Associated Students of the University of Washington's lobbying and advocacy efforts, amplifying…",
+   "description": "This RSO funds the Associated Students of the University of Washington's lobbying and advocacy efforts, amplifying student voices to elected officials.",
    "logo": null
   },
   {
@@ -9452,57 +9364,6 @@
  ],
  "events": [
   {
-   "id": "hl-375552",
-   "title": "EOQ Seattle Public Library Study Date",
-   "type": "Hangout",
-   "host": "The Women's Network at UW",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-04",
-   "start": "12:15",
-   "end": "15:00",
-   "url": "https://huskylink.washington.edu/thewomensnetwork/rsvp?id=375552",
-   "source": "huskylink",
-   "description": "Join The Women’s Network at UW for a Seattle Public Library Excursion & Study Date!\nTake a break from campus and join us for a fun Friday afternoon exploring one of Seattle's most iconic libraries. We'll start with a FREE guided tour of the Seattle Public Library, where we'll get to explore the building and see the famous Red Room.\nAfter the tour, we'll stop by Howdy Y'all Coffee to try some of their matcha (we've heard really good things!) before heading back to the library for a cozy group study date. With dead week coming up, it's the perfect opportunity to get some studying done, meet other TWN members, and enjoy a little change of scenery before finals.\nSpots are limited to 20, so be sure to sign up before they fill up.\nDec. 4, Friday\n⏰ 12:15pm-3 pm\nSeattle Public Library. Complete RSVP for transport/logistical details!\nThis event is NOT hosted, sponsored, or endorsed by The Seattle Public Library • Any views that are discussed in this meeting are not a reflection of The Seattle Public Library’s views",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_625995_TWN_EOQ_Social_December_2026_1_fc40705d-395e-4816-bbac-afdbf2773ace_1123234119.png",
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375437",
-   "title": "Chinese Translation Club Meeting",
-   "type": "Club",
-   "host": "Chinese Translation Club @ UW",
-   "where": "Gowen Hall",
-   "pos": [
-    47.65633,
-    -122.3077
-   ],
-   "date": "2026-12-04",
-   "start": "15:00",
-   "end": "16:00",
-   "url": "https://huskylink.washington.edu/chinesetranslationclub/rsvp?id=375437",
-   "source": "huskylink",
-   "description": "Meet at Fridays at 3pm in the Asian Languages & Literature Department Lounge (M218) of Gowen Hall. All are welcome!",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_625493_quillauchina2542574_1920jpg_97356529-b868-49c1-9194-fb50579f127b_1016184932.jpeg",
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375555",
-   "title": "Let's Talk: French",
-   "type": "Club",
-   "host": "The Foundation for International Understanding Through Students (FIUTS) Student Board",
-   "where": "Ethnic Cultural Center, Room 306",
-   "pos": null,
-   "date": "2026-12-04",
-   "start": "17:00",
-   "end": "18:00",
-   "url": "https://huskylink.washington.edu/fiutssb/rsvp?id=375555",
-   "source": "huskylink",
-   "description": "We’re holding our first ever Let’s Talk: French event on December 4th from 5-6 PM at the ECC in Room 306. We’ll be opening the floor for people who speak French, still learning, or want to learn to share culture, history, language, and connection through conversation and games.",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_641444_LTF_1_223367dc-da20-4b48-a502-4aa039af00f5_112412496.png",
-   "rsvps": 0
-  },
-  {
    "id": "hl-375468",
    "title": "Emerald City Card Show by WGA - UW Seattle",
    "type": "Club",
@@ -9737,6 +9598,25 @@
    "description": "Join us for a chill night of studying for finals! Snacks and drinks are provided, and upperclassmen will be there to help answer any questions about prerequisite classes, like Intro Bio, Gen Chem, OChem, Biochem, Physics, and more!",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_622074_APH_Logo_x_UW_e6872e8a-bef8-4fa5-8551-3e886b7801af_1124174650.png",
    "rsvps": 1
+  },
+  {
+   "id": "hl-375438",
+   "title": "Chinese Translation Club Meeting",
+   "type": "Club",
+   "host": "Chinese Translation Club @ UW",
+   "where": "Gowen Hall",
+   "pos": [
+    47.65633,
+    -122.3077
+   ],
+   "date": "2026-12-11",
+   "start": "15:00",
+   "end": "16:00",
+   "url": "https://huskylink.washington.edu/chinesetranslationclub/rsvp?id=375438",
+   "source": "huskylink",
+   "description": "Meet at Fridays at 3pm in the Asian Languages & Literature Department Lounge (M218) of Gowen Hall. All are welcome!",
+   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_625493_quillauchina2542574_1920jpg_97356529-b868-49c1-9194-fb50579f127b_1016184932.jpeg",
+   "rsvps": 0
   }
  ]
 }

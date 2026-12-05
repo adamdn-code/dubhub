@@ -348,7 +348,7 @@
 },
 "americansignlanguageclub": {
 "fields": [],
-"from": "American Sign Language Club at University of Washington|ASL club for learning and practicing American Sign Language."
+"from": "American Sign Language Club at University of Washington|Club practicing American Sign Language and hosting inclusive social events."
 },
 "americansocietyformicrobiology": {
 "fields": [
@@ -2208,7 +2208,7 @@
 "fields": [
 "Health"
 ],
-"from": "Global Medical and Dental Brigades UW Chapter|Organizes sustainable medical and dental volunteer trips abroad."
+"from": "Global Medical and Dental Brigades UW Chapter|Student group providing sustainable medical and dental volunteering abroad."
 },
 "globalmedicalmissionsalliance": {
 "fields": [
@@ -2587,7 +2587,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "Husky Flying Club|Student club exploring aviation and aerospace engineering."
+"from": "Husky Flying Club|Student club exploring aviation, aircraft design, and flight experiences."
 },
 "huskyfreeandopensourcesoftwareandlinuxusersgroup": {
 "fields": [
@@ -2767,7 +2767,7 @@
 },
 "huskywintersports": {
 "fields": [],
-"from": "Husky Winter Sports|Teaches skiing, snowboarding, and other winter sports to UW students."
+"from": "Husky Winter Sports|Club offering skiing, snowboarding lessons and winter sport activities for students."
 },
 "huskywrestlingclub": {
 "fields": [],
@@ -2878,7 +2878,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Informatics Undergraduate Association at the University of Washington|The Informatics Undergraduate Association was founded by Informatics majors for Informatics majors."
+"from": "Informatics Undergraduate Association at the University of Washington|Informatics student association sharing resources, events, and community support."
 },
 "informationconsultinggroup": {
 "fields": [
@@ -3178,7 +3178,7 @@
 },
 "kpopclub": {
 "fields": [],
-"from": "Kpop Club @ UW|Campus club for K‑pop fans hosting events and sharing music."
+"from": "Kpop Club @ UW|Campus club celebrating K‑pop music, fan events, and community gatherings."
 },
 "kungfuslashtaichiclub": {
 "fields": [],
@@ -5967,7 +5967,7 @@
 },
 "washingtonmensgymnastics": {
 "fields": [],
-"from": "Washington Men’s Gymnastics|University of Washington men's gymnastics team"
+"from": "Washington Men’s Gymnastics|University men’s gymnastics team competing at the varsity level, self‑funded."
 },
 "washingtonmensultimatefrisbee": {
 "fields": [],
@@ -6409,12 +6409,19 @@
 },
 "alphaomicronof": {
 "fields": [],
-"from": "Alpha Omicron Chapter of ΔΣΘ|A historic Black sorority chapter fostering sisterhood and service."
+"from": "Alpha Omicron Chapter of ΔΣΘ|Historic Black sorority chapter fostering sisterhood, leadership, and service."
 },
 "ccm": {
 "fields": [
 "Health"
 ],
 "from": "University of Washington CCM|Improving community health through service and education."
+},
+"uwashingtonformulamotorsports": {
+"fields": [
+"Engineering",
+"Computing & Math"
+],
+"from": "UWashington Formula Motorsports|Student Formula SAE team designing, building, and racing a formula car."
 }
 }

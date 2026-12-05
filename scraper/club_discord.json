@@ -136,7 +136,7 @@
  "@aicheuw": {
   "invite": null,
   "from": null,
-  "checked": "2026-11-27"
+  "checked": "2026-12-05"
  },
  "AIESEC in Seattle": {
   "invite": null,
@@ -4101,6 +4101,11 @@
   "from": null,
   "checked": "2026-12-02"
  },
+ "Off Leash News": {
+  "invite": null,
+  "from": null,
+  "checked": "2026-12-05"
+ },
  "Office of Fraternity and Sorority Life": {
   "invite": null,
   "from": null,
@@ -6112,12 +6117,17 @@
  "@uwgwssrso": {
   "invite": null,
   "from": null,
-  "checked": "2026-11-27"
+  "checked": "2026-12-05"
  },
  "@uwhcdesa": {
   "invite": null,
   "from": null,
-  "checked": "2026-11-27"
+  "checked": "2026-12-05"
+ },
+ "@uwistartuplab": {
+  "invite": null,
+  "from": null,
+  "checked": "2026-12-05"
  },
  "@uwkendama": {
   "invite": null,
