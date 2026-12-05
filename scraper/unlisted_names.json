@@ -368,10 +368,12 @@
   "checked": "2026-12-02"
  },
  "Husky SafeT": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW Husky Gaming Nation (@hgnuw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-04"
  },
  "HWSC": {
   "status": "none",

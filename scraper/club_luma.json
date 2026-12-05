@@ -39,7 +39,8 @@
    "name": "iStartup Lab",
    "slug": null,
    "found": [
-    "events near UW"
+    "events near UW",
+    "linked by iStartup Lab (@uwistartuplab)"
    ],
    "status": "maybe",
    "club": null,
@@ -358,6 +359,26 @@
    "start": "2026-12-05",
    "by": [
     "MSA UW (@msauw)"
+   ]
+  },
+  "yg98vjci": {
+   "kind": "event",
+   "event": "evt-HAAF6G4N5BGvo0X",
+   "calendar": "cal-r2NHx9ZOMIHRoKz",
+   "personal": false,
+   "start": "2026-11-19",
+   "by": [
+    "iStartup Lab (@uwistartuplab)"
+   ]
+  },
+  "3v57fq3o": {
+   "kind": "event",
+   "event": "evt-n7rionu6WzsCTYr",
+   "calendar": "cal-r2NHx9ZOMIHRoKz",
+   "personal": false,
+   "start": "2026-12-03",
+   "by": [
+    "iStartup Lab (@uwistartuplab)"
    ]
   }
  }
