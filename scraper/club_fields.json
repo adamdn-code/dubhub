@@ -469,7 +469,7 @@
 },
 "arabstudentassociation": {
 "fields": [],
-"from": "Arab Student Association at The University of Washington|Arab student community sharing culture, games, and socials."
+"from": "Arab Student Association at The University of Washington|Arab Student Association links Arab students through cultural events and social gatherings."
 },
 "arabiclanguageandcultureassociation": {
 "fields": [],
@@ -1939,7 +1939,7 @@
 "fields": [
 "Health"
 ],
-"from": "Filipinx Association for Health Careers|Filipinx student group supporting health‑career pathways and community service."
+"from": "Filipinx Association for Health Careers|FAHC connects Filipinx students interested in health careers through networking and service."
 },
 "filmclub": {
 "fields": [
@@ -2394,8 +2394,10 @@
 "from": "Hedge Fund Group at University of Washington|The purpose of our organization is to introduce students to alternative investment industries by providing a series of…"
 },
 "hercampus": {
-"fields": [],
-"from": "Her Campus UW Chapter|The purpose of this organization is to provide students with a comfortable and inspiring community of peers as well as…"
+"fields": [
+"Arts & Humanities"
+],
+"from": "Her Campus UW Chapter|✎  Official account of @hercampus at the University of Washington💜💛 "
 },
 "hilleljewishcenterforcampuslife": {
 "fields": [],
@@ -4249,9 +4251,10 @@
 },
 "prephysicianscientistclub": {
 "fields": [
-"Health"
+"Health",
+"Sciences"
 ],
-"from": "PrePhysician Scientist Club at UW|The PrePhysician Scientist Club at UW promotes the career development of UW students interested in"
+"from": "PrePhysician Scientist Club at UW|Pre‑physician club offering workshops and networking for future medical researchers."
 },
 "preveterinarysociety": {
 "fields": [
@@ -5965,7 +5968,7 @@
 },
 "washingtonmensgymnastics": {
 "fields": [],
-"from": "Washington Men’s Gymnastics|University men’s gymnastics team competing at the varsity level, self‑funded."
+"from": "Washington Men’s Gymnastics|UW men's gymnastics team competing at the varsity level."
 },
 "washingtonmensultimatefrisbee": {
 "fields": [],

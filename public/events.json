@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:37",
+ "updated": "2026-12-06T13:32",
  "events": [
   {
    "id": "Dgg_rAkx1bZ-0",
@@ -311,6 +311,33 @@
    "posts": 1
   },
   {
+   "id": "DgnsgXLSU9H-0",
+   "title": "ASA Chai Raiser",
+   "type": "Food",
+   "host": "Arab Student Association (@asa.uw)",
+   "where": "Red Square",
+   "pos": [
+    47.65603,
+    -122.30944
+   ],
+   "date": "2026-12-07",
+   "start": "11:30",
+   "end": "15:00",
+   "url": "https://www.instagram.com/p/DgnsgXLSU9H/",
+   "source": "instagram",
+   "description": "Hey everyone! Be sure to stop by Red Square this week Monday & Wednesday from 11:30-3 to get a warm cup of chai & support the ASA!",
+   "image": "/ig/posts/DgnsgXLSU9H.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgnsgXLSU9H": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgjQKNvktCn-0",
    "title": "IUGA Survival Kit",
    "type": "Club",
@@ -382,6 +409,33 @@
    "comments": null,
    "post_counts": {
     "DglXAvqPYCh": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgjFpbWB8aT-0",
+   "title": "Her Campus General Meeting",
+   "type": "Club",
+   "host": "Her Campus | UW (@uwhercampus)",
+   "where": "Savery Hall 166",
+   "pos": [
+    47.65712,
+    -122.30842
+   ],
+   "date": "2026-12-07",
+   "start": "17:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgjFpbWB8aT/",
+   "source": "instagram",
+   "description": "PJ’s & TJ’s! Join us for our last general meeting of the fall quarter. Come in your comfy clothes and be ready for a movie and TJ’s snacks! \n\nWe hope to see you! Monday, December 7th 5pm in Savery Hall room 166.\n\n#hercampus #uwhercampus #universityofwashington #collegelife",
+   "image": "/ig/posts/DgjFpbWB8aT.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgjFpbWB8aT": [
      null,
      null
     ]
@@ -597,6 +651,33 @@
    "comments": null,
    "post_counts": {
     "DggFNqLB37A": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgjcFrUBJy_-0",
+   "title": "FAHC Study Session",
+   "type": "Study",
+   "host": "FAHC at UW (@fahcuw)",
+   "where": "HSEB 411",
+   "pos": [
+    47.65164,
+    -122.31052
+   ],
+   "date": "2026-12-07",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgjcFrUBJy_/",
+   "source": "instagram",
+   "description": "FINALS ARE COMING! 📄📚📌\n\nCome join us and study with other students. There will be food included!\n\nWe hope to see you all ❤️",
+   "image": "/ig/posts/DgjcFrUBJy_.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgjcFrUBJy_": [
      null,
      null
     ]
@@ -1164,6 +1245,33 @@
    "posts": 1
   },
   {
+   "id": "DgnsgXLSU9H-1",
+   "title": "ASA Chai Raiser",
+   "type": "Food",
+   "host": "Arab Student Association (@asa.uw)",
+   "where": "Red Square",
+   "pos": [
+    47.65603,
+    -122.30944
+   ],
+   "date": "2026-12-09",
+   "start": "11:30",
+   "end": "15:00",
+   "url": "https://www.instagram.com/p/DgnsgXLSU9H/",
+   "source": "instagram",
+   "description": "Hey everyone! Be sure to stop by Red Square this week Monday & Wednesday from 11:30-3 to get a warm cup of chai & support the ASA!",
+   "image": "/ig/posts/DgnsgXLSU9H.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgnsgXLSU9H": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Dgi7Q1KvYJq-0",
    "title": "UBC Care Kit Pickup",
    "type": "Hangout",
@@ -1493,6 +1601,33 @@
    "comments": null,
    "post_counts": {
     "Dgfyw9qmcUb": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DggRzX2T8KH-0",
+   "title": "PPSC Finals Destress",
+   "type": "Game night",
+   "host": "PrePhysician Scientist Club @ UW (@uwppsc)",
+   "where": "SAV 136",
+   "pos": [
+    47.65712,
+    -122.30842
+   ],
+   "date": "2026-12-09",
+   "start": "18:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/DggRzX2T8KH/",
+   "source": "instagram",
+   "description": "Take a break from finals stress with some fun Kahoot. Enjoy with good food and better company at our last meeting of the quarter! \nSAV 136 at 6:30PM on December 9th!",
+   "image": "/ig/posts/DggRzX2T8KH.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DggRzX2T8KH": [
      null,
      null
     ]

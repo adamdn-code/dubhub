@@ -456,10 +456,12 @@
   "checked": "2026-12-06"
  },
  "Leadership Without Borders": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Ethnic Cultural Center (ECC) (@uw_ecc)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-06"
  },
  "Let’s Talk": {
   "status": "new",

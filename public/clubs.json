@@ -280,10 +280,10 @@
    "instagram": "https://www.instagram.com/asa.uw/",
    "website": "https://linktr.ee/asauw",
    "category": "Cultural",
-   "about": "Arab student community sharing culture, games, and socials.",
-   "description": "The Arab Student Association creates a community for Arab students through game nights, cultural events, and social gatherings like sports viewings.",
+   "about": "Arab Student Association links Arab students through cultural events and social gatherings.",
+   "description": "The Arab Student Association brings together Arab students and allies through cultural gatherings and fun social events. Join them for chai afternoons, game nights with pizza, and other activities that celebrate community on campus.",
    "logo": "/ig/clubs/asa.uw.jpg",
-   "last_event": "2026-11-30",
+   "last_event": "2026-12-11",
    "fields": []
   },
   {
@@ -1216,9 +1216,9 @@
    "handle": "fahcuw",
    "instagram": "https://www.instagram.com/fahcuw/",
    "website": "https://linktr.ee/fahcuw",
-   "category": "Service",
-   "about": "Filipinx student group supporting health‑career pathways and community service.",
-   "description": "FAHC is the Filipinx Association for Health Careers, bringing together students interested in healthcare. They organize volunteer projects and community events to support health‑related initiatives.",
+   "category": "Academic",
+   "about": "FAHC connects Filipinx students interested in health careers through networking and service.",
+   "description": "FAHC offers Filipinx students interested in health careers a supportive space for networking, study sessions, and community service. Members can study together with food, volunteer at local charities, and celebrate together during seasonal gatherings.",
    "logo": "/ig/clubs/fahcuw.jpg",
    "last_event": "2026-12-12",
    "fields": [
@@ -1457,6 +1457,20 @@
    "last_event": "2026-12-03",
    "fields": [
     "Sciences"
+   ]
+  },
+  {
+   "name": "Her Campus UW Chapter",
+   "handle": "uwhercampus",
+   "instagram": "https://www.instagram.com/uwhercampus/",
+   "website": "https://linktr.ee/hercampusuw",
+   "category": "Social",
+   "about": "✎  Official account of @hercampus at the University of Washington💜💛 ",
+   "description": "✎  Official account of @hercampus at the University of Washington💜💛 \n✎  The #1 online magazine for college women!\n✎  Gold level chapter ✨",
+   "logo": "/ig/clubs/uwhercampus.jpg",
+   "last_event": "2026-12-07",
+   "fields": [
+    "Arts & Humanities"
    ]
   },
   {
@@ -2670,6 +2684,21 @@
    ]
   },
   {
+   "name": "PrePhysician Scientist Club at UW",
+   "handle": "uwppsc",
+   "instagram": "https://www.instagram.com/uwppsc/",
+   "website": "https://linktr.ee/uwppsc",
+   "category": "Academic",
+   "about": "Pre‑physician club offering workshops and networking for future medical researchers.",
+   "description": "The PrePhysician Scientist Club brings together students interested in medical research. They host fun events like Kahoot quizzes, hands‑on suture workshops, and resume sessions to help members prepare for research applications.",
+   "logo": "/ig/clubs/uwppsc.jpg",
+   "last_event": "2026-12-09",
+   "fields": [
+    "Health",
+    "Sciences"
+   ]
+  },
+  {
    "name": "PreVeterinary Society",
    "website": "http://prevetuw.weebly.com/",
    "category": "Academic",
@@ -3700,8 +3729,8 @@
    "instagram": "https://www.instagram.com/washingtonmensgymnastics/",
    "website": "http://wagives.org/organization/wmgf",
    "category": "Sports",
-   "about": "University men’s gymnastics team competing at the varsity level, self‑funded.",
-   "description": "Washington Men’s Gymnastics is a varsity team that trains year‑round and funds itself through donations and fundraising. The athletes balance academics and sport while welcoming new members and supporters.",
+   "about": "UW men's gymnastics team competing at the varsity level.",
+   "description": "The Washington Men’s Gymnastics Team represents UW in varsity gymnastics. The self‑funded program showcases athletes like freshman Connor Woller and sophomore Kelly Bateman as they train for the upcoming season. Fans can support the team through donations, especially on Giving Tuesday.",
    "logo": "/ig/clubs/washingtonmensgymnastics.jpg",
    "last_event": "2026-12-31",
    "fields": []
