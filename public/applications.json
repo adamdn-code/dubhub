@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:27",
+ "updated": "2026-12-06T06:36",
  "applications": [
   {
    "id": "DgYUNIZksef",
@@ -398,6 +398,18 @@
    "category": "Engineering"
   },
   {
+   "id": "Dga3X3oEswS",
+   "host": "UW Interfraternity Council (@uwifc)",
+   "for": "informal recruitment",
+   "kind": "Membership",
+   "deadline": null,
+   "link": "https://uwifc.com/join",
+   "post": "https://www.instagram.com/p/Dga3X3oEswS/",
+   "posted": "2026-12-01",
+   "logo": "/ig/clubs/uwifc.jpg",
+   "category": "Greek Life"
+  },
+  {
    "id": "DgfwPQTP4D0",
    "host": "ALPFA UW (@alpfauw)",
    "for": "Winter Quarter Subcommittees",
@@ -408,6 +420,18 @@
    "posted": "2026-12-03",
    "logo": "/ig/clubs/alpfauw.jpg",
    "category": "Business"
+  },
+  {
+   "id": "Dgk0g3jj6CA",
+   "host": "New Student and Transfer Programs (@uwnstp)",
+   "for": "Virtual Orientation Leaders and FIG Leaders",
+   "kind": "Officer & board",
+   "deadline": null,
+   "link": "https://nstp.uw.edu/apply",
+   "post": "https://www.instagram.com/p/Dgk0g3jj6CA/",
+   "posted": "2026-12-05",
+   "logo": "/ig/clubs/uwnstp.jpg",
+   "category": "Other"
   }
  ]
 }

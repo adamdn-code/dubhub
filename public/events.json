@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:30",
+ "updated": "2026-12-06T06:37",
  "events": [
   {
    "id": "Dgg_rAkx1bZ-0",
@@ -358,6 +358,30 @@
    "comments": null,
    "post_counts": {
     "DglPCCmmBcR": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DglXAvqPYCh-0",
+   "title": "Husky Geoguessr Meeting",
+   "type": "Club",
+   "host": "Husky Geoguessr Club! (@huskygeoguessr)",
+   "where": "Research Commons (Allen South Ground Floor, Red A)",
+   "pos": null,
+   "date": "2026-12-07",
+   "start": "16:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/DglXAvqPYCh/",
+   "source": "instagram",
+   "description": "Last meeting of the quarter! ☕ Hot cocoa, a lesson on road lines, and a battle royale. Monday 12/7 at 4:30 PM, Research Commons (Allen South Ground Floor, Red A). All are welcome!",
+   "image": "/ig/posts/DglXAvqPYCh.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DglXAvqPYCh": [
      null,
      null
     ]
@@ -1808,6 +1832,33 @@
    "comments": null,
    "post_counts": {
     "DgYW4HjEg2e": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dgb80HxRXpD-0",
+   "title": "Finals Study Session",
+   "type": "Study",
+   "host": "UW Physicists of Underrepresented GenderS (@uwpugs)",
+   "where": "PAC 9493",
+   "pos": [
+    47.57265,
+    -122.3579
+   ],
+   "date": "2026-12-10",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/Dgb80HxRXpD/",
+   "source": "instagram",
+   "description": "Hi everyone! If you find yourself needing a study space for finals prep during dead week, join us at our Finals Study Session next Thursday (December 10). We'll be around for a few hours and have free snacks, so come by anytime!",
+   "image": "/ig/posts/Dgb80HxRXpD.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgb80HxRXpD": [
      null,
      null
     ]

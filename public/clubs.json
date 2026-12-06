@@ -642,8 +642,8 @@
    "instagram": "https://www.instagram.com/uw_bioexplore/",
    "website": "https://linktr.ee/bioexploreuw",
    "category": "Engineering",
-   "about": "Club offering workshops, mentorship, and networking for bioengineering interests.",
-   "description": "BioExplore supports students interested in bioengineering through workshops, mentorship, lab tours, and career panels. Events include networking sessions with faculty and industry professionals.",
+   "about": "Club empowering students interested in bioengineering and related fields.",
+   "description": "BioExplore offers workshops, mentorship, lab tours, and career networking events for bioengineering students. Events feature panels with professionals and opportunities to connect with faculty and industry.",
    "logo": "/ig/clubs/uw_bioexplore.jpg",
    "last_event": "2026-11-30",
    "fields": [
@@ -1635,6 +1635,18 @@
    "fields": []
   },
   {
+   "name": "Husky Geoguessr Club",
+   "handle": "huskygeoguessr",
+   "instagram": "https://www.instagram.com/huskygeoguessr/",
+   "website": "https://discord.gg/er7Sw4Kdq",
+   "category": "Gaming",
+   "about": "Student club that plays Geoguessr together on campus.",
+   "description": "The Husky Geoguessr Club meets regularly for friendly competitions, from battle royales to themed lessons. All skill levels are welcome to join the GroupMe and play on campus.",
+   "logo": "/ig/clubs/huskygeoguessr.jpg",
+   "last_event": "2026-12-07",
+   "fields": []
+  },
+  {
    "name": "Husky Jam",
    "website": "https://discord.gg/zHYBrAkDz7",
    "category": "Arts",
@@ -1775,8 +1787,8 @@
    "instagram": "https://www.instagram.com/uw_icehockey/",
    "website": "https://www.krakencommunityiceplex.com/skating/public-skating/",
    "category": "Sports",
-   "about": "Official account for UW men's ice hockey team.",
-   "description": "Washington Men’s Ice Hockey shares game updates, ticket info, and fan events for Husky hockey. The account promotes student nights, holiday auctions, and community engagement around the sport.",
+   "about": "Official men's ice hockey team representing UW.",
+   "description": "Washington Ice Hockey shares game updates, ticket info, and special theme nights like Greek/Student night. Follow for schedules, jersey sales, and live streams.",
    "logo": "/ig/clubs/uw_icehockey.jpg",
    "last_event": "2026-12-12",
    "fields": []
@@ -1803,8 +1815,8 @@
    "instagram": "https://www.instagram.com/uwisa/",
    "website": "https://linktr.ee/UWISA",
    "category": "Cultural",
-   "about": "Celebrates Indian culture and supports Indian students at UW.",
-   "description": "The Indian Student Association welcomes students to share Indian traditions, host events, and build community. Their board includes outreach, events, and freshman representatives who help plan activities and foster connections.",
+   "about": "Student organization celebrating Indian culture at UW.",
+   "description": "The Indian Student Association connects Indian students and allies through board introductions, marketing, outreach, and events. They highlight committee work and foster community on campus.",
    "logo": "/ig/clubs/uwisa.jpg",
    "last_event": "2026-11-13",
    "fields": []
@@ -2333,8 +2345,8 @@
    "instagram": "https://www.instagram.com/uwnstp/",
    "website": "http://linktr.ee/uwfyp",
    "category": "Service",
-   "about": "Helps first‑year and transfer students transition to UW life.",
-   "description": "New Student and Transfer Programs supports newcomers with workshops, craft nights, and orientation events like Dawg Daze. Their activities include DIY wood‑slice parties and paper‑snowflake crafting to build connections and ease the adjustment to university life.",
+   "about": "Program supporting first‑year and transfer students’ transition to UW.",
+   "description": "New Student and Transfer Programs offers orientation leader roles, DIY craft nights, and resources for new Dawgs. They aim to build community and help students feel at home.",
    "logo": "/ig/clubs/uwnstp.jpg",
    "last_event": "2026-12-08",
    "fields": []
@@ -2557,6 +2569,20 @@
    "last_event": "2026-11-02",
    "fields": [
     "Health"
+   ]
+  },
+  {
+   "name": "Physicists of Underrepresented Genders",
+   "handle": "uwpugs",
+   "instagram": "https://www.instagram.com/uwpugs/",
+   "website": "https://forms.gle/NbDRDfMwfYHFuGKL9",
+   "category": "Academic",
+   "about": "Inclusive community for underrepresented gender physicists at UW.",
+   "description": "UW PUGS creates a welcoming space with study sessions, Halloween socials, and networking events. Members can collaborate, share resources, and enjoy snacks while building community.",
+   "logo": "/ig/clubs/uwpugs.jpg",
+   "last_event": "2026-12-10",
+   "fields": [
+    "Sciences"
    ]
   },
   {
@@ -3098,8 +3124,8 @@
    "instagram": "https://www.instagram.com/super_uw/",
    "website": "https://linktr.ee/superuw",
    "category": "Social",
-   "about": "Advocating for Palestinian equality and return.",
-   "description": "SUPER UW unites students to promote Palestinian rights, issuing statements on raids and hosting teach‑ins and new‑member orientations. Their posts highlight solidarity with global resistance conferences.",
+   "about": "Student group advocating for Palestinian equality and return.",
+   "description": "SUPER UW raises awareness and organizes events supporting Palestinian rights, including teach‑ins and fundraisers. They collaborate with other activist groups and welcome anyone interested in learning more.",
    "logo": "/ig/clubs/super_uw.jpg",
    "last_event": "2026-12-06",
    "fields": []

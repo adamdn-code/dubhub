@@ -448,10 +448,12 @@
   "checked": "2026-12-05"
  },
  "Lambda Theta Phi Latin Fraternity, Inc.": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Lambda Theta Alpha Latin Sorority, Inc (@lta_gammaomicron)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-06"
  },
  "Leadership Without Borders": {
   "status": "new",

@@ -1598,7 +1598,8 @@
   "status": "not",
   "found": [
    "post by @uwfslc",
-   "post by @uwfoodpantry"
+   "post by @uwfoodpantry",
+   "post by @uwunplugged"
   ],
   "name": "Clocked Inn",
   "why": "only says Seattle",
@@ -6645,6 +6646,15 @@
   "found": [
    "post by @uwjunoon"
   ]
+ },
+ "uds_uw": {
+  "status": "not",
+  "found": [
+   "post by @ubc.uw"
+  ],
+  "name": "Foster UDS",
+  "why": "doesn't say UW",
+  "checked": "2026-12-06"
  },
  "udubques": {
   "status": "club",
