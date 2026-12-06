@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:16",
+ "updated": "2026-12-05T18:44",
  "events": [
   {
    "id": "DflMTR1N-An-0",
@@ -264,7 +264,7 @@
    "url": "https://www.instagram.com/p/DgSpGcSpodc/",
    "source": "instagram",
    "description": "Hello everyone! Looking for a way to give back this December? \n\nCCM will be volunteering at Mary’s Place this upcoming weekend, and we’d love for you to join us! Make sure to sign up for a volunteer shift using the link in our Linktree bio. Stay tuned for updates on transportation to and from the shifts!\n\nCome out, give back to the community, and have some fun with us! We hope to see you there💜🩺🤲",
-   "image": "/ig/posts/DgSpGcSpodc.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -414,7 +414,7 @@
    "url": "https://www.instagram.com/p/DgZZtLKqakw/",
    "source": "instagram",
    "description": "HI GMDB!! Hope everyone had a great Thanksgiving! This Thursday we will be going over sign-up for the brigade as well as sending out emails to potential donors for our spring auction fundraiser 🎉 Make sure to bring an electronic device! See you all there!!",
-   "image": "/ig/posts/DgZZtLKqakw.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -865,7 +865,7 @@
    "url": "https://www.instagram.com/p/DgSpGcSpodc/",
    "source": "instagram",
    "description": "Hello everyone! Looking for a way to give back this December? \n\nCCM will be volunteering at Mary’s Place this upcoming weekend, and we’d love for you to join us! Make sure to sign up for a volunteer shift using the link in our Linktree bio. Stay tuned for updates on transportation to and from the shifts!\n\nCome out, give back to the community, and have some fun with us! We hope to see you there💜🩺🤲",
-   "image": "/ig/posts/DgSpGcSpodc.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -1135,6 +1135,33 @@
    "posts": 1
   },
   {
+   "id": "DglPCCmmBcR-0",
+   "title": "Dead Week Hours",
+   "type": "Study",
+   "host": "The Bean Basket (@asuwbeanbasket)",
+   "where": "Odegaard Undergraduate Library Ground floor",
+   "pos": [
+    47.65647,
+    -122.31042
+   ],
+   "date": "2026-12-07",
+   "start": "15:30",
+   "end": "17:00",
+   "url": "https://www.instagram.com/p/DglPCCmmBcR/",
+   "source": "instagram",
+   "description": "Our updated hours for Dead Week! 📚🍎\n\nStop by Bean Basket and grab what you need as you prepare for finals.\n\n📍 Ground floor of Odegaard Undergraduate Library\n\nGood luck, Huskies! You've got this! 💚\n\nID: Graphic with a blurred background and a cream-colored paper held by a black binder clip. The heading reads “Dead Week Hours!” in orange and black text. The hours are listed as follows:\n\nMonday: 3:30 PM – 5:00 PM\nTuesday: 12:30 PM – 5:00 PM\nWednesday: 10:30 AM – 12:00 PM\nThursday: 1:00 PM – 5:00 PM\nFriday: 12:30 PM – 5:00 PM\n\nThe top right features the green Bean Basket logo, and the bottom features the black ASUW logo and a “Good Luck” message for finals. #ASUW #UWSeattle #BeanBasket #Huskies",
+   "image": "/ig/posts/DglPCCmmBcR.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DglPCCmmBcR": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgeAH1yG6uf-0",
    "title": "DIY Selfcare",
    "type": "Hangout",
@@ -1361,6 +1388,33 @@
    "posts": 1
   },
   {
+   "id": "DglPCCmmBcR-1",
+   "title": "Dead Week Hours",
+   "type": "Study",
+   "host": "The Bean Basket (@asuwbeanbasket)",
+   "where": "Odegaard Undergraduate Library Ground floor",
+   "pos": [
+    47.65647,
+    -122.31042
+   ],
+   "date": "2026-12-08",
+   "start": "12:30",
+   "end": "17:00",
+   "url": "https://www.instagram.com/p/DglPCCmmBcR/",
+   "source": "instagram",
+   "description": "Our updated hours for Dead Week! 📚🍎\n\nStop by Bean Basket and grab what you need as you prepare for finals.\n\n📍 Ground floor of Odegaard Undergraduate Library\n\nGood luck, Huskies! You've got this! 💚\n\nID: Graphic with a blurred background and a cream-colored paper held by a black binder clip. The heading reads “Dead Week Hours!” in orange and black text. The hours are listed as follows:\n\nMonday: 3:30 PM – 5:00 PM\nTuesday: 12:30 PM – 5:00 PM\nWednesday: 10:30 AM – 12:00 PM\nThursday: 1:00 PM – 5:00 PM\nFriday: 12:30 PM – 5:00 PM\n\nThe top right features the green Bean Basket logo, and the bottom features the black ASUW logo and a “Good Luck” message for finals. #ASUW #UWSeattle #BeanBasket #Huskies",
+   "image": "/ig/posts/DglPCCmmBcR.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DglPCCmmBcR": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "hl-375407",
    "title": "Video Game Party",
    "type": "Game night",
@@ -1499,6 +1553,33 @@
    "comments": null,
    "post_counts": {
     "DggMzhmy3xL": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgjP8K-Mywg-0",
+   "title": "Paws, Crafts & Holiday Treats",
+   "type": "Hangout",
+   "host": "UW CIRCLE (@uwcircle)",
+   "where": "Schmitz Hall 250",
+   "pos": [
+    47.65647,
+    -122.31271
+   ],
+   "date": "2026-12-08",
+   "start": "17:00",
+   "end": "19:00",
+   "url": "https://www.instagram.com/p/DgjP8K-Mywg/",
+   "source": "instagram",
+   "description": "🐾 Paws, Crafts & Holiday Treats🎄\n\nFinals stressing you out? Take a break and recharge with CIRCLE of Friends! We've prepared a cozy evening filled with adorable furry friend, holiday crafts, and creative activities! \n\n🐶 Therapy Dog: Spend time with adorable therapy dog and enjoy a relaxing study break!\n\n🏠 Gingerbread House Decorating: Get into the holiday spirit by building and decorating your own gingerbread house!\n\n🎨 Clay Crafts: Explore your creativity and make your own cute clay creations!\n\nDate: Tuesday, December 8\nLocation: CIRCLE Office | Schmitz Hall 250\nRSVP link: https://forms.gle/PR169mcCYwxYCXHM7",
+   "image": "/ig/posts/DgjP8K-Mywg.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgjP8K-Mywg": [
      null,
      null
     ]
@@ -1752,6 +1833,60 @@
    "comments": null,
    "post_counts": {
     "Dgb3uEDML5W": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DglPCCmmBcR-2",
+   "title": "Dead Week Hours",
+   "type": "Study",
+   "host": "The Bean Basket (@asuwbeanbasket)",
+   "where": "Odegaard Undergraduate Library Ground floor",
+   "pos": [
+    47.65647,
+    -122.31042
+   ],
+   "date": "2026-12-09",
+   "start": "10:30",
+   "end": "12:00",
+   "url": "https://www.instagram.com/p/DglPCCmmBcR/",
+   "source": "instagram",
+   "description": "Our updated hours for Dead Week! 📚🍎\n\nStop by Bean Basket and grab what you need as you prepare for finals.\n\n📍 Ground floor of Odegaard Undergraduate Library\n\nGood luck, Huskies! You've got this! 💚\n\nID: Graphic with a blurred background and a cream-colored paper held by a black binder clip. The heading reads “Dead Week Hours!” in orange and black text. The hours are listed as follows:\n\nMonday: 3:30 PM – 5:00 PM\nTuesday: 12:30 PM – 5:00 PM\nWednesday: 10:30 AM – 12:00 PM\nThursday: 1:00 PM – 5:00 PM\nFriday: 12:30 PM – 5:00 PM\n\nThe top right features the green Bean Basket logo, and the bottom features the black ASUW logo and a “Good Luck” message for finals. #ASUW #UWSeattle #BeanBasket #Huskies",
+   "image": "/ig/posts/DglPCCmmBcR.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DglPCCmmBcR": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dgi3Mm1Bv0n-0",
+   "title": "FSLC Study Session",
+   "type": "Study",
+   "host": "Food Systems Leadership Coalition (@uwfslc)",
+   "where": "Raitt Hall 229",
+   "pos": [
+    47.65791,
+    -122.30728
+   ],
+   "date": "2026-12-09",
+   "start": "11:00",
+   "end": "14:00",
+   "url": "https://www.instagram.com/p/Dgi3Mm1Bv0n/",
+   "source": "instagram",
+   "description": "Need to study for finals?  Want free snacks and tea? Come join the FSLC’s study session this Wednesday in Raitt 229!",
+   "image": "/ig/posts/Dgi3Mm1Bv0n.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgi3Mm1Bv0n": [
      null,
      null
     ]
@@ -2080,6 +2215,33 @@
    "posts": 1
   },
   {
+   "id": "DglPCCmmBcR-3",
+   "title": "Dead Week Hours",
+   "type": "Study",
+   "host": "The Bean Basket (@asuwbeanbasket)",
+   "where": "Odegaard Undergraduate Library Ground floor",
+   "pos": [
+    47.65647,
+    -122.31042
+   ],
+   "date": "2026-12-10",
+   "start": "13:00",
+   "end": "17:00",
+   "url": "https://www.instagram.com/p/DglPCCmmBcR/",
+   "source": "instagram",
+   "description": "Our updated hours for Dead Week! 📚🍎\n\nStop by Bean Basket and grab what you need as you prepare for finals.\n\n📍 Ground floor of Odegaard Undergraduate Library\n\nGood luck, Huskies! You've got this! 💚\n\nID: Graphic with a blurred background and a cream-colored paper held by a black binder clip. The heading reads “Dead Week Hours!” in orange and black text. The hours are listed as follows:\n\nMonday: 3:30 PM – 5:00 PM\nTuesday: 12:30 PM – 5:00 PM\nWednesday: 10:30 AM – 12:00 PM\nThursday: 1:00 PM – 5:00 PM\nFriday: 12:30 PM – 5:00 PM\n\nThe top right features the green Bean Basket logo, and the bottom features the black ASUW logo and a “Good Luck” message for finals. #ASUW #UWSeattle #BeanBasket #Huskies",
+   "image": "/ig/posts/DglPCCmmBcR.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DglPCCmmBcR": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "hl-375341",
    "title": "RSO Drop-In Advising",
    "type": "Study",
@@ -2210,6 +2372,33 @@
    "comments": null,
    "post_counts": {
     "DgYW4HjEg2e": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DglPCCmmBcR-4",
+   "title": "Dead Week Hours",
+   "type": "Study",
+   "host": "The Bean Basket (@asuwbeanbasket)",
+   "where": "Odegaard Undergraduate Library Ground floor",
+   "pos": [
+    47.65647,
+    -122.31042
+   ],
+   "date": "2026-12-11",
+   "start": "12:30",
+   "end": "17:00",
+   "url": "https://www.instagram.com/p/DglPCCmmBcR/",
+   "source": "instagram",
+   "description": "Our updated hours for Dead Week! 📚🍎\n\nStop by Bean Basket and grab what you need as you prepare for finals.\n\n📍 Ground floor of Odegaard Undergraduate Library\n\nGood luck, Huskies! You've got this! 💚\n\nID: Graphic with a blurred background and a cream-colored paper held by a black binder clip. The heading reads “Dead Week Hours!” in orange and black text. The hours are listed as follows:\n\nMonday: 3:30 PM – 5:00 PM\nTuesday: 12:30 PM – 5:00 PM\nWednesday: 10:30 AM – 12:00 PM\nThursday: 1:00 PM – 5:00 PM\nFriday: 12:30 PM – 5:00 PM\n\nThe top right features the green Bean Basket logo, and the bottom features the black ASUW logo and a “Good Luck” message for finals. #ASUW #UWSeattle #BeanBasket #Huskies",
+   "image": "/ig/posts/DglPCCmmBcR.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DglPCCmmBcR": [
      null,
      null
     ]
@@ -2355,6 +2544,33 @@
    "description": "Join Foster Women in Business for our End-of-Year Happy Hour at Bale Breaker & Yonder Cider Taproom in Ballard. It’s a chance to reconnect, enjoy a few drinks, and spend some time together before everyone heads off for winter break. We’ll be covering drinks while our tab lasts!\nAnd if you’re heading to Foster Game Day that evening, stop by for a drink beforehand. You can enjoy both events without missing out!\nWant to add something creative to your evening?\n\nWe’re also offering an optional wreath-making workshop with Petal Baby Floral. You’ll get to create your own holiday wreath with all the materials and guidance provided. There are just 10 spots available, and WiB members will receive priority.\nHappy Hour\nWiB Members: FREE | Non-Members: $15\nOptional Wreath-Making Workshop\nWiB Members: $10 | Non-Members: $15\nAll materials provided and no crafting skills required. Sign up here: https://tinyurl.com/WiB-wreaths\nLet's toast to everything we accomplished this year! 🥂",
    "image": "https://images.lumacdn.com/uploads/89/415d54a0-fb3f-443d-9728-6cd58b3642f0.jpg",
    "rsvps": 14
+  },
+  {
+   "id": "DglvPfGBI8J-0",
+   "title": "Winter Study & Chill",
+   "type": "Study",
+   "host": "Husky Math Club at UW (@huskymathclub)",
+   "where": "Smith Hall 109 & 111",
+   "pos": [
+    47.65666,
+    -122.30711
+   ],
+   "date": "2026-12-11",
+   "start": "17:30",
+   "end": "19:00",
+   "url": "https://www.instagram.com/p/DglvPfGBI8J/",
+   "source": "instagram",
+   "description": "🎄 Winter Study & Chill ☕️\n\nFinals are approaching! Join the UW Math Club for a festive study session to review for exams, work through problems together, and enjoy some hot chocolate and marshmallows.\n\nFriday, December 11th \n5:30–7 PM \nSmith Hall, Rooms 109 & 111\n\nBring your notes, your friends, and your toughest math problems. Let's end the quarter on a high note!\n\nAll are welcome!",
+   "image": "/ig/posts/DglvPfGBI8J.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DglvPfGBI8J": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
   },
   {
    "id": "DgGDgkbGwog-0",
@@ -2715,7 +2931,7 @@
    "source": "luma",
    "description": "Join Pack Ventures founders, LPs, and friends of the fund for a festive winter market social at UW! Come by for a relaxed afternoon of winter market activities, good company, live music, tasty food, and drinks.\nBring the whole family and enjoy activities for all ages. \n\nWhether you’re catching up with familiar faces or meeting someone new, there’ll be plenty of time to mingle and soak up the winter market atmosphere.\nWe are happy to partner with the UW Alumni Association on the event venue!\nLocation: University of Washington Club - 4020 E Stevens Way NE, Seattle, WA 98195\nParking: Padelford Garage or Central Garage have self paid parking.",
    "image": "https://images.lumacdn.com/uploads/qh/a5a99a77-45c9-4cc5-8ce8-548edb42f74c.png",
-   "rsvps": 46
+   "rsvps": 49
   },
   {
    "id": "Dgdj6SpBblZ-6",

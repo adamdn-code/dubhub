@@ -414,6 +414,18 @@
    ]
   },
   {
+   "name": "ASUW Bean Basket",
+   "handle": "asuwbeanbasket",
+   "instagram": "https://www.instagram.com/asuwbeanbasket/",
+   "website": "https://asuweb2.wixsite.com/beanbasket",
+   "category": "Service",
+   "about": "Student-run bulk grocery store providing affordable, sustainable food on campus.",
+   "description": "The Bean Basket offers bulk groceries at lower prices, helping students stretch their budgets while choosing sustainable options. Located in Odegaard Library, it keeps the campus stocked with essential items for everyday needs.",
+   "logo": "/ig/clubs/asuwbeanbasket.jpg",
+   "last_event": "2026-12-11",
+   "fields": []
+  },
+  {
    "name": "ASUW Bike Shop",
    "handle": "asuwbikeshop",
    "instagram": "https://www.instagram.com/asuwbikeshop/",
@@ -763,8 +775,8 @@
    "instagram": "https://www.instagram.com/uwcircle/",
    "website": "https://linktr.ee/uwcircle",
    "category": "Cultural",
-   "about": "Cultivates cultural engagement and a global community for Huskies.",
-   "description": "UW CIRCLE promotes cultural exchange and global awareness across campus. It hosts snack stations, international movie nights for queer and allied students, and interactive food‑passport tastings. The program aims to help Huskies thrive in a globally connected future.",
+   "about": "Campus organization fostering cultural engagement and inclusive community events.",
+   "description": "UW CIRCLE creates spaces for cultural exchange, from therapy‑dog hangouts to movie nights for international queer and trans students. Their events aim to help students relax, connect, and thrive in a global future.",
    "logo": "/ig/clubs/uwcircle.jpg",
    "last_event": "2026-12-10",
    "fields": []
@@ -1290,10 +1302,10 @@
    "instagram": "https://www.instagram.com/uwfslc/",
    "website": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=W9229i_wGkSZoBYqxQYL0g-1luRnWlJOmAHj6j-RGAlUOEhHQjdWTUFMNkJTM0pGMVRVVDg2QzhOMy4u",
    "category": "Service",
-   "about": "Student coalition addressing UW food system issues and promoting community action.",
-   "description": "The Food Systems Leadership Coalition is a student‑run group that amplifies student voices around the UW food system. They host events with food donations, discussions on farming challenges, and community gatherings.",
+   "about": "Student coalition tackling UW food system challenges and building community.",
+   "description": "The Food Systems Leadership Coalition brings together students to discuss and improve the university’s food landscape. They host study sessions, snack events, and educational talks that connect food justice with community action.",
    "logo": "/ig/clubs/uwfslc.jpg",
-   "last_event": "2026-11-19",
+   "last_event": "2026-12-09",
    "fields": [
     "Sciences"
    ]
@@ -1628,12 +1640,12 @@
    "instagram": "https://www.instagram.com/huskymathclub/",
    "website": "https://linktr.ee/huskymathclub.uw",
    "category": "Academic",
-   "about": "Math‑focused student organization offering study sessions, talks, and games.",
-   "description": "The Husky Math Club brings together math enthusiasts for collaborative study sessions, guest talks, and fun competitions. Activities include a festive winter study chill, a combinatorial game theory talk, and a math‑jeopardy night with prizes. All events are open to anyone who loves math.",
+   "about": "Math club for UW students to study, solve problems, and host talks.",
+   "description": "The Husky Math Club gathers math enthusiasts for collaborative study sessions, problem‑solving nights, and guest talks on topics like combinatorial game theory. It’s a friendly space to deepen mathematical understanding before exams.",
    "logo": "/ig/clubs/huskymathclub.jpg",
    "discord": "https://discord.gg/yjxsgpTvnP",
    "discord_server": "Husky Math Club",
-   "last_event": "2026-12-10",
+   "last_event": "2026-12-11",
    "fields": [
     "Computing & Math"
    ]
@@ -2821,8 +2833,8 @@
    "instagram": "https://www.instagram.com/uwsyz/",
    "website": "http://linktr.ee/uwsyz",
    "category": "Greek Life",
-   "about": "Sigma Psi Zeta sorority chapter fostering sisterhood and leadership at UW.",
-   "description": "The Rho Chapter celebrates milestones like its 23rd anniversary, introduces new minor board members each quarter, and offers sweet treats such as tea and cookies to engage members and the campus community.",
+   "about": "Sigma Psi Zeta sorority chapter promoting sisterhood, leadership, and service.",
+   "description": "Sigma Psi Zeta’s Rho Chapter celebrates sisterhood through events like anniversary dinners and leadership boards. Members engage in community service, campus involvement, and uphold the sorority’s traditions.",
    "logo": "/ig/clubs/uwsyz.jpg",
    "last_event": "2026-11-16",
    "fields": []
@@ -3809,8 +3821,8 @@
    "instagram": "https://www.instagram.com/uwwomxnsrugby/",
    "website": "http://linktr.ee/uwwomxnsrugby",
    "category": "Sports",
-   "about": "Official UW womxn’s rugby club, open to all players.",
-   "description": "The Womxn’s Husky Rugby Club is UW’s official rugby team for womxn. They welcome players of any skill level and invite anyone interested to DM with questions. Join to learn, train, and enjoy the sport together.",
+   "about": "UW women's rugby club welcoming all players to train and compete together.",
+   "description": "Womxn’s Husky Rugby Club is the university’s official women’s rugby team, open to anyone interested in the sport. They share training updates, game highlights, and foster an inclusive, supportive environment.",
    "logo": "/ig/clubs/uwwomxnsrugby.jpg",
    "last_event": "2026-11-21",
    "fields": []

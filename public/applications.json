@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:15",
+ "updated": "2026-12-05T18:43",
  "applications": [
   {
    "id": "DgYUNIZksef",
@@ -70,6 +70,18 @@
    "link": "https://linktr.ee/uwrov",
    "post": "https://www.instagram.com/p/DgL7MgjoY6X/",
    "posted": "2026-11-25",
+   "logo": "/ig/clubs/uwrov.jpg",
+   "category": "Engineering"
+  },
+  {
+   "id": "DgdljN9kj_g",
+   "host": "UWROV at UW (@uwrov)",
+   "for": "Club membership",
+   "kind": "Membership",
+   "deadline": "2026-12-28",
+   "link": "https://linktr.ee/uwrov",
+   "post": "https://www.instagram.com/p/DgdljN9kj_g/",
+   "posted": "2026-12-02",
    "logo": "/ig/clubs/uwrov.jpg",
    "category": "Engineering"
   },

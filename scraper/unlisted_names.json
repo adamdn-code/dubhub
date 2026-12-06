@@ -128,10 +128,12 @@
   "checked": "2026-11-29"
  },
  "Brothers Jiu Jitsu": {
-  "status": "new",
+  "status": "none",
   "by": [
    "MSA UW (@msauw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-05"
  },
  "Brothers of Zeta Pi Lambda Chapter": {
   "status": "none",
