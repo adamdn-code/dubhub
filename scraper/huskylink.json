@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:02",
+ "updated": "2026-12-06T00:01",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -9364,41 +9364,19 @@
  ],
  "events": [
   {
-   "id": "hl-375468",
-   "title": "Emerald City Card Show by WGA - UW Seattle",
-   "type": "Club",
-   "host": "Gaming Association at UW",
-   "where": "HUB Ballroom",
-   "pos": [
-    47.65537,
-    -122.3051
-   ],
-   "date": "2026-12-05",
-   "start": "10:00",
-   "end": "17:00",
-   "url": "https://huskylink.washington.edu/wgauw/rsvp?id=375468",
+   "id": "hl-375567",
+   "title": "White Elephant Holiday Event",
+   "type": "Hangout",
+   "host": "Applied Mathematics Club",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-07",
+   "start": "17:00",
+   "end": "18:30",
+   "url": "https://huskylink.washington.edu/amathclub/rsvp?id=375567",
    "source": "huskylink",
-   "description": "Emerald City Card Show – UW Seattle presented by the Washington Gaming Association at UW is bringing the ultimate collector experience to the heart of campus! Join us at the UW Husky Union Building (HUB) Ballrooms (2nd Floor) for a full day of buying, selling, trading, and connecting with the PNW community. This is a show built by collectors, for collectors.\nBrowse 145+ vendor tables featuring Pokémon, Magic: The Gathering, sports cards, Riftbound, custom art, handcrafted items, sealed products, slabs, accessories, and more. Whether you’re a student hobbyist, a seasoned collector, or brand new to the game, there’s something for everyone.\nWhat to expect:\nMassive Variety: A wide selection of trusted vendors, local artists, and exclusive finds.\nTrade-Friendly Environment: Bring your trade binders and find your next grail!\nVIP Early Entry: Get in at 10:00 AM — two hours before general admission—to get first dibs on the best inventory and be entered into our raffle for dozens of prizes!\nAccessible Location: Located right in the heart of campus in the spacious 2nd Floor Ballrooms.\nLocation: UW Husky Union Building (HUB)\nRoom: Ballrooms, 2nd Floor East Stevens Way Northeast, Seattle, WA",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_611982_posters1788672548435_5c6dc5a1-8d97-48c8-9b24-126db60ac986_11113250.png",
-   "rsvps": 5
-  },
-  {
-   "id": "hl-375563",
-   "title": "Dance Workshop Fundraiser",
-   "type": "Club",
-   "host": "Hip Hop Student Association",
-   "where": "All That Dance",
-   "pos": [
-    47.66463,
-    -122.29529
-   ],
-   "date": "2026-12-05",
-   "start": "18:15",
-   "end": "21:00",
-   "url": "https://huskylink.washington.edu/hhsa/rsvp?id=375563",
-   "source": "huskylink",
-   "description": "ATTENTION SEATTLE DANCERS‼️\nHHSA is holding a dance workshop NEXT SATURDAY, 12/5, featuring some AMAZING teachers: Sierra and Ponorak! Biographies for the teachers and directions to the studio are featured in the second slide.\nRegistration is open NOW. The form for registration is available in the QR code on the flyer or featured in our LinkTree! Payment online is available but in person payment is also accepted on the day of the event!\nPayment Information:\nONE class : $10.00 per class\nTWO classes : $16.00 for both classes\n: Saturday, December 5th\n: All that Dance, Studio One\n⏰: 6:15pm - 9:00pm\nPlease arrive early in order to check in! We hope to see you there",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_633488_dance_workshop_slide1_90f54a39-282b-4541-b7c4-dffefad94b47_12212585.png",
+   "description": "Please join us for our last meeting of the quarter! We will be playing White Elephant, making gingerbread houses, and more fun holiday activities! Please RSVP to the event: https://docs.google.com/forms/d/e/1FAIpQLSeOCM01xsdcnV1fyFAuWr-paFMYHqWmZ7hU1TPl1Z_hPdDB6Q/viewform",
+   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_645865_AMATH_Club_Profilejpg_f604803d-7d0e-4e9c-9c4f-8da00c92126e_11121372.jpeg",
    "rsvps": 0
   },
   {

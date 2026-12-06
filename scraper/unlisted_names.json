@@ -416,10 +416,12 @@
   "checked": "2026-12-04"
  },
  "Jummah Squad": {
-  "status": "new",
+  "status": "none",
   "by": [
    "MSA UW (@msauw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-06"
  },
  "Kappa Lambda Chapter of Phi Beta Sigma Fraternity, Inc.": {
   "status": "none",

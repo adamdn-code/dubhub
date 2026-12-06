@@ -269,7 +269,7 @@
    "description": "Applied Mathematics Club devotes building an active and inclusive community for people interested in applied math, computational finance, statistics, etc.",
    "logo": null,
    "source": "huskylink",
-   "last_event": "2026-11-16",
+   "last_event": "2026-12-07",
    "fields": [
     "Computing & Math"
    ]
@@ -303,8 +303,8 @@
    "instagram": "https://www.instagram.com/uwarmyrotc/",
    "website": "http://linktr.ee/uwarmyrotc",
    "category": "Service",
-   "about": "Army ROTC program developing leadership and military skills for students.",
-   "description": "UW Army ROTC develops student leaders through military training, mentorship, and community service. The program honors alumni and cadet achievements while preparing future officers.",
+   "about": "Student program offering Army ROTC training and leadership development at UW.",
+   "description": "The Kinnear Husky Battalion provides Army ROTC training for UW students, emphasizing leadership, service, and alumni mentorship. They welcome new cadets and honor alumni who have served in the program.",
    "logo": "/ig/clubs/uwarmyrotc.jpg",
    "last_event": "2026-11-28",
    "fields": []
@@ -330,12 +330,12 @@
    "instagram": "https://www.instagram.com/aamhuw/",
    "website": "https://linktr.ee/aamhuw",
    "category": "Service",
-   "about": "Support Asian students' mental health through events and storytelling.",
-   "description": "Asian Alliance for Mental Health creates a supportive space for Asian students to discuss mental health and share stories. Events like self‑care coloring sessions foster connection and wellbeing.",
+   "about": "Student group raising awareness for Asian mental health.",
+   "description": "Asian Alliance for Mental Health creates a supportive space for Asian students to discuss wellbeing. They host fundraisers, self‑care coloring events, and share stories to raise visibility for mental health.",
    "logo": "/ig/clubs/aamhuw.jpg",
    "discord": "https://discord.gg/cnyxqtzB77",
    "discord_server": "UW Asian Alliance for Mental Health",
-   "last_event": "2026-11-24",
+   "last_event": "2026-12-09",
    "fields": [
     "Health"
    ]
@@ -1345,8 +1345,8 @@
    "instagram": "https://www.instagram.com/futurenursesatuw/",
    "website": "https://linktr.ee/futurenursesuw",
    "category": "Academic",
-   "about": "Mentors and supports current and prospective UW nursing students.",
-   "description": "Future Nurses Club mentors current and prospective nursing students through resume reviews, essay feedback, and peer support. It offers a welcoming space for anyone pursuing a BSN at UW.",
+   "about": "Mentorship club for current and prospective UW nursing students.",
+   "description": "Future Nurses Club offers mentorship and application guidance for current and prospective UW nursing students. Officers hold essay and resume review sessions and share resources for the BSN pathway.",
    "logo": "/ig/clubs/futurenursesatuw.jpg",
    "last_event": "2026-12-02",
    "fields": [
@@ -1538,6 +1538,21 @@
    "fields": []
   },
   {
+   "name": "Human Centered Design and Engineering Student Association for Undergraduates",
+   "handle": "hcdeuw",
+   "instagram": "https://www.instagram.com/hcdeuw/",
+   "website": "https://linktr.ee/hcdeuw",
+   "category": "Engineering",
+   "about": "HCDE students advancing human‑centered design and engineering research.",
+   "description": "HCDE at UW focuses on human‑centered design and engineering research. Students showcase projects in course showcases, run design jams on civic topics, and explore labs like the Safe Water Equity & Longevity Lab.",
+   "logo": "/ig/clubs/hcdeuw.jpg",
+   "last_event": "2026-12-10",
+   "fields": [
+    "Engineering",
+    "Computing & Math"
+   ]
+  },
+  {
    "name": "Huskies for Kids",
    "website": "https://huskylink.washington.edu/huskids/",
    "category": "Academic",
@@ -1554,8 +1569,8 @@
    "instagram": "https://www.instagram.com/hope.uw/",
    "website": "https://hopeuw.org/prison-visits/",
    "category": "Service",
-   "about": "Student group advocating prison education and criminal‑justice reform.",
-   "description": "HOPE meets weekly to discuss carceral‑system issues, host legislative‑advocacy talks, and raise awareness about prison‑labor furniture. It works to expand educational access for incarcerated individuals.",
+   "about": "Student group advocating for prison education access and reform.",
+   "description": "HOPE (Huskies for Opportunities in Prison Education) works to expose and challenge the use of coerced prison labor at UW. The group meets weekly to discuss advocacy, host legislative talks, and raise awareness about prison education.",
    "logo": "/ig/clubs/hope.uw.jpg",
    "last_event": "2026-12-04",
    "fields": [
@@ -1696,8 +1711,8 @@
    "instagram": "https://www.instagram.com/huskysnowclub/",
    "website": "https://account.venmo.com/u/huskysnowclub",
    "category": "Outdoors",
-   "about": "Mountain community for snow enthusiasts.",
-   "description": "Husky Snow Club brings together UW students for mountain adventures, gear swaps, and themed parties. Whether you’re a seasoned skier or just love the outdoors, you’ll find a welcoming community here.",
+   "about": "Student group for skiing, snowboarding, and snow‑related social events.",
+   "description": "The Husky Snow Club brings together UW students who love skiing and snowboarding. Members wax gear together, compete in vertical‑feet challenges, and even create ski‑film edits for watch parties.",
    "logo": "/ig/clubs/huskysnowclub.jpg",
    "last_event": "2026-11-21",
    "fields": []
@@ -2662,8 +2677,8 @@
    "instagram": "https://www.instagram.com/uwpccuco/",
    "website": "http://linktr.ee/uwpccuco",
    "category": "Academic",
-   "about": "Undergrad cohort for climate science community.",
-   "description": "The UW Program on Climate Change Undergraduate Cohort brings together students interested in climate science, research, and policy. Through panels, workshops, and networking, members explore academic and career pathways in climate-related fields. Join us to learn, collaborate, and make an impact on climate solutions.",
+   "about": "Undergrad community linking students to climate science research and advocacy.",
+   "description": "The PCC Undergraduate Cohort brings together students interested in climate science, offering panels with graduate researchers and resources for sustainable living and civic engagement. Members can network, learn about research opportunities, and discuss climate policy.",
    "logo": "/ig/clubs/uwpccuco.jpg",
    "last_event": "2026-11-09",
    "fields": [
@@ -2757,8 +2772,8 @@
    "instagram": "https://www.instagram.com/rlz1920/",
    "website": "https://popup.doublegood.com/event/8cfd3f02-c2e2-11f1-8767-83013825737b",
    "category": "Greek Life",
-   "about": "Zeta Phi Beta sorority, Rho Lambda Zeta chapter at UW.",
-   "description": "Rho Lambda Zeta is the UW chapter of Zeta Phi Beta, engaging in sisterhood activities and community service events such as Thanksgiving giveaways and collaborations with local organizations.",
+   "about": "Rho Lambda Zeta chapter of Zeta Phi Beta sorority.",
+   "description": "Rho Lambda Zeta is the UW chapter of Zeta Phi Beta sorority, focused on service and sisterhood. The chapter runs donation drives, Thanksgiving turkey giveaways, and partners with community groups for outreach.",
    "logo": "/ig/clubs/rlz1920.jpg",
    "last_event": "2026-11-21",
    "fields": []
@@ -2933,13 +2948,12 @@
    "instagram": "https://www.instagram.com/uwswe/",
    "website": "https://linktr.ee/sweuw",
    "category": "Engineering",
-   "about": "Society of Women Engineers for women and nonbinary students in tech and engineering.",
-   "description": "UW SWE hosts panels with industry professionals and recruiters, plus general meetings focused on internships across engineering fields. Their events aim to help members stand out in the tech job market.",
+   "about": "Student chapter supporting women and nonbinary engineers with events and resources.",
+   "description": "UW SWE is the largest RSO for women and nonbinary students in engineering and tech, hosting study sessions, industry panels, and networking events. They help members prepare for finals, explore internships, and connect with professionals.",
    "logo": "/ig/clubs/uwswe.jpg",
-   "last_event": "2026-12-01",
+   "last_event": "2026-12-09",
    "fields": [
-    "Engineering",
-    "Computing & Math"
+    "Engineering"
    ]
   },
   {
@@ -3415,8 +3429,8 @@
    "instagram": "https://www.instagram.com/ubc.uw/",
    "website": "https://linktr.ee/uwubc",
    "category": "Business",
-   "about": "Student organization fostering leadership and collaboration in business.",
-   "description": "Undergraduate Business Council connects business students through leadership programs, wellness initiatives, and collaborative events. Highlights include AI skill‑building workshops, care‑kit tables for finals, and partnerships with campus organizations.",
+   "about": "Student org fostering leadership, collaboration, and wellness in Foster Business.",
+   "description": "UBC sparks leadership and builds an inclusive community within the Foster School of Business. They host wellness tables with care kits during finals and partner with other student groups for events.",
    "logo": "/ig/clubs/ubc.uw.jpg",
    "last_event": "2027-01-05",
    "fields": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:43",
+ "updated": "2026-12-06T01:27",
  "applications": [
   {
    "id": "DgYUNIZksef",
@@ -36,6 +36,18 @@
    "posted": "2026-11-30",
    "logo": "/ig/clubs/msauw.jpg",
    "category": "Faith & Spirituality"
+  },
+  {
+   "id": "DgeZh_GztU1",
+   "host": "Future Nurses Club at UW (@futurenursesatuw)",
+   "for": "Online application reviews",
+   "kind": "Other",
+   "deadline": "2026-12-09",
+   "link": "https://linktr.ee/futurenursesuw",
+   "post": "https://www.instagram.com/p/DgeZh_GztU1/",
+   "posted": "2026-12-02",
+   "logo": "/ig/clubs/futurenursesatuw.jpg",
+   "category": "Academic"
   },
   {
    "id": "DggMvJOkiFj",
