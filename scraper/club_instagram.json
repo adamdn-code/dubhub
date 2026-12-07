@@ -2254,6 +2254,11 @@
   "from": null,
   "checked": "2026-10-24"
  },
+ "Hearts for the Homeless Seattle": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-07"
+ },
  "Hearts Of Himmat": {
   "handle": null,
   "from": null,
@@ -2399,6 +2404,11 @@
   "from": null,
   "checked": "2026-10-24"
  },
+ "Husky Accounting Club": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-07"
+ },
  "Husky Archery Club": {
   "handle": "huskyarcheryclub",
   "from": "website",
@@ -2519,6 +2529,11 @@
   "from": "website",
   "checked": "2026-10-24"
  },
+ "Husky Padel Club": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-07"
+ },
  "Husky Pickleball Club": {
   "handle": "huskypickleballclub",
   "from": "manual",
@@ -2593,6 +2608,11 @@
   "handle": "husky.squash",
   "from": "manual",
   "checked": "2026-11-07"
+ },
+ "Husky STEM Buddy": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-07"
  },
  "Husky Surf Club": {
   "handle": null,
@@ -3719,6 +3739,11 @@
   "from": null,
   "checked": "2026-10-24"
  },
+ "Oral Medicine Study Club": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-07"
+ },
  "Organic Steps": {
   "handle": "ostepsuw",
   "from": "manual",
@@ -4709,6 +4734,11 @@
   "from": null,
   "checked": "2026-10-24"
  },
+ "Sprout Up at UW": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-07"
+ },
  "Stage Notes": {
   "handle": "uwstagenotes",
   "from": "mentioned",
@@ -5238,6 +5268,11 @@
   "handle": null,
   "from": null,
   "checked": "2026-10-24"
+ },
+ "The Pod at UW": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-07"
  },
  "The Purple Group": {
   "handle": "uwpurplegroup",

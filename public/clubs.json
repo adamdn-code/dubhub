@@ -303,8 +303,8 @@
    "instagram": "https://www.instagram.com/uwarmyrotc/",
    "website": "http://linktr.ee/uwarmyrotc",
    "category": "Service",
-   "about": "Student program offering Army ROTC training and leadership development at UW.",
-   "description": "The Kinnear Husky Battalion provides Army ROTC training for UW students, emphasizing leadership, service, and alumni mentorship. They welcome new cadets and honor alumni who have served in the program.",
+   "about": "Army ROTC program developing future military leaders at UW.",
+   "description": "The UW Army ROTC trains cadets for leadership in the Army while building camaraderie among members. They highlight alumni achievements and welcome prospective students to learn more.",
    "logo": "/ig/clubs/uwarmyrotc.jpg",
    "last_event": "2026-11-28",
    "fields": []
@@ -443,8 +443,8 @@
    "instagram": "https://www.instagram.com/asuwgec/",
    "website": "https://linktr.ee/gecasuw",
    "category": "Service",
-   "about": "Advocates gender equity and provides resources for the UW community.",
-   "description": "The Gender Equity Commission works to create an inclusive campus culture through workshops, film screenings, and community discussions. They also honor trans and gender‑diverse lives during remembrance events.",
+   "about": "Promotes gender equity and supports an inclusive UW community.",
+   "description": "The ASUW Gender Equity Commission works to uplift gender equity across campus, hosting panels, crafts, and discussions. They create spaces for affirmation and celebrate trans and gender‑diverse experiences.",
    "logo": "/ig/clubs/asuwgec.jpg",
    "last_event": "2026-12-04",
    "fields": []
@@ -528,9 +528,9 @@
    "handle": "avela_uw",
    "instagram": "https://www.instagram.com/avela_uw/",
    "website": "https://linktr.ee/avelauw",
-   "category": "Service",
-   "about": "Promotes engineering literacy and access through workshops, panels, and volunteer programs.",
-   "description": "AVELA UW works to close the engineering opportunity gap by offering workshops, camps, and panels. Members volunteer at local high schools to guide students through college applications and scholarships. Their events also include study jams and graduate‑school discussions.",
+   "category": "Engineering",
+   "about": "Advances engineering literacy and access via workshops and outreach.",
+   "description": "AVELA UW bridges the opportunity gap by offering engineering workshops, camps, and panels for high‑school students. They also host graduate school panels and volunteer events to support college navigation.",
    "logo": "/ig/clubs/avela_uw.jpg",
    "last_event": "2027-01-05",
    "fields": [
@@ -995,8 +995,8 @@
    "instagram": "https://www.instagram.com/cseeduw/",
    "website": "http://cseed.co",
    "category": "Engineering",
-   "about": "Inspires UW engineering and design students to create innovative projects.",
-   "description": "cseed encourages UW engineering and design students to build innovative projects, from dorm delivery robots to video games. They share creators’ work and celebrate student achievements.",
+   "about": "Inspires UW engineering and design students to innovate and create.",
+   "description": "cseed builds a community of builders, creatives, and entrepreneurs at UW. They host events and encourage members to explore new ideas and projects.",
    "logo": "/ig/clubs/cseeduw.jpg",
    "discord": "https://discord.gg/mRZ3v7XE5k",
    "discord_server": "🌱cseed🚀",
@@ -1120,7 +1120,7 @@
    "website": "https://linktr.ee/dubstech",
    "category": "Tech",
    "about": "UW's largest tech community offering workshops, hackathons, and talks.",
-   "description": "Dubstech connects students passionate about design, data science, and software engineering through panels, hackathons, and skill‑building workshops. Meet industry professionals and collaborate on tech projects.",
+   "description": "Dubstech UW organizes design, data science, and software engineering events, including workshops and speaker panels. Students can connect with industry professionals and develop technical skills.",
    "logo": "/ig/clubs/dubstechuw.jpg",
    "discord": "https://discord.gg/RJQNJmuCcw",
    "discord_server": "DubsTech",
@@ -1479,8 +1479,8 @@
    "instagram": "https://www.instagram.com/huskyhillel/",
    "website": "http://linktr.ee/HillelUW",
    "category": "Faith & Spirituality",
-   "about": "Fosters Jewish community and cultural events for students at UW Seattle.",
-   "description": "Hillel UW creates a welcoming space for Jewish students through holiday celebrations, cultural meals, and community talks. Recent events featured Hanukkah foods and a talk by a Jewish fitness coach. They also organize trips, such as a winter visit to Bainbridge Island.",
+   "about": "Jewish student organization fostering community and cultural celebrations.",
+   "description": "Hillel UW creates a welcoming space for Jewish students with holiday celebrations, cultural meals, and community gatherings. They host events like lighting ceremonies and share stories of Jewish life.",
    "logo": "/ig/clubs/huskyhillel.jpg",
    "last_event": "2026-12-10",
    "fields": []
@@ -2084,12 +2084,12 @@
    "instagram": "https://www.instagram.com/uwlsu/",
    "website": "https://linktr.ee/uwlatine",
    "category": "Cultural",
-   "about": "Latine student union building community and service.",
-   "description": "UW LSU meets for cultural projects, elections, and fun nights like Jeopardy, supporting local charities and student involvement.",
+   "about": "Latine Student Union builds community for Latinx students at UW.",
+   "description": "UW Latine Student Union hosts wellness gatherings, holiday card‑making, and cultural events for Latinx students. Meetings provide a space for self‑care, networking, and student involvement.",
    "logo": "/ig/clubs/uwlsu.jpg",
    "discord": "https://discord.gg/kJmQbKJgWM",
    "discord_server": "UW Latine Student Union's server",
-   "last_event": "2026-12-01",
+   "last_event": "2026-12-08",
    "fields": []
   },
   {
@@ -3574,6 +3574,20 @@
    "logo": null,
    "source": "huskylink",
    "last_event": "2026-12-03",
+   "fields": [
+    "Engineering"
+   ]
+  },
+  {
+   "name": "UW AIChE",
+   "handle": "aicheuw",
+   "instagram": "https://www.instagram.com/aicheuw/",
+   "website": "https://sites.google.com/view/aicheuw/home",
+   "category": "Engineering",
+   "about": "Student chapter of AIChE connecting chemical engineering students with industry.",
+   "description": "UW AIChE brings together students interested in chemical engineering through community events, industry outreach, and hands‑on activities. Members meet regularly to network and learn.",
+   "logo": "/ig/clubs/aicheuw.jpg",
+   "last_event": "2026-12-08",
    "fields": [
     "Engineering"
    ]

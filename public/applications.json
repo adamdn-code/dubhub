@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-06T19:26",
+ "updated": "2026-12-07T00:26",
  "applications": [
-  {
-   "id": "DgYUNIZksef",
-   "host": "Costume Club at UW (@uwcostumeclub)",
-   "for": "Volunteer at Sweetheart Saloon",
-   "kind": "Team & staff",
-   "deadline": "2026-12-06",
-   "link": "https://linktr.ee/uwcostumeclub",
-   "post": "https://www.instagram.com/p/DgYUNIZksef/",
-   "posted": "2026-11-30",
-   "logo": "/ig/clubs/uwcostumeclub.jpg",
-   "category": "Arts"
-  },
   {
    "id": "DgGHS9HTFuY",
    "host": "Minorities In Tech @ UW (@minoritiesintech)",
@@ -84,6 +72,18 @@
    "posted": "2026-12-02",
    "logo": "/ig/clubs/uwpurplegroup.jpg",
    "category": "Cultural"
+  },
+  {
+   "id": "Dgn1ZNYEw-W",
+   "host": "cseed (@cseeduw)",
+   "for": "Winter officer applications",
+   "kind": "Officer & board",
+   "deadline": "2026-12-19",
+   "link": null,
+   "post": "https://www.instagram.com/p/Dgn1ZNYEw-W/",
+   "posted": "2026-12-06",
+   "logo": "/ig/clubs/cseeduw.jpg",
+   "category": "Business"
   },
   {
    "id": "DgL7MgjoY6X",
@@ -180,18 +180,6 @@
    "posted": "2026-11-18",
    "logo": "/ig/clubs/uw_sao.jpg",
    "category": "Other"
-  },
-  {
-   "id": "DfaQxXIj5We",
-   "host": "Costume Club at UW (@uwcostumeclub)",
-   "for": "Cosplayer & staff",
-   "kind": "Team & staff",
-   "deadline": null,
-   "link": null,
-   "post": "https://www.instagram.com/p/DfaQxXIj5We/",
-   "posted": "2026-11-06",
-   "logo": "/ig/clubs/uwcostumeclub.jpg",
-   "category": "Arts"
   },
   {
    "id": "DfdMF54ksQu",
@@ -444,6 +432,18 @@
    "posted": "2026-12-05",
    "logo": "/ig/clubs/uwnstp.jpg",
    "category": "Other"
+  },
+  {
+   "id": "DgoPl4VJdDZ",
+   "host": "AVELA UW (@avela_uw)",
+   "for": "Volunteer for Scholarship Nights",
+   "kind": "Team & staff",
+   "deadline": null,
+   "link": "https://tinyurl.com/afe-avela-26",
+   "post": "https://www.instagram.com/p/DgoPl4VJdDZ/",
+   "posted": "2026-12-06",
+   "logo": "/ig/clubs/avela_uw.jpg",
+   "category": "Engineering"
   }
  ]
 }

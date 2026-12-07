@@ -472,10 +472,12 @@
   "checked": "2026-12-06"
  },
  "LWB": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Ethnic Cultural Center (ECC) (@uw_ecc)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-07"
  },
  "MEChA": {
   "status": "new",

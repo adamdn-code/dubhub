@@ -487,7 +487,7 @@
 },
 "armyrotc": {
 "fields": [],
-"from": "ARMY ROTC at UW|Student program offering Army ROTC training and leadership development at UW."
+"from": "ARMY ROTC at UW|Army ROTC program developing future military leaders at UW."
 },
 "artificialintelligencestudentcollective": {
 "fields": [
@@ -699,7 +699,7 @@
 },
 "asuwgenderequitycommission": {
 "fields": [],
-"from": "ASUW Gender Equity Commission|Advocates gender equity and provides resources for the UW community."
+"from": "ASUW Gender Equity Commission|Promotes gender equity and supports an inclusive UW community."
 },
 "asuwlatinestudentcommission": {
 "fields": [],
@@ -791,7 +791,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "AVELA A Vision for Engineering Literacy and Access|Promotes engineering literacy and access through workshops, panels, and volunteer programs."
+"from": "AVELA A Vision for Engineering Literacy and Access|Advances engineering literacy and access via workshops and outreach."
 },
 "awaaz": {
 "fields": [],
@@ -1457,7 +1457,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "cseed|Inspires UW engineering and design students to create innovative projects."
+"from": "cseed|Inspires UW engineering and design students to innovate and create."
 },
 "cseeduw": {
 "fields": [],
@@ -2401,7 +2401,7 @@
 },
 "hilleljewishcenterforcampuslife": {
 "fields": [],
-"from": "Hillel at the UW: Jewish Center for Campus Life|Fosters Jewish community and cultural events for students at UW Seattle."
+"from": "Hillel at the UW: Jewish Center for Campus Life|Jewish student organization fostering community and cultural celebrations."
 },
 "hinduyuva": {
 "fields": [],
@@ -3205,7 +3205,7 @@
 },
 "latinestudentunion": {
 "fields": [],
-"from": "Latine Student Union at the University of Washington|Latine student union building community and service."
+"from": "Latine Student Union at the University of Washington|Latine Student Union builds community for Latinx students at UW."
 },
 "latinesunitedforcommunityhealthadvancement": {
 "fields": [
@@ -6432,5 +6432,11 @@
 "Business"
 ],
 "from": "Muslim in Business at the University of Washington|Community for Muslim students interested in business."
+},
+"aiche": {
+"fields": [
+"Engineering"
+],
+"from": "UW AIChE|Student chapter of AIChE connecting chemical engineering students with industry."
 }
 }

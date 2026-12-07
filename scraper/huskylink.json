@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:01",
+ "updated": "2026-12-07T00:00",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -3562,6 +3562,14 @@
    "logo": null
   },
   {
+   "name": "Hearts for the Homeless Seattle",
+   "website": "https://huskylink.washington.edu/H4H/",
+   "category": "Academic",
+   "about": "Hearts for the Homeless (H4H) Seattle serves to provide UW students with a unique volunteering experience.",
+   "description": "Hearts for the Homeless (H4H) Seattle serves to provide UW students with a unique volunteering experience. Its mission aims to enlighten and impassion students that volunteer their help and skills for a greater cause. Furthermore, it works to help the homeless community in Seattle by providing free blood pressure screenings and creating caring interactions between volunteers, homeless individuals, and all of those in the community. Hearts for the Homeless Seattle plans to work with other non-profit organizations, health care clinics, and medical professionals to enhance the effectiveness of this registered student organization. This organization aspires to help shape and mold the minds of our members into knowledgeable, compassionate leaders.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_602025_H4H_International_Logo_3b2ec4af-a1f8-4a5a-b7ad-1258ea251dc3_11223225.jpeg"
+  },
+  {
    "name": "Hearts Of Himmat",
    "website": "https://huskylink.washington.edu/heartsofhimmat/",
    "category": "Social",
@@ -3786,6 +3794,14 @@
    "logo": null
   },
   {
+   "name": "Husky Accounting Club",
+   "website": "https://huskylink.washington.edu/HACC/",
+   "category": "Business",
+   "about": "Create a welcoming and lasting community that assists in navigating careers related to accounting",
+   "description": "Create a welcoming and lasting community that assists in navigating careers related to accounting",
+   "logo": null
+  },
+  {
    "name": "Husky Archery Club",
    "website": "https://sites.uw.edu/archers/",
    "category": "Sports",
@@ -3970,6 +3986,14 @@
    "logo": null
   },
   {
+   "name": "Husky Padel Club",
+   "website": "https://huskylink.washington.edu/UWHPBC/",
+   "category": "Sports",
+   "about": "Husky Padel Club makes padel accessible to every UW student, from first-timers to competitors, through weekly play,…",
+   "description": "Husky Padel Club makes padel accessible to every UW student, from first-timers to competitors, through weekly play, clinics and social events that build community on and off the court. We want to bring the world's fastest growing racket sport to UW's campus. We will use it to connect students across majors and backgrounds, and we aim to represent UW in collegiate padel competition.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_643922_Husky_Padel_Club_0369125e-0056-444e-ad03-90f0a2187aae_11218521.jpeg"
+  },
+  {
    "name": "Husky Pickleball Club",
    "website": "https://huskylink.washington.edu/huskypickle/",
    "category": "Sports",
@@ -4072,6 +4096,14 @@
    "about": "The club aims to provide a community for squash players at UW and those who want to learn.",
    "description": "The club aims to provide a community for squash players at UW and those who want to learn. We are all inclusive and welcome players of all levels and backgrounds.",
    "logo": null
+  },
+  {
+   "name": "Husky STEM Buddy",
+   "website": "https://huskylink.washington.edu/HSB/",
+   "category": "Academic",
+   "about": "Husky STEM Buddy aims to reduce intimidation around introductory STEM courses at the UW by providing course support…",
+   "description": "Husky STEM Buddy aims to reduce intimidation around introductory STEM courses at the UW by providing course support through practice problems on social media, educational workshops, and opportunities for community building.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_602651_Husky_STEM_Buddy_LOGO_4dfc9f57-a556-4ed7-ad2d-b16a7423b64f_1132263.png"
   },
   {
    "name": "Husky Surf Club",
@@ -5874,6 +5906,14 @@
    "logo": null
   },
   {
+   "name": "Oral Medicine Study Club",
+   "website": "https://huskylink.washington.edu/OMSC/",
+   "category": "Academic",
+   "about": "We aim to facilitate an environment for continued learning in various topics related to the Oral Medicine dental…",
+   "description": "We aim to facilitate an environment for continued learning in various topics related to the Oral Medicine dental specialty for all those interested, and to grow the confidence of our future dental practitioners when faced with challenging oral conditions.",
+   "logo": null
+  },
+  {
    "name": "Organic Steps",
    "website": "https://huskylink.washington.edu/organicsteps/",
    "category": "Academic",
@@ -6754,6 +6794,62 @@
    "logo": null
   },
   {
+   "name": "Hearts for the Homeless Seattle",
+   "website": "https://huskylink.washington.edu/H4H/",
+   "category": "Academic",
+   "about": "Hearts for the Homeless (H4H) Seattle serves to provide UW students with a unique volunteering experience.",
+   "description": "Hearts for the Homeless (H4H) Seattle serves to provide UW students with a unique volunteering experience. Its mission aims to enlighten and impassion students that volunteer their help and skills for a greater cause. Furthermore, it works to help the homeless community in Seattle by providing free blood pressure screenings and creating caring interactions between volunteers, homeless individuals, and all of those in the community. Hearts for the Homeless Seattle plans to work with other non-profit organizations, health care clinics, and medical professionals to enhance the effectiveness of this registered student organization. This organization aspires to help shape and mold the minds of our members into knowledgeable, compassionate leaders.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_602025_H4H_International_Logo_3b2ec4af-a1f8-4a5a-b7ad-1258ea251dc3_11223225.jpeg"
+  },
+  {
+   "name": "Husky Accounting Club",
+   "website": "https://huskylink.washington.edu/HACC/",
+   "category": "Business",
+   "about": "Create a welcoming and lasting community that assists in navigating careers related to accounting",
+   "description": "Create a welcoming and lasting community that assists in navigating careers related to accounting",
+   "logo": null
+  },
+  {
+   "name": "Husky Padel Club",
+   "website": "https://huskylink.washington.edu/UWHPBC/",
+   "category": "Sports",
+   "about": "Husky Padel Club makes padel accessible to every UW student, from first-timers to competitors, through weekly play,…",
+   "description": "Husky Padel Club makes padel accessible to every UW student, from first-timers to competitors, through weekly play, clinics and social events that build community on and off the court. We want to bring the world's fastest growing racket sport to UW's campus. We will use it to connect students across majors and backgrounds, and we aim to represent UW in collegiate padel competition.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_643922_Husky_Padel_Club_0369125e-0056-444e-ad03-90f0a2187aae_11218521.jpeg"
+  },
+  {
+   "name": "Husky STEM Buddy",
+   "website": "https://huskylink.washington.edu/HSB/",
+   "category": "Academic",
+   "about": "Husky STEM Buddy aims to reduce intimidation around introductory STEM courses at the UW by providing course support…",
+   "description": "Husky STEM Buddy aims to reduce intimidation around introductory STEM courses at the UW by providing course support through practice problems on social media, educational workshops, and opportunities for community building.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_602651_Husky_STEM_Buddy_LOGO_4dfc9f57-a556-4ed7-ad2d-b16a7423b64f_1132263.png"
+  },
+  {
+   "name": "Oral Medicine Study Club",
+   "website": "https://huskylink.washington.edu/OMSC/",
+   "category": "Academic",
+   "about": "We aim to facilitate an environment for continued learning in various topics related to the Oral Medicine dental…",
+   "description": "We aim to facilitate an environment for continued learning in various topics related to the Oral Medicine dental specialty for all those interested, and to grow the confidence of our future dental practitioners when faced with challenging oral conditions.",
+   "logo": null
+  },
+  {
+   "name": "Sprout Up at UW",
+   "website": "https://huskylink.washington.edu/sproutupatuw/",
+   "category": "Service",
+   "about": "Sprout Up at UW provides free, youth-led environmental education programs to Kindergarten, 1st and 2nd grade…",
+   "description": "Sprout Up at UW provides free, youth-led environmental education programs to Kindergarten, 1st and 2nd grade classrooms in public schools located in the Seattle area. Our college student-instructors teach children vital concepts in environmental science and sustainability during the earliest stages of their educational development, cultivating the next generation of passionate caretakers of the Earth. Through activities, experiments, and discussions, we get kids thinking in new ways about the world that surrounds them, inspiring them to bring the message of environmental stewardship home to their families and friends. In this way, we strive to promote sustainability throughout our many communities, from the youngest members of society up.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_642444_SproutUpatUW_Logo_6e2df985-786a-4c90-a896-d1957bd86772_11216841.png"
+  },
+  {
+   "name": "The Pod at UW",
+   "website": "https://huskylink.washington.edu/Pod/",
+   "category": "Service",
+   "about": "Our mission is to promote awareness and appreciation of whales and marine wildlife through workshops, seminars, and…",
+   "description": "Our mission is to promote awareness and appreciation of whales and marine wildlife through workshops, seminars, and conservation activities. We want to create an open space for students interested in whales to express their passion for marine wildlife conservation by exchanging ideas and educating one another. We aim to encourage students to become active advocates for ocean conservation.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_623127_Screenshot_20261102_at_83725PM_5b3ed73a-66c0-4de8-b527-ec6448b3831e_11223396.png"
+  },
+  {
    "name": "Research Computing Club",
    "website": "https://depts.washington.edu/uwrcc/",
    "category": "Social",
@@ -7456,6 +7552,14 @@
    "about": "Club intended to gather students in prephysical therapy, premedical, and related prehealth careers to gather and learn…",
    "description": "Club intended to gather students in prephysical therapy, premedical, and related prehealth careers to gather and learn more about the intersection of sports and medicine through workshops, general meetings, professional opportunities, and mentorship.",
    "logo": null
+  },
+  {
+   "name": "Sprout Up at UW",
+   "website": "https://huskylink.washington.edu/sproutupatuw/",
+   "category": "Service",
+   "about": "Sprout Up at UW provides free, youth-led environmental education programs to Kindergarten, 1st and 2nd grade…",
+   "description": "Sprout Up at UW provides free, youth-led environmental education programs to Kindergarten, 1st and 2nd grade classrooms in public schools located in the Seattle area. Our college student-instructors teach children vital concepts in environmental science and sustainability during the earliest stages of their educational development, cultivating the next generation of passionate caretakers of the Earth. Through activities, experiments, and discussions, we get kids thinking in new ways about the world that surrounds them, inspiring them to bring the message of environmental stewardship home to their families and friends. In this way, we strive to promote sustainability throughout our many communities, from the youngest members of society up.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_642444_SproutUpatUW_Logo_6e2df985-786a-4c90-a896-d1957bd86772_11216841.png"
   },
   {
    "name": "Stage Notes",
@@ -8269,8 +8373,8 @@
    "name": "The Lovely Sisterhood of Chi Delta Sigma Sorority, Incorporated ( Inc. )",
    "website": "https://chideltasigmainc.wixsite.com/home",
    "category": "Greek Life",
-   "about": "The first and only AAPIinterest sorority at the University of Washington seeking to promote awareness of our…",
-   "description": "The first and only AAPIinterest sorority at the University of Washington seeking to promote awareness of our philanthropies, AAPI experiences, empowerment of womxn leaders, and supporting academic aspirations.",
+   "about": "The first and only AAPI interest sorority at the University of Washington seeking to promote awareness of our…",
+   "description": "The first and only AAPI interest sorority at the University of Washington seeking to promote awareness of our philanthropies, AAPI experiences, empowerment of womxn leaders, and supporting academic aspirations.",
    "logo": null
   },
   {
@@ -8296,6 +8400,14 @@
    "about": "Our mission at The Pink Club is to encourage women to be comfortable speaking in maledominated spaces.",
    "description": "Our mission at The Pink Club is to encourage women to be comfortable speaking in maledominated spaces. We discuss a variety of pop culture topics using a philosophical lens to allow students to practice speaking without academic pressure.",
    "logo": null
+  },
+  {
+   "name": "The Pod at UW",
+   "website": "https://huskylink.washington.edu/Pod/",
+   "category": "Service",
+   "about": "Our mission is to promote awareness and appreciation of whales and marine wildlife through workshops, seminars, and…",
+   "description": "Our mission is to promote awareness and appreciation of whales and marine wildlife through workshops, seminars, and conservation activities. We want to create an open space for students interested in whales to express their passion for marine wildlife conservation by exchanging ideas and educating one another. We aim to encourage students to become active advocates for ocean conservation.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_623127_Screenshot_20261102_at_83725PM_5b3ed73a-66c0-4de8-b527-ec6448b3831e_11223396.png"
   },
   {
    "name": "The Purple Group",
@@ -9483,8 +9595,11 @@
    "title": "General Meeting",
    "type": "Club",
    "host": "NMDP UW",
-   "where": null,
-   "pos": null,
+   "where": "SAV 156",
+   "pos": [
+    47.65712,
+    -122.30842
+   ],
    "date": "2026-12-08",
    "start": "18:00",
    "end": "19:00",
