@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:32",
+ "updated": "2026-12-06T19:27",
  "events": [
   {
    "id": "Dgg_rAkx1bZ-0",
@@ -46,6 +46,30 @@
    "comments": null,
    "post_counts": {
     "DgYIZFjzMxT": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgljmBbvxaP-0",
+   "title": "Pike Place Photowalk",
+   "type": "Hangout",
+   "host": "Dubshot Photography Club @ UW (@dubshot_uw)",
+   "where": "U-District Light Rail Stop",
+   "pos": null,
+   "date": "2026-12-06",
+   "start": "10:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgljmBbvxaP/",
+   "source": "instagram",
+   "description": "For our first photowalk this Sunday: Our FIRST photowalk is this weekend! We are meeting at the U-District light rail stop at 10 am this Sunday December 6th to take photographs at Pike Place market. This photowalk will be led by Gavin Mayfield @thegoinfiestgoinf . Photographers of all skill levels are welcome. No fancy camera required (your phone works too!)\n.\n#dubshot #seattlephotographers #photowalk",
+   "image": "/ig/posts/DgljmBbvxaP.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgljmBbvxaP": [
      null,
      null
     ]
@@ -2072,6 +2096,33 @@
    "description": "Meet at Fridays at 3pm in the Asian Languages & Literature Department Lounge (M218) of Gowen Hall. All are welcome!",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_625493_quillauchina2542574_1920jpg_97356529-b868-49c1-9194-fb50579f127b_1016184932.jpeg",
    "rsvps": 0
+  },
+  {
+   "id": "DgoKhMDvibX-0",
+   "title": "Study and Chill Night",
+   "type": "Study",
+   "host": "Trans Collective at UW (@uwtranscollective)",
+   "where": "Savery 166",
+   "pos": [
+    47.65712,
+    -122.30842
+   ],
+   "date": "2026-12-11",
+   "start": "16:00",
+   "end": "18:00",
+   "url": "https://www.instagram.com/p/DgoKhMDvibX/",
+   "source": "instagram",
+   "description": "Hello everyone!\n\nThis week, we will be hosting a Study and Chill Night where you can grind for your final exams, work on final projects, or just destress from the exhaustion of dead week.\n\nThis will be very low energy and open to anyone who wants to study or just chill with others. We will be in Savery 166 from 4-6 PM this Friday, for our final official meeting of fall quarter! Hope to see you all there!",
+   "image": "/ig/posts/DgoKhMDvibX.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgoKhMDvibX": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
   },
   {
    "id": "Df7-ABaj3WV-0",

@@ -211,7 +211,7 @@
 },
 "alphakappadeltaphi": {
 "fields": [],
-"from": "alpha Kappa Delta Phi at University of Washington|Asian‑interest fraternity fostering brotherhood, leadership, and service."
+"from": "alpha Kappa Delta Phi at University of Washington|Alpha Kappa Delta Phi Pi Chapter, a UW sorority."
 },
 "alphakappapsibusinessfraternity": {
 "fields": [
@@ -520,7 +520,7 @@
 },
 "asianamericanchristianfellowship": {
 "fields": [],
-"from": "Asian American Christian Fellowship|Asian American Christian fellowship for UW students."
+"from": "Asian American Christian Fellowship|Asian American Christian Fellowship at UW, weekly gatherings."
 },
 "asianamericanintervarsitychristianfellowship": {
 "fields": [],
@@ -608,7 +608,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Association for Computing Education|Explores computing education via book clubs and events."
+"from": "Association for Computing Education|Club for people interested in computing education."
 },
 "associationforresearchonracialjustice": {
 "fields": [
@@ -1080,7 +1080,7 @@
 },
 "campkesem": {
 "fields": [],
-"from": "Camp Kesem at UW Seattle|Supports children affected by parental cancer through camps and peer aid."
+"from": "Camp Kesem at UW Seattle|Provides free camps and support for kids affected by a parent’s cancer."
 },
 "cannaclub": {
 "fields": [
@@ -1308,7 +1308,7 @@
 },
 "climbingteam": {
 "fields": [],
-"from": "Climbing Team at the University of Washington|Competitive university rock climbing team offering practices and competitions."
+"from": "Climbing Team at the University of Washington|Competitive rock climbing team at UW."
 },
 "collectiveyouthprogram": {
 "fields": [],
@@ -1561,7 +1561,7 @@
 "fields": [
 "Health"
 ],
-"from": "Delta Epsilon Mu, Inc. Alpha Kappa Chapter|Professional pre‑health fraternity supporting students pursuing health careers."
+"from": "Delta Epsilon Mu, Inc. Alpha Kappa Chapter|Professional pre‑health fraternity for UW students."
 },
 "deltagammasorority": {
 "fields": [],
@@ -1710,7 +1710,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Dubshot Photography Club|Student photography club hosting meetings on ethics and photojournalism."
+"from": "Dubshot Photography Club|Photography club for UW students of all skill levels."
 },
 "dubstech": {
 "fields": [
@@ -2397,7 +2397,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Her Campus UW Chapter|✎  Official account of @hercampus at the University of Washington💜💛 "
+"from": "Her Campus UW Chapter|Her Campus UW chapter, online magazine for college women."
 },
 "hilleljewishcenterforcampuslife": {
 "fields": [],
@@ -2569,8 +2569,10 @@
 "from": "Husky Cricket Club|Introducing the culture and sport of cricket to the University of Washington campus in Seattle."
 },
 "huskyculinaryclub": {
-"fields": [],
-"from": "Husky Culinary Club|Explores cooking and food culture through communal meals and events."
+"fields": [
+"Arts & Humanities"
+],
+"from": "Husky Culinary Club|Culinary club sharing recipes and reducing food waste."
 },
 "huskycyclingclub": {
 "fields": [],
@@ -3682,7 +3684,7 @@
 },
 "muslimstudentsassociation": {
 "fields": [],
-"from": "Muslim Students Association at the University of Washington|Muslim Student Association building community and offering events."
+"from": "Muslim Students Association at the University of Washington|Muslim Student Association fostering community and service at UW."
 },
 "muslimsatfoster": {
 "fields": [],
@@ -5383,7 +5385,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "the BASEMENT|Student‑run gallery and magazine showcasing campus art."
+"from": "the BASEMENT|Student‑run gallery that hosts art shows and publishes magazines."
 },
 "biomedicalbulletin": {
 "fields": [
@@ -5423,7 +5425,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "The Collective Improv Troupe|Student improv troupe delivering comedy workshops and performances."
+"from": "The Collective Improv Troupe|UW improv troupe performing comedy shows and workshops."
 },
 "diabeteslink": {
 "fields": [
@@ -5656,11 +5658,11 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Traditional Chinese Dance|Traditional Chinese dance team performing and sharing Chinese culture."
+"from": "Traditional Chinese Dance|Traditional Chinese Dance team showcasing Chinese culture at UW."
 },
 "transcollective": {
 "fields": [],
-"from": "Trans Collective at University of Washington|Community group supporting trans, nonbinary, and gender‑nonconforming students."
+"from": "Trans Collective at University of Washington|Trans, nonbinary, and GNC community group fostering joy at UW."
 },
 "trianglefraternity": {
 "fields": [

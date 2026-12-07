@@ -464,10 +464,12 @@
   "checked": "2026-12-06"
  },
  "Let’s Talk": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW Q Center (@uwqcenter)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-06"
  },
  "LWB": {
   "status": "new",
