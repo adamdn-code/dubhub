@@ -831,7 +831,7 @@
 },
 "beautifyudub": {
 "fields": [],
-"from": "BeautifyUdub|Organizes campus clean‑up events encouraging students to spend 30 min weekly."
+"from": "BeautifyUdub|Student‑led campus clean‑up crew encouraging weekly trash‑pickups."
 },
 "beekeepingclub": {
 "fields": [
@@ -1933,7 +1933,7 @@
 },
 "filipinoamericanstudentassociation": {
 "fields": [],
-"from": "Filipino American Student Association|Filipino American Student Association fostering culture and community at UW."
+"from": "Filipino American Student Association|Filipino American Student Association celebrating heritage and community."
 },
 "filipinxassociationforhealthcareers": {
 "fields": [
@@ -2401,7 +2401,7 @@
 },
 "hilleljewishcenterforcampuslife": {
 "fields": [],
-"from": "Hillel at the UW: Jewish Center for Campus Life|Jewish student organization fostering community and cultural celebrations."
+"from": "Hillel at the UW: Jewish Center for Campus Life|Jewish student organization offering cultural, social, and holiday events."
 },
 "hinduyuva": {
 "fields": [],
@@ -3524,7 +3524,7 @@
 },
 "micronesianislandsclub": {
 "fields": [],
-"from": "Micronesian Islands Club|The purpose of this organization is to create a community at the University of Washington for individuals who are…"
+"from": "Micronesian Islands Club|Celebrates Micronesian heritage and community service."
 },
 "microphilesjournal": {
 "fields": [
@@ -3788,7 +3788,7 @@
 "fields": [
 "Business"
 ],
-"from": "Net Impact UW Undergraduate Chapter|Student group promoting sustainable business practices and career development."
+"from": "Net Impact UW Undergraduate Chapter|Sustainable business club connecting students with activism and career resources."
 },
 "networkai": {
 "fields": [
@@ -4430,7 +4430,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Queer Cinema History at the University of Washington|Queer film club showcasing LGBTQ+ movies and series for UW students."
+"from": "Queer Cinema History at the University of Washington|Weekly queer film screenings and discussions."
 },
 "queertranssportsclub": {
 "fields": [],
@@ -4852,7 +4852,7 @@
 "Engineering",
 "Sciences"
 ],
-"from": "Society of Asian Scientists and Engineers|Community for Asian students in science and engineering."
+"from": "Society of Asian Scientists and Engineers|Support network for Asian students in science and engineering."
 },
 "societyofhispanicprofessionalengineers": {
 "fields": [
@@ -6116,7 +6116,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Women in Informatics|Diversity org empowering women and allies in technology."
+"from": "Women in Informatics|Advances women in tech with hackathons and inclusive events."
 },
 "womeninlawsociety": {
 "fields": [
@@ -6350,7 +6350,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "Food Systems Leadership Coalition|Student coalition tackling UW food system challenges and building community."
+"from": "Food Systems Leadership Coalition|Student coalition tackling UW food system challenges and promoting sustainability."
 },
 "bits": {
 "fields": [
@@ -6381,17 +6381,15 @@
 },
 "msavolunteercorps": {
 "fields": [],
-"from": "MSA Volunteer Corps|Volunteer group of the Muslim Student Association serving the Seattle community."
+"from": "MSA Volunteer Corps|MSA volunteer group serving Seattle community through charitable projects."
 },
 "super": {
 "fields": [],
 "from": "SUPER UW|Student group advocating for Palestinian equality and return."
 },
 "sds": {
-"fields": [
-"Social Sciences"
-],
-"from": "University of Washington SDS|Student group promoting democratic discussion and activism on campus."
+"fields": [],
+"from": "University of Washington SDS|Student activist collective focusing on social justice and progressive causes."
 },
 "gwssrso": {
 "fields": [

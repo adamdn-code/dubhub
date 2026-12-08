@@ -598,11 +598,11 @@
    "handle": "beautifyudub",
    "instagram": "https://www.instagram.com/beautifyudub/",
    "website": "https://open.spotify.com/show/6UK4oBgPw86rsbbr6d0w7a?si=2Lyd3REySUOhuzfxgxuxvg",
-   "category": "Outdoors",
-   "about": "Organizes campus clean‑up events encouraging students to spend 30 min weekly.",
-   "description": "BeautifyUdub mobilizes students for regular campus clean‑ups, encouraging a 30‑minute weekly commitment. Events are held at popular campus spots like Spratlen and Oliver, often in partnership with other student groups. Join the pickups to keep the UW grounds beautiful.",
+   "category": "Service",
+   "about": "Student‑led campus clean‑up crew encouraging weekly trash‑pickups.",
+   "description": "BeautifyUdub coordinates regular trash‑pickup events, encouraging a 30‑minute weekly commitment to keep campus clean. Fun twists like cocoa giveaways add a social element to the clean‑up crews.",
    "logo": "/ig/clubs/beautifyudub.jpg",
-   "last_event": "2026-11-18",
+   "last_event": "2026-12-08",
    "fields": []
   },
   {
@@ -1216,8 +1216,8 @@
    "instagram": "https://www.instagram.com/fasasauw/",
    "website": "https://linktr.ee/fasasauw",
    "category": "Cultural",
-   "about": "Filipino American Student Association fostering culture and community at UW.",
-   "description": "FASA connects Filipino American students through cultural events, study sessions, and community gatherings. They host mixers, art activities, and share merchandise.",
+   "about": "Filipino American Student Association celebrating heritage and community.",
+   "description": "FASA at UW celebrates Filipino culture through museum visits, mixers, and creative workshops. Activities include artifact tours, cookie decorating, and study sessions with music and snacks.",
    "logo": "/ig/clubs/fasasauw.jpg",
    "last_event": "2026-12-03",
    "fields": []
@@ -1330,8 +1330,8 @@
    "instagram": "https://www.instagram.com/uwfslc/",
    "website": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=W9229i_wGkSZoBYqxQYL0g-1luRnWlJOmAHj6j-RGAlUOEhHQjdWTUFMNkJTM0pGMVRVVDg2QzhOMy4u",
    "category": "Service",
-   "about": "Student coalition tackling UW food system challenges and building community.",
-   "description": "The Food Systems Leadership Coalition brings together students to discuss and improve the university’s food landscape. They host study sessions, snack events, and educational talks that connect food justice with community action.",
+   "about": "Student coalition tackling UW food system challenges and promoting sustainability.",
+   "description": "The Food Systems Leadership Coalition unites students to improve the campus food system, offering study sessions with snacks and collaborating with the UW Food Pantry. Members enjoy live music, pastries, and the chance to donate non‑perishables.",
    "logo": "/ig/clubs/uwfslc.jpg",
    "last_event": "2026-12-09",
    "fields": [
@@ -1507,8 +1507,8 @@
    "instagram": "https://www.instagram.com/huskyhillel/",
    "website": "http://linktr.ee/HillelUW",
    "category": "Faith & Spirituality",
-   "about": "Jewish student organization fostering community and cultural celebrations.",
-   "description": "Hillel UW creates a welcoming space for Jewish students with holiday celebrations, cultural meals, and community gatherings. They host events like lighting ceremonies and share stories of Jewish life.",
+   "about": "Jewish student organization offering cultural, social, and holiday events.",
+   "description": "Hillel UW creates a welcoming Jewish community with events like tours, holiday meals, and cultural celebrations. Members gather for Shabbat, Hanukkah, and other traditions while sharing food and fellowship.",
    "logo": "/ig/clubs/huskyhillel.jpg",
    "last_event": "2026-12-10",
    "fields": []
@@ -2254,6 +2254,18 @@
    "fields": []
   },
   {
+   "name": "Micronesian Islands Club",
+   "handle": "uw_mic",
+   "instagram": "https://www.instagram.com/uw_mic/",
+   "website": "https://linktr.ee/uwmic",
+   "category": "Cultural",
+   "about": "Celebrates Micronesian heritage and community service.",
+   "description": "The Micronesian Islands Club brings together students to celebrate Micronesian culture and engage in community service. Activities include craft nights, holiday donations, and collaborations on social‑justice topics like nuclear justice.",
+   "logo": "/ig/clubs/uw_mic.jpg",
+   "last_event": "2026-12-10",
+   "fields": []
+  },
+  {
    "name": "Minorities in Tech",
    "handle": "minoritiesintech",
    "instagram": "https://www.instagram.com/minoritiesintech/",
@@ -2289,8 +2301,8 @@
    "instagram": "https://www.instagram.com/msauw.vc/",
    "website": "http://linktr.ee/msauw.vc",
    "category": "Service",
-   "about": "Volunteer group of the Muslim Student Association serving the Seattle community.",
-   "description": "MSA Volunteer Corps is the Seattle volunteer branch of the Muslim Student Association, organizing charitable actions like sandwich making, hygiene kits, and overdose training for all students.",
+   "about": "MSA volunteer group serving Seattle community through charitable projects.",
+   "description": "MSA Volunteer Corps organizes charitable actions like sandwich‑making and hygiene‑kit drives for neighbors in need. Open to all students, the group partners with the Islamic House and shares contact info for volunteers.",
    "logo": "/ig/clubs/msauw.vc.jpg",
    "discord": "https://discord.gg/YafNBsfCQd",
    "discord_server": "MSA Volunteer Corps",
@@ -2375,8 +2387,8 @@
    "instagram": "https://www.instagram.com/netimpactuw/",
    "website": "https://linktr.ee/netimpactuw",
    "category": "Business",
-   "about": "Student group promoting sustainable business practices and career development.",
-   "description": "Net Impact UW brings together students and sustainability professionals for workshops, speaker series, and social events like holiday gatherings. Members learn about green careers and activism across all majors.",
+   "about": "Sustainable business club connecting students with activism and career resources.",
+   "description": "Net Impact UW connects students interested in sustainable business through workshops, speaker events, and social gatherings. Game nights, holiday socials, and career‑focused sessions help members relax and grow their networks.",
    "logo": "/ig/clubs/netimpactuw.jpg",
    "last_event": "2026-11-17",
    "fields": [
@@ -2843,8 +2855,8 @@
    "instagram": "https://www.instagram.com/queercinemaclubuw/",
    "website": "https://www.instagram.com/queercinemaclubuw/",
    "category": "Arts",
-   "about": "Queer film club showcasing LGBTQ+ movies and series for UW students.",
-   "description": "The Queer Cinema Club meets weekly to screen a variety of queer movies and shows, from holiday romances to popular series like Killing Eve. It provides a relaxed space to enjoy and discuss LGBTQ+ storytelling.",
+   "about": "Weekly queer film screenings and discussions.",
+   "description": "The Queer Cinema Club screens LGBTQ+ movies every Wednesday in SAV 138, offering a welcoming space to explore queer stories on screen. Members can enjoy holiday-themed films and discuss them together.",
    "logo": "/ig/clubs/queercinemaclubuw.jpg",
    "last_event": "2026-12-02",
    "fields": [
@@ -2986,8 +2998,8 @@
    "instagram": "https://www.instagram.com/saseuw/",
    "website": "https://linktr.ee/saseuw",
    "category": "Engineering",
-   "about": "Community for Asian students in science and engineering.",
-   "description": "SASE UW brings together Asian‑heritage students for networking, conferences like STEM Connect, and fun fundraisers such as bake sales.",
+   "about": "Support network for Asian students in science and engineering.",
+   "description": "SASE UW connects Asian students in STEM through mentorship, events, and community building. They host conferences, bake sales, and a mentorship program to support members' academic and professional growth.",
    "logo": "/ig/clubs/saseuw.jpg",
    "last_event": "2026-12-01",
    "fields": [
@@ -3585,13 +3597,11 @@
    "instagram": "https://www.instagram.com/uw_sds/",
    "website": null,
    "category": "Social",
-   "about": "Student group promoting democratic discussion and activism on campus.",
-   "description": "Students for a Democratic Society brings together UW students to discuss social and political issues. Meetings feature talks, protests, and collaborative learning.",
+   "about": "Student activist collective focusing on social justice and progressive causes.",
+   "description": "Students for a Democratic Society hosts discussions on topics such as Palestinian ecology, anti‑trans hate, and broader social justice issues. Events are announced via Instagram and can be attended in person or online.",
    "logo": "/ig/clubs/uw_sds.jpg",
    "last_event": "2026-12-02",
-   "fields": [
-    "Social Sciences"
-   ]
+   "fields": []
   },
   {
    "name": "Urban Accessibility Group",
@@ -3908,8 +3918,8 @@
    "instagram": "https://www.instagram.com/uwwinfo/",
    "website": "http://linktr.ee/uwwinfo",
    "category": "Tech",
-   "about": "Diversity org empowering women and allies in technology.",
-   "description": "Women in Informatics (WINFO) at UW encourages women to lead in tech through hackathons, workshops, and entrepreneurship events. All majors and genders are welcome to join and learn.",
+   "about": "Advances women in tech with hackathons and inclusive events.",
+   "description": "UW Women in Informatics empowers women and all genders to lead in technology through hackathons, workshops, and social events. Their annual hackathon and holiday craft gatherings create a supportive, creative tech community.",
    "logo": "/ig/clubs/uwwinfo.jpg",
    "last_event": "2027-01-31",
    "fields": [

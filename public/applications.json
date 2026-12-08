@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:27",
+ "updated": "2026-12-08T12:44",
  "applications": [
   {
    "id": "DgeZh_GztU1",
@@ -24,6 +24,18 @@
    "posted": "2026-12-03",
    "logo": "/ig/clubs/uwstagenotes.jpg",
    "category": "Arts"
+  },
+  {
+   "id": "DgoZsNKxQzI",
+   "host": "FASA sa UW (@fasasauw)",
+   "for": "Knowledge Kapamilya cohort",
+   "kind": "Programs",
+   "deadline": "2026-12-12",
+   "link": "https://linktr.ee/fasasauw",
+   "post": "https://www.instagram.com/p/DgoZsNKxQzI/",
+   "posted": "2026-12-06",
+   "logo": "/ig/clubs/fasasauw.jpg",
+   "category": "Cultural"
   },
   {
    "id": "DgdbhSmh2GM",
@@ -408,6 +420,18 @@
    "posted": "2026-12-07",
    "logo": "/ig/clubs/uwnstp.jpg",
    "category": "Other"
+  },
+  {
+   "id": "Dgqo4mYGB-X",
+   "host": "SASE UW (@saseuw)",
+   "for": "Mentor mentee program",
+   "kind": "Programs",
+   "deadline": null,
+   "link": "https://linktr.ee/saseuw",
+   "post": "https://www.instagram.com/p/Dgqo4mYGB-X/",
+   "posted": "2026-12-07",
+   "logo": "/ig/clubs/saseuw.jpg",
+   "category": "Engineering"
   }
  ]
 }

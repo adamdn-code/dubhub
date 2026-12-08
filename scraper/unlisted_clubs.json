@@ -595,6 +595,12 @@
    "post by @uwcostumeclub"
   ]
  },
+ "alina.voitenkoo": {
+  "status": "new",
+  "found": [
+   "post by @gpssuw"
+  ]
+ },
  "alissasmagic": {
   "status": "new",
   "found": [
@@ -1804,6 +1810,12 @@
    "post by @valorant_uw"
   ]
  },
+ "csumellophones": {
+  "status": "new",
+  "found": [
+   "post by @huskytrumpets"
+  ]
+ },
  "cwu.wclubrugby": {
   "status": "new",
   "found": [
@@ -2879,7 +2891,8 @@
   "found": [
    "post by @uwwomxnsrugby",
    "post by @uwfoodpantry",
-   "post by @huskyroundnetclub"
+   "post by @huskyroundnetclub",
+   "post by @huskytrumpets"
   ],
   "name": "Harry the Husky",
   "bio": "Athletic mascot at the University of Washington\n📣 @uw_spirit \n🐾 #GoHuskies #BowDown #WOOF #PurpleReign",
@@ -2994,6 +3007,17 @@
   "found": [
    "post by @officialuwhosa"
   ]
+ },
+ "huskyband": {
+  "status": "club",
+  "found": [
+   "bio of @huskytrumpets"
+  ],
+  "name": "UW Husky Marching Band",
+  "bio": "The official Instagram account for the University of Washington Husky Marching Band. \n#GoHuskies #TheLoyalBand",
+  "latest": "2026-12-03",
+  "checked": "2026-12-08",
+  "why": "official student marching band run by UW students"
  },
  "huskyboxing": {
   "found": [
@@ -3470,6 +3494,12 @@
   "status": "new",
   "found": [
    "post by @uwsigep"
+  ]
+ },
+ "just.in.yuu": {
+  "status": "new",
+  "found": [
+   "post by @huskytrumpets"
   ]
  },
  "justicetea": {
@@ -4977,6 +5007,12 @@
   "status": "new",
   "found": [
    "post by @uwchiomega"
+  ]
+ },
+ "ombtrumpets": {
+  "status": "new",
+  "found": [
+   "post by @huskytrumpets"
   ]
  },
  "omgitspotter": {
@@ -7246,6 +7282,17 @@
   "why": "a second account of Trans Collective at University of Washington (@uwtranscollective)",
   "checked": "2026-11-17"
  },
+ "uw_wbb": {
+  "status": "not",
+  "found": [
+   "post by @huskytrumpets"
+  ],
+  "name": "Washington Women's Basketball",
+  "bio": "The official Instagram of Washington Women’s Basketball\nDawgs of the @bigten \n#Becoming x #GoHuskies",
+  "latest": "2026-12-07",
+  "checked": "2026-12-08",
+  "why": "varsity women's basketball team, university athletics department"
+ },
  "uw_wildlifesociety": {
   "found": [
    "https://sustainability.uw.edu/action/students/groups"
@@ -8127,6 +8174,15 @@
   "name": "Unplugged",
   "why": "Unplugged",
   "checked": "2026-11-19"
+ },
+ "uwvolleyball": {
+  "status": "not",
+  "found": [
+   "post by @huskytrumpets"
+  ],
+  "name": "Washington Volleyball",
+  "why": "doesn't say UW",
+  "checked": "2026-12-08"
  },
  "uwwinfo": {
   "status": "huskylink",

@@ -384,10 +384,12 @@
   "checked": "2026-12-04"
  },
  "Husky Trumpets": {
-  "status": "new",
+  "status": "known",
   "by": [
    "Washington Ice Hockey (@uw_icehockey)"
-  ]
+  ],
+  "same_as": "@huskytrumpets",
+  "checked": "2026-12-08"
  },
  "HWSC": {
   "status": "none",
@@ -502,16 +504,20 @@
   "checked": "2026-12-07"
  },
  "Menstruation Station": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW Q Center (@uwqcenter)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-08"
  },
  "Men’s Bible Studies": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Reformed University Fellowship | UW (@ruf_uw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-08"
  },
  "Microsoft Learn Student Ambassadors": {
   "status": "new",
