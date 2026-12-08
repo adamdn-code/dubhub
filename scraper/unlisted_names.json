@@ -455,6 +455,12 @@
   "handle": null,
   "checked": "2026-12-06"
  },
+ "Latinas": {
+  "status": "new",
+  "by": [
+   "UW LATINE STUDENT UNION (@uwlsu)"
+  ]
+ },
  "Leadership Without Borders": {
   "status": "none",
   "by": [
@@ -480,10 +486,12 @@
   "checked": "2026-12-07"
  },
  "MEChA": {
-  "status": "new",
+  "status": "none",
   "by": [
    "University of Washington CCM (@uwccm)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-07"
  },
  "Menstruation Station": {
   "status": "new",

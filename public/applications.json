@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:26",
+ "updated": "2026-12-07T21:25",
  "applications": [
   {
    "id": "DgGHS9HTFuY",
@@ -144,6 +144,18 @@
    "posted": "2026-12-03",
    "logo": "/ig/clubs/asuwqsc.jpg",
    "category": "Service"
+  },
+  {
+   "id": "Dgn_KlhmOwr",
+   "host": "Husky Flying Club (@huskyflying)",
+   "for": "Build Team",
+   "kind": "Team & staff",
+   "deadline": "2027-01-03",
+   "link": "http://linktr.ee/huskyflyingclub",
+   "post": "https://www.instagram.com/p/Dgn_KlhmOwr/",
+   "posted": "2026-12-06",
+   "logo": "/ig/clubs/huskyflying.jpg",
+   "category": "Engineering"
   },
   {
    "id": "Dfy4odKpt8k",
@@ -422,18 +434,6 @@
    "category": "Business"
   },
   {
-   "id": "Dgk0g3jj6CA",
-   "host": "New Student and Transfer Programs (@uwnstp)",
-   "for": "Virtual Orientation Leaders and FIG Leaders",
-   "kind": "Officer & board",
-   "deadline": null,
-   "link": "https://nstp.uw.edu/apply",
-   "post": "https://www.instagram.com/p/Dgk0g3jj6CA/",
-   "posted": "2026-12-05",
-   "logo": "/ig/clubs/uwnstp.jpg",
-   "category": "Other"
-  },
-  {
    "id": "DgoPl4VJdDZ",
    "host": "AVELA UW (@avela_uw)",
    "for": "Volunteer for Scholarship Nights",
@@ -444,6 +444,18 @@
    "posted": "2026-12-06",
    "logo": "/ig/clubs/avela_uw.jpg",
    "category": "Engineering"
+  },
+  {
+   "id": "DgrGJIYj5iW",
+   "host": "New Student and Transfer Programs (@uwnstp)",
+   "for": "Virtual Orientation Leaders and FIG Leaders",
+   "kind": "Team & staff",
+   "deadline": null,
+   "link": "https://nstp.uw.edu/apply",
+   "post": "https://www.instagram.com/p/DgrGJIYj5iW/",
+   "posted": "2026-12-07",
+   "logo": "/ig/clubs/uwnstp.jpg",
+   "category": "Other"
   }
  ]
 }
