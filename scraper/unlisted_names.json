@@ -383,6 +383,12 @@
   "handle": null,
   "checked": "2026-12-04"
  },
+ "Husky Trumpets": {
+  "status": "new",
+  "by": [
+   "Washington Ice Hockey (@uw_icehockey)"
+  ]
+ },
  "HWSC": {
   "status": "none",
   "by": [
@@ -456,10 +462,12 @@
   "checked": "2026-12-06"
  },
  "Latinas": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW LATINE STUDENT UNION (@uwlsu)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-08"
  },
  "Leadership Without Borders": {
   "status": "none",

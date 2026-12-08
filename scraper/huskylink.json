@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:00",
+ "updated": "2026-12-08T00:01",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -1767,7 +1767,7 @@
    "category": "Engineering",
    "about": "Chem-E-Car at the University of Washington focuses on the complete design and construction of a competition vehicle.",
    "description": "Chem-E-Car at the University of Washington focuses on the complete design and construction of a competition vehicle. We integrate custom energy generation, locomotion, and chemical timing mechanisms to compete annually in AIChE’s Chem-E-Car Competition®",
-   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_600229_Screenshot_20260715_at_103248AM_dd4618e1-24ec-48a4-b357-15ee9f786cc1_10913456.png"
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_600229_Screenshot_20261028_at_34433PM_25a32a8f-39b5-4cbf-913c-ce3994c2668e_1127144616.png"
   },
   {
    "name": "Chemical Engineering Brewing Club",
@@ -2133,9 +2133,9 @@
    "name": "Consulting Association at UW",
    "website": "https://www.uwconsulting.org/",
    "category": "Business",
-   "about": "We are the&nbsp;premier&nbsp;undergraduate consulting club at the University of Washington,&nbsp;providing students…",
-   "description": "We are the&nbsp;premier&nbsp;undergraduate consulting club at the University of Washington,&nbsp;providing students with every opportunity they need to break into the management consulting industry.",
-   "logo": null
+   "about": "We are the premier undergraduate consulting club at the University of Washington, providing students with every…",
+   "description": "We are the premier undergraduate consulting club at the University of Washington, providing students with every opportunity they need to break into the consulting industry.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_629110_UWCA_Logo_Up_to_date_as_of_2024_5_ab3b889b-68d2-4d40-805e-dd17622ca54c_111713244.png"
   },
   {
    "name": "Corporate Banking Club at the University of Washington",
@@ -2581,8 +2581,8 @@
    "name": "Dubshot Photography Club",
    "website": "https://uwdubshot.org",
    "category": "Social",
-   "about": "Calling all aspiring and passionate photographers!",
-   "description": "Calling all aspiring and passionate photographers! Dubshot is your onestopshop for learning, creating, and experimenting with photography throughout Seattle and oncampus.",
+   "about": "Calling photographers of all skill levels!",
+   "description": "Calling photographers of all skill levels! Dubshot is your one-stop-shop for learning, creating, and experimenting with photography throughout Seattle and on campus.",
    "logo": null
   },
   {
@@ -2776,6 +2776,14 @@
    "about": "Through community partnerships, we will create health education curriculum that bridges evidencebased practice and the…",
    "description": "Through community partnerships, we will create health education curriculum that bridges evidencebased practice and the voices of the many homeless communities in Seattle.",
    "logo": null
+  },
+  {
+   "name": "Ethiopian Eritrean Student Union",
+   "website": "https://huskylink.washington.edu/EESU/",
+   "category": "Cultural",
+   "about": "The Ethiopian and Eritrean Student Union (EESU) is dedicated to creating a welcoming and inclusive community for…",
+   "description": "The Ethiopian and Eritrean Student Union (EESU) is dedicated to creating a welcoming and inclusive community for everyone who loves and appreciates Ethiopian and Eritrean culture. Our mission is to celebrate our shared heritage, promote cultural awareness, and support one another. Through cultural events, educational activities, and social gatherings, we strive to create meaningful connections among students and foster a community that feels like family.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_645669_uuid72E35D5E19BA4F91B14990CBAC02F740code001library3type1mode1loctruecaptrue_337b71c4-3709-446b-9926-f96f819434a6_11325623.jpeg"
   },
   {
    "name": "Ethiopian Orthodox Tewahedo Church ( EOTC ) Mahibere Kidusan Campus Ministry at the University of Washington",
@@ -4709,8 +4717,8 @@
    "name": "Kappa Sigma Fraternity",
    "website": "https://www.kappasigmauw.com/",
    "category": "Greek Life",
-   "about": "The Beta Psi Chapter of the Kappa Sigma Fraternity strives to achieve the continual improvement of its members…",
-   "description": "The Beta Psi Chapter of the Kappa Sigma Fraternity strives to achieve the continual improvement of its members throughout life.",
+   "about": "The Beta-Psi Chapter of Kappa Sigma at the University of Washington is dedicated to building better men through…",
+   "description": "The Beta-Psi Chapter of Kappa Sigma at the University of Washington is dedicated to building better men through lifelong brotherhood, academic excellence, and principled leadership. Rooted in our Four Pillars of Fellowship, Leadership, Scholarship, and Service, we strive to enrich the Husky community while empowering every brother to lead with integrity on campus and beyond.",
    "logo": null
   },
   {
@@ -5725,8 +5733,8 @@
    "name": "NetworkAI",
    "website": "https://uwnetworkai.com",
    "category": "Business",
-   "about": "Over the last five years, AI has revolutionized the global economy.",
-   "description": "Over the last five years, AI has revolutionized the global economy. NetworkAI was created to equip students with the tools to leverage AI for their job search, streamline daytoday business tasks, and learn directly from industry professionals.",
+   "about": "Over the last five years, AI has transformed how businesses operate and how companies hire.",
+   "description": "Over the last five years, AI has transformed how businesses operate and how companies hire. NetworkAI was created to equip students with the skills to use AI in their job search and day-to-day work, and to learn directly from the industry professionals shaping this shift. We bring together students from business, computer science, engineering, and beyond, because the best ideas come from collaboration across disciplines.",
    "logo": null
   },
   {
@@ -6223,7 +6231,7 @@
    "category": "Greek Life",
    "about": "Founded in 1852, Phi Mu is a women's organization which provides personal and academic development, service to others,…",
    "description": "Founded in 1852, Phi Mu is a women's organization which provides personal and academic development, service to others, commitment to excellence, and lifelong friendships through a shared tradition.",
-   "logo": null
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_614003_Screenshot_20261110_at_94640PM_fc8a141a-8836-431d-8c90-7c6ed709d6b0_111202811.png"
   },
   {
    "name": "Phi Sigma Rho",
@@ -6389,8 +6397,8 @@
    "name": "Polynesian Student Alliance",
    "website": "https://huskylink.washington.edu/polynesianstudentalliance/",
    "category": "Cultural",
-   "about": "We are one.",
-   "description": "We are one. We are many. We are Polynesia!",
+   "about": "Empowering the next Pacific Islander generation through community & cultural pride.",
+   "description": "Empowering the next Pacific Islander generation through community & cultural pride.",
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_642752_PSA_W_logo_516cf1f2-d883-49d8-8fd5-cba40cdeb692_927205813.png"
   },
   {
@@ -6405,9 +6413,9 @@
    "name": "PreDental Club",
    "website": "https://huskylink.washington.edu/predentalclub/",
    "category": "Academic",
-   "about": "The PreDental Club is a studentrun, nofee predental organization that provides free access to academic resources,…",
-   "description": "The PreDental Club is a studentrun, nofee predental organization that provides free access to academic resources, mentorship, professional development, service, and exposure to the dental profession for all interested UW students.",
-   "logo": null
+   "about": "The PreDental Club is a student run, no-fee pre-dental organization that provides free access to academic resources,…",
+   "description": "The PreDental Club is a student run, no-fee pre-dental organization that provides free access to academic resources, mentorship, professional development, service, and exposure to the dental profession for all interested UW students.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_614094_UWPreDentalClub_Logo_2027_2c81660f-d224-4a60-ad59-a65a2a653dec_11715944.png"
   },
   {
    "name": "PreGenetic Counseling Club at the University of Washington",
@@ -6437,9 +6445,9 @@
    "name": "PrePhysician Scientist Club at UW",
    "website": "https://linktr.ee/uwppsc?fbclid=IwAR1bEl3JQrpwVuUpfqzj5kH5kdDHlEvMNJR4oULLSsilimXcQDO2UmeAniI",
    "category": "Academic",
-   "about": "The PrePhysician Scientist Club at UW promotes the career development of UW students interested in",
-   "description": "The PrePhysician Scientist Club at UW promotes the career development of UW students interested in\npursuing careers involving both research and medicine.\nMembers will learn about research, scholarships, the med school application process, and more.",
-   "logo": null
+   "about": "The Pre-Physician Scientist Club at UW promotes the career development of UW students interested in pursuing careers…",
+   "description": "The Pre-Physician Scientist Club at UW promotes the career development of UW students interested in pursuing careers involving both research and medicine. Members will learn about research, scholarships, the med school application process, and more.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_636953_UW_PPSC_Logo_wide_d926b9d0-0ab6-4416-91fb-5578adc66e30_1124144444.png"
   },
   {
    "name": "PreVeterinary Society",
@@ -6778,6 +6786,14 @@
    "logo": null
   },
   {
+   "name": "Ethiopian Eritrean Student Union",
+   "website": "https://huskylink.washington.edu/EESU/",
+   "category": "Cultural",
+   "about": "The Ethiopian and Eritrean Student Union (EESU) is dedicated to creating a welcoming and inclusive community for…",
+   "description": "The Ethiopian and Eritrean Student Union (EESU) is dedicated to creating a welcoming and inclusive community for everyone who loves and appreciates Ethiopian and Eritrean culture. Our mission is to celebrate our shared heritage, promote cultural awareness, and support one another. Through cultural events, educational activities, and social gatherings, we strive to create meaningful connections among students and foster a community that feels like family.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_645669_uuid72E35D5E19BA4F91B14990CBAC02F740code001library3type1mode1loctruecaptrue_337b71c4-3709-446b-9926-f96f819434a6_11325623.jpeg"
+  },
+  {
    "name": "Google Developer Groups on Campus at UW",
    "website": "https://huskylink.washington.edu/gdguwseattle/",
    "category": "Engineering",
@@ -7087,7 +7103,7 @@
    "category": "Academic",
    "about": "The purpose of this organization is to promote experiences for graduate students within the profession of School…",
    "description": "The purpose of this organization is to promote experiences for graduate students within the profession of School Psychology outside the classroom through outreach activities, field experiences, and unique professional development opportunities.",
-   "logo": null
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_630287_IMG_0023_aab02bf3-8e4c-439c-b265-8369ffb82ac3_111613238.png"
   },
   {
    "name": "Science and Engineering Business Association",
@@ -7527,7 +7543,7 @@
    "category": "Business",
    "about": "The Specialty Masters Committee empowers Foster students to build strategic, analytical, and techdriven skills in AI…",
    "description": "The Specialty Masters Committee empowers Foster students to build strategic, analytical, and techdriven skills in AI and ML through case competitions, industry engagement, and realworld projects that connect Foster with the Seattle business community.",
-   "logo": null
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_603048_SMC_Google_form_header_image_d48b90aa-93a2-4413-94e9-19e4e4782ab4_111821422.png"
   },
   {
    "name": "Sports Analytics Club at UW",
@@ -8086,7 +8102,7 @@
    "website": "https://www.tcfusa.org/uwseattlechapter/",
    "category": "Social",
    "about": "Host social events for students.Raise awareness and highlight current issues impacting Pakistan, through a series of…",
-   "description": "Host social events for students.Raise awareness and highlight current issues impacting Pakistan, through a series of engaging lectures and debates.Showcase documentary screenings and host seminars held by intellectual guest speakers to encourage dialogue",
+   "description": "Host social events for students.Raise awareness and highlight current issues impacting Pakistan, through a series of engaging lectures and debates. Showcase documentary screenings and host seminars held by intellectual guest speakers to encourage dialogue.",
    "logo": null
   },
   {
@@ -8294,8 +8310,8 @@
    "website": "https://www.fiuts.org/",
    "category": "Cultural",
    "about": "FIUTS (The Foundation for International Understanding Through Students) advances international understanding through…",
-   "description": "FIUTS (The Foundation for International Understanding Through Students) advances international understanding through crosscultural experiences, student leadership, and community connections.",
-   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_641444_InstagramLogo_5a7032be-46d3-4f78-bcf5-69e275eb17f8_112412557.png"
+   "description": "FIUTS (The Foundation for International Understanding Through Students) advances international understanding through cross-cultural experiences, student leadership, and community connections.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_641444_InstagramLogo_2102d6aa-55a9-4e1a-821c-b6a2b4ede992_115134033.png"
   },
   {
    "name": "The Gaia Project at University of Washington",
@@ -8789,8 +8805,8 @@
    "name": "UTEST",
    "website": "https://www.utesthiv.org/",
    "category": "Academic",
-   "about": "UTEST is a medical studentrun organization that provides free and anonymous HIV testing to the Seattle community.",
-   "description": "UTEST is a medical studentrun organization that provides free and anonymous HIV testing to the Seattle community.",
+   "about": "UTEST is a medical student-run organization that provides free and anonymous HIV and syphilis testing to the Seattle…",
+   "description": "UTEST is a medical student-run organization that provides free and anonymous HIV and syphilis testing to the Seattle community.",
    "logo": null
   },
   {
@@ -9476,89 +9492,6 @@
  ],
  "events": [
   {
-   "id": "hl-375567",
-   "title": "White Elephant Holiday Event",
-   "type": "Hangout",
-   "host": "Applied Mathematics Club",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-07",
-   "start": "17:00",
-   "end": "18:30",
-   "url": "https://huskylink.washington.edu/amathclub/rsvp?id=375567",
-   "source": "huskylink",
-   "description": "Please join us for our last meeting of the quarter! We will be playing White Elephant, making gingerbread houses, and more fun holiday activities! Please RSVP to the event: https://docs.google.com/forms/d/e/1FAIpQLSeOCM01xsdcnV1fyFAuWr-paFMYHqWmZ7hU1TPl1Z_hPdDB6Q/viewform",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_645865_AMATH_Club_Profilejpg_f604803d-7d0e-4e9c-9c4f-8da00c92126e_11121372.jpeg",
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375251",
-   "title": "Commander Night at the Hub!",
-   "type": "Game night",
-   "host": "WGA Magic: The Gathering",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-07",
-   "start": "18:00",
-   "end": "21:00",
-   "url": "https://huskylink.washington.edu/wgamtg/rsvp?id=375251",
-   "source": "huskylink",
-   "description": "Come play Magic: the Gathering Commander with us! Mondays and Wednesdays during the quarter in the Hub gameroom (in the basement, stairs down next to the Starbucks), relocated elsewhere when the Hub is closed (check Discord for notifications!) All power levels frequent. Proxy friendly.\nFor more information and to find a group whenever you want, check our club page to find our Discord link!",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_625493_Magic_The_Gathering_Commander_2015_logojpg_a7d6e719-41a9-4aa8-9637-b06d03cff3d9_1092025.jpeg",
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375445",
-   "title": "Med Connect: Connecting You to Healthcare",
-   "type": "Club",
-   "host": "Med Connect",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-07",
-   "start": "18:00",
-   "end": "19:00",
-   "url": "https://huskylink.washington.edu/medconnect/rsvp?id=375445",
-   "source": "huskylink",
-   "description": "Interested in healthcare? We can connect you!\nOur mission is to break down barriers to healthcare experiences at UW by connecting students with meaningful opportunities and equipping them with the skills to succeed in empathetic, compassionate healthcare.\nWhether you’re pre-med, pre-nursing, pre-PA, pre-pharmacy, or simply interested in getting involved in healthcare, we’re here to help guide you toward your goals.\nCome meet fellow students, learn about upcoming clinical, volunteering, shadowing, and research opportunities, and discover how MedConnect can help you take the next step in your healthcare journey!",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_601449_medconnect_15e58cb6-04f9-49b7-9718-e0f3c8577367_102610374.png",
-   "rsvps": 3
-  },
-  {
-   "id": "hl-375009",
-   "title": "WashPIRG CORE Meeting",
-   "type": "Club",
-   "host": "Washington Public Interest Research Group",
-   "where": "Mechanical Engineering",
-   "pos": [
-    47.65369,
-    -122.30476
-   ],
-   "date": "2026-12-07",
-   "start": "18:30",
-   "end": "20:00",
-   "url": "https://huskylink.washington.edu/washpirg/rsvp?id=375009",
-   "source": "huskylink",
-   "description": "Come hang out with WashPIRG on Mondays, 6:30pm-8:00pm in MEB 238! We're a student advocacy group focused on environmental and social justice causes! At CORE meetings, we discuss upcoming events, plans, and ideas. These weekly meetings give space for our different campaigns to work on their goals throughout the quarter.",
-   "image": null,
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375128",
-   "title": "Writers in Progress Meeting",
-   "type": "Club",
-   "host": "Writers in Progress",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-07",
-   "start": "19:00",
-   "end": "20:00",
-   "url": "https://huskylink.washington.edu/writersinprogressuw/rsvp?id=375128",
-   "source": "huskylink",
-   "description": "A meeting usually includes an icebreaker, a short freewrite, and a feedback session.\nRegistration not required :) Feel free to drop in and say hi",
-   "image": null,
-   "rsvps": 0
-  },
-  {
    "id": "hl-375407",
    "title": "Video Game Party",
    "type": "Game night",
@@ -9623,6 +9556,22 @@
    "source": "huskylink",
    "description": "Come play Super Smash Bros. Melee with us every Tuesday!",
    "image": null,
+   "rsvps": 0
+  },
+  {
+   "id": "hl-375252",
+   "title": "Commander Night at the Hub!",
+   "type": "Game night",
+   "host": "WGA Magic: The Gathering",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-09",
+   "start": "18:00",
+   "end": "21:00",
+   "url": "https://huskylink.washington.edu/wgamtg/rsvp?id=375252",
+   "source": "huskylink",
+   "description": "Come play Magic: the Gathering Commander with us! Mondays and Wednesdays during the quarter in the Hub gameroom (in the basement, stairs down next to the Starbucks), relocated elsewhere when the Hub is closed (check Discord for notifications!) All power levels frequent. Proxy friendly.\nFor more information and to find a group whenever you want, check our club page to find our Discord link!",
+   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_625493_Magic_The_Gathering_Commander_2015_logojpg_a7d6e719-41a9-4aa8-9637-b06d03cff3d9_1092025.jpeg",
    "rsvps": 0
   },
   {

@@ -15,6 +15,17 @@
    "fields": []
   },
   {
+   "name": "ACGN Club at UW",
+   "website": "https://huskylink.washington.edu/acgnclubatuw/",
+   "category": "Social",
+   "about": "ACGN Club at UW is a community for UW ACGN fans to make friends, communicate, imagine and create things together, at…",
+   "description": "ACGN Club at UW is a community for UW ACGN fans to make friends, communicate, imagine and create things together, at the same time promoting ACGN culture.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_635344_Logo_large_0db0e3c6-14e0-4220-8a38-36070a1ef392_929214356.png",
+   "source": "huskylink",
+   "last_event": "2027-01-23",
+   "fields": []
+  },
+  {
    "name": "Afghanistan Student Union at the University of Washington",
    "website": "https://huskylink.washington.edu/asuatuwseattle/",
    "category": "Cultural",
@@ -107,8 +118,8 @@
    "instagram": "https://www.instagram.com/uw_akdphi/",
    "website": "https://linktr.ee/uwakdphi",
    "category": "Greek Life",
-   "about": "Alpha Kappa Delta Phi Pi Chapter, a UW sorority.",
-   "description": "UW’s Alpha Kappa Delta Phi sorority celebrates sisterhood, cultural heritage, and campus involvement. Their posts feature member spotlights, dance events, and seasonal activities.",
+   "about": "Alpha Kappa Delta Phi sorority, Pi Chapter at UW.",
+   "description": "UW’s Pi Chapter of Alpha Kappa Delta Phi fosters sisterhood and cultural pride. Members share highlights, celebrate achievements, and enjoy social activities together.",
    "logo": "/ig/clubs/uw_akdphi.jpg",
    "last_event": "2026-12-03",
    "fields": []
@@ -1181,10 +1192,10 @@
    "instagram": "https://www.instagram.com/uw_ecc/",
    "website": "https://linktr.ee/uw_ecc",
    "category": "Cultural",
-   "about": "Campus center fostering inclusion, cultural events, and student wellbeing since 1972.",
-   "description": "The Ethnic Cultural Center (ECC) provides a welcoming space for kindness and inclusion, offering self‑care resources, holiday hours, and programs like Fuel 4 Finals Power Hours to help students de‑stress during exams.",
+   "about": "Ethnic Cultural Center promoting inclusion and kindness since 1972.",
+   "description": "The ECC creates a welcoming space for diverse cultures, hosting panels, self‑care events, and holiday celebrations. It encourages community building and student leadership.",
    "logo": "/ig/clubs/uw_ecc.jpg",
-   "last_event": "2026-12-11",
+   "last_event": "2027-02-01",
    "fields": []
   },
   {
@@ -1295,6 +1306,23 @@
    "logo": "/ig/clubs/firstnationsuw.jpg",
    "last_event": "2026-12-02",
    "fields": []
+  },
+  {
+   "name": "Fitness Tech",
+   "handle": "fitnesstech_uw",
+   "instagram": "https://www.instagram.com/fitnesstech_uw/",
+   "website": "https://fitnesstechuw.org",
+   "category": "Tech",
+   "about": "Student group creating fitness‑focused technology projects.",
+   "description": "Fitness Tech empowers UW students to design and build innovative fitness solutions. Teams collaborate on hardware, software, and research, sharing progress through their app and Discord.",
+   "logo": "/ig/clubs/fitnesstech_uw.jpg",
+   "discord": "https://discord.gg/J5XE36vbpH",
+   "discord_server": "Fitness Tech @ University of Washington",
+   "last_event": "2026-12-14",
+   "fields": [
+    "Engineering",
+    "Computing & Math"
+   ]
   },
   {
    "name": "Food Systems Leadership Coalition",
@@ -1411,7 +1439,7 @@
    "website": "http://linktr.ee/gpssuw",
    "category": "Service",
    "about": "Graduate student government representing UW graduate community.",
-   "description": "UW GPSS serves as the graduate student government, advocating for graduate student needs and campus policies. Members can get involved as senators, liaisons, or committee volunteers to shape graduate life.",
+   "description": "GPSS serves as the official graduate student body government, advocating for student rights and improving campus resources. They invite involvement as senators, liaisons, or committee members.",
    "logo": "/ig/clubs/gpssuw.jpg",
    "last_event": "2027-02-24",
    "fields": []
@@ -1854,9 +1882,9 @@
    "handle": "iuga.info",
    "instagram": "https://www.instagram.com/iuga.info/",
    "website": "https://linktr.ee/infoiuga",
-   "category": "Academic",
-   "about": "Informatics student association sharing resources, events, and community support.",
-   "description": "IUGA connects informatics undergraduates through study‑survival kits, social gatherings, and fun competitions like gingerbread house building. The club offers tabling, snacks, and networking opportunities across campus.",
+   "category": "Tech",
+   "about": "Informatics undergrad association offering resources and community.",
+   "description": "IUGA connects informatics majors through events, merch, and study‑survival kits. They host tables, sell branded items, and provide support during finals.",
    "logo": "/ig/clubs/iuga.info.jpg",
    "last_event": "2026-12-10",
    "fields": [
@@ -3060,8 +3088,8 @@
    "instagram": "https://www.instagram.com/uwstagenotes/",
    "website": "https://docs.google.com/forms/d/e/1FAIpQLSclG8QvkMxJ6s2xlKxYjd3Fp-wQCt6Py8aKr8Mag7KoF_BIHQ/viewform",
    "category": "Arts",
-   "about": "Student-run musical theatre club offering productions, workshops, and creative events.",
-   "description": "UW Stage Notes is the campus’s first student-run musical theatre club, producing shows such as Rocky Horror and offering behind-the-scenes opportunities. They host production team applications and fun arts-and-crafts events for members.",
+   "about": "Student‑run musical theatre club producing shows on campus.",
+   "description": "UW Stage Notes is the university’s first student‑run musical theatre group, staging productions like Rocky Horror. They recruit talent, manage backstage teams, and share behind‑the‑scenes updates.",
    "logo": "/ig/clubs/uwstagenotes.jpg",
    "last_event": "2026-12-05",
    "fields": [
@@ -3351,8 +3379,8 @@
    "website": "https://www.fiuts.org/",
    "category": "Cultural",
    "about": "FIUTS (The Foundation for International Understanding Through Students) advances international understanding through…",
-   "description": "FIUTS (The Foundation for International Understanding Through Students) advances international understanding through crosscultural experiences, student leadership, and community connections.",
-   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_641444_InstagramLogo_5a7032be-46d3-4f78-bcf5-69e275eb17f8_112412557.png",
+   "description": "FIUTS (The Foundation for International Understanding Through Students) advances international understanding through cross-cultural experiences, student leadership, and community connections.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_641444_InstagramLogo_2102d6aa-55a9-4e1a-821c-b6a2b4ede992_115134033.png",
    "source": "huskylink",
    "last_event": "2026-12-04",
    "fields": []
