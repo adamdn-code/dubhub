@@ -1,732 +1,6 @@
 {
- "updated": "2026-12-09T18:12",
+ "updated": "2026-12-10T01:58",
  "events": [
-  {
-   "id": "DglPCCmmBcR-2",
-   "title": "Dead Week Hours",
-   "type": "Study",
-   "host": "The Bean Basket (@asuwbeanbasket)",
-   "where": "Odegaard Undergraduate Library Ground floor",
-   "pos": [
-    47.65647,
-    -122.31042
-   ],
-   "date": "2026-12-09",
-   "start": "10:30",
-   "end": "12:00",
-   "url": "https://www.instagram.com/p/DglPCCmmBcR/",
-   "source": "instagram",
-   "description": "Our updated hours for Dead Week! 📚🍎\n\nStop by Bean Basket and grab what you need as you prepare for finals.\n\n📍 Ground floor of Odegaard Undergraduate Library\n\nGood luck, Huskies! You've got this! 💚\n\nID: Graphic with a blurred background and a cream-colored paper held by a black binder clip. The heading reads “Dead Week Hours!” in orange and black text. The hours are listed as follows:\n\nMonday: 3:30 PM – 5:00 PM\nTuesday: 12:30 PM – 5:00 PM\nWednesday: 10:30 AM – 12:00 PM\nThursday: 1:00 PM – 5:00 PM\nFriday: 12:30 PM – 5:00 PM\n\nThe top right features the green Bean Basket logo, and the bottom features the black ASUW logo and a “Good Luck” message for finals. #ASUW #UWSeattle #BeanBasket #Huskies",
-   "image": "/ig/posts/DglPCCmmBcR.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DglPCCmmBcR": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dgi3Mm1Bv0n-0",
-   "title": "FSLC Study Session",
-   "type": "Study",
-   "host": "Food Systems Leadership Coalition (@uwfslc)",
-   "where": "Raitt Hall 229",
-   "pos": [
-    47.65791,
-    -122.30728
-   ],
-   "date": "2026-12-09",
-   "start": "11:00",
-   "end": "14:00",
-   "url": "https://www.instagram.com/p/Dgi3Mm1Bv0n/",
-   "source": "instagram",
-   "description": "Need to study for finals?  Want free snacks and tea? Come join the FSLC’s study session this Wednesday in Raitt 229!",
-   "image": "/ig/posts/Dgi3Mm1Bv0n.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dgi3Mm1Bv0n": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dgs23kHTycB-0",
-   "title": "Finals Study Session",
-   "type": "Study",
-   "host": "Food Systems Leadership Coalition (@uwfslc)",
-   "where": "Raitt Hall 229",
-   "pos": [
-    47.65791,
-    -122.30728
-   ],
-   "date": "2026-12-09",
-   "start": "11:00",
-   "end": "14:00",
-   "url": "https://www.instagram.com/p/Dgs23kHTycB/",
-   "source": "instagram",
-   "description": "Join us tomorrow to lock in for finals!! Come to Raitt hall, rm 229 from 11:00 am - 2:00 pm to study and get snacks and tea!",
-   "image": "/ig/posts/Dgs23kHTycB.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dgs23kHTycB": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgnsgXLSU9H-0",
-   "title": "ASA Chai Booth",
-   "type": "Food",
-   "host": "Arab Student Association (@asa.uw)",
-   "where": "Red Square",
-   "pos": [
-    47.65603,
-    -122.30944
-   ],
-   "date": "2026-12-09",
-   "start": "11:30",
-   "end": "15:00",
-   "url": "https://www.instagram.com/p/DgnsgXLSU9H/",
-   "source": "instagram",
-   "description": "Hey everyone! Be sure to stop by Red Square this week Monday & Wednesday from 11:30-3 to get a warm cup of chai & support the ASA!",
-   "image": "/ig/posts/DgnsgXLSU9H.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgnsgXLSU9H": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dgi7Q1KvYJq-0",
-   "title": "UBC Care Kit Pickup",
-   "type": "Hangout",
-   "host": "Undergraduate Business Council (UBC) (@ubc.uw)",
-   "where": "PACCAR Hearth",
-   "pos": [
-    47.65909,
-    -122.30867
-   ],
-   "date": "2026-12-09",
-   "start": "12:30",
-   "end": "13:30",
-   "url": "https://www.instagram.com/p/Dgi7Q1KvYJq/",
-   "source": "instagram",
-   "description": "foster cares. always. 💜 \n\ncome stop by the ubc table to pick up a care kit to get you through finals week! \n\n📍PACCAR hearth \n⏰ 12:30-1:30pm \n📆 Wednesday, December 9th\n\n#uw #uofwa #fosterschoolofbusiness #studentwellness",
-   "image": "/ig/posts/Dgi7Q1KvYJq.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dgi7Q1KvYJq": [
-     null,
-     null
-    ],
-    "DglMN_fvUKY": [
-     null,
-     null
-    ]
-   },
-   "posts": 2
-  },
-  {
-   "id": "DgieUUJko1O-1",
-   "title": "Interactive Systems Design Showcase",
-   "type": "Club",
-   "host": "HCDE @ UW (@hcdeuw)",
-   "where": "Sieg 433",
-   "pos": [
-    47.65489,
-    -122.30649
-   ],
-   "date": "2026-12-09",
-   "start": "13:50",
-   "end": "14:20",
-   "url": "https://www.instagram.com/p/DgieUUJko1O/",
-   "source": "instagram",
-   "description": "Come explore what HCDE students built and researched this quarter in our Autumn Course Showcases, Dec. 8–10 at @uofwa!\n\nTuesday, Dec. 8\nUsability Research Methods · 2:30–4:20 p.m. · Sieg 329\n\nWednesday, Dec. 9\nInteractive Systems Design & Tech · 1:50–2:20 p.m. · Sieg 433\nDesign as Research & Inquiry · 3–4:20 p.m. · Sieg 429\n\nThursday, Dec. 10\nPhysical Computing · 11 a.m.–12:20 p.m. · Sieg 329\nUsability Research Methods · 2:30–4:20 p.m. · Sieg 329\n\nNo RSVP needed. Find showcase details and calendar links through the link in our bio.",
-   "image": "/ig/posts/DgieUUJko1O.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgieUUJko1O": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgeAH1yG6uf-2",
-   "title": "Cafecito Sol",
-   "type": "Food",
-   "host": "Ethnic Cultural Center (ECC) (@uw_ecc)",
-   "where": "ECC",
-   "pos": [
-    47.65509,
-    -122.31484
-   ],
-   "date": "2026-12-09",
-   "start": "14:00",
-   "end": "16:00",
-   "url": "https://www.instagram.com/p/DgeAH1yG6uf/",
-   "source": "instagram",
-   "description": "The ECC presents…Fuel 4 Finals: Power Hours!\nThis year, Fuel 4 Finals is taking on a new format, Power Hours. Each day of the week will feature a different destressing activity for students to drop by and check out. Scroll through the post for more details on the different events!\n\n12/7- DIY Selfcare 6-8pm\n12/8 - Conchas Y Chisme 10-12pm\n12/9 - Cafecito Sol 2-4pm\n12/10 - ECC Convenience Store 12-3pm\n12/11 - Watercolor & Sip 3-5pm\n\nWe hope to see you there!",
-   "image": "/ig/posts/DgeAH1yG6uf.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgeAH1yG6uf": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dgdj6SpBblZ-3",
-   "title": "Flying Scot Class",
-   "type": "Club",
-   "host": "Washington Yacht Club (@washingtonyachtclub)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-09",
-   "start": "14:00",
-   "end": null,
-   "url": "https://www.instagram.com/p/Dgdj6SpBblZ/",
-   "source": "instagram",
-   "description": "Another busy month here at WYC! Join us to finish off the year with a general meeting, work parties, classes, and most excitingly Christmas Ships!",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dgdj6SpBblZ": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgieUUJko1O-2",
-   "title": "Design as Research Showcase",
-   "type": "Club",
-   "host": "HCDE @ UW (@hcdeuw)",
-   "where": "Sieg 429",
-   "pos": [
-    47.65489,
-    -122.30649
-   ],
-   "date": "2026-12-09",
-   "start": "15:00",
-   "end": "16:20",
-   "url": "https://www.instagram.com/p/DgieUUJko1O/",
-   "source": "instagram",
-   "description": "Come explore what HCDE students built and researched this quarter in our Autumn Course Showcases, Dec. 8–10 at @uofwa!\n\nTuesday, Dec. 8\nUsability Research Methods · 2:30–4:20 p.m. · Sieg 329\n\nWednesday, Dec. 9\nInteractive Systems Design & Tech · 1:50–2:20 p.m. · Sieg 433\nDesign as Research & Inquiry · 3–4:20 p.m. · Sieg 429\n\nThursday, Dec. 10\nPhysical Computing · 11 a.m.–12:20 p.m. · Sieg 329\nUsability Research Methods · 2:30–4:20 p.m. · Sieg 329\n\nNo RSVP needed. Find showcase details and calendar links through the link in our bio.",
-   "image": "/ig/posts/DgieUUJko1O.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgieUUJko1O": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Df74dyazr9e-0",
-   "title": "MiT Study Date",
-   "type": "Study",
-   "host": "Minorities In Tech @ UW (@minoritiesintech)",
-   "where": "CSE 403",
-   "pos": [
-    47.65323,
-    -122.3059
-   ],
-   "date": "2026-12-09",
-   "start": "16:00",
-   "end": "18:00",
-   "url": "https://www.instagram.com/p/Df74dyazr9e/",
-   "source": "instagram",
-   "description": "Finals season is almost here, and you know what that means… MiT STUDY DATE!! 💻\nCome lock in with your fellow CS peers and get through those last exams, assignments, and projects together! Bring your study materials, and we’ll bring the snacks, chill music, and good vibes! 🍪🎧\n📅 Wednesday , December 9th ⏰ 4:00–6:00 PM 📍 Location: CSE 403\n🔗 RSVP through the link in our bio!",
-   "image": "/ig/posts/Df74dyazr9e.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Df74dyazr9e": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DggmHpSBBSA-0",
-   "title": "End-of-Year Study Date",
-   "type": "Study",
-   "host": "Minorities In Tech @ UW (@minoritiesintech)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-09",
-   "start": "16:00",
-   "end": "18:00",
-   "url": "https://www.instagram.com/p/DggmHpSBBSA/",
-   "source": "instagram",
-   "description": "Come wrap up the year with MiT at our End-of-Year Study Date! Bring your study materials, lock in with friends, and survive finals season together. 💻✨\n\n🗓️ Wed, December 9\n⏰ 4–6 PM\n🔗 RSVP through the link in our bio!\n\nLet’s finish the quarter strong! 💜 #studying #uw #allenschool",
-   "image": "/ig/posts/DggmHpSBBSA.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DggmHpSBBSA": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DglUcOXy877-0",
-   "title": "Chipotle Fundraiser",
-   "type": "Food",
-   "host": "Asian Alliance 4 Mental Health (@aamhuw)",
-   "where": "Chipotle 4229 University Wy NE",
-   "pos": [
-    47.65924,
-    -122.31334
-   ],
-   "date": "2026-12-09",
-   "start": "16:00",
-   "end": "20:00",
-   "url": "https://www.instagram.com/p/DglUcOXy877/",
-   "source": "instagram",
-   "description": "Come grab a bite and support AAMH at our Chipotle Fundraiser! \n\n📍 Chipotle 4229 University Wy NE\n📅 December 9th\n⏰ 4–8 PM\n\nBring your friends, grab some food, and help support AAMH! We hope to see you there!",
-   "image": "/ig/posts/DglUcOXy877.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DglUcOXy877": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgfzV7VBgqR-0",
-   "title": "Ski Waxing Social",
-   "type": "Hangout",
-   "host": "Husky Snow Club (@huskysnowclub)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-09",
-   "start": "17:00",
-   "end": null,
-   "url": "https://www.instagram.com/p/DgfzV7VBgqR/",
-   "source": "instagram",
-   "description": "✨It’s timeeeee ✨✨✨✨✨✨✨✨\nCome wax your skis an boards with us and socialize with other club members. 👀Get your gear ready for the season. 😝⛷️\nIf you have your own wax kit we ask that you please bring it cus we only have so many to go around for the group at one time. 🙏💀But for the most part we provide the wax and scrapers and tools to make y’all’s gear fast for the season. Address posted in the Facebook",
-   "image": "/ig/posts/DgfzV7VBgqR.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgfzV7VBgqR": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgsxAyJhoeW-0",
-   "title": "Pokemon Christmas Meeting",
-   "type": "Club",
-   "host": "Pokemon Trainer Club at UW (@uwpkmn)",
-   "where": "MOR 223",
-   "pos": [
-    47.65249,
-    -122.30482
-   ],
-   "date": "2026-12-09",
-   "start": "17:00",
-   "end": null,
-   "url": "https://www.instagram.com/p/DgsxAyJhoeW/",
-   "source": "instagram",
-   "description": "POKEMON CHRISTMAS IS IN TROUBLE!😱\n\nPokémon that were looking forward to a wonderful Christmas have had their presents stolen by officers in the Pokémon Club, and the Delibird tasked with delivering them has gone missing too 🥹😭 We need YOUR help to take the presents back, reunite the Pokémon with their lost gifts, and save our friend Delibird \n\nThis is our last meeting of the quarter, so make it a big one by saving POKEMON CHRISTMAS!",
-   "image": "/ig/posts/DgsxAyJhoeW.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgsxAyJhoeW": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgtM0tKMZZM-0",
-   "title": "Group Study Session",
-   "type": "Study",
-   "host": "The Purple Group (@uwpurplegroup)",
-   "where": "ECC 206",
-   "pos": [
-    47.65509,
-    -122.31484
-   ],
-   "date": "2026-12-09",
-   "start": "17:00",
-   "end": null,
-   "url": "https://www.instagram.com/p/DgtM0tKMZZM/",
-   "source": "instagram",
-   "description": "Finals week is a stressful week for everyone so let’s have a little group study session with food and drinks! Join purple group Wednesday Dec.9th at 5pm 📚",
-   "image": "/ig/posts/DgtM0tKMZZM.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgtM0tKMZZM": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "lm-evt-LbnumRdrfFfJEvi",
-   "title": "OpenAI Student Collective × Lavin: From Startup Idea to Pitch in 30 Minutes",
-   "type": "Club",
-   "host": "OpenAI Student Collective at UW Seattle",
-   "where": "Founders Hall (FNDR)",
-   "pos": [
-    47.65876,
-    -122.30736
-   ],
-   "date": "2026-12-09",
-   "start": "17:30",
-   "end": "18:30",
-   "url": "https://luma.com/o39od88u",
-   "source": "luma",
-   "description": "About Event\nGot a startup idea you’ve been wanting to try? Or a problem on campus you wish someone would solve? Bring it to OpenAI Student Collective × Lavin and see how far you can take it in 30 minutes with ChatGPT Work.\nIn this hands-on workshop, you’ll go from an idea to a short pitch you can share with the room. We’ll walk through how to figure out who would use your product, look for evidence that they need it, and put real numbers behind your pitch.\nWhat you’ll do in the 30-minute challenge\nPick a problem and a customer. Get specific about who runs into the problem and how they deal with it today.\n\nTest your idea. Use ChatGPT Work to find customer reviews and compare existing solutions. Look for what people already pay for, what still frustrates them, and one question you’d ask a potential customer.\n\nRun the numbers. Use sources to estimate how many customers you could reach. Pick a price and work out what your first 100 paying customers could bring in.\n\nBuild your pitch. Turn what you found into a few slides and give the room your best one-minute pitch.\n\n🏆 The best startup idea wins a $50 Amazon gift card, and the runner-up gets a $25 DoorDash gift card.\n🍿 We’ll have snacks! Attendees can also get a one-month ChatGPT Plus top-off or equivalent Codex credits.\nAll students are welcome. Just bring your laptop. No startup experience needed, and if you don’t have an idea yet, we’ll help you find one.\nDiscord: Join Discord Server",
-   "image": "https://images.lumacdn.com/uploads/67/f5bf8e92-f6da-493d-a14e-81cda1e9fa90.png",
-   "rsvps": 29
-  },
-  {
-   "id": "DgipzxvSmh8-0",
-   "title": "Halal Investing Workshop",
-   "type": "Food",
-   "host": "Muslim in Business at the University of Washington (@uw.mib)",
-   "where": "Paccar 393",
-   "pos": [
-    47.65909,
-    -122.30867
-   ],
-   "date": "2026-12-09",
-   "start": "18:00",
-   "end": "19:00",
-   "url": "https://www.instagram.com/p/DgipzxvSmh8/",
-   "source": "instagram",
-   "description": "Learn how to invest your money in a halal way on December 9th in Paccar 393 at 6PM!!! 💵💜📈\n\nAll majors welcome, free food and pizza! 🍕",
-   "image": "/ig/posts/DgipzxvSmh8.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgipzxvSmh8": [
-     null,
-     null
-    ],
-    "DgiY_Pyxt9H": [
-     null,
-     null
-    ]
-   },
-   "posts": 2
-  },
-  {
-   "id": "DggMj6mvvzq-0",
-   "title": "SWE Study Party",
-   "type": "Study",
-   "host": "SWE UW (@uwswe)",
-   "where": "MEB 235",
-   "pos": [
-    47.65369,
-    -122.30476
-   ],
-   "date": "2026-12-09",
-   "start": "18:00",
-   "end": "19:45",
-   "url": "https://www.instagram.com/p/DggMj6mvvzq/",
-   "source": "instagram",
-   "description": "⚡️Getting ready for finals? Need an energy boost, a place to lock in, or somewhere to chill? 💗💌\n\nJoin SWE x Phi Sigma Rho for a study party to prepare for finals, lock in with fellow students, or just chill with a coloring page! Meet new people while enjoying snacks and refreshments! 📚\n\n📅 Wednesday, December 9th\n⏰ 6:00–7:45 PM\n📍 MEB 235\n\nWe can’t wait to see you there! ✨📝\n\n#SWEUW #SocietyOfWomenEngineers #StudyParty",
-   "image": "/ig/posts/DggMj6mvvzq.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DggMj6mvvzq": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "hl-375252",
-   "title": "Commander Night at the Hub!",
-   "type": "Game night",
-   "host": "WGA Magic: The Gathering",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-09",
-   "start": "18:00",
-   "end": "21:00",
-   "url": "https://huskylink.washington.edu/wgamtg/rsvp?id=375252",
-   "source": "huskylink",
-   "description": "Come play Magic: the Gathering Commander with us! Mondays and Wednesdays during the quarter in the Hub gameroom (in the basement, stairs down next to the Starbucks), relocated elsewhere when the Hub is closed (check Discord for notifications!) All power levels frequent. Proxy friendly.\nFor more information and to find a group whenever you want, check our club page to find our Discord link!",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_625493_Magic_The_Gathering_Commander_2015_logojpg_a7d6e719-41a9-4aa8-9637-b06d03cff3d9_1092025.jpeg",
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375057",
-   "title": "UNA UW Chapter Meeting",
-   "type": "Club",
-   "host": "United Nations Association University of Washington Chapter",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-09",
-   "start": "18:00",
-   "end": "19:00",
-   "url": "https://huskylink.washington.edu/unauw/rsvp?id=375057",
-   "source": "huskylink",
-   "description": "At our Chapter Meetings, we gather to talk about critical issues facing our community, city, nation, and world today and how we can work to create positive change. Join us to learn about how you can make a difference, hear from inspiring speakers, find out about local volunteering opportunities, and discover we are implementing the UN's Sustainable Development Goals right here on UW Campus!",
-   "image": null,
-   "rsvps": 0
-  },
-  {
-   "id": "Dgfyw9qmcUb-0",
-   "title": "End of Quarter Social",
-   "type": "Food",
-   "host": "ALPFA UW (@alpfauw)",
-   "where": "Raising Cane's on the Ave",
-   "pos": null,
-   "date": "2026-12-09",
-   "start": "18:30",
-   "end": "19:30",
-   "url": "https://www.instagram.com/p/Dgfyw9qmcUb/",
-   "source": "instagram",
-   "description": "Need a break before finals? 📚\n\nJoin ALPFA UW for our End of Quarter: Raising Cane’s & Board Games Social! \n\nCome enjoy some good food, fun games, and quality time with your ALPFAmilia! If you're not able to join us, help support our fundraiser.\n\n📆Wednesday, December 9th \n⏰6:30-7:30pm\n📍Raising Cane’s on the Ave",
-   "image": "/ig/posts/Dgfyw9qmcUb.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dgfyw9qmcUb": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DggRzX2T8KH-0",
-   "title": "PPSC Finals Destress",
-   "type": "Game night",
-   "host": "PrePhysician Scientist Club @ UW (@uwppsc)",
-   "where": "SAV 136",
-   "pos": [
-    47.65712,
-    -122.30842
-   ],
-   "date": "2026-12-09",
-   "start": "18:30",
-   "end": null,
-   "url": "https://www.instagram.com/p/DggRzX2T8KH/",
-   "source": "instagram",
-   "description": "Take a break from finals stress with some fun Kahoot. Enjoy with good food and better company at our last meeting of the quarter! \nSAV 136 at 6:30PM on December 9th!",
-   "image": "/ig/posts/DggRzX2T8KH.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DggRzX2T8KH": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgrGXKhiVjn-0",
-   "title": "Manifestation Letter Night",
-   "type": "Hangout",
-   "host": "Alpha Omicron Chapter of ΔΣΘ (@ao_dst)",
-   "where": "Miller 424",
-   "pos": [
-    47.64173,
-    -122.30365
-   ],
-   "date": "2026-12-09",
-   "start": "18:30",
-   "end": null,
-   "url": "https://www.instagram.com/p/DgrGXKhiVjn/",
-   "source": "instagram",
-   "description": "The ladies of the Alpha Omicron chapter of Delta Sigma Theta sorority, Inc., invites you to a night of writing manifestation letters to your future self!❤️❤️\n\nDate: December 9th\nLocation: Miller 424 \nTime: 6:30 pm\n\n#uw #dst #deltasigmatheta1913",
-   "image": "/ig/posts/DgrGXKhiVjn.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgrGXKhiVjn": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "hl-375375",
-   "title": "Large Group",
-   "type": "Club",
-   "host": "Asian American Christian Fellowship",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-09",
-   "start": "19:00",
-   "end": "21:00",
-   "url": "https://huskylink.washington.edu/uwaacf/rsvp?id=375375",
-   "source": "huskylink",
-   "description": "Weekly gathering that brings together the entire community of AACF for worship, teaching, and community-building activities.\nCheck our Instagram @uwaacf for details! Locations may be subject to change each week.",
-   "image": null,
-   "rsvps": 0
-  },
-  {
-   "id": "DgVbJuzGALu-4",
-   "title": "Candle Lighting",
-   "type": "Club",
-   "host": "Hillel UW (@huskyhillel)",
-   "where": "Hillel",
-   "pos": null,
-   "date": "2026-12-09",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DgVbJuzGALu/",
-   "source": "instagram",
-   "description": "Hanukkah starts this Friday, and we have so many ways to connect and celebrate throughout the holiday! Swipe through to see all the Hillel Hanukkah happenings! 🕎✨ Link in bio to sign up for everything!\n\nNeed a menorah and some candles? We’ve got you covered!\n\nJoin us for the first night of Hanukkah at our Cozy Hanukkah Shabbat! We’ll be singing Hanukkah songs at 5:45 before dinner.\n\nNight 2! Havdalah, candle lighting, and a movie night!\n\nNight 3 is an evening of spreading the light with service projects in collaboration with other Jewish UW campus groups.\n\nNight 5- candle lighting and treats!\n\nLight candles with us at Hillel on night 6\n\nFirst years, this one’s for you!\n\nHanukkah cocktails + a dreidel tournament for prizes, what could be better? 21+ undergrads, come join us!\n\nCandle lighting for night 7 with the Hillel UW broader community.\n\nCelebrate the last night of Hanukkah with Shabbat and special guests from UW!",
-   "image": "/ig/posts/DgVbJuzGALu.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgVbJuzGALu": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dgqb8RPE8yZ-0",
-   "title": "Let's Talk",
-   "type": "Hangout",
-   "host": "UW Q Center (@uwqcenter)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-09",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/Dgqb8RPE8yZ/",
-   "source": "instagram",
-   "description": "Happy Week 11, Q-ties! Whatever this last stretch looks like for you, our resources, services, and support are here to help. 💜\n\nThis week:\nLet’s Talk (12/9)\nFree STI Testing (12/9)\nQ Book Club (Virtual Meeting 12/8; In-Person Meeting 12/10)\n\nServices:\nMenstruation Station\nGame Library\nBeginning-of-year survey — help us continue making the Q Center yours!\n\nFor more information and access to request forms, click the link in bio.",
-   "image": "/ig/posts/Dgqb8RPE8yZ.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dgqb8RPE8yZ": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dgqb8RPE8yZ-1",
-   "title": "Free STI Testing",
-   "type": "Club",
-   "host": "UW Q Center (@uwqcenter)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-09",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/Dgqb8RPE8yZ/",
-   "source": "instagram",
-   "description": "Happy Week 11, Q-ties! Whatever this last stretch looks like for you, our resources, services, and support are here to help. 💜\n\nThis week:\nLet’s Talk (12/9)\nFree STI Testing (12/9)\nQ Book Club (Virtual Meeting 12/8; In-Person Meeting 12/10)\n\nServices:\nMenstruation Station\nGame Library\nBeginning-of-year survey — help us continue making the Q Center yours!\n\nFor more information and access to request forms, click the link in bio.",
-   "image": "/ig/posts/Dgqb8RPE8yZ.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dgqb8RPE8yZ": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgqkPIoGHfj-0",
-   "title": "Men's Study Group",
-   "type": "Study",
-   "host": "AACF UW (@uwaacf)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-09",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DgqkPIoGHfj/",
-   "source": "instagram",
-   "description": "It's crazy that we are finally on the last week of school! Finish off the quarter strong everyone! \n\nNote❗ Men's SG will be on TUESDAY and no LG this week!",
-   "image": "/ig/posts/DgqkPIoGHfj.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgqkPIoGHfj": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgqM1b3vfJk-0",
-   "title": "Net Impact Game Night",
-   "type": "Game night",
-   "host": "Net Impact UW Undergraduate (@netimpactuw)",
-   "where": "PCAR 291",
-   "pos": [
-    47.65909,
-    -122.30867
-   ],
-   "date": "2026-12-09",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DgqM1b3vfJk/",
-   "source": "instagram",
-   "description": "Need a study break? 🎮💚\n\nJoin Net Impact for a chill game night! Play games like Krillion and Wordle, catch up with members, or bring your work and study alongside everyone. No pressure, just a chance to relax, have fun, and spend time together!\n\nHope to see you there! ✨\n\n#NetImpactUW #GameNight #UWSeattle #HuskyLife",
-   "image": "/ig/posts/DgqM1b3vfJk.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgqM1b3vfJk": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
   {
    "id": "DgIvC0zTKlv-0",
    "title": "Fuel Up For Finals",
@@ -883,6 +157,33 @@
    "comments": null,
    "post_counts": {
     "DgoILZYBOoq": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dgs3PNoEuRu-0",
+   "title": "IUGA Finals Week Convenience Store",
+   "type": "Food",
+   "host": "IUGA @ UW (@iuga.info)",
+   "where": "MGH 1st Floor",
+   "pos": [
+    47.65485,
+    -122.30779
+   ],
+   "date": "2026-12-10",
+   "start": "12:00",
+   "end": "16:00",
+   "url": "https://www.instagram.com/p/Dgs3PNoEuRu/",
+   "source": "instagram",
+   "description": "IUGA’s Finals Week Convenience Store is here to keep you fueled (and de-stressed). \n\nGrab Celsius, Shin & Indomie ramen, chips, Rice Krispy treats, tea, eye masks, squishies, and pop-its, all $2 or less!\n\n📍 MGH 1st Floor 🗓️ Thurs 12/10, Fri 12/11 & Mon 12/14 ⏰ 12–4PM\n\nAll purchases support IUGA. Come say hi and treat yourself, you’ve earned it 💜\n\n#IUGA #UW #UWiSchool #FinalsWeek #Fundraiser",
+   "image": "/ig/posts/Dgs3PNoEuRu.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgs3PNoEuRu": [
      null,
      null
     ]
@@ -1373,6 +674,33 @@
    "posts": 1
   },
   {
+   "id": "Dgs3PNoEuRu-1",
+   "title": "IUGA Finals Week Convenience Store",
+   "type": "Food",
+   "host": "IUGA @ UW (@iuga.info)",
+   "where": "MGH 1st Floor",
+   "pos": [
+    47.65485,
+    -122.30779
+   ],
+   "date": "2026-12-11",
+   "start": "12:00",
+   "end": "16:00",
+   "url": "https://www.instagram.com/p/Dgs3PNoEuRu/",
+   "source": "instagram",
+   "description": "IUGA’s Finals Week Convenience Store is here to keep you fueled (and de-stressed). \n\nGrab Celsius, Shin & Indomie ramen, chips, Rice Krispy treats, tea, eye masks, squishies, and pop-its, all $2 or less!\n\n📍 MGH 1st Floor 🗓️ Thurs 12/10, Fri 12/11 & Mon 12/14 ⏰ 12–4PM\n\nAll purchases support IUGA. Come say hi and treat yourself, you’ve earned it 💜\n\n#IUGA #UW #UWiSchool #FinalsWeek #Fundraiser",
+   "image": "/ig/posts/Dgs3PNoEuRu.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgs3PNoEuRu": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DglPCCmmBcR-4",
    "title": "Dead Week Hours",
    "type": "Study",
@@ -1813,6 +1141,33 @@
    "posts": 1
   },
   {
+   "id": "Dgt_Aa6qJGx-0",
+   "title": "Holiday-Themed Jazz Class",
+   "type": "Club",
+   "host": "Dance Student Association (@uw.dsa)",
+   "where": "Meany 265",
+   "pos": [
+    47.65566,
+    -122.31066
+   ],
+   "date": "2026-12-12",
+   "start": "12:30",
+   "end": "14:00",
+   "url": "https://www.instagram.com/p/Dgt_Aa6qJGx/",
+   "source": "instagram",
+   "description": "As a little end-of-the-quarter treat, we are bringing some holiday cheer to your weekend with our HOLIDAY-THEMED JAZZ CLASS!\n\nThe Open-Level Holiday-Themed Jazz Class taught by DSA Co-President Valeria Suarez is happening THIS Saturday, December 12th, from 12:30PM-2:00PM in Meany 265! Come ready to dance and have fun to some jazzy holiday tunes and welcome the end of the year!\n\nLet us know if you have any questions!",
+   "image": "/ig/posts/Dgt_Aa6qJGx.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgt_Aa6qJGx": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgGDgkbGwog-1",
    "title": "Antigone Performance",
    "type": "Club",
@@ -2053,6 +1408,33 @@
    "posts": 1
   },
   {
+   "id": "Dgs3PNoEuRu-2",
+   "title": "IUGA Finals Week Convenience Store",
+   "type": "Food",
+   "host": "IUGA @ UW (@iuga.info)",
+   "where": "MGH 1st Floor",
+   "pos": [
+    47.65485,
+    -122.30779
+   ],
+   "date": "2026-12-14",
+   "start": "12:00",
+   "end": "16:00",
+   "url": "https://www.instagram.com/p/Dgs3PNoEuRu/",
+   "source": "instagram",
+   "description": "IUGA’s Finals Week Convenience Store is here to keep you fueled (and de-stressed). \n\nGrab Celsius, Shin & Indomie ramen, chips, Rice Krispy treats, tea, eye masks, squishies, and pop-its, all $2 or less!\n\n📍 MGH 1st Floor 🗓️ Thurs 12/10, Fri 12/11 & Mon 12/14 ⏰ 12–4PM\n\nAll purchases support IUGA. Come say hi and treat yourself, you’ve earned it 💜\n\n#IUGA #UW #UWiSchool #FinalsWeek #Fundraiser",
+   "image": "/ig/posts/Dgs3PNoEuRu.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgs3PNoEuRu": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgvWgJ-pmKS-0",
    "title": "Food Bank Volunteering",
    "type": "Club",
@@ -2154,6 +1536,33 @@
    "rsvps": 0
   },
   {
+   "id": "DgvjAWyNvBW-0",
+   "title": "Finals Break",
+   "type": "Food",
+   "host": "D Center (@uwdcenter)",
+   "where": "HUB 327",
+   "pos": [
+    47.65537,
+    -122.3051
+   ],
+   "date": "2026-12-16",
+   "start": "14:00",
+   "end": "16:00",
+   "url": "https://www.instagram.com/p/DgvjAWyNvBW/",
+   "source": "instagram",
+   "description": "Need a break from finals? Stop by the D Center on Wednesday 12/16 from 2-4pm for free snacks and warm beverages. #uwdcenter \n\nImage description: A flyer for “Finals Break: Recharge for Finals,” presented by the D Center. The flyer has a white background with bold purple lettering and lavender accents. It advertises an event on Wednesday, December 16, from 2–4 p.m. in HUB 327. A hand-drawn illustration in brown shows several hands holding coffee cups and a mug. The bottom of the flyer has a lavender wavy section with text inviting students to take a break from finals at the D Center, where free coffee, tea, hot chocolate, and snacks will be provided. For more information or to request accommodations, email dcenter@uw.edu",
+   "image": "/ig/posts/DgvjAWyNvBW.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgvjAWyNvBW": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "lm-evt-oJJuPbPi3SwAyAz",
    "title": "Pack Winter Market Social",
    "type": "Hangout",
@@ -2171,6 +1580,31 @@
    "description": "Join Pack Ventures founders, LPs, and friends of the fund for a festive winter market social at UW! Come by for a relaxed afternoon of winter market activities, good company, live music, tasty food, and drinks.\nBring the whole family and enjoy activities for all ages. \n\nWhether you’re catching up with familiar faces or meeting someone new, there’ll be plenty of time to mingle and soak up the winter market atmosphere.\nWe are happy to partner with the UW Alumni Association on the event venue!\nLocation: University of Washington Club - 4020 E Stevens Way NE, Seattle, WA 98195\nParking: Padelford Garage or Central Garage have self paid parking.",
    "image": "https://images.lumacdn.com/uploads/qh/a5a99a77-45c9-4cc5-8ce8-548edb42f74c.png",
    "rsvps": 88
+  },
+  {
+   "id": "DgwPqYFhIGr-0",
+   "title": "SHPE University of Washington event",
+   "type": "Food",
+   "host": "SHPE University of Washington (@shpeuw)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-18",
+   "start": "19:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgwPqYFhIGr/",
+   "source": "instagram",
+   "description": "Join AVELA and SHPE for Scholarship Night at Heritage University! Whether you’re exploring college opportunities or looking for financial support, this is a great opportunity to gain valuable resources and connect with people who can help you succeed.\n\nExplore scholarship opportunities, receive college application guidance, enjoy free food, and enter a raffle for a chance to win prizes!\n\n📅 December 18th\n⏰ 5:00–7:00 PM\n📍 Heritage University | 3240 Fort Rd, Toppenish, WA\n\nRegister by scanning the QR code or visiting:\nhttp://tinyurl.com/AVELA-Heritage-26",
+   "image": "/ig/posts/DgwPqYFhIGr.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgwPqYFhIGr": [
+     null,
+     null
+    ]
+   },
+   "posts": 1,
+   "generic": true
   },
   {
    "id": "Dgdj6SpBblZ-6",
@@ -2366,6 +1800,38 @@
     ]
    },
    "posts": 1
+  },
+  {
+   "id": "hl-375253",
+   "title": "Commander Night at the Hub!",
+   "type": "Game night",
+   "host": "WGA Magic: The Gathering",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-04",
+   "start": "18:00",
+   "end": "21:00",
+   "url": "https://huskylink.washington.edu/wgamtg/rsvp?id=375253",
+   "source": "huskylink",
+   "description": "Come play Magic: the Gathering Commander with us! Mondays and Wednesdays during the quarter in the Hub gameroom (in the basement, stairs down next to the Starbucks), relocated elsewhere when the Hub is closed (check Discord for notifications!) All power levels frequent. Proxy friendly.\nFor more information and to find a group whenever you want, check our club page to find our Discord link!",
+   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_625493_Magic_The_Gathering_Commander_2015_logojpg_a7d6e719-41a9-4aa8-9637-b06d03cff3d9_1092025.jpeg",
+   "rsvps": 0
+  },
+  {
+   "id": "hl-375568",
+   "title": "Writers in Progress Meeting",
+   "type": "Club",
+   "host": "Writers in Progress",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-04",
+   "start": "18:00",
+   "end": "19:00",
+   "url": "https://huskylink.washington.edu/writersinprogressuw/rsvp?id=375568",
+   "source": "huskylink",
+   "description": "In this meeting, we'll have an icebreaker, a short freewrite, and a feedback session. In a feedback session, we read and discuss someone's creative piece (any genre, any skill level, at most 2k words; it can be an excerpt of a longer work). We only have time to read 1-3 works per meeting, so don't worry if you don't want to share anything.\nNo registration required. All you need is yourself & a device that can access Google Docs. You may also need your Husky card to get into the building. Feel free to drop in, say hi, and absorb some inspiration! :)\nQuestions? Email cwuw@uw.edu, or message @writersinprogressuw on Instagram.",
+   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_603279_1_fe0fd9bc-5b60-4223-94e6-d3a8984bb647_129161156.png",
+   "rsvps": 0
   },
   {
    "id": "Dgb5wb-pN-r-1",

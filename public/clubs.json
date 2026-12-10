@@ -935,8 +935,6 @@
    "about": "Computing community building a supportive home for Allen School students.",
    "description": "COM² is the official computing community at UW, continuing the legacy of UW ACM. It aims to make the Allen School feel like home and promotes events such as the UNIFY case competition that blend business, technology, and consulting.",
    "logo": "/ig/clubs/uwcom2.jpg",
-   "discord": "https://discord.gg/TyHTz6gtX8",
-   "discord_server": "Computing Community (COM2) @ the University of Washington",
    "last_event": "2026-12-08",
    "fields": [
     "Computing & Math"
@@ -1025,7 +1023,7 @@
    "about": "Student dance club presenting performances and workshops for the UW community.",
    "description": "The Dance Student Association brings together dancers to rehearse, create, and showcase works by multiple choreographers. Their performances are free and open to all, with shows held in Meany Hall.",
    "logo": "/ig/clubs/uw.dsa.jpg",
-   "last_event": "2026-11-22",
+   "last_event": "2026-12-12",
    "fields": []
   },
   {
@@ -1093,7 +1091,7 @@
    "about": "Supports disability and Deaf community with resources and events.",
    "description": "The D Center creates an inclusive space for disabled and Deaf students, offering surveys, film screenings, and collaborative programs. Engage with peers and access campus resources.",
    "logo": "/ig/clubs/uwdcenter.jpg",
-   "last_event": "2026-11-13",
+   "last_event": "2026-12-16",
    "fields": []
   },
   {
@@ -1674,7 +1672,7 @@
    "instagram": "https://www.instagram.com/hfclub.uw/",
    "source": "huskylink",
    "discord": "https://discord.gg/mPYHPSUXBM",
-   "discord_server": "Tri-Campus Furs",
+   "discord_server": "Husky Furry Club",
    "last_event": "2026-09-29",
    "fields": []
   },
@@ -1886,7 +1884,7 @@
    "about": "Informatics undergrad association offering resources and community.",
    "description": "IUGA connects informatics majors through events, merch, and study‑survival kits. They host tables, sell branded items, and provide support during finals.",
    "logo": "/ig/clubs/iuga.info.jpg",
-   "last_event": "2026-12-10",
+   "last_event": "2026-12-14",
    "fields": [
     "Computing & Math"
    ]
@@ -2539,8 +2537,6 @@
    "about": "Student group advocating health equity, community building, and fundraising for global causes.",
    "description": "Partners in Health Engage UW is the UW chapter of the global PIH network. Members organize advocacy, community‑building events and fundraisers such as Giving Tuesday and maternal‑child health drives for Malawi. They also host screenings and educational gatherings.",
    "logo": "/ig/clubs/pihengageuw.jpg",
-   "discord": "https://discord.gg/XSu5jjxpCp",
-   "discord_server": "PIH Engage 🧡",
    "last_event": "2026-11-19",
    "fields": [
     "Health"
@@ -3016,7 +3012,7 @@
    "about": "Empowers Latinx students in engineering and tech through events and mentorship.",
    "description": "SHPE UW empowers Latinx students in engineering and technology with workshops, study groups, and social gatherings. Members build professional skills while enjoying community events like gingerbread contests.",
    "logo": "/ig/clubs/shpeuw.jpg",
-   "last_event": "2026-12-02",
+   "last_event": "2026-12-18",
    "fields": [
     "Engineering",
     "Computing & Math"
@@ -3990,7 +3986,7 @@
    "source": "huskylink",
    "discord": "https://discord.gg/xdtUe9NsKZ",
    "discord_server": "Writers in Progress",
-   "last_event": "2026-12-07",
+   "last_event": "2027-03-08",
    "fields": [
     "Arts & Humanities"
    ]

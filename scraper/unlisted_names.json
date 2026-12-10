@@ -552,10 +552,12 @@
   "checked": "2026-11-15"
  },
  "MUG Seattle - MongoDB User Group": {
-  "status": "new",
+  "status": "none",
   "by": [
    "an event on Luma, on the UW campus"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-10"
  },
  "NOBCChE": {
   "status": "new",

@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-09T18:10",
+ "updated": "2026-12-10T01:40",
  "applications": [
-  {
-   "id": "DgeZh_GztU1",
-   "host": "Future Nurses Club at UW (@futurenursesatuw)",
-   "for": "Online application reviews",
-   "kind": "Other",
-   "deadline": "2026-12-09",
-   "link": "https://linktr.ee/futurenursesuw",
-   "post": "https://www.instagram.com/p/DgeZh_GztU1/",
-   "posted": "2026-12-02",
-   "logo": "/ig/clubs/futurenursesatuw.jpg",
-   "category": "Academic"
-  },
   {
    "id": "DggMvJOkiFj",
    "host": "UW Stage Notes (@uwstagenotes)",
@@ -48,6 +36,18 @@
    "posted": "2026-12-02",
    "logo": "/ig/clubs/uwpurplegroup.jpg",
    "category": "Cultural"
+  },
+  {
+   "id": "DgvuobOmB_P",
+   "host": "Greeks Take Action (@greekstakeactionuw)",
+   "for": "2027 GTA Board of Directors",
+   "kind": "Officer & board",
+   "deadline": "2026-12-18",
+   "link": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=W9229i_wGkSZoBYqxQYL0jG2vaJjqWNHttNvp-q-dzFUM1JQNkY2WkJWRTAwNkowTEU3TVc5SUtXVi4u",
+   "post": "https://www.instagram.com/p/DgvuobOmB_P/",
+   "posted": "2026-12-09",
+   "logo": "/ig/clubs/greekstakeactionuw.jpg",
+   "category": "Greek Life"
   },
   {
    "id": "Dgn1ZNYEw-W",
@@ -192,30 +192,6 @@
    "posted": "2026-11-18",
    "logo": "/ig/clubs/uw_sao.jpg",
    "category": "Other"
-  },
-  {
-   "id": "Dfh7OjVlw4z",
-   "host": "UW Career & Internship Center (@uwcareercenter)",
-   "for": "Online Resume Review",
-   "kind": "Programs",
-   "deadline": null,
-   "link": "http://linktr.ee/uwcic",
-   "post": "https://www.instagram.com/p/Dfh7OjVlw4z/",
-   "posted": "2026-11-09",
-   "logo": "/ig/clubs/uwcareercenter.jpg",
-   "category": "Other"
-  },
-  {
-   "id": "DfidusVu16_",
-   "host": "WE CARE UW (@wecareuw)",
-   "for": "Volunteer shift",
-   "kind": "Team & staff",
-   "deadline": null,
-   "link": null,
-   "post": "https://www.instagram.com/p/DfidusVu16_/",
-   "posted": "2026-11-09",
-   "logo": "/ig/clubs/wecareuw.jpg",
-   "category": "Service"
   },
   {
    "id": "DfoEsDqyaia",
