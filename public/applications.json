@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:40",
+ "updated": "2026-12-10T08:23",
  "applications": [
   {
    "id": "DggMvJOkiFj",
@@ -432,6 +432,18 @@
    "posted": "2026-12-07",
    "logo": "/ig/clubs/saseuw.jpg",
    "category": "Engineering"
+  },
+  {
+   "id": "DgweNg5SGs8",
+   "host": "cseed (@cseeduw)",
+   "for": "Our team",
+   "kind": "Team & staff",
+   "deadline": null,
+   "link": null,
+   "post": "https://www.instagram.com/p/DgweNg5SGs8/",
+   "posted": "2026-12-09",
+   "logo": "/ig/clubs/cseeduw.jpg",
+   "category": "Business"
   }
  ]
 }

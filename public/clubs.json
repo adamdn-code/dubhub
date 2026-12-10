@@ -118,8 +118,8 @@
    "instagram": "https://www.instagram.com/uw_akdphi/",
    "website": "https://linktr.ee/uwakdphi",
    "category": "Greek Life",
-   "about": "Alpha Kappa Delta Phi sorority, Pi Chapter at UW.",
-   "description": "UW’s Pi Chapter of Alpha Kappa Delta Phi fosters sisterhood and cultural pride. Members share highlights, celebrate achievements, and enjoy social activities together.",
+   "about": "Alpha Kappa Delta Phi sorority chapter at UW.",
+   "description": "UW's Alpha Kappa Delta Phi chapter shares members' stories, from first‑year biology majors to creative hobbies, and celebrates milestones like Member of the Month. The sorority fosters sisterhood, campus involvement, and fun social activities.",
    "logo": "/ig/clubs/uw_akdphi.jpg",
    "last_event": "2026-12-03",
    "fields": []
@@ -341,8 +341,8 @@
    "instagram": "https://www.instagram.com/aamhuw/",
    "website": "https://linktr.ee/aamhuw",
    "category": "Service",
-   "about": "Student group raising awareness for Asian mental health.",
-   "description": "Asian Alliance for Mental Health creates a supportive space for Asian students to discuss wellbeing. They host fundraisers, self‑care coloring events, and share stories to raise visibility for mental health.",
+   "about": "Raises awareness of Asian mental health issues through storytelling at UW.",
+   "description": "Asian Alliance for Mental Health raises awareness of Asian mental‑health issues through storytelling and community events. Officers host fundraisers, like Chipotle nights, and create supportive spaces for conversation.",
    "logo": "/ig/clubs/aamhuw.jpg",
    "discord": "https://discord.gg/cnyxqtzB77",
    "discord_server": "UW Asian Alliance for Mental Health",
@@ -598,9 +598,9 @@
    "handle": "beautifyudub",
    "instagram": "https://www.instagram.com/beautifyudub/",
    "website": "https://open.spotify.com/show/6UK4oBgPw86rsbbr6d0w7a?si=2Lyd3REySUOhuzfxgxuxvg",
-   "category": "Service",
-   "about": "Student‑led campus clean‑up crew encouraging weekly trash‑pickups.",
-   "description": "BeautifyUdub coordinates regular trash‑pickup events, encouraging a 30‑minute weekly commitment to keep campus clean. Fun twists like cocoa giveaways add a social element to the clean‑up crews.",
+   "category": "Outdoors",
+   "about": "Organizes weekly campus clean‑ups, rewarding volunteers with cocoa for trash.",
+   "description": "BeautifyUdub organizes weekly campus clean‑ups, encouraging participants to spend 30 minutes picking up trash. Volunteers earn a warm cup of cocoa in exchange for bringing five pieces of litter.",
    "logo": "/ig/clubs/beautifyudub.jpg",
    "last_event": "2026-12-08",
    "fields": []
@@ -786,11 +786,13 @@
    "instagram": "https://www.instagram.com/uwcircle/",
    "website": "https://linktr.ee/uwcircle",
    "category": "Cultural",
-   "about": "Campus organization fostering cultural engagement and inclusive community events.",
-   "description": "UW CIRCLE creates spaces for cultural exchange, from therapy‑dog hangouts to movie nights for international queer and trans students. Their events aim to help students relax, connect, and thrive in a global future.",
+   "about": "Campus department promoting cultural engagement and global awareness.",
+   "description": "UW CIRCLE offers cultural programming, study‑break events with therapy dogs, crafts, and holiday activities to help students recharge during finals. It also shares useful campus resources, such as CPT processing updates for international students.",
    "logo": "/ig/clubs/uwcircle.jpg",
    "last_event": "2026-12-10",
-   "fields": []
+   "fields": [
+    "Social Sciences"
+   ]
   },
   {
    "name": "Ceramics Club at the University of Washington",
@@ -805,6 +807,18 @@
    "fields": [
     "Arts & Humanities"
    ]
+  },
+  {
+   "name": "Chi Sigma Alpha National Sorority, Inc.",
+   "handle": "uwchisigs",
+   "instagram": "https://www.instagram.com/uwchisigs/",
+   "website": "https://linktr.ee/uwchisigs",
+   "category": "Greek Life",
+   "about": "Chi Sigma Alpha sorority chapter at UW.",
+   "description": "Chi Sigma Alpha’s Alpha Chapter highlights sisterhood events, birthday shout‑outs, and introduces new classes like Alpha Phi Phantasia. Members enjoy sharing personal interests and staying connected through regular updates.",
+   "logo": "/ig/clubs/uwchisigs.jpg",
+   "last_event": "2027-01-08",
+   "fields": []
   },
   {
    "name": "Chinese Student Association at the University of Washington",
@@ -1004,8 +1018,8 @@
    "instagram": "https://www.instagram.com/cseeduw/",
    "website": "http://cseed.co",
    "category": "Engineering",
-   "about": "Inspires UW engineering and design students to innovate and create.",
-   "description": "cseed builds a community of builders, creatives, and entrepreneurs at UW. They host events and encourage members to explore new ideas and projects.",
+   "about": "Inspires UW engineering and design students to innovate and build.",
+   "description": "cseed connects engineering and design students at UW to build, create, and launch projects. They host events, recruit officers, and foster a community of builders, creatives, and entrepreneurs.",
    "logo": "/ig/clubs/cseeduw.jpg",
    "discord": "https://discord.gg/mRZ3v7XE5k",
    "discord_server": "🌱cseed🚀",
@@ -1020,11 +1034,13 @@
    "instagram": "https://www.instagram.com/uw.dsa/",
    "website": "https://linktr.ee/uwdsa",
    "category": "Arts",
-   "about": "Student dance club presenting performances and workshops for the UW community.",
-   "description": "The Dance Student Association brings together dancers to rehearse, create, and showcase works by multiple choreographers. Their performances are free and open to all, with shows held in Meany Hall.",
+   "about": "Student-run dance club offering classes and performances.",
+   "description": "The Dance Student Association hosts open-level classes like holiday-themed jazz and puts on free concerts featuring works by multiple choreographers. It's a welcoming space for dancers of all levels to learn, perform, and celebrate dance together.",
    "logo": "/ig/clubs/uw.dsa.jpg",
    "last_event": "2026-12-12",
-   "fields": []
+   "fields": [
+    "Arts & Humanities"
+   ]
   },
   {
    "name": "Data Science Society at UW",
@@ -1088,11 +1104,13 @@
    "instagram": "https://www.instagram.com/uwdcenter/",
    "website": "https://linktr.ee/dcenteruw",
    "category": "Service",
-   "about": "Supports disability and Deaf community with resources and events.",
-   "description": "The D Center creates an inclusive space for disabled and Deaf students, offering surveys, film screenings, and collaborative programs. Engage with peers and access campus resources.",
+   "about": "Disability & d/Deaf Cultural Center providing resources and community support.",
+   "description": "The D Center creates inclusive spaces with free snacks, warm drinks, and events like film screenings about disability rights. It gathers student feedback through surveys and collaborates with campus offices to improve accessibility.",
    "logo": "/ig/clubs/uwdcenter.jpg",
    "last_event": "2026-12-16",
-   "fields": []
+   "fields": [
+    "Health"
+   ]
   },
   {
    "name": "Dub Club Baseball",
@@ -1160,8 +1178,8 @@
    "instagram": "https://www.instagram.com/epsauw/",
    "website": "https://linktr.ee/epsa_uw",
    "category": "Academic",
-   "about": "Student group discussing environmental policy, sustainability, and climate justice.",
-   "description": "EPSA meets weekly to discuss campus environmental policy, sustainability initiatives, and climate justice. Events include teach‑ins, trivia games, and debriefs of current policy news, giving members a chance to learn and get involved.",
+   "about": "Explores environmental justice, sustainability, and climate policy through student meetings.",
+   "description": "The Environmental Policy Student Association explores justice, sustainability, and climate policy through weekly meetings. Members discuss current events, host teach‑ins, and engage in interactive activities like trivia.",
    "logo": "/ig/clubs/epsauw.jpg",
    "discord": "https://discord.gg/EKwKRekrnW",
    "discord_server": "Environmental Policy Student Association at UW",
@@ -1436,8 +1454,8 @@
    "instagram": "https://www.instagram.com/gpssuw/",
    "website": "http://linktr.ee/gpssuw",
    "category": "Service",
-   "about": "Graduate student government representing UW graduate community.",
-   "description": "GPSS serves as the official graduate student body government, advocating for student rights and improving campus resources. They invite involvement as senators, liaisons, or committee members.",
+   "about": "Official graduate student government representing UW grad students.",
+   "description": "GPSS is the official graduate student government at UW, representing grad voices and advocating for their rights. They offer leadership roles like Senator, Liaison, and Committee Member for students who want to get involved.",
    "logo": "/ig/clubs/gpssuw.jpg",
    "last_event": "2027-02-24",
    "fields": []
@@ -1505,10 +1523,10 @@
    "instagram": "https://www.instagram.com/huskyhillel/",
    "website": "http://linktr.ee/HillelUW",
    "category": "Faith & Spirituality",
-   "about": "Jewish student organization offering cultural, social, and holiday events.",
-   "description": "Hillel UW creates a welcoming Jewish community with events like tours, holiday meals, and cultural celebrations. Members gather for Shabbat, Hanukkah, and other traditions while sharing food and fellowship.",
+   "about": "Jewish student community offering Shabbat, holidays, and social events.",
+   "description": "Hillel UW creates a welcoming Jewish community on campus, offering Shabbat meals, holiday celebrations, and social events. Join to connect, learn, and share traditions with fellow Huskies.",
    "logo": "/ig/clubs/huskyhillel.jpg",
-   "last_event": "2026-12-10",
+   "last_event": "2026-12-13",
    "fields": []
   },
   {
@@ -1725,8 +1743,8 @@
    "instagram": "https://www.instagram.com/huskyroundnetclub/",
    "website": "https://sites.google.com/a/uw.edu/uwspike/",
    "category": "Sports",
-   "about": "Student club for playing roundnet (spikeball) on campus.",
-   "description": "The Husky Roundnet Club meets at Denny Field for weekly pick‑up games of spikeball. Everyone is welcome to join the Wednesday and Sunday sessions.",
+   "about": "Weekly roundnet (Spikeball) pickups for all skill levels at Denny Field.",
+   "description": "The Husky Roundnet Club hosts weekly pickup games at Denny Field, welcoming players of all skill levels. Come play Spikeball on Wednesdays and Sundays and meet new friends.",
    "logo": "/ig/clubs/huskyroundnetclub.jpg",
    "last_event": "2026-11-14",
    "fields": []
@@ -1880,9 +1898,9 @@
    "handle": "iuga.info",
    "instagram": "https://www.instagram.com/iuga.info/",
    "website": "https://linktr.ee/infoiuga",
-   "category": "Tech",
-   "about": "Informatics undergrad association offering resources and community.",
-   "description": "IUGA connects informatics majors through events, merch, and study‑survival kits. They host tables, sell branded items, and provide support during finals.",
+   "category": "Academic",
+   "about": "Informatics Undergraduate Association supporting UW informatics majors.",
+   "description": "IUGA is the Informatics Undergraduate Association, supporting UW informatics majors with events, merch, and study‑break services. They organize snack stations during finals and share resources for the community.",
    "logo": "/ig/clubs/iuga.info.jpg",
    "last_event": "2026-12-14",
    "fields": [
@@ -2034,8 +2052,8 @@
    "instagram": "https://www.instagram.com/gh_nupes/",
    "website": "https://fundraising.stjude.org/site/TR/TAEvents/Events?px=7192659&pg=personal&fr_id=158992",
    "category": "Greek Life",
-   "about": "Kappa Alpha Psi fraternity chapter focusing on brotherhood and service.",
-   "description": "Kappa Alpha Psi’s Gamma Eta Chapter builds brotherhood through service, leadership, and community events. They host panels on mental health and give back during the holiday season.",
+   "about": "Gamma Eta Chapter of Kappa Alpha Psi fraternity at UW, focused on brotherhood and service.",
+   "description": "Gamma Eta Chapter of Kappa Alpha Psi (Nupes) is a UW fraternity focused on brotherhood, leadership, and service. Members share retreats, community projects, and celebrate milestones together.",
    "logo": "/ig/clubs/gh_nupes.jpg",
    "last_event": "2026-12-08",
    "fields": []
@@ -2357,8 +2375,8 @@
    "instagram": "https://www.instagram.com/msauw/",
    "website": "https://linktr.ee/msauw",
    "category": "Faith & Spirituality",
-   "about": "Muslim Student Association fostering community and service at UW.",
-   "description": "MSA UW creates a welcoming space for Muslim students through volunteer projects, social groups, and cultural events. They host gatherings like hot‑chocolate tables and offer various activity groups for members.",
+   "about": "Muslim Student Association fostering community, worship, and service.",
+   "description": "MSA UW brings Muslim students together through worship, community service, and social groups. Join their Discord, volunteer corps, and various activity circles like Jiu‑Jitsu and Pilates.",
    "logo": "/ig/clubs/msauw.jpg",
    "discord": "https://discord.gg/wb56SYhaF6",
    "discord_server": "MSA UW Seattle",
@@ -2978,8 +2996,8 @@
    "instagram": "https://www.instagram.com/ser.uw/",
    "website": "https://linktr.ee/seruw",
    "category": "Service",
-   "about": "Student chapter promoting ecological restoration through research and garden work.",
-   "description": "The SER UW Chapter promotes ecological restoration through hands‑on work parties and garden projects on campus. Members collaborate with faculty, learn restoration techniques, and enjoy free coffee and snacks.",
+   "about": "Society for Ecological Restoration chapter promoting campus ecological stewardship.",
+   "description": "The UW chapter of the Society for Ecological Restoration promotes ecological stewardship through work parties and potluck gatherings. Members can help with garden projects and learn about restoration research.",
    "logo": "/ig/clubs/ser.uw.jpg",
    "discord": "https://discord.gg/Zr5gUmgJp8",
    "discord_server": "SER-UW",
@@ -3009,13 +3027,12 @@
    "instagram": "https://www.instagram.com/shpeuw/",
    "website": "https://linktr.ee/shpeuw",
    "category": "Engineering",
-   "about": "Empowers Latinx students in engineering and tech through events and mentorship.",
-   "description": "SHPE UW empowers Latinx students in engineering and technology with workshops, study groups, and social gatherings. Members build professional skills while enjoying community events like gingerbread contests.",
+   "about": "SHPE UW empowers Latinx students in STEM through networking and service.",
+   "description": "SHPE UW empowers Latinx students in STEM with networking, service, and professional development events. All Huskies are welcome to join for scholarships, competitions, and community gatherings.",
    "logo": "/ig/clubs/shpeuw.jpg",
    "last_event": "2026-12-18",
    "fields": [
-    "Engineering",
-    "Computing & Math"
+    "Engineering"
    ]
   },
   {
@@ -3096,8 +3113,8 @@
    "instagram": "https://www.instagram.com/uwstagenotes/",
    "website": "https://docs.google.com/forms/d/e/1FAIpQLSclG8QvkMxJ6s2xlKxYjd3Fp-wQCt6Py8aKr8Mag7KoF_BIHQ/viewform",
    "category": "Arts",
-   "about": "Student‑run musical theatre club producing shows on campus.",
-   "description": "UW Stage Notes is the university’s first student‑run musical theatre group, staging productions like Rocky Horror. They recruit talent, manage backstage teams, and share behind‑the‑scenes updates.",
+   "about": "Student‑run musical theatre club producing shows and workshops.",
+   "description": "UW Stage Notes stages productions such as the Rocky Horror Picture Show shadowcast and hosts community gatherings with snacks and behind‑the‑scenes sessions. As the university’s only student‑run musical theatre group, it welcomes performers and theatre lovers alike.",
    "logo": "/ig/clubs/uwstagenotes.jpg",
    "last_event": "2026-12-05",
    "fields": [
@@ -3441,11 +3458,13 @@
    "instagram": "https://www.instagram.com/thewomensnetwork_uw/",
    "website": "https://linktr.ee/thewomensnetworkuw",
    "category": "Social",
-   "about": "Women‑led network empowering ambition and community.",
-   "description": "The Women’s Network at UW provides podcasts, socials, and events highlighting women in tech and leadership. Members gather for study dates, creative socials, and inspiring speaker talks.",
+   "about": "Women’s Network at UW advancing ambition with podcasts, socials, and wellness.",
+   "description": "The Women’s Network at UW supports women’s ambition through podcasts, socials, and wellness resources. Connect with peers, share advice, and celebrate achievements together.",
    "logo": "/ig/clubs/thewomensnetwork_uw.jpg",
    "last_event": "2026-12-04",
-   "fields": []
+   "fields": [
+    "Social Sciences"
+   ]
   },
   {
    "name": "Theta Xi Fraternity",
@@ -3777,8 +3796,8 @@
    "instagram": "https://www.instagram.com/washingtonmensgymnastics/",
    "website": "http://wagives.org/organization/wmgf",
    "category": "Sports",
-   "about": "UW men's gymnastics team competing at the varsity level.",
-   "description": "The Washington Men’s Gymnastics Team represents UW in varsity gymnastics. The self‑funded program showcases athletes like freshman Connor Woller and sophomore Kelly Bateman as they train for the upcoming season. Fans can support the team through donations, especially on Giving Tuesday.",
+   "about": "Washington Men’s Gymnastics team representing UW.",
+   "description": "The Washington Men’s Gymnastics team shares season schedules and spotlights freshman athletes, building excitement for upcoming competitions. Fans can follow the team’s progress and get to know the gymnasts through regular posts.",
    "logo": "/ig/clubs/washingtonmensgymnastics.jpg",
    "last_event": "2026-12-31",
    "fields": []

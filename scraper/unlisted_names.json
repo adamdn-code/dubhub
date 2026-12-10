@@ -327,6 +327,12 @@
   "handle": null,
   "checked": "2026-12-01"
  },
+ "Gamma Eta Chapter": {
+  "status": "new",
+  "by": [
+   "University Of Washington Nupes (@gh_nupes)"
+  ]
+ },
  "Gamma Eta chapter of Kappa Alpha Psi fraternity inc.": {
   "status": "none",
   "by": [
@@ -430,6 +436,12 @@
   ],
   "handle": null,
   "checked": "2026-12-06"
+ },
+ "Kappa Alpha Psi": {
+  "status": "new",
+  "by": [
+   "University Of Washington Nupes (@gh_nupes)"
+  ]
  },
  "Kappa Lambda Chapter of Phi Beta Sigma Fraternity, Inc.": {
   "status": "none",
@@ -560,10 +572,12 @@
   "checked": "2026-12-10"
  },
  "NOBCChE": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Women in Chemical Engineering (@wcheuw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-10"
  },
  "Notion": {
   "status": "new",

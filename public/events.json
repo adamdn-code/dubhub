@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:58",
+ "updated": "2026-12-10T08:27",
  "events": [
   {
    "id": "DgIvC0zTKlv-0",
@@ -801,6 +801,33 @@
    "posts": 1
   },
   {
+   "id": "DgvsW80yyCB-0",
+   "title": "Snacks and Lock In Session",
+   "type": "Study",
+   "host": "UW Stage Notes (@uwstagenotes)",
+   "where": "HUTCH 130",
+   "pos": [
+    47.62644,
+    -122.32976
+   ],
+   "date": "2026-12-11",
+   "start": "16:00",
+   "end": "18:00",
+   "url": "https://www.instagram.com/p/DgvsW80yyCB/",
+   "source": "instagram",
+   "description": "Last event of the quarter! Join the community for a snacks and lock in session!",
+   "image": "/ig/posts/DgvsW80yyCB.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgvsW80yyCB": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Df7-ABaj3WV-0",
    "title": "Community Advocacy Party",
    "type": "Food",
@@ -922,6 +949,34 @@
    "posts": 1
   },
   {
+   "id": "Dgvs7yPhACE-0",
+   "title": "Hanukkah Shabbat",
+   "type": "Hangout",
+   "host": "Hillel UW (@huskyhillel)",
+   "where": "HILLEL",
+   "pos": null,
+   "date": "2026-12-11",
+   "start": "18:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/Dgvs7yPhACE/",
+   "source": "instagram",
+   "description": "We have some amazing UW admin joining for the last night of Hanukkah Shabbat THIS FRIDAY!!🕎🕯️🕯️ Start practicing your dreidel spinning, they’re not coming to play 😎😎😵‍💫",
+   "image": "/ig/posts/Dgvs7yPhACE.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgVbJuzGALu": [
+     null,
+     null
+    ],
+    "Dgvs7yPhACE": [
+     null,
+     null
+    ]
+   },
+   "posts": 2
+  },
+  {
    "id": "DgGDgkbGwog-0",
    "title": "Antigone Performance",
    "type": "Club",
@@ -997,30 +1052,6 @@
    "id": "DgVbJuzGALu-6",
    "title": "Candle Lighting",
    "type": "Club",
-   "host": "Hillel UW (@huskyhillel)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-11",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DgVbJuzGALu/",
-   "source": "instagram",
-   "description": "Hanukkah starts this Friday, and we have so many ways to connect and celebrate throughout the holiday! Swipe through to see all the Hillel Hanukkah happenings! 🕎✨ Link in bio to sign up for everything!\n\nNeed a menorah and some candles? We’ve got you covered!\n\nJoin us for the first night of Hanukkah at our Cozy Hanukkah Shabbat! We’ll be singing Hanukkah songs at 5:45 before dinner.\n\nNight 2! Havdalah, candle lighting, and a movie night!\n\nNight 3 is an evening of spreading the light with service projects in collaboration with other Jewish UW campus groups.\n\nNight 5- candle lighting and treats!\n\nLight candles with us at Hillel on night 6\n\nFirst years, this one’s for you!\n\nHanukkah cocktails + a dreidel tournament for prizes, what could be better? 21+ undergrads, come join us!\n\nCandle lighting for night 7 with the Hillel UW broader community.\n\nCelebrate the last night of Hanukkah with Shabbat and special guests from UW!",
-   "image": "/ig/posts/DgVbJuzGALu.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgVbJuzGALu": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgVbJuzGALu-7",
-   "title": "Hanukkah Shabbat",
-   "type": "Hangout",
    "host": "Hillel UW (@huskyhillel)",
    "where": null,
    "pos": null,
@@ -1408,6 +1439,30 @@
    "posts": 1
   },
   {
+   "id": "Df8ER0eRN9F-0",
+   "title": "Food Pantry Open Hours",
+   "type": "Food",
+   "host": "UW Food Pantry (@uwfoodpantry)",
+   "where": "UW Food Pantry",
+   "pos": null,
+   "date": "2026-12-14",
+   "start": "09:30",
+   "end": "16:30",
+   "url": "https://www.instagram.com/p/Df8ER0eRN9F/",
+   "source": "instagram",
+   "description": "Good Luck on Finals Next week Huskies! These are our open hours for the last week of the Quarter. Note we are CLOSED Friday, and Grab & Go Only will be Thursday. If you want to In Pantry Shop, make sure to come in during Monday-Wednesday! \n\n#UofWA #UWFoodPantry #Finals #Fuelforfinals",
+   "image": "/ig/posts/Df8ER0eRN9F.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Df8ER0eRN9F": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Dgs3PNoEuRu-2",
    "title": "IUGA Finals Week Convenience Store",
    "type": "Food",
@@ -1536,8 +1591,56 @@
    "rsvps": 0
   },
   {
+   "id": "Df8ER0eRN9F-1",
+   "title": "Food Pantry Open Hours",
+   "type": "Food",
+   "host": "UW Food Pantry (@uwfoodpantry)",
+   "where": "UW Food Pantry",
+   "pos": null,
+   "date": "2026-12-15",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/Df8ER0eRN9F/",
+   "source": "instagram",
+   "description": "Good Luck on Finals Next week Huskies! These are our open hours for the last week of the Quarter. Note we are CLOSED Friday, and Grab & Go Only will be Thursday. If you want to In Pantry Shop, make sure to come in during Monday-Wednesday! \n\n#UofWA #UWFoodPantry #Finals #Fuelforfinals",
+   "image": "/ig/posts/Df8ER0eRN9F.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Df8ER0eRN9F": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Df8ER0eRN9F-2",
+   "title": "Food Pantry Open Hours",
+   "type": "Food",
+   "host": "UW Food Pantry (@uwfoodpantry)",
+   "where": "UW Food Pantry",
+   "pos": null,
+   "date": "2026-12-16",
+   "start": "11:30",
+   "end": "17:30",
+   "url": "https://www.instagram.com/p/Df8ER0eRN9F/",
+   "source": "instagram",
+   "description": "Good Luck on Finals Next week Huskies! These are our open hours for the last week of the Quarter. Note we are CLOSED Friday, and Grab & Go Only will be Thursday. If you want to In Pantry Shop, make sure to come in during Monday-Wednesday! \n\n#UofWA #UWFoodPantry #Finals #Fuelforfinals",
+   "image": "/ig/posts/Df8ER0eRN9F.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Df8ER0eRN9F": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgvjAWyNvBW-0",
-   "title": "Finals Break",
+   "title": "Finals Break: Recharge for Finals",
    "type": "Food",
    "host": "D Center (@uwdcenter)",
    "where": "HUB 327",
@@ -1582,15 +1685,39 @@
    "rsvps": 88
   },
   {
+   "id": "Df8ER0eRN9F-3",
+   "title": "Food Pantry Grab & Go",
+   "type": "Food",
+   "host": "UW Food Pantry (@uwfoodpantry)",
+   "where": "UW Food Pantry",
+   "pos": null,
+   "date": "2026-12-17",
+   "start": "15:00",
+   "end": "17:00",
+   "url": "https://www.instagram.com/p/Df8ER0eRN9F/",
+   "source": "instagram",
+   "description": "Good Luck on Finals Next week Huskies! These are our open hours for the last week of the Quarter. Note we are CLOSED Friday, and Grab & Go Only will be Thursday. If you want to In Pantry Shop, make sure to come in during Monday-Wednesday! \n\n#UofWA #UWFoodPantry #Finals #Fuelforfinals",
+   "image": "/ig/posts/Df8ER0eRN9F.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Df8ER0eRN9F": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgwPqYFhIGr-0",
-   "title": "SHPE University of Washington event",
+   "title": "Scholarship Night",
    "type": "Food",
    "host": "SHPE University of Washington (@shpeuw)",
-   "where": null,
+   "where": "Heritage University",
    "pos": null,
    "date": "2026-12-18",
-   "start": "19:00",
-   "end": null,
+   "start": "17:00",
+   "end": "19:00",
    "url": "https://www.instagram.com/p/DgwPqYFhIGr/",
    "source": "instagram",
    "description": "Join AVELA and SHPE for Scholarship Night at Heritage University! Whether you’re exploring college opportunities or looking for financial support, this is a great opportunity to gain valuable resources and connect with people who can help you succeed.\n\nExplore scholarship opportunities, receive college application guidance, enjoy free food, and enter a raffle for a chance to win prizes!\n\n📅 December 18th\n⏰ 5:00–7:00 PM\n📍 Heritage University | 3240 Fort Rd, Toppenish, WA\n\nRegister by scanning the QR code or visiting:\nhttp://tinyurl.com/AVELA-Heritage-26",
@@ -1603,8 +1730,7 @@
      null
     ]
    },
-   "posts": 1,
-   "generic": true
+   "posts": 1
   },
   {
    "id": "Dgdj6SpBblZ-6",
@@ -1889,6 +2015,30 @@
    "posts": 1
   },
   {
+   "id": "DgomI18B66e-0",
+   "title": "Chi Sigma Alpha Reveal",
+   "type": "Club",
+   "host": "UW Chi Sigma Alpha (@uwchisigs)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-08",
+   "start": "20:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DgomI18B66e/",
+   "source": "instagram",
+   "description": "🧚🏻𝑪𝒉𝒊 𝑺𝒊𝒈𝒎𝒂 𝑨𝒍𝒑𝒉𝒂 𝑹𝒆𝒗𝒆𝒂𝒍 🧚🏻\n\nThe sisters of Chi Sigma Alpha National Sorority Inc. would like to introduce our newest class, the “Alpha Phi Phantasia” to the community! \n\nUpdates on the location will be released as it gets closer to the date, so stay tuned! \n\n📅 Date: Friday, January 8th 2027\n📍Location: TBA\n⏰ Time: Doors open at 8:00 PM\n\nWelcome to the pond our new baby koi’s 💙\n\n~\n\n#uwchisigs #uwchisigmaalpha #uwmgc #newmemberpresentation #reveals",
+   "image": "/ig/posts/DgomI18B66e.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgomI18B66e": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DfWlu4XG2mW-0",
    "title": "AACF 2027 WINTER RETREAT",
    "type": "Club",
@@ -1957,6 +2107,30 @@
    "comments": null,
    "post_counts": {
     "Df5RoJPG6X7": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DguFGDLvW3M-0",
+   "title": "Washington Open",
+   "type": "Game night",
+   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-09",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DguFGDLvW3M/",
+   "source": "instagram",
+   "description": "Your 2027 Washington Men’s Gymnastics Season Schedule!",
+   "image": "/ig/posts/DguFGDLvW3M.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DguFGDLvW3M": [
      null,
      null
     ]
@@ -2480,6 +2654,30 @@
    "posts": 1
   },
   {
+   "id": "DguFGDLvW3M-1",
+   "title": "Colorado's Xtreme Invitational",
+   "type": "Game night",
+   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-30",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DguFGDLvW3M/",
+   "source": "instagram",
+   "description": "Your 2027 Washington Men’s Gymnastics Season Schedule!",
+   "image": "/ig/posts/DguFGDLvW3M.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DguFGDLvW3M": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Df0Aj5mTvLd-1",
    "title": "WINFO 15th Annual Hackathon",
    "type": "Club",
@@ -2609,6 +2807,30 @@
    "posts": 1
   },
   {
+   "id": "DguFGDLvW3M-2",
+   "title": "SC United Global Challenge",
+   "type": "Game night",
+   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
+   "where": null,
+   "pos": null,
+   "date": "2027-02-06",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DguFGDLvW3M/",
+   "source": "instagram",
+   "description": "Your 2027 Washington Men’s Gymnastics Season Schedule!",
+   "image": "/ig/posts/DguFGDLvW3M.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DguFGDLvW3M": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DfaQxXIj5We-0",
    "title": "THE SWEETHEART SALOON",
    "type": "Hangout",
@@ -2667,6 +2889,30 @@
    "posts": 1
   },
   {
+   "id": "DguFGDLvW3M-3",
+   "title": "Co-Ed Dual Meet",
+   "type": "Game night",
+   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
+   "where": null,
+   "pos": null,
+   "date": "2027-02-21",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DguFGDLvW3M/",
+   "source": "instagram",
+   "description": "Your 2027 Washington Men’s Gymnastics Season Schedule!",
+   "image": "/ig/posts/DguFGDLvW3M.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DguFGDLvW3M": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Dez1mR6yaaY-0",
    "title": "Kindergartners Campus Visit",
    "type": "Club",
@@ -2711,6 +2957,54 @@
    "comments": null,
    "post_counts": {
     "DgF3L3hOZ9Q": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DguFGDLvW3M-4",
+   "title": "SGAC Virtual Meet",
+   "type": "Game night",
+   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
+   "where": "Online",
+   "pos": null,
+   "date": "2027-03-02",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DguFGDLvW3M/",
+   "source": "instagram",
+   "description": "Your 2027 Washington Men’s Gymnastics Season Schedule!",
+   "image": "/ig/posts/DguFGDLvW3M.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DguFGDLvW3M": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DguFGDLvW3M-5",
+   "title": "Gymnastics All Stars",
+   "type": "Game night",
+   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
+   "where": null,
+   "pos": null,
+   "date": "2027-03-06",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DguFGDLvW3M/",
+   "source": "instagram",
+   "description": "Your 2027 Washington Men’s Gymnastics Season Schedule!",
+   "image": "/ig/posts/DguFGDLvW3M.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DguFGDLvW3M": [
      null,
      null
     ]
@@ -2845,6 +3139,54 @@
     "DfkpjDjvJRW": [
      24,
      0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DguFGDLvW3M-6",
+   "title": "Western Championship",
+   "type": "Game night",
+   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
+   "where": null,
+   "pos": null,
+   "date": "2027-05-01",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DguFGDLvW3M/",
+   "source": "instagram",
+   "description": "Your 2027 Washington Men’s Gymnastics Season Schedule!",
+   "image": "/ig/posts/DguFGDLvW3M.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DguFGDLvW3M": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DguFGDLvW3M-7",
+   "title": "National Championship",
+   "type": "Game night",
+   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
+   "where": null,
+   "pos": null,
+   "date": "2027-05-15",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DguFGDLvW3M/",
+   "source": "instagram",
+   "description": "Your 2027 Washington Men’s Gymnastics Season Schedule!",
+   "image": "/ig/posts/DguFGDLvW3M.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DguFGDLvW3M": [
+     null,
+     null
     ]
    },
    "posts": 1

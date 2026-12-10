@@ -211,7 +211,7 @@
 },
 "alphakappadeltaphi": {
 "fields": [],
-"from": "alpha Kappa Delta Phi at University of Washington|Alpha Kappa Delta Phi sorority, Pi Chapter at UW."
+"from": "alpha Kappa Delta Phi at University of Washington|Alpha Kappa Delta Phi sorority chapter at UW."
 },
 "alphakappapsibusinessfraternity": {
 "fields": [
@@ -516,7 +516,7 @@
 "fields": [
 "Health"
 ],
-"from": "Asian Alliance for Mental Health|Student group raising awareness for Asian mental health."
+"from": "Asian Alliance for Mental Health|Raises awareness of Asian mental health issues through storytelling at UW."
 },
 "asianamericanchristianfellowship": {
 "fields": [],
@@ -831,7 +831,7 @@
 },
 "beautifyudub": {
 "fields": [],
-"from": "BeautifyUdub|Student‑led campus clean‑up crew encouraging weekly trash‑pickups."
+"from": "BeautifyUdub|Organizes weekly campus clean‑ups, rewarding volunteers with cocoa for trash."
 },
 "beekeepingclub": {
 "fields": [
@@ -1121,8 +1121,10 @@
 "from": "Catholic Newman Center at the UW|Catholic campus ministry offering worship, fellowship, and spiritual events."
 },
 "centerforinternationalrelationsandculturalleadershipexchange": {
-"fields": [],
-"from": "Center for International Relations and Cultural Leadership Exchange|Campus organization fostering cultural engagement and inclusive community events."
+"fields": [
+"Social Sciences"
+],
+"from": "Center for International Relations and Cultural Leadership Exchange|Campus department promoting cultural engagement and global awareness."
 },
 "centralasianstudentassociation": {
 "fields": [],
@@ -1201,7 +1203,7 @@
 },
 "chisigmaalphanationalsororityinc": {
 "fields": [],
-"from": "Chi Sigma Alpha National Sorority, Inc.|Our purpose is to increase AsianAmerican awareness through service and sisterhood."
+"from": "Chi Sigma Alpha National Sorority, Inc.|Chi Sigma Alpha sorority chapter at UW."
 },
 "chicanosslashlatinxforcommunitymedicine": {
 "fields": [
@@ -1457,7 +1459,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "cseed|Inspires UW engineering and design students to innovate and create."
+"from": "cseed|Inspires UW engineering and design students to innovate and build."
 },
 "cseeduw": {
 "fields": [],
@@ -1500,8 +1502,10 @@
 "from": "Dance Marathon at the University of Washington|Students spend a year learning invaluable leadership and life skills while raising funds and interacting with Seattle…"
 },
 "dancestudentassociation": {
-"fields": [],
-"from": "Dance Student Association|Student dance club presenting performances and workshops for the UW community."
+"fields": [
+"Arts & Humanities"
+],
+"from": "Dance Student Association|Student-run dance club offering classes and performances."
 },
 "datasciencesociety": {
 "fields": [
@@ -1665,8 +1669,10 @@
 "from": "Diagnostic and Interventional Radiology Interest Group|DIRIG at UW School of Medicine offers students early exposure to diagnostic imaging and interventional procedures…"
 },
 "disabilityanddeafculturalcenter": {
-"fields": [],
-"from": "Disability and Deaf Cultural Center|Supports disability and Deaf community with resources and events."
+"fields": [
+"Health"
+],
+"from": "Disability and Deaf Cultural Center|Disability & d/Deaf Cultural Center providing resources and community support."
 },
 "diversityinbusiness": {
 "fields": [
@@ -1832,7 +1838,7 @@
 "fields": [
 "Social Sciences"
 ],
-"from": "Environmental Policy Student Association|Student group discussing environmental policy, sustainability, and climate justice."
+"from": "Environmental Policy Student Association|Explores environmental justice, sustainability, and climate policy through student meetings."
 },
 "essgeoclub": {
 "fields": [
@@ -2245,7 +2251,7 @@
 },
 "graduateandprofessionalstudentsenateof": {
 "fields": [],
-"from": "Graduate and Professional Student Senate of the University of Washington|Graduate student government representing UW graduate community."
+"from": "Graduate and Professional Student Senate of the University of Washington|Official graduate student government representing UW grad students."
 },
 "graduatechristianfellowship": {
 "fields": [],
@@ -2401,7 +2407,7 @@
 },
 "hilleljewishcenterforcampuslife": {
 "fields": [],
-"from": "Hillel at the UW: Jewish Center for Campus Life|Jewish student organization offering cultural, social, and holiday events."
+"from": "Hillel at the UW: Jewish Center for Campus Life|Jewish student community offering Shabbat, holidays, and social events."
 },
 "hinduyuva": {
 "fields": [],
@@ -2680,7 +2686,7 @@
 },
 "huskyroundnetclub": {
 "fields": [],
-"from": "Husky Roundnet Club|Student club for playing roundnet (spikeball) on campus."
+"from": "Husky Roundnet Club|Weekly roundnet (Spikeball) pickups for all skill levels at Denny Field."
 },
 "huskyrugbyclub": {
 "fields": [],
@@ -2881,7 +2887,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Informatics Undergraduate Association at the University of Washington|Informatics undergrad association offering resources and community."
+"from": "Informatics Undergraduate Association at the University of Washington|Informatics Undergraduate Association supporting UW informatics majors."
 },
 "informationconsultinggroup": {
 "fields": [
@@ -3086,7 +3092,7 @@
 },
 "kappaalphapsiincgammaeta": {
 "fields": [],
-"from": "Kappa Alpha Psi Inc. Gamma Eta Chapter|Kappa Alpha Psi fraternity chapter focusing on brotherhood and service."
+"from": "Kappa Alpha Psi Inc. Gamma Eta Chapter|Gamma Eta Chapter of Kappa Alpha Psi fraternity at UW, focused on brotherhood and service."
 },
 "kappaalphatheta": {
 "fields": [],
@@ -3684,7 +3690,7 @@
 },
 "muslimstudentsassociation": {
 "fields": [],
-"from": "Muslim Students Association at the University of Washington|Muslim Student Association fostering community and service at UW."
+"from": "Muslim Students Association at the University of Washington|Muslim Student Association fostering community, worship, and service."
 },
 "muslimsatfoster": {
 "fields": [],
@@ -4808,7 +4814,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "Society for Ecological Restoration, UW Chapter|Student chapter promoting ecological restoration through research and garden work."
+"from": "Society for Ecological Restoration, UW Chapter|Society for Ecological Restoration chapter promoting campus ecological stewardship."
 },
 "societyforgeographyanddatascience": {
 "fields": [
@@ -4856,10 +4862,9 @@
 },
 "societyofhispanicprofessionalengineers": {
 "fields": [
-"Engineering",
-"Computing & Math"
+"Engineering"
 ],
-"from": "Society of Hispanic Professional Engineers|Empowers Latinx students in engineering and tech through events and mentorship."
+"from": "Society of Hispanic Professional Engineers|SHPE UW empowers Latinx students in STEM through networking and service."
 },
 "societyofmusiceducators": {
 "fields": [
@@ -4971,7 +4976,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Stage Notes|Student‑run musical theatre club producing shows on campus."
+"from": "Stage Notes|Student‑run musical theatre club producing shows and workshops."
 },
 "starwarsclub": {
 "fields": [],
@@ -5573,8 +5578,10 @@
 "from": "The Wildlife Society UW Student Chapter|We are a student chapter of The Wildlife Society, a national organization that empowers wildlife professionals to…"
 },
 "womensnetwork": {
-"fields": [],
-"from": "The Women’s Network at UW|Women‑led network empowering ambition and community."
+"fields": [
+"Social Sciences"
+],
+"from": "The Women’s Network at UW|Women’s Network at UW advancing ambition with podcasts, socials, and wellness."
 },
 "xochimehofnorth": {
 "fields": [],
@@ -5968,7 +5975,7 @@
 },
 "washingtonmensgymnastics": {
 "fields": [],
-"from": "Washington Men’s Gymnastics|UW men's gymnastics team competing at the varsity level."
+"from": "Washington Men’s Gymnastics|Washington Men’s Gymnastics team representing UW."
 },
 "washingtonmensultimatefrisbee": {
 "fields": [],
