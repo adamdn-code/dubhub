@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:01",
+ "updated": "2026-12-09T03:59",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -439,7 +439,7 @@
    "category": "Engineering",
    "about": "The Objective of this organization is to further the purposes and programs of the American Institute of Aeronautics…",
    "description": "The Objective of this organization is to further the purposes and programs of the American Institute of Aeronautics and Astronautics at the University of Washington.",
-   "logo": null
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_622787_BRANCH_University_of_Washington_STUDENT_BRANCH_DarkBluejpg_dd97ad6c-13f6-419b-9ae9-0f3237c98de7_121144050.jpeg"
   },
   {
    "name": "American Institute of Architecture Students UW Chapter",
@@ -565,9 +565,9 @@
    "name": "American Water Resources Association UW Student Chapter",
    "website": "http://students.washington.edu/awra/",
    "category": "Service",
-   "about": "To provide University of Washington students a chance for professional growth, learning, and connections in the…",
-   "description": "To provide University of Washington students a chance for professional growth, learning, and connections in the hydrological sector and related fields.",
-   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_646073_AWRA_Logo_8d3a9150-1b19-4009-9a30-6ad55967b515_1114152358.png"
+   "about": "To provide University of Washington students with a chance for professional growth, learning, and connections in the…",
+   "description": "To provide University of Washington students with a chance for professional growth, learning, and connections in the hydrological sector and related fields.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_646073_AWRA_Logo_c8eef7e5-e516-4172-9065-272371fec5fe_1114142424.png"
   },
   {
    "name": "Amnesty International at UW",
@@ -1629,8 +1629,8 @@
    "name": "Camp Kesem at UW Seattle",
    "website": "https://huskylink.washington.edu/kesem/",
    "category": "Service",
-   "about": "Camp Kesem is a national nonprofit organization providing a free summer camp for children whose parents have been…",
-   "description": "Camp Kesem is a national nonprofit organization providing a free summer camp for children whose parents have been affected by cancer. Come help make the magic happen!",
+   "about": "Camp Kesem is a national nonprofit organization providing free summer camp and year round programming for children who…",
+   "description": "Camp Kesem is a national nonprofit organization providing free summer camp and year round programming for children who are have been affected by a parent's cancer. Come help make the magic happen!",
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_605168_62713912fd530f095f2ef760_Brand_Refresh_Social_PostsReveal_948babc1-c3b1-49b3-909f-e3676d3ec47b_112204346.png"
   },
   {
@@ -3554,6 +3554,14 @@
    "logo": null
   },
   {
+   "name": "Health Equity for People Seeking Asylum",
+   "website": "https://huskylink.washington.edu/HEPSA/",
+   "category": "Academic",
+   "about": "Health Equity for People Seeking Asylum (HEPSA) is dedicated to promoting the health and well-being of asylum-seeking…",
+   "description": "Health Equity for People Seeking Asylum (HEPSA) is dedicated to promoting the health and well-being of asylum-seeking communities in the greater Seattle area. Our mission is to empower these communities by expanding access to vital resources and offering education surrounding health and the US healthcare system through a sustainable, community-centered approach. Through initiatives such as insurance enrollment, culturally sensitive health education, and healthcare advocacy, we work to address health disparities, overcome barriers to care, and support the resilience of these communities. Our approach centers on community involvement, continuous feedback, and tailored interventions to meet the unique health needs of asylum seekers.",
+   "logo": null
+  },
+  {
    "name": "Health Equity Forward University of Washington Chapter",
    "website": "https://huskylink.washington.edu/hef/",
    "category": "Service",
@@ -3839,6 +3847,14 @@
    "category": "Sports",
    "about": "The Husky Bowling Club at the University of Washington is dedicated to creating a vibrant and inclusive community for…",
    "description": "The Husky Bowling Club at the University of Washington is dedicated to creating a vibrant and inclusive community for students passionate about bowling. Our mission is to cultivate a love for bowling among members.",
+   "logo": null
+  },
+  {
+   "name": "Husky Boxing Club",
+   "website": "https://huskylink.washington.edu/boxing/",
+   "category": "Sports",
+   "about": "We are a Club Sport at the University of Washington Seattle.",
+   "description": "We are a Club Sport at the University of Washington Seattle. Boxing is a USA Boxing and NCBA sanctioned sport. We are a community of UW students from all around the nation, fighting together to become to best versions of ourselves.",
    "logo": null
   },
   {
@@ -6010,6 +6026,14 @@
    "logo": null
   },
   {
+   "name": "Otolaryngology Head and Neck Surgery Interest Group- Idaho Chapter",
+   "website": "https://huskylink.washington.edu/Otolaryngologyinterestgroup/",
+   "category": "Academic",
+   "about": "The mission of the Otolaryngology Head and Neck Surgery Interest Group- Idaho Chapter is to foster interest in the…",
+   "description": "The mission of the Otolaryngology Head and Neck Surgery Interest Group- Idaho Chapter is to foster interest in the field of otolaryngology among medical students at the University of Washington School of Medicine’s Idaho WWAMI Foundations Site. Our group aims to provide opportunities for mentorship, clinical shadowing, research, and professional development while connecting students with physicians and residents in the specialty. Through educational events, hands-on experiences, and collaboration with the broader WWAMI community, we hope to help students explore the diverse aspects of otolaryngology and build a strong foundation for future careers in the field.",
+   "logo": null
+  },
+  {
    "name": "Out in Business",
    "website": "https://www.uwfostermbaa.com/outinbusiness",
    "category": "Business",
@@ -6270,8 +6294,8 @@
    "website": "http://phruw.org",
    "category": "Academic",
    "about": "Improve the awareness and involvement of the University of Washington School of Medicine student body, in local,…",
-   "description": "Improve the awareness and involvement of the University of Washington School of Medicine student body, in local, national, and global human rights advocacy efforts",
-   "logo": null
+   "description": "Improve the awareness and involvement of the University of Washington School of Medicine student body, in local, national, and global human rights advocacy work.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_606706_PHR_logojpg_8e88e966-7daa-466c-8bb8-53819cd20495_111615274.jpeg"
   },
   {
    "name": "Physicists of Underrepresented Genders",
@@ -7861,9 +7885,9 @@
    "name": "Students Demand Action UW Chapter",
    "website": "https://studentsdemandaction.org/",
    "category": "Service",
-   "about": "We’re young activists committed to ending gun violence in our communities.",
-   "description": "We’re young activists committed to ending gun violence in our communities. We’re rising up and organizing in our university to demand action to end gun violence.",
-   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_631042_Screenshot_20261123_145046_45d5aa4d-6529-4d7f-965f-70ff4d33e723_1123175617.png"
+   "about": "Advocating for a future safe from gun violence.",
+   "description": "Advocating for a future safe from gun violence.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_631042_Screenshot_20261123_145046_b574dedb-0142-4a6e-97ed-de3812f14247_128183952.png"
   },
   {
    "name": "Students for a National Health Program at the University of Washington",
@@ -8264,6 +8288,14 @@
    "about": "Founded in 1998, The Collective Improv Troupe is a studentled comedy improv troupe that produces fully original…",
    "description": "Founded in 1998, The Collective Improv Troupe is a studentled comedy improv troupe that produces fully original content and performances! Though improv is our specialty, we write sketches, standup, and produce online podcast and video comedy content.",
    "logo": null
+  },
+  {
+   "name": "The Dental Anesthesia Club for Students at UWSOD",
+   "website": "https://huskylink.washington.edu/dacs/",
+   "category": "Academic",
+   "about": "The mission of the Dental Anesthesia Club for Students (DACS) at the University of Washington School of Dentistry is…",
+   "description": "The mission of the Dental Anesthesia Club for Students (DACS) at the University of Washington School of Dentistry is to provide a collaborative and engaging environment for dental students to explore the field of dentist anesthesiology. DACS aims to enhance students’ knowledge of anesthesia principles, including local anesthesia, sedation, general anesthesia, airway management, pharmacology, and the management of dental and medical emergencies. Through guest lectures, educational activities, journal club discussions, and mentorship opportunities, DACS encourages students to expand their knowledge beyond the dental school curriculum and connect with professionals in the field. The organization also seeks to raise awareness of the important role anesthesia plays in improving access to dental care, particularly for pediatric patients, individuals with disabilities and special healthcare needs, and patients experiencing dental fear and anxiety. DACS welcomes all dental students, regardless",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_609029_DAC_logo_c7283d63-ee8a-47be-a974-495aee8a9a2e_1130144612.png"
   },
   {
    "name": "The Diabetes Link @ The University of Washington",
@@ -8722,6 +8754,14 @@
    "logo": null
   },
   {
+   "name": "UNICEF at UW",
+   "website": "https://huskylink.washington.edu/unicefuw/",
+   "category": "Service",
+   "about": "UNICEF’s mission statement reads as the following: “UNICEF is mandated by the United Nations General Assembly to…",
+   "description": "UNICEF’s mission statement reads as the following: “UNICEF is mandated by the United Nations General Assembly to advocate for the protection of children’s rights, to help meet their basic needs and to expand their opportunities to reach their full potential”. The mission of UNICEF at UW is to fulfill this mission statement through student coalition and action, concentrating on raising awareness, fundraising, and community service.",
+   "logo": null
+  },
+  {
    "name": "Unidas Seremos",
    "website": "http://students.washington.edu/unidas/index.html",
    "category": "Cultural",
@@ -9066,6 +9106,14 @@
    "logo": null
   },
   {
+   "name": "Washington Tunneling",
+   "website": "https://washingtontunneling.org/",
+   "category": "Engineering",
+   "about": "Washington Tunneling is a student-led, interdisciplinary engineering organization focused on designing, building and…",
+   "description": "Washington Tunneling is a student-led, interdisciplinary engineering organization focused on designing, building and testing functional tunnel boring machines. With over 50 members from various different engineering majors, we provide hands-on experience in engineering, project management, and innovation, while tackling real-world infrastructure challenges. The team competes in The Boring Company’s Not-A-Boring Competition where teams design a full scale tunnel boring machine capable of digging underground tunnels quickly, accurately, and reliably.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_606763_WALOGO_a0425d1d-f63e-4a00-9b33-e6e6470a9e83_109163745.png"
+  },
+  {
    "name": "Washington Wave",
    "website": "https://huskylink.washington.edu/wawave/",
    "category": "Engineering",
@@ -9143,7 +9191,7 @@
    "category": "Social",
    "about": "Applying concepts from the EDUC Wellness and Social and Emotional Learning courses, WandR seeks to cultivate an…",
    "description": "Applying concepts from the EDUC Wellness and Social and Emotional Learning courses, WandR seeks to cultivate an inclusive community of students looking to continue the practice of mental health/wellbeing through a preventative, skillbased lens.",
-   "logo": null
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_617927_WandR_IG_Join_9d4d78a3-fe7a-490c-8a91-8b82a55c22e3_111917053.png"
   },
   {
    "name": "Wellness with Latinas",
@@ -9192,6 +9240,14 @@
    "about": "To provide a competitive and recreational home for fans of the video game Overwatch by Blizzard Entertainment.",
    "description": "To provide a competitive and recreational home for fans of the video game Overwatch by Blizzard Entertainment.",
    "logo": null
+  },
+  {
+   "name": "WGA Smash",
+   "website": "https://discord.gg/afnqCHrraK",
+   "category": "Gaming",
+   "about": "It shall be the purpose of this organization to create a community for those interested in the Nintendo video game…",
+   "description": "It shall be the purpose of this organization to create a community for those interested in the Nintendo video game “Super Smash Bros. Ultimate” and provide a place for this community to meet, play, and interact with one another through multiplayer local-area network gaming or through online multiplayer meetups.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_614639_wgalogo_2747d598-2ee2-477d-9fe0-6cdb80d01da7_111714304.png"
   },
   {
    "name": "WiCyS UW Chapter",
@@ -9492,73 +9548,6 @@
  ],
  "events": [
   {
-   "id": "hl-375407",
-   "title": "Video Game Party",
-   "type": "Game night",
-   "host": "New Student & Transfer Programs",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-08",
-   "start": "14:00",
-   "end": "15:00",
-   "url": "https://huskylink.washington.edu/NSTP/rsvp?id=375407",
-   "source": "huskylink",
-   "description": "Get your game on with the CTC!\nMario Kart\nSuper Smash Bros\nJust Dance\nAnd free popcorn!\nWe play every Tuesday from 2-4PM!",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_653212_CTC_Logo_2024_1_34aabad0-6260-4955-bc0a-1d68e2036550_102017326.png",
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375164",
-   "title": "Graphic Novels Club Meeting",
-   "type": "Club",
-   "host": "Graphic Novels Club at UW",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-08",
-   "start": "17:00",
-   "end": "19:00",
-   "url": "https://huskylink.washington.edu/gnc/rsvp?id=375164",
-   "source": "huskylink",
-   "description": "Want to talk about comics, learn how to draw them, or just hang out in a chill and artsy space to draw and make friends? Then this club is for you! Art supplies is available, and we provide free snacks at the first and last meeting of the quarter. :)",
-   "image": null,
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375102",
-   "title": "General Meeting",
-   "type": "Club",
-   "host": "NMDP UW",
-   "where": "SAV 156",
-   "pos": [
-    47.65712,
-    -122.30842
-   ],
-   "date": "2026-12-08",
-   "start": "18:00",
-   "end": "19:00",
-   "url": "https://huskylink.washington.edu/btmuw/rsvp?id=375102",
-   "source": "huskylink",
-   "description": "General club meeting discussing upcoming club events, icebreakers, and training for new volunteers. Snacks will be provided!",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_643287_Screenshot_20260928_182241_06deb2ab-c655-430a-bc8a-e2e8bf3041cc_928212314.png",
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375501",
-   "title": "Weekly Smash Club Tournament",
-   "type": "Game night",
-   "host": "Smash Club",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-08",
-   "start": "18:00",
-   "end": "22:00",
-   "url": "https://huskylink.washington.edu/smashuw/rsvp?id=375501",
-   "source": "huskylink",
-   "description": "Come play Super Smash Bros. Melee with us every Tuesday!",
-   "image": null,
-   "rsvps": 0
-  },
-  {
    "id": "hl-375252",
    "title": "Commander Night at the Hub!",
    "type": "Game night",
@@ -9658,6 +9647,22 @@
    "source": "huskylink",
    "description": "Meet at Fridays at 3pm in the Asian Languages & Literature Department Lounge (M218) of Gowen Hall. All are welcome!",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_625493_quillauchina2542574_1920jpg_97356529-b868-49c1-9194-fb50579f127b_1016184932.jpeg",
+   "rsvps": 0
+  },
+  {
+   "id": "hl-375502",
+   "title": "Weekly Smash Club Tournament",
+   "type": "Game night",
+   "host": "Smash Club",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-15",
+   "start": "18:00",
+   "end": "22:00",
+   "url": "https://huskylink.washington.edu/smashuw/rsvp?id=375502",
+   "source": "huskylink",
+   "description": "Come play Super Smash Bros. Melee with us every Tuesday!",
+   "image": null,
    "rsvps": 0
   }
  ]

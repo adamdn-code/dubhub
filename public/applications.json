@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:44",
+ "updated": "2026-12-09T18:10",
  "applications": [
   {
    "id": "DgeZh_GztU1",
@@ -60,6 +60,18 @@
    "posted": "2026-12-06",
    "logo": "/ig/clubs/cseeduw.jpg",
    "category": "Business"
+  },
+  {
+   "id": "dcm1580317757961019432",
+   "host": "cseed",
+   "for": "Officer positions",
+   "kind": "Officer & board",
+   "deadline": "2026-12-19",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSf9Estn51lJxYqnWOaafX8cFdHxaQXyCkKhomQGzh96LG1SAQ/viewform",
+   "post": "https://discord.com/channels/1198896422221795338/1198896422221795342/1580317757961019432",
+   "posted": "2026-12-09",
+   "logo": null,
+   "category": null
   },
   {
    "id": "DgL7MgjoY6X",
@@ -156,6 +168,18 @@
    "posted": "2026-11-27",
    "logo": "/ig/clubs/uw_phcc.jpg",
    "category": "Academic"
+  },
+  {
+   "id": "DgtLtqPJt0K",
+   "host": "E-Truck (@uwetruck)",
+   "for": "Structures and ESD subteams",
+   "kind": "Team & staff",
+   "deadline": "2027-01-12",
+   "link": "https://linktr.ee/etruckuw",
+   "post": "https://www.instagram.com/p/DgtLtqPJt0K/",
+   "posted": "2026-12-08",
+   "logo": "/ig/clubs/uwetruck.jpg",
+   "category": "Engineering"
   },
   {
    "id": "Df5iJxPGQD8",

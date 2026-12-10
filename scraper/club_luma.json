@@ -95,6 +95,7 @@
    "name": "OpenAI Student Collective at UW Seattle",
    "slug": "openai-collective-UWSeattle",
    "found": [
+    "events near UW",
     "linked by UW Software Engineering Career Club (@swecc.uw)"
    ],
    "status": "club",
@@ -112,6 +113,17 @@
    "club": "Venture Capital Club",
    "why": "student-run venture group, matches HuskyLink VC Club",
    "checked": "2026-11-19"
+  },
+  "cal-IAiHpVRAKE3IDQ5": {
+   "name": "Small Craft",
+   "slug": "smallcraft",
+   "found": [
+    "events near UW"
+   ],
+   "status": "not",
+   "club": null,
+   "why": "no evidence of UW student-run group",
+   "checked": "2026-12-09"
   },
   "cal-OEAQbYKP20wCQ7t": {
    "name": "SMC",

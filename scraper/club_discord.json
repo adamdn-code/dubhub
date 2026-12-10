@@ -2492,6 +2492,11 @@
   "from": null,
   "checked": "2026-12-02"
  },
+ "Health Equity for People Seeking Asylum": {
+  "invite": null,
+  "from": null,
+  "checked": "2026-12-09"
+ },
  "Health Equity Forward University of Washington Chapter": {
   "invite": null,
   "from": null,
@@ -2688,6 +2693,11 @@
   "invite": null,
   "from": null,
   "checked": "2026-12-02"
+ },
+ "Husky Boxing Club": {
+  "invite": null,
+  "from": null,
+  "checked": "2026-12-09"
  },
  "Husky Club Crawlers": {
   "invite": null,
@@ -2995,6 +3005,11 @@
   "from": "instagram-link",
   "checked": "2026-12-02"
  },
+ "@huskyband": {
+  "invite": null,
+  "from": null,
+  "checked": "2026-12-09"
+ },
  "@huskyboxing": {
   "invite": null,
   "from": null,
@@ -3013,6 +3028,11 @@
   "invite": null,
   "from": null,
   "checked": "2026-12-02"
+ },
+ "@huskytrumpets": {
+  "invite": null,
+  "from": null,
+  "checked": "2026-12-09"
  },
  "Ice Hockey Club at the UW": {
   "invite": null,
@@ -4228,6 +4248,11 @@
   "invite": null,
   "from": null,
   "checked": "2026-12-02"
+ },
+ "Otolaryngology Head and Neck Surgery Interest Group- Idaho Chapter": {
+  "invite": null,
+  "from": null,
+  "checked": "2026-12-09"
  },
  "Out in Business": {
   "invite": null,
@@ -5700,6 +5725,11 @@
   "from": null,
   "checked": "2026-12-02"
  },
+ "The Dental Anesthesia Club for Students at UWSOD": {
+  "invite": null,
+  "from": null,
+  "checked": "2026-12-09"
+ },
  "The Diabetes Link @ The University of Washington": {
   "invite": null,
   "from": null,
@@ -6023,6 +6053,11 @@
   "invite": null,
   "from": null,
   "checked": "2026-12-02"
+ },
+ "UNICEF at UW": {
+  "invite": null,
+  "from": null,
+  "checked": "2026-12-09"
  },
  "Unidas Seremos": {
   "invite": null,
@@ -6376,6 +6411,11 @@
   "from": null,
   "checked": "2026-12-02"
  },
+ "Washington Tunneling": {
+  "invite": null,
+  "from": null,
+  "checked": "2026-12-09"
+ },
  "Washington Wave": {
   "invite": null,
   "from": null,
@@ -6467,6 +6507,15 @@
   "icon": "https://cdn.discordapp.com/icons/277469016627478540/1a513236f56c8f15ed4140b33f5f1e8d.png?size=128",
   "from": "huskylink",
   "checked": "2026-12-02"
+ },
+ "WGA Smash": {
+  "invite": "https://discord.gg/afnqCHrraK",
+  "guild_id": "238465722634862594",
+  "server": "WGA Smash",
+  "members": 604,
+  "icon": "https://cdn.discordapp.com/icons/238465722634862594/ee758c27a87a67a6824893bb58aeb5a7.png?size=128",
+  "from": "huskylink",
+  "checked": "2026-12-09"
  },
  "WiCyS UW Chapter": {
   "invite": null,

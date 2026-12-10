@@ -520,22 +520,28 @@
   "checked": "2026-12-08"
  },
  "Microsoft Learn Student Ambassadors": {
-  "status": "new",
+  "status": "none",
   "by": [
    "the list of companies' campus programs"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-08"
  },
  "MiCSE": {
-  "status": "new",
+  "status": "none",
   "by": [
    "COM²: Computing Community at UW (@uwcom2)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-09"
  },
  "MiT": {
-  "status": "new",
+  "status": "none",
   "by": [
    "COM²: Computing Community at UW (@uwcom2)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-09"
  },
  "MSAUW": {
   "status": "known",
@@ -683,6 +689,12 @@
   "status": "new",
   "by": [
    "MSA UW (@msauw)"
+  ]
+ },
+ "Small Craft": {
+  "status": "new",
+  "by": [
+   "an event on Luma, on the UW campus"
   ]
  },
  "SnoCoWoHo": {

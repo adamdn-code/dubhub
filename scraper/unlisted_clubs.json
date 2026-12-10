@@ -3040,6 +3040,15 @@
   "why": "Husky Geoguessr Club",
   "checked": "2026-11-15"
  },
+ "huskysousas": {
+  "status": "not",
+  "found": [
+   "post by @huskyband"
+  ],
+  "name": "HuskySousas",
+  "why": "doesn't say UW",
+  "checked": "2026-12-08"
+ },
  "huskytrumpets": {
   "status": "club",
   "found": [
@@ -6948,6 +6957,12 @@
    "post by @ecobuilduw"
   ]
  },
+ "uoathleticbands": {
+  "status": "new",
+  "found": [
+   "post by @huskyband"
+  ]
+ },
  "uofwa": {
   "status": "new",
   "found": [
@@ -7194,7 +7209,8 @@
   "found": [
    "post by @washingtonmensgymnastics",
    "post by @uwalphachi",
-   "post by @uwtheta"
+   "post by @uwtheta",
+   "post by @huskyband"
   ],
   "name": "Washington Football",
   "why": "doesn't say UW",
