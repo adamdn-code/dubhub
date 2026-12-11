@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:27",
+ "updated": "2026-12-10T20:01",
  "events": [
   {
    "id": "DgIvC0zTKlv-0",
@@ -640,6 +640,33 @@
    "comments": null,
    "post_counts": {
     "Dgs0BdsRmF9": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dgs9_WNhpDO-0",
+   "title": "General Meeting",
+   "type": "Study",
+   "host": "Project Indoor Farm (@projectindoorfarm)",
+   "where": "CDH",
+   "pos": [
+    47.65664,
+    -122.31613
+   ],
+   "date": "2026-12-10",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/Dgs9_WNhpDO/",
+   "source": "instagram",
+   "description": "Looking for a niche study spot? How about a hydroponic farm RSO meeting?!!\n\nCome stop by our last general meeting of the year to study or chill as we enter finals week",
+   "image": "/ig/posts/Dgs9_WNhpDO.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgs9_WNhpDO": [
      null,
      null
     ]
@@ -1682,7 +1709,7 @@
    "source": "luma",
    "description": "Join Pack Ventures founders, LPs, and friends of the fund for a festive winter market social at UW! Come by for a relaxed afternoon of winter market activities, good company, live music, tasty food, and drinks.\nBring the whole family and enjoy activities for all ages. \n\nWhether you’re catching up with familiar faces or meeting someone new, there’ll be plenty of time to mingle and soak up the winter market atmosphere.\nWe are happy to partner with the UW Alumni Association on the event venue!\nLocation: University of Washington Club - 4020 E Stevens Way NE, Seattle, WA 98195\nParking: Padelford Garage or Central Garage have self paid parking.",
    "image": "https://images.lumacdn.com/uploads/qh/a5a99a77-45c9-4cc5-8ce8-548edb42f74c.png",
-   "rsvps": 88
+   "rsvps": 90
   },
   {
    "id": "Df8ER0eRN9F-3",

@@ -328,10 +328,12 @@
   "checked": "2026-12-01"
  },
  "Gamma Eta Chapter": {
-  "status": "new",
+  "status": "none",
   "by": [
    "University Of Washington Nupes (@gh_nupes)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-10"
  },
  "Gamma Eta chapter of Kappa Alpha Psi fraternity inc.": {
   "status": "none",
@@ -801,6 +803,12 @@
   "status": "new",
   "by": [
    "Undergraduate Business Council (UBC) (@ubc.uw)"
+  ]
+ },
+ "University Nanonsatellite Program (UNP)": {
+  "status": "new",
+  "by": [
+   "HSL (@huskysatlab)"
   ]
  },
  "University of Washington Air Force ROTC": {
