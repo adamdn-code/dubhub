@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:04",
+ "updated": "2026-12-11T06:27",
  "applications": [
   {
    "id": "DggMvJOkiFj",
@@ -134,6 +134,18 @@
    "category": "Service"
   },
   {
+   "id": "Dgvt-qRtM2y",
+   "host": "East African Student Association at UW (@uweasa)",
+   "for": "EASA board",
+   "kind": "Officer & board",
+   "deadline": "2027-01-01",
+   "link": "http://linktr.ee/uweasa",
+   "post": "https://www.instagram.com/p/Dgvt-qRtM2y/",
+   "posted": "2026-12-09",
+   "logo": "/ig/clubs/uweasa.jpg",
+   "category": "Cultural"
+  },
+  {
    "id": "Dgn_KlhmOwr",
    "host": "Husky Flying Club (@huskyflying)",
    "for": "Build Team",
@@ -144,6 +156,18 @@
    "posted": "2026-12-06",
    "logo": "/ig/clubs/huskyflying.jpg",
    "category": "Engineering"
+  },
+  {
+   "id": "Dgs72Cxk7kT",
+   "host": "Lambda Theta Alpha Latin Sorority, Inc (@lta_gammaomicron)",
+   "for": "Big Man on Campus",
+   "kind": "Auditions & tryouts",
+   "deadline": "2027-01-03",
+   "link": "https://lnk.bio/gammaomicron",
+   "post": "https://www.instagram.com/p/Dgs72Cxk7kT/",
+   "posted": "2026-12-08",
+   "logo": "/ig/clubs/lta_gammaomicron.jpg",
+   "category": "Greek Life"
   },
   {
    "id": "Dfy4odKpt8k",

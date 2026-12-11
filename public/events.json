@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:06",
+ "updated": "2026-12-11T06:30",
  "events": [
   {
    "id": "DgnsgXLSU9H-1",
@@ -258,6 +258,60 @@
    "posts": 1
   },
   {
+   "id": "Dgx6j3iGCqV-0",
+   "title": "Jol Ruom Fundraiser",
+   "type": "Hangout",
+   "host": "Khmer Student Association UW (@khsauw)",
+   "where": "Estelita's Library",
+   "pos": [
+    47.60052,
+    -122.2973
+   ],
+   "date": "2026-12-11",
+   "start": "17:00",
+   "end": "21:00",
+   "url": "https://www.instagram.com/p/Dgx6j3iGCqV/",
+   "source": "instagram",
+   "description": "Did ya’ll know that there’ll be RAFFLE items available to a few lucky attendees? 🎁 ✨ We’ve received some lovely gifts from our community to be raffled off during our community fundraising party!! \n\nGift items include museum passes, Khmer accessories, boutique jewelry, coffee gift cards, local sports team merch, and MORE! 🧡 Thank you to our generous donors @sinasam_public @winglukemuseum @herbalseasco!\n\nStill time to get your tickets at GiveButter.com/SaveKhmeratUW or in the link in bio to enter for a chance to win some of these raffle prizes, get your photos with @ronncmphotos and Cambodian Santa, and dance to sets by DJ @iamtecksavvy!\n\nSuggested ticket donations are $10 but no one is turned away due to lack of funds so DM or email us for discounted tickets 💕 🎟️",
+   "image": "/ig/posts/Dgx6j3iGCqV.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgx6j3iGCqV": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgsqlR3mC28-0",
+   "title": "Jol Ruom Photo Shoot",
+   "type": "Hangout",
+   "host": "Khmer Student Association UW (@khsauw)",
+   "where": "Estelita's Library",
+   "pos": [
+    47.60052,
+    -122.2973
+   ],
+   "date": "2026-12-11",
+   "start": "17:00",
+   "end": "21:00",
+   "url": "https://www.instagram.com/p/DgsqlR3mC28/",
+   "source": "instagram",
+   "description": "We are SO excited to announce that we’ll be hosting @ronncmphotos for CAMBODIAN SANTA holiday photohoots at ចូលរួម Juol Ruom: An evening to save Khmer at UW!!! \n\n🇰🇭🎅🏾🎄📸 Come by and get your Y2K glam shots with Cambodian Santa! Event is on Friday 12/11 at Estelita’s Library in Beacon Hill and goes from 5-9pm and photo sessions start at 6:30pm (swipe for photo shoot details ➡️)\n\nTickets are still available for a suggested donation of $10 at givebutter.com/savekhmeratuw - no one will be turned away for a lack of funds; just DM us so sliding scale tickets.\n\nRonn CM Photos is a Seattle-based photographer that specializes in glam-style portraits and event photo experiences. We create polished, high-quality images that bring a sense of fun and connection to any gathering. Our services are designed to be accessible through a tiered pricing model, serving families, nonprofits, community events, and corporate clients alike. Beyond events, we are building a community-focused studio space in the Chinatown International District that will also host art shows and cultural programming. Our goal is to make photography both memorable and inclusive, while supporting the communities we serve.",
+   "image": "/ig/posts/DgsqlR3mC28.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgsqlR3mC28": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "lm-evt-gVayyqDlZwQg6yl",
    "title": "WiB End-of-Year Happy Hour",
    "type": "Club",
@@ -297,6 +351,33 @@
    "comments": null,
    "post_counts": {
     "DglvPfGBI8J": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dgs0zRihId--0",
+   "title": "Documentary Night",
+   "type": "Hangout",
+   "host": "The Dirty Dozen (@uwfarmdirtydozen)",
+   "where": "Clubhouse",
+   "pos": [
+    47.64044,
+    -122.29137
+   ],
+   "date": "2026-12-11",
+   "start": "17:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/Dgs0zRihId-/",
+   "source": "instagram",
+   "description": "Come hang out and watch a movie at the clubhouse with us this Friday for our last fall quarter meeting 📽️ We’ll be watching The Real Dirt on Farmer John (2005), an epic tale about a midwestern farmer. Can’t wait to see you there :)\n\nAnd thanks for a fantastic quarter everyone!!!",
+   "image": "/ig/posts/Dgs0zRihId-.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgs0zRihId-": [
      null,
      null
     ]
@@ -2244,6 +2325,30 @@
    "posts": 1
   },
   {
+   "id": "DgyvM2FJW9w-0",
+   "title": "AICHacks PRIMETIME",
+   "type": "Club",
+   "host": "AI Collective @ UW (@aic.uw)",
+   "where": null,
+   "pos": null,
+   "date": "2027-02-20",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgyvM2FJW9w/",
+   "source": "instagram",
+   "description": "AICHacks returns with PRIMETIME. 02.20.2027-02.21.2027\n\n#aichacks2027 #uw #hackathon",
+   "image": "/ig/posts/DgyvM2FJW9w.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgyvM2FJW9w": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DguFGDLvW3M-3",
    "title": "Co-Ed Dual Meet",
    "type": "Game night",
@@ -2261,6 +2366,30 @@
    "comments": null,
    "post_counts": {
     "DguFGDLvW3M": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgyvM2FJW9w-1",
+   "title": "AICHacks PRIMETIME",
+   "type": "Club",
+   "host": "AI Collective @ UW (@aic.uw)",
+   "where": null,
+   "pos": null,
+   "date": "2027-02-21",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgyvM2FJW9w/",
+   "source": "instagram",
+   "description": "AICHacks returns with PRIMETIME. 02.20.2027-02.21.2027\n\n#aichacks2027 #uw #hackathon",
+   "image": "/ig/posts/DgyvM2FJW9w.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgyvM2FJW9w": [
      null,
      null
     ]

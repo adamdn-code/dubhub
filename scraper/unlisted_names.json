@@ -584,10 +584,12 @@
   "checked": "2026-12-10"
  },
  "Notion": {
-  "status": "new",
+  "status": "found",
   "by": [
    "the list of companies' campus programs"
-  ]
+  ],
+  "handle": "notionatuw",
+  "checked": "2026-12-11"
  },
  "OGR": {
   "status": "new",
