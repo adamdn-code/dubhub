@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:28",
+ "updated": "2026-12-11T00:01",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -626,6 +626,14 @@
    "logo": null
   },
   {
+   "name": "Animal Advocacy at UW",
+   "website": "https://huskylink.washington.edu/viableveganismuw/",
+   "category": "Service",
+   "about": "Animal Advocacy at UW as a goal of creating a strong community of students passionate about reducing animal cruelty.",
+   "description": "Animal Advocacy at UW as a goal of creating a strong community of students passionate about reducing animal cruelty. We welcome everyone.",
+   "logo": null
+  },
+  {
    "name": "Anime Discovery Project",
    "website": "https://adp.moe/",
    "category": "Social",
@@ -741,9 +749,9 @@
    "name": "ASHRAE Chapter at University of Washington",
    "website": "https://huskylink.washington.edu/ashrae/",
    "category": "Engineering",
-   "about": "We are a chapter of ASHRAE.",
-   "description": "We are a chapter of ASHRAE. The Society and its members focus on building systems, energy efficiency, indoor air quality, refrigeration, and sustainability within the industry. Through research, standards writing, publishing, and continuing education",
-   "logo": null
+   "about": "We are a chapter of ASHRAE, the American Society of Heating, Refrigerating, and Air Conditioning Engineers.",
+   "description": "We are a chapter of ASHRAE, the American Society of Heating, Refrigerating, and Air Conditioning Engineers. The Society and its members focus on building mechanical systems, energy efficiency, indoor air quality, refrigeration, and sustainability within the built environment. Through research, standards writing, publishing, and continuing education.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_648354_U_of_Washington_Logo_Vertical_2jpg_8dec2a25-1709-42ee-ac1e-ca8f8a663c40_111722944.jpeg"
   },
   {
    "name": "Asian Alliance for Mental Health",
@@ -1186,7 +1194,7 @@
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_612025_UW_Awaaz_2024_Team_Logo_e68ce523-7707-41cc-8f20-cedbfe36696f_923132225.png"
   },
   {
-   "name": "AWS Cloud Club at the University of Washington",
+   "name": "AWS Student Builder Group at the University of Washington",
    "website": "https://www.meetup.com/aws-sbg-at-university-of-washington/",
    "category": "Engineering",
    "about": "AWS Student Builder Group at the University of Washington is a student-led organization that helps students learn…",
@@ -1432,6 +1440,14 @@
    "about": "Dedicated to exploring the latest blockchain developments and novel cryptocurrency applications.",
    "description": "Dedicated to exploring the latest blockchain developments and novel cryptocurrency applications. Collaborate with your peers to learn about investing, trading, and mining cryptocurrencies.",
    "logo": null
+  },
+  {
+   "name": "Blossom Together at University of Washington",
+   "website": "https://huskylink.washington.edu/Blossomtogetheratuw/",
+   "category": "Service",
+   "about": "Blossom Together at University of Washington is a student-led humanitarian organization that brings UW students…",
+   "description": "Blossom Together at University of Washington is a student-led humanitarian organization that brings UW students together through service, education, and fundraising. We raise awareness of global humanitarian issues and give students opportunities to serve locally and internationally. Our chapter supports initiatives that expand access to clean water, improve food security, provide medical aid, and create educational opportunities, particularly in underserved communities in Africa.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_604130_Blossom_Together_at_UW_fe8a3e00-b0dc-4e5b-af89-56b2d038a2d8_115201116.png"
   },
   {
    "name": "Board Games at UW",
@@ -1986,6 +2002,14 @@
    "logo": null
   },
   {
+   "name": "Collegiate Recovery Community",
+   "website": "https://huskylink.washington.edu/CRC/",
+   "category": "Social",
+   "about": "The Collegiate Recovery Community at University of Washington builds community, connection, and access to support…",
+   "description": "The Collegiate Recovery Community at University of Washington builds community, connection, and access to support students in recovery or exploring a healthier relationship with substances. We create space for students to connect with people who seek to understand the many pathways of recovery, learn from one another, and find resources that support their well-being and success at UW.",
+   "logo": null
+  },
+  {
    "name": "ColorMePhD",
    "website": "http://colormephd.org",
    "category": "Academic",
@@ -2306,6 +2330,14 @@
    "logo": null
   },
   {
+   "name": "Deadlock @ UW",
+   "website": "https://huskylink.washington.edu/Deadlock/",
+   "category": "Gaming",
+   "about": "The group's purpose is to bring together those on campus who have an interest in the game Deadlock and are looking for…",
+   "description": "The group's purpose is to bring together those on campus who have an interest in the game Deadlock and are looking for likeminded individuals to discuss the game's lore, design, updates, etc, and/or play the game together. We will hopefully be organizing customs (games where every player on both teams is a club member) on a semi-regular basis. Like many other esports clubs, we'll likely, eventually, have two focuses-- a casual enjoyment of Deadlock as a whole, and then a more specific focus on the competitive scene. Eventually, we'd like to form a team for Deathy Slam League (an organized, online Deadlock tournament) as well as enrolling in Collegiate Deadlock.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_627905_DeadlockUWLogo_aff319a0-5985-4ab9-91bd-000059a80360_115191543.png"
+  },
+  {
    "name": "Debate Society at the University of Washington",
    "website": "https://huskylink.washington.edu/debateuw/",
    "category": "Academic",
@@ -2576,6 +2608,14 @@
    "about": "The purpose of this organization to bring individuals together to connect, empower, and create using various…",
    "description": "The purpose of this organization to bring individuals together to connect, empower, and create using various technologies.",
    "logo": null
+  },
+  {
+   "name": "Dubs Reads: NICU",
+   "website": "https://huskylink.washington.edu/DRNICU/",
+   "category": "Academic",
+   "about": "Dubs in the NICU is a student-led initiative in collaboration with Dubs READS and the UW Speech and Hearing Clinic.",
+   "description": "Dubs in the NICU is a student-led initiative in collaboration with Dubs READS and the UW Speech and Hearing Clinic. Our mission is to bring the power of books to babies and their families in the NICU. Even in the NICU, a baby’s brain is growing rapidly, forming connections with every sound, voice, and moment of care. Reading aloud supports early brain development, reduces family stress, and builds powerful bonds during a time that can feel overwhelming. Our kits will include a high-quality book, a message from a former NICU family, and a handout on the benefits of reading in the NICU, including gentle tips to reduce stress and build language and connection through story time.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_610769_01_Dubs_Reading_1e59a2fe-f99e-48bc-ac3f-4f26018bbd81_113194638.png"
   },
   {
    "name": "Dubshot Photography Club",
@@ -3154,6 +3194,14 @@
    "logo": null
   },
   {
+   "name": "Future Educators Association",
+   "website": "https://huskylink.washington.edu/FEA/",
+   "category": "Academic",
+   "about": "The Future Educators Association is a community that connects like-minded students and staff.",
+   "description": "The Future Educators Association is a community that connects like-minded students and staff. By creating this network of established educators and aspiring ones, FEA strives to better prepare the next generation of teachers.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_632166_FEA_Logo_bd15dd0d-4cbd-4ea2-b880-b38941c3a173_11921545.png"
+  },
+  {
    "name": "Future Nurses Club at the University of Washington",
    "website": "https://uwfuturenursesclub.wixsite.com/uwfnc",
    "category": "Academic",
@@ -3274,14 +3322,6 @@
    "logo": null
   },
   {
-   "name": "Global Business Association MBA",
-   "website": "https://huskylink.washington.edu/mbaglobalbiz/",
-   "category": "Business",
-   "about": "The Global Business Association is dedicated to fostering crosscultural exchange and global perspectives within the…",
-   "description": "The Global Business Association is dedicated to fostering crosscultural exchange and global perspectives within the Foster School of Business. We bring together students from diverse backgrounds to celebrate culture and learn international business.",
-   "logo": null
-  },
-  {
    "name": "Global Medical and Dental Brigades UW Chapter",
    "website": "https://fundraise.globalbrigades.org/chapters/university/universityofwashington",
    "category": "Academic",
@@ -3319,7 +3359,7 @@
    "category": "Academic",
    "about": "Global Surgery Student Alliance is the national studentrun global surgery working group for the U.S., affiliated with…",
    "description": "Global Surgery Student Alliance is the national studentrun global surgery working group for the U.S., affiliated with InciSioN (the International Student Surgical Network).",
-   "logo": null
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_600143_Screenshot_20261210_at_51924PM_4aef918e-a388-49b7-b97d-937ed1a3f756_1210202026.png"
   },
   {
    "name": "GO FOR GO",
@@ -4234,6 +4274,14 @@
    "logo": null
   },
   {
+   "name": "HuskyASB",
+   "website": "https://huskylink.washington.edu/HuskyASB/",
+   "category": "Engineering",
+   "about": "HuskyASB will serve as the University of Washington's student chapter of the American Society of Biomechanics.",
+   "description": "HuskyASB will serve as the University of Washington's student chapter of the American Society of Biomechanics. We seek to connect students across various subfields in biomechanics and connect undergraduate students with ways to get involved with biomechanics.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_613697_image_11_58e29e06-b471-4a62-b46c-55169977d9d6_113184548.png"
+  },
+  {
    "name": "Ice Hockey Club at the UW",
    "website": "http://huskyicehockey.com/",
    "category": "Sports",
@@ -4344,6 +4392,14 @@
    "about": "An interest group for medical students wanting to deepen their understanding and connect with mentors in the…",
    "description": "An interest group for medical students wanting to deepen their understanding and connect with mentors in the infectious disease physician specialty.",
    "logo": null
+  },
+  {
+   "name": "Informatics for Impact",
+   "website": "https://huskylink.washington.edu/info4impact/",
+   "category": "Academic",
+   "about": "Informatics for Impact exists to spread awareness of informatics, a field many people have never heard of but can…",
+   "description": "Informatics for Impact exists to spread awareness of informatics, a field many people have never heard of but can benefit from. We focus on reaching underrepresented communities, youth, and students who may not know what informatics is yet. Our mission is to show that informatics is more than a UW major. It’s a way to connect people, technology, and data to solve real-world problems, from health and data science to programming, ethics, and research. Through events, workshops, and outreach across Seattle and beyond, we teach communities how technology can be used ethically and equitably, and we inspire the next generation to use it as a force for good.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_610281_IMG_4326_imresizer_5125aca1-3f1f-4de0-b3ac-f3810222b37b_113212831.png"
   },
   {
    "name": "Informatics Industry Project",
@@ -5186,6 +5242,14 @@
    "logo": null
   },
   {
+   "name": "MBA Global Business Association",
+   "website": "https://huskylink.washington.edu/mbaglobalbiz/",
+   "category": "Business",
+   "about": "The Global Business Association is dedicated to fostering crosscultural exchange and global perspectives within the…",
+   "description": "The Global Business Association is dedicated to fostering crosscultural exchange and global perspectives within the Foster School of Business. We bring together students from diverse backgrounds to celebrate culture and learn international business.",
+   "logo": null
+  },
+  {
    "name": "MBA Women in Business Association at the University of Washington",
    "website": "http://www.uwfostermbaa.com/womeninbusiness",
    "category": "Business",
@@ -5247,6 +5311,14 @@
    "category": "Academic",
    "about": "Our goals for MedRIG are to introduce students to clinical research, discuss strategies and resources to foster a…",
    "description": "Our goals for MedRIG are to introduce students to clinical research, discuss strategies and resources to foster a successful lifelong career in research, and provide opportunities for students to get involved in clinical research.",
+   "logo": null
+  },
+  {
+   "name": "Medical Spanish Interest Group - Bozeman",
+   "website": "https://huskylink.washington.edu/MSIG/",
+   "category": "Academic",
+   "about": "To provide opportunities for future physicians to develop and improve their clinical spanish through interactive,…",
+   "description": "To provide opportunities for future physicians to develop and improve their clinical spanish through interactive, group activities.",
    "logo": null
   },
   {
@@ -5826,6 +5898,14 @@
    "logo": null
   },
   {
+   "name": "Northwest Collegiate Ministries",
+   "website": "https://huskylink.washington.edu/NCM/",
+   "category": "Faith & Spirituality",
+   "about": "We aim to promote curiosity and interest in Jesus Christ among students, nurture students in their spiritual and…",
+   "description": "We aim to promote curiosity and interest in Jesus Christ among students, nurture students in their spiritual and personal development with an emphasis on knowing and applying the wisdom found in the Bible, cultivate servant minded leadership among students, develop community among students and faculty who share a common Christian faith, and assist students in discovering opportunities beyond the campus to connect with Christian community and put their faith into action.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_620621_Screenshot_20260114_113839_AM_d346588b-d648-45fa-b439-853105abc6d7_115142119.png"
+  },
+  {
    "name": "Nu Chapter of Alpha Xi Delta",
    "website": "http://washington.alphaxidelta.org",
    "category": "Greek Life",
@@ -5903,6 +5983,14 @@
    "category": "Greek Life",
    "about": "We align with the National Pan-Hellenic Council to encourage scholarship and social action, through friendship and…",
    "description": "We align with the National Pan-Hellenic Council to encourage scholarship and social action, through friendship and community service. We aim to promote various educational, economic, and cultural service functions, to serve the UW community.",
+   "logo": null
+  },
+  {
+   "name": "Oncology Student Interest Group",
+   "website": "https://huskylink.washington.edu/OSIG/",
+   "category": "Academic",
+   "about": "The purpose of the Oncology Student Interest Group (OSIG) is to give medical students at the UWSOM the opportunity to…",
+   "description": "The purpose of the Oncology Student Interest Group (OSIG) is to give medical students at the UWSOM the opportunity to connect with oncologists and become involved in the field. This organization will provide this opportunity through events such as physician panels, discussions about ongoing research in the field, educational seminars, social events, and more.",
    "logo": null
   },
   {
@@ -6546,6 +6634,14 @@
    "logo": null
   },
   {
+   "name": "Project Mālama",
+   "website": "https://huskylink.washington.edu/malama/",
+   "category": "Service",
+   "about": "Serve communities through hands-on outreach in Seattle while maintaining a connection to Hawaii.",
+   "description": "Serve communities through hands-on outreach in Seattle while maintaining a connection to Hawaii. We will address food insecurity directly in Seattle by providing safe food and essential supplies to people in need, as well as organizing fundraisers to support organizations addressing food insecurity, homelessness, and other community needs in Hawaii.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_604377_9465a880e2354efa8cfcf87652bb18f3_a65ce541-f09f-4a13-9799-e90dabcb5751_11923201.png"
+  },
+  {
    "name": "Project Medicine",
    "website": "https://projectmeduw.wixstudio.com/healthcare",
    "category": "Academic",
@@ -6802,6 +6898,14 @@
    "logo": null
   },
   {
+   "name": "Blossom Together at University of Washington",
+   "website": "https://huskylink.washington.edu/Blossomtogetheratuw/",
+   "category": "Service",
+   "about": "Blossom Together at University of Washington is a student-led humanitarian organization that brings UW students…",
+   "description": "Blossom Together at University of Washington is a student-led humanitarian organization that brings UW students together through service, education, and fundraising. We raise awareness of global humanitarian issues and give students opportunities to serve locally and internationally. Our chapter supports initiatives that expand access to clean water, improve food security, provide medical aid, and create educational opportunities, particularly in underserved communities in Africa.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_604130_Blossom_Together_at_UW_fe8a3e00-b0dc-4e5b-af89-56b2d038a2d8_115201116.png"
+  },
+  {
    "name": "Bubble Blowing Brigade",
    "website": "https://huskylink.washington.edu/BBB/",
    "category": "Social",
@@ -6810,12 +6914,44 @@
    "logo": null
   },
   {
+   "name": "Collegiate Recovery Community",
+   "website": "https://huskylink.washington.edu/CRC/",
+   "category": "Social",
+   "about": "The Collegiate Recovery Community at University of Washington builds community, connection, and access to support…",
+   "description": "The Collegiate Recovery Community at University of Washington builds community, connection, and access to support students in recovery or exploring a healthier relationship with substances. We create space for students to connect with people who seek to understand the many pathways of recovery, learn from one another, and find resources that support their well-being and success at UW.",
+   "logo": null
+  },
+  {
+   "name": "Deadlock @ UW",
+   "website": "https://huskylink.washington.edu/Deadlock/",
+   "category": "Gaming",
+   "about": "The group's purpose is to bring together those on campus who have an interest in the game Deadlock and are looking for…",
+   "description": "The group's purpose is to bring together those on campus who have an interest in the game Deadlock and are looking for likeminded individuals to discuss the game's lore, design, updates, etc, and/or play the game together. We will hopefully be organizing customs (games where every player on both teams is a club member) on a semi-regular basis. Like many other esports clubs, we'll likely, eventually, have two focuses-- a casual enjoyment of Deadlock as a whole, and then a more specific focus on the competitive scene. Eventually, we'd like to form a team for Deathy Slam League (an organized, online Deadlock tournament) as well as enrolling in Collegiate Deadlock.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_627905_DeadlockUWLogo_aff319a0-5985-4ab9-91bd-000059a80360_115191543.png"
+  },
+  {
+   "name": "Dubs Reads: NICU",
+   "website": "https://huskylink.washington.edu/DRNICU/",
+   "category": "Academic",
+   "about": "Dubs in the NICU is a student-led initiative in collaboration with Dubs READS and the UW Speech and Hearing Clinic.",
+   "description": "Dubs in the NICU is a student-led initiative in collaboration with Dubs READS and the UW Speech and Hearing Clinic. Our mission is to bring the power of books to babies and their families in the NICU. Even in the NICU, a baby’s brain is growing rapidly, forming connections with every sound, voice, and moment of care. Reading aloud supports early brain development, reduces family stress, and builds powerful bonds during a time that can feel overwhelming. Our kits will include a high-quality book, a message from a former NICU family, and a handout on the benefits of reading in the NICU, including gentle tips to reduce stress and build language and connection through story time.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_610769_01_Dubs_Reading_1e59a2fe-f99e-48bc-ac3f-4f26018bbd81_113194638.png"
+  },
+  {
    "name": "Ethiopian Eritrean Student Union",
    "website": "https://huskylink.washington.edu/EESU/",
    "category": "Cultural",
    "about": "The Ethiopian and Eritrean Student Union (EESU) is dedicated to creating a welcoming and inclusive community for…",
    "description": "The Ethiopian and Eritrean Student Union (EESU) is dedicated to creating a welcoming and inclusive community for everyone who loves and appreciates Ethiopian and Eritrean culture. Our mission is to celebrate our shared heritage, promote cultural awareness, and support one another. Through cultural events, educational activities, and social gatherings, we strive to create meaningful connections among students and foster a community that feels like family.",
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_645669_uuid72E35D5E19BA4F91B14990CBAC02F740code001library3type1mode1loctruecaptrue_337b71c4-3709-446b-9926-f96f819434a6_11325623.jpeg"
+  },
+  {
+   "name": "Future Educators Association",
+   "website": "https://huskylink.washington.edu/FEA/",
+   "category": "Academic",
+   "about": "The Future Educators Association is a community that connects like-minded students and staff.",
+   "description": "The Future Educators Association is a community that connects like-minded students and staff. By creating this network of established educators and aspiring ones, FEA strives to better prepare the next generation of teachers.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_632166_FEA_Logo_bd15dd0d-4cbd-4ea2-b880-b38941c3a173_11921545.png"
   },
   {
    "name": "Google Developer Groups on Campus at UW",
@@ -6866,12 +7002,76 @@
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_602651_Husky_STEM_Buddy_LOGO_4dfc9f57-a556-4ed7-ad2d-b16a7423b64f_1132263.png"
   },
   {
+   "name": "HuskyASB",
+   "website": "https://huskylink.washington.edu/HuskyASB/",
+   "category": "Engineering",
+   "about": "HuskyASB will serve as the University of Washington's student chapter of the American Society of Biomechanics.",
+   "description": "HuskyASB will serve as the University of Washington's student chapter of the American Society of Biomechanics. We seek to connect students across various subfields in biomechanics and connect undergraduate students with ways to get involved with biomechanics.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_613697_image_11_58e29e06-b471-4a62-b46c-55169977d9d6_113184548.png"
+  },
+  {
+   "name": "Informatics for Impact",
+   "website": "https://huskylink.washington.edu/info4impact/",
+   "category": "Academic",
+   "about": "Informatics for Impact exists to spread awareness of informatics, a field many people have never heard of but can…",
+   "description": "Informatics for Impact exists to spread awareness of informatics, a field many people have never heard of but can benefit from. We focus on reaching underrepresented communities, youth, and students who may not know what informatics is yet. Our mission is to show that informatics is more than a UW major. It’s a way to connect people, technology, and data to solve real-world problems, from health and data science to programming, ethics, and research. Through events, workshops, and outreach across Seattle and beyond, we teach communities how technology can be used ethically and equitably, and we inspire the next generation to use it as a force for good.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_610281_IMG_4326_imresizer_5125aca1-3f1f-4de0-b3ac-f3810222b37b_113212831.png"
+  },
+  {
+   "name": "Medical Spanish Interest Group - Bozeman",
+   "website": "https://huskylink.washington.edu/MSIG/",
+   "category": "Academic",
+   "about": "To provide opportunities for future physicians to develop and improve their clinical spanish through interactive,…",
+   "description": "To provide opportunities for future physicians to develop and improve their clinical spanish through interactive, group activities.",
+   "logo": null
+  },
+  {
+   "name": "Northwest Collegiate Ministries",
+   "website": "https://huskylink.washington.edu/NCM/",
+   "category": "Faith & Spirituality",
+   "about": "We aim to promote curiosity and interest in Jesus Christ among students, nurture students in their spiritual and…",
+   "description": "We aim to promote curiosity and interest in Jesus Christ among students, nurture students in their spiritual and personal development with an emphasis on knowing and applying the wisdom found in the Bible, cultivate servant minded leadership among students, develop community among students and faculty who share a common Christian faith, and assist students in discovering opportunities beyond the campus to connect with Christian community and put their faith into action.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_620621_Screenshot_20260114_113839_AM_d346588b-d648-45fa-b439-853105abc6d7_115142119.png"
+  },
+  {
+   "name": "Oncology Student Interest Group",
+   "website": "https://huskylink.washington.edu/OSIG/",
+   "category": "Academic",
+   "about": "The purpose of the Oncology Student Interest Group (OSIG) is to give medical students at the UWSOM the opportunity to…",
+   "description": "The purpose of the Oncology Student Interest Group (OSIG) is to give medical students at the UWSOM the opportunity to connect with oncologists and become involved in the field. This organization will provide this opportunity through events such as physician panels, discussions about ongoing research in the field, educational seminars, social events, and more.",
+   "logo": null
+  },
+  {
    "name": "Oral Medicine Study Club",
    "website": "https://huskylink.washington.edu/OMSC/",
    "category": "Academic",
    "about": "We aim to facilitate an environment for continued learning in various topics related to the Oral Medicine dental…",
    "description": "We aim to facilitate an environment for continued learning in various topics related to the Oral Medicine dental specialty for all those interested, and to grow the confidence of our future dental practitioners when faced with challenging oral conditions.",
    "logo": null
+  },
+  {
+   "name": "Project Mālama",
+   "website": "https://huskylink.washington.edu/malama/",
+   "category": "Service",
+   "about": "Serve communities through hands-on outreach in Seattle while maintaining a connection to Hawaii.",
+   "description": "Serve communities through hands-on outreach in Seattle while maintaining a connection to Hawaii. We will address food insecurity directly in Seattle by providing safe food and essential supplies to people in need, as well as organizing fundraisers to support organizations addressing food insecurity, homelessness, and other community needs in Hawaii.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_604377_9465a880e2354efa8cfcf87652bb18f3_a65ce541-f09f-4a13-9799-e90dabcb5751_11923201.png"
+  },
+  {
+   "name": "Rumi Literary Association at the University of Washington",
+   "website": "https://huskylink.washington.edu/RLAatUW/",
+   "category": "Social",
+   "about": "The purpose of the Rumi Literary Association at the University of Washington is to familiarize students with the rich…",
+   "description": "The purpose of the Rumi Literary Association at the University of Washington is to familiarize students with the rich and unique literature and poetry of Persian/Farsi/Dari language . The Association also aims to preserve and promote the legacy, works, role, and influence of great poets, scholars and literary figures, such as Rumi, whose contributions introduced profound spiritual insights guiding mankind towards the highest human and moral values.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_633413_Sample_2_58656293-b451-4740-b16e-74ba2fbf0f44_1190534.png"
+  },
+  {
+   "name": "Science Fiction and Fantasy Book Club",
+   "website": "https://huskylink.washington.edu/sffbookclub/",
+   "category": "Social",
+   "about": "Our goal is to provide a casual, low stakes environment for science-fiction and fantasy readers of all levels to…",
+   "description": "Our goal is to provide a casual, low stakes environment for science-fiction and fantasy readers of all levels to discover new books, meet new people, and share their love for stories. Additionally, we want to cultivate an accepting place for people who don't read, but would like to start!",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_639186_Logo_2_a0eacc5c-c478-43b3-a2a7-2b6c7edcc563_1171475.png"
   },
   {
    "name": "Sprout Up at UW",
@@ -6992,6 +7192,14 @@
    "about": "A community service organization, and a youth leadership club of Rotary International.",
    "description": "A community service organization, and a youth leadership club of Rotary International. With a motto \"service above self,\" the club promotes personal/professional development, alongside volunteer service to local and international communities.",
    "logo": null
+  },
+  {
+   "name": "Rumi Literary Association at the University of Washington",
+   "website": "https://huskylink.washington.edu/RLAatUW/",
+   "category": "Social",
+   "about": "The purpose of the Rumi Literary Association at the University of Washington is to familiarize students with the rich…",
+   "description": "The purpose of the Rumi Literary Association at the University of Washington is to familiarize students with the rich and unique literature and poetry of Persian/Farsi/Dari language . The Association also aims to preserve and promote the legacy, works, role, and influence of great poets, scholars and literary figures, such as Rumi, whose contributions introduced profound spiritual insights guiding mankind towards the highest human and moral values.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_633413_Sample_2_58656293-b451-4740-b16e-74ba2fbf0f44_1190534.png"
   },
   {
    "name": "Russian Speakers at UW",
@@ -7146,6 +7354,14 @@
    "logo": null
   },
   {
+   "name": "Science Fiction and Fantasy Book Club",
+   "website": "https://huskylink.washington.edu/sffbookclub/",
+   "category": "Social",
+   "about": "Our goal is to provide a casual, low stakes environment for science-fiction and fantasy readers of all levels to…",
+   "description": "Our goal is to provide a casual, low stakes environment for science-fiction and fantasy readers of all levels to discover new books, meet new people, and share their love for stories. Additionally, we want to cultivate an accepting place for people who don't read, but would like to start!",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_639186_Logo_2_a0eacc5c-c478-43b3-a2a7-2b6c7edcc563_1171475.png"
+  },
+  {
    "name": "SeaDawgs at UW",
    "website": "https://huskylink.washington.edu/seadawgs/",
    "category": "Service",
@@ -7171,10 +7387,10 @@
   },
   {
    "name": "Seattle REPRESENT",
-   "website": "https://www.seattlerepresent.org",
+   "website": "https://www.midweekhope.org/",
    "category": "Faith & Spirituality",
-   "about": null,
-   "description": null,
+   "about": "People everywhere experiencing and sharing the grace of Jesus in their daily lives, by learning to abide and respond…",
+   "description": "People everywhere experiencing and sharing the grace of Jesus in their daily lives, by learning to abide and respond at all times and in all places, so that we can glorify God and enjoy Him forever.",
    "logo": null
   },
   {
@@ -7562,7 +7778,7 @@
    "logo": null
   },
   {
-   "name": "Specialty Masters Committee",
+   "name": "Specialty Masters Club",
    "website": "https://huskylink.washington.edu/specialtymasterscommittee/",
    "category": "Business",
    "about": "The Specialty Masters Committee empowers Foster students to build strategic, analytical, and techdriven skills in AI…",
@@ -8922,14 +9138,6 @@
    "logo": null
   },
   {
-   "name": "Viable Veganism at UW",
-   "website": "https://huskylink.washington.edu/viableveganismuw/",
-   "category": "Service",
-   "about": "Animal Advocacy at UW as a goal of creating a strong community of students passionate about reducing animal cruelty.",
-   "description": "Animal Advocacy at UW as a goal of creating a strong community of students passionate about reducing animal cruelty. We welcome everyone.",
-   "logo": null
-  },
-  {
    "name": "Vietnam Health Clinic",
    "website": "http://vnhealthclinic.org",
    "category": "Academic",
@@ -8952,14 +9160,6 @@
    "about": "The Vietnamese Student Association serves to promote and preserve the Vietnamese culture at the University of…",
    "description": "The Vietnamese Student Association serves to promote and preserve the Vietnamese culture at the University of Washington and its surrounding communities through cultural, social, and educational events.",
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_609111_Screenshot_20260929_at_113117AM_fd8cbba3-4f45-4073-bfba-650e0844d244_929143245.png"
-  },
-  {
-   "name": "Virtual Bedside Concerts",
-   "website": "https://www.virtualbedsideconcerts.org/",
-   "category": "Arts",
-   "about": "VBC aims to develop a sustainable structure that allows medical and undergraduate students to perform virtual concerts…",
-   "description": "VBC aims to develop a sustainable structure that allows medical and undergraduate students to perform virtual concerts for patients experiencing isolation or stress while they are in the hospital.",
-   "logo": null
   },
   {
    "name": "VisionEyes PreOptometry Club",
@@ -8991,6 +9191,14 @@
    "category": "Arts",
    "about": "Vocal Jazz aims to unite and encourage the participation of jazz musicians in the UW community.",
    "description": "Vocal Jazz aims to unite and encourage the participation of jazz musicians in the UW community. Our RSO centers around creating a fun community where everyone feels welcomed and valued, while challenging each other to grow as musicians!",
+   "logo": null
+  },
+  {
+   "name": "Volunteer Bedside Concerts",
+   "website": "https://www.virtualbedsideconcerts.org/",
+   "category": "Arts",
+   "about": "VBC aims to develop a sustainable structure that allows medical and undergraduate students to perform virtual concerts…",
+   "description": "VBC aims to develop a sustainable structure that allows medical and undergraduate students to perform virtual concerts for patients experiencing isolation or stress while they are in the hospital.",
    "logo": null
   },
   {
@@ -9547,41 +9755,6 @@
   }
  ],
  "events": [
-  {
-   "id": "hl-375341",
-   "title": "RSO Drop-In Advising",
-   "type": "Study",
-   "host": "Student Activities Office",
-   "where": "HUB",
-   "pos": [
-    47.65537,
-    -122.3051
-   ],
-   "date": "2026-12-10",
-   "start": "13:00",
-   "end": "16:00",
-   "url": "https://huskylink.washington.edu/SAO/rsvp?id=375341",
-   "source": "huskylink",
-   "description": "The Student Activities Office (SAO) offers RSO Drop-In Advising hours in HUB 111B, located within the RSO Resource Center. These drop-in hours provide RSOs with an opportunity to connect with an SAO Advisor, ask questions, and receive guidance and support on a variety of topics.",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_599699_RSO_DropIn_Advising_760_x_380_px_2658fc33-3cfa-474a-9df2-4b99c30a1a5b_101413143.png",
-   "rsvps": 0
-  },
-  {
-   "id": "hl-375556",
-   "title": "Study and Snacks!",
-   "type": "Club",
-   "host": "Asians in Pre Health",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-10",
-   "start": "18:00",
-   "end": "19:00",
-   "url": "https://huskylink.washington.edu/aph/rsvp?id=375556",
-   "source": "huskylink",
-   "description": "Join us for a chill night of studying for finals! Snacks and drinks are provided, and upperclassmen will be there to help answer any questions about prerequisite classes, like Intro Bio, Gen Chem, OChem, Biochem, Physics, and more!",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_622074_APH_Logo_x_UW_e6872e8a-bef8-4fa5-8551-3e886b7801af_1124174650.png",
-   "rsvps": 1
-  },
   {
    "id": "hl-375438",
    "title": "Chinese Translation Club Meeting",

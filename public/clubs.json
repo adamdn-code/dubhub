@@ -549,23 +549,6 @@
    ]
   },
   {
-   "name": "AWS Cloud Club at the University of Washington",
-   "website": "https://www.meetup.com/aws-sbg-at-university-of-washington/",
-   "category": "Engineering",
-   "about": "AWS Student Builder Group at the University of Washington is a student-led organization that helps students learn…",
-   "description": "AWS Student Builder Group at the University of Washington is a student-led organization that helps students learn cloud computing through hands-on workshops, projects, and community events, regardless of prior experience.",
-   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_637173_Final_Rebrand_Verbose_Logo_Design_Zoomed_out_36b5e5bc-1d05-4a20-a839-904eee4153f6_1012144513.png",
-   "handle": "uwawscloud",
-   "instagram": "https://www.instagram.com/uwawscloud/",
-   "source": "huskylink",
-   "discord": "https://discord.gg/VhTfFMNv9A",
-   "discord_server": "AWS Cloud Club (UW + GTA)",
-   "last_event": "2026-12-01",
-   "fields": [
-    "Computing & Math"
-   ]
-  },
-  {
    "name": "Barbell Club at the University of Washington",
    "handle": "barbellclubuw",
    "instagram": "https://www.instagram.com/barbellclubuw/",
@@ -3735,19 +3718,6 @@
    "fields": [
     "Business"
    ]
-  },
-  {
-   "name": "Viable Veganism at UW",
-   "website": "https://huskylink.washington.edu/viableveganismuw/",
-   "category": "Service",
-   "about": "Animal Advocacy at UW as a goal of creating a strong community of students passionate about reducing animal cruelty.",
-   "description": "Animal Advocacy at UW as a goal of creating a strong community of students passionate about reducing animal cruelty. We welcome everyone.",
-   "logo": null,
-   "handle": "viableveganismuw",
-   "instagram": "https://www.instagram.com/viableveganismuw/",
-   "source": "huskylink",
-   "last_event": "2026-11-16",
-   "fields": []
   },
   {
    "name": "VisionEyes PreOptometry Club",

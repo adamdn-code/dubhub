@@ -440,10 +440,12 @@
   "checked": "2026-12-06"
  },
  "Kappa Alpha Psi": {
-  "status": "new",
+  "status": "none",
   "by": [
    "University Of Washington Nupes (@gh_nupes)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-11"
  },
  "Kappa Lambda Chapter of Phi Beta Sigma Fraternity, Inc.": {
   "status": "none",
