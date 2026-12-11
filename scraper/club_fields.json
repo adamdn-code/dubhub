@@ -1414,7 +1414,7 @@
 "fields": [
 "Business"
 ],
-"from": "Consulting Association at UW|Premier UW consulting club offering career resources, speaker panels, and networking."
+"from": "Consulting Association at UW|Consulting club linking students with professional development and industry insights."
 },
 "corporatebankingclub": {
 "fields": [
@@ -1950,7 +1950,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Film Club at the UW|Screens and discusses films weekly for students."
+"from": "Film Club at the UW|RSO that watches and discusses films with fellow cinephiles each Thursday."
 },
 "firstgenerationbusinessleaders": {
 "fields": [
@@ -2595,7 +2595,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "Husky Flying Club|Aviation‑focused club building aircraft and exploring flight."
+"from": "Husky Flying Club|Student aviation club building aircraft and exploring flight engineering."
 },
 "huskyfreeandopensourcesoftwareandlinuxusersgroup": {
 "fields": [
@@ -2775,7 +2775,7 @@
 },
 "huskywintersports": {
 "fields": [],
-"from": "Husky Winter Sports|Winter sports club teaching skiing and snowboarding, plus gear raffles."
+"from": "Husky Winter Sports|Club teaching skiing and snowboarding while hosting gear raffles and events."
 },
 "huskywrestlingclub": {
 "fields": [],
@@ -2793,7 +2793,7 @@
 },
 "icehockeyclub": {
 "fields": [],
-"from": "Ice Hockey Club at the UW|Men's ice hockey team representing UW."
+"from": "Ice Hockey Club at the UW|Men’s ice hockey team sharing games, tickets, and community fundraisers."
 },
 "ieee": {
 "fields": [
@@ -3103,7 +3103,7 @@
 },
 "kappadeltachi": {
 "fields": [],
-"from": "Kappa Delta Chi|Sorority focused on sisterhood, service, and academic excellence."
+"from": "Kappa Delta Chi|Sorority focused on sisterhood, academics, and service"
 },
 "kappakappagamma": {
 "fields": [],
@@ -3833,7 +3833,7 @@
 },
 "newstudentandtransferprograms": {
 "fields": [],
-"from": "New Student and Transfer Programs|Helps first‑year and transfer students transition into UW life."
+"from": "New Student and Transfer Programs|Supports new and transfer students transitioning to UW"
 },
 "nikkeistudentunion": {
 "fields": [],
@@ -4220,11 +4220,11 @@
 },
 "pokemontrainerclub": {
 "fields": [],
-"from": "Pokemon Trainer Club at UW|Brings together UW students who love Pokémon for games and events."
+"from": "Pokemon Trainer Club at UW|Club for UW students who love Pokémon games and community"
 },
 "polynesianstudentalliance": {
 "fields": [],
-"from": "Polynesian Student Alliance|Empowers Pacific Islander students through cultural pride and community."
+"from": "Polynesian Student Alliance|Group celebrating Pacific Islander culture and building community on campus."
 },
 "portraitsofhumanity": {
 "fields": [
@@ -5801,8 +5801,10 @@
 "from": "UTEST|UTEST is a medical studentrun organization that provides free and anonymous HIV testing to the Seattle community."
 },
 "recreation": {
-"fields": [],
-"from": "UW Recreation|Offers diverse recreation programs to support student health, fitness, and wellbeing."
+"fields": [
+"Health"
+],
+"from": "UW Recreation|Provides free fitness, wellness, and recreation classes for students"
 },
 "cbc": {
 "fields": [],
@@ -6414,13 +6416,13 @@
 },
 "alphaomicronof": {
 "fields": [],
-"from": "Alpha Omicron Chapter of ΔΣΘ|Sorority chapter promoting sisterhood, scholarship, and community service."
+"from": "Alpha Omicron Chapter of ΔΣΘ|Sorority dedicated to sisterhood, scholarship, service, and social action."
 },
 "ccm": {
 "fields": [
 "Health"
 ],
-"from": "University of Washington CCM|Student organization focused on improving community health access."
+"from": "University of Washington CCM|Student group working to improve community health and access to care."
 },
 "uwashingtonformulamotorsports": {
 "fields": [

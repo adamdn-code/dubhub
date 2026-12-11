@@ -13,6 +13,28 @@
    "why": "matches a club DubHub knows",
    "checked": "2026-12-03"
   },
+  "cal-uyTozTh1xM4Jdtc": {
+   "name": "EarlyInvest Puget Sound",
+   "slug": "earlyinvest-puget-sound",
+   "found": [
+    "events near UW"
+   ],
+   "status": "not",
+   "club": null,
+   "why": "investor/network group, not student club",
+   "checked": "2026-12-11"
+  },
+  "cal-xM79wsWvsFVZ6OS": {
+   "name": "Hackathon",
+   "slug": null,
+   "found": [
+    "linked by Notion @ UW (@notionatuw)"
+   ],
+   "status": "maybe",
+   "club": null,
+   "why": "no info to confirm student run",
+   "checked": "2026-12-11"
+  },
   "cal-4sCzh3E6Dr5ORFx": {
    "name": "Haulvana",
    "slug": "Hulvana",
@@ -402,6 +424,16 @@
    "by": [
     "AI Collective @ UW (@aic.uw)",
     "Artificial Intelligence Student Collective @ UW (@aic.uw)"
+   ]
+  },
+  "802sgedq": {
+   "kind": "event",
+   "event": "evt-na9LjMdg9LDDosy",
+   "calendar": "cal-xM79wsWvsFVZ6OS",
+   "personal": false,
+   "start": "2026-05-16",
+   "by": [
+    "Notion @ UW (@notionatuw)"
    ]
   }
  }

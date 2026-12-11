@@ -592,10 +592,12 @@
   "checked": "2026-12-11"
  },
  "OGR": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Phi Alpha Delta | UW (@uw_pad)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-11"
  },
  "OISA": {
   "status": "new",
