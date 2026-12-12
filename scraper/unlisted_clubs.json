@@ -1435,6 +1435,12 @@
    "post by @jsauw_career"
   ]
  },
+ "carlagenao": {
+  "status": "new",
+  "found": [
+   "post by @huskywrestlingclub"
+  ]
+ },
  "carly.crooks": {
   "status": "new",
   "found": [
@@ -3416,6 +3422,17 @@
    "post by @writersinprogressuw"
   ]
  },
+ "jdub.5x_": {
+  "status": "not",
+  "found": [
+   "post by @washingtonmensgymnastics"
+  ],
+  "name": "Jae Newman",
+  "bio": "Chicago | @uofwa",
+  "latest": "2026-11-01",
+  "checked": "2026-12-12",
+  "why": "personal account, not a student club"
+ },
  "jeanfruthimages": {
   "status": "new",
   "found": [
@@ -4875,6 +4892,12 @@
   "status": "new",
   "found": [
    "post by @uwalphasig"
+  ]
+ },
+ "nicholaskolechkin": {
+  "status": "new",
+  "found": [
+   "post by @washingtonmensgymnastics"
   ]
  },
  "nickgoode06": {
@@ -7884,7 +7907,8 @@
    "post by @uwrecycling",
    "post by @wecareuw",
    "post by @uwfarm",
-   "post by @uw_csf"
+   "post by @uw_csf",
+   "post by @uwfslc"
   ],
   "name": "UW Food Pantry",
   "bio": "Providing food assistance to UW students, staff, and faculty experiencing food insecurity.\nVisit us, volunteer, donate, and learn more ⬇️",

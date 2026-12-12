@@ -447,6 +447,12 @@
   "handle": null,
   "checked": "2026-12-11"
  },
+ "Kappa Alpha Psi Fraternity, Incorporated, Gamma Eta Chapter": {
+  "status": "new",
+  "by": [
+   "University of Washington National Pan-Hellenic Council (@uwnphc)"
+  ]
+ },
  "Kappa Lambda Chapter of Phi Beta Sigma Fraternity, Inc.": {
   "status": "none",
   "by": [
@@ -616,10 +622,12 @@
   "checked": "2026-12-12"
  },
  "OpenAI Student Collective": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW Software Engineering Career Club (@swecc.uw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-12"
  },
  "Pack Ventures": {
   "status": "new",

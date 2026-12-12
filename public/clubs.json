@@ -1865,8 +1865,8 @@
    "instagram": "https://www.instagram.com/isauwhuskies/",
    "website": "https://linktr.ee/isauwhuskies",
    "category": "Cultural",
-   "about": "Indonesian Student Association hosting cultural events and gatherings.",
-   "description": "ISAUW promotes fun activities like Friendsgiving bracelet making and apple‑on‑a‑stick games, with events held at the Trailside Rooftop. Their posts invite students to RSVP and enjoy Indonesian‑themed celebrations.",
+   "about": "Indonesian Student Association fostering community and culture at UW.",
+   "description": "ISAUW connects Indonesian students through cultural events, food gatherings, and outreach projects. Their socials showcase friendships and campus involvement.",
    "logo": "/ig/clubs/isauwhuskies.jpg",
    "last_event": "2026-11-20",
    "fields": []
@@ -2323,15 +2323,13 @@
    "instagram": "https://www.instagram.com/musicforcharityatuw/",
    "website": "https://linktr.ee/musicforcharityatuw",
    "category": "Arts",
-   "about": "Student musicians host free concerts to raise funds for charities.",
-   "description": "Music for Charity brings student musicians together to perform free concerts that support nonprofit causes. Their shows feature popular video‑game and TV themes and welcome anyone to enjoy the music.",
+   "about": "Student musicians host concerts to raise awareness and funds for nonprofits.",
+   "description": "Music for Charity brings together UW musicians of all skill levels to perform for a cause. Their free concerts feature fun themes and support nonprofit organizations.",
    "logo": "/ig/clubs/musicforcharityatuw.jpg",
    "discord": "https://discord.gg/DPzkpFhzm2",
    "discord_server": "Music for Charity at UW",
    "last_event": "2026-11-22",
-   "fields": [
-    "Arts & Humanities"
-   ]
+   "fields": []
   },
   {
    "name": "Muslim in Business at the University of Washington",
@@ -2556,8 +2554,8 @@
    "instagram": "https://www.instagram.com/uwpersiancircle/",
    "website": "https://linktr.ee/uwpersiancircle",
    "category": "Cultural",
-   "about": "Social hub celebrating Persian culture with events, food, and community.",
-   "description": "The UW Persian Circle creates a vibrant Persian community with fundraisers, potluck gatherings, and cultural celebrations like Shab-e Yalda. Members share food, music, and traditions while thanking local sponsors.",
+   "about": "A vibrant Persian cultural and social community for UW students.",
+   "description": "UW Persian Circle celebrates Persian heritage with events like Yalda night, potlucks, and fundraisers. Members share poetry, dance, and delicious treats.",
    "logo": "/ig/clubs/uwpersiancircle.jpg",
    "last_event": "2026-12-08",
    "fields": []
@@ -3158,14 +3156,12 @@
    "handle": "soc_in_lis_uw",
    "instagram": "https://www.instagram.com/soc_in_lis_uw/",
    "website": "https://linktr.ee/SOCLISUW",
-   "category": "Cultural",
-   "about": "Community supporting students of color in UW's Library and Information Science program.",
-   "description": "SOCLIS creates a supportive network for MLIS students of color, hosting events like museum visits and board introductions. Members can get involved in leadership, plan activities, and vote for board positions. It fosters connection and representation within the iSchool.",
+   "category": "Academic",
+   "about": "Supports students of color in UW's Master of Library & Information Science program.",
+   "description": "Students of Color in LIS creates a supportive community for UW iSchool graduate students. They host co‑working sessions, board introductions, and group outings like Museum Day.",
    "logo": "/ig/clubs/soc_in_lis_uw.jpg",
    "last_event": "2026-11-14",
-   "fields": [
-    "Computing & Math"
-   ]
+   "fields": []
   },
   {
    "name": "Sumo Union Membership Organization",
