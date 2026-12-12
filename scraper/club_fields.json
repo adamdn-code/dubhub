@@ -790,7 +790,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "AVELA A Vision for Engineering Literacy and Access|Advances engineering literacy and access via workshops and outreach."
+"from": "AVELA A Vision for Engineering Literacy and Access|Group advancing engineering literacy through workshops, camps, and panels."
 },
 "awaaz": {
 "fields": [],
@@ -1458,7 +1458,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "cseed|Inspires UW engineering and design students to innovate and build."
+"from": "cseed|Student group fostering engineering and design innovation across majors."
 },
 "cseeduw": {
 "fields": [],
@@ -2406,7 +2406,7 @@
 },
 "hilleljewishcenterforcampuslife": {
 "fields": [],
-"from": "Hillel at the UW: Jewish Center for Campus Life|Jewish student community offering Shabbat, holidays, and social events."
+"from": "Hillel at the UW: Jewish Center for Campus Life|Jewish campus community offering cultural, religious, and social events."
 },
 "hinduyuva": {
 "fields": [],
@@ -3324,7 +3324,7 @@
 "fields": [
 "Health"
 ],
-"from": "LiveWell|Promotes student health and well‑being with education, resources, and advocacy."
+"from": "LiveWell|Campus health program promoting student well-being through education and resources."
 },
 "livingwaterfellowship": {
 "fields": [],
@@ -5974,7 +5974,7 @@
 },
 "washingtonmensgymnastics": {
 "fields": [],
-"from": "Washington Men’s Gymnastics|Washington Men’s Gymnastics team representing UW."
+"from": "Washington Men’s Gymnastics|Men’s gymnastics team representing UW in collegiate competition."
 },
 "washingtonmensultimatefrisbee": {
 "fields": [],
@@ -6120,7 +6120,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Women in Informatics|Advances women in tech with hackathons and inclusive events."
+"from": "Women in Informatics|Organization empowering women and all genders in technology leadership."
 },
 "womeninlawsociety": {
 "fields": [
@@ -6351,10 +6351,8 @@
 "from": "Husky Snow Club|Student group for skiing, snowboarding, and snow‑related social events."
 },
 "foodsystemsleadershipcoalition": {
-"fields": [
-"Sciences"
-],
-"from": "Food Systems Leadership Coalition|Student coalition tackling UW food system challenges and promoting sustainability."
+"fields": [],
+"from": "Food Systems Leadership Coalition|Student coalition improving UW’s food system and community outreach."
 },
 "bits": {
 "fields": [

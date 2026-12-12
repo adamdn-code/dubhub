@@ -539,8 +539,8 @@
    "instagram": "https://www.instagram.com/avela_uw/",
    "website": "https://linktr.ee/avelauw",
    "category": "Engineering",
-   "about": "Advances engineering literacy and access via workshops and outreach.",
-   "description": "AVELA UW bridges the opportunity gap by offering engineering workshops, camps, and panels for high‑school students. They also host graduate school panels and volunteer events to support college navigation.",
+   "about": "Group advancing engineering literacy through workshops, camps, and panels.",
+   "description": "AVELA UW bridges the engineering opportunity gap by offering hands-on workshops, scholarship nights, and graduate school panels. They also host fun events like game nights to build community.",
    "logo": "/ig/clubs/avela_uw.jpg",
    "last_event": "2027-01-05",
    "fields": [
@@ -1000,8 +1000,8 @@
    "instagram": "https://www.instagram.com/cseeduw/",
    "website": "http://cseed.co",
    "category": "Engineering",
-   "about": "Inspires UW engineering and design students to innovate and build.",
-   "description": "cseed connects engineering and design students at UW to build, create, and launch projects. They host events, recruit officers, and foster a community of builders, creatives, and entrepreneurs.",
+   "about": "Student group fostering engineering and design innovation across majors.",
+   "description": "cseed invites students from any major to collaborate on projects, learn new skills, and turn ideas into reality. Join the officer team to combine strengths and tackle ambitious visions together.",
    "logo": "/ig/clubs/cseeduw.jpg",
    "discord": "https://discord.gg/mRZ3v7XE5k",
    "discord_server": "🌱cseed🚀",
@@ -1328,13 +1328,11 @@
    "instagram": "https://www.instagram.com/uwfslc/",
    "website": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=W9229i_wGkSZoBYqxQYL0g-1luRnWlJOmAHj6j-RGAlUOEhHQjdWTUFMNkJTM0pGMVRVVDg2QzhOMy4u",
    "category": "Service",
-   "about": "Student coalition tackling UW food system challenges and promoting sustainability.",
-   "description": "The Food Systems Leadership Coalition unites students to improve the campus food system, offering study sessions with snacks and collaborating with the UW Food Pantry. Members enjoy live music, pastries, and the chance to donate non‑perishables.",
+   "about": "Student coalition improving UW’s food system and community outreach.",
+   "description": "FSLC amplifies student voices to tackle food-security challenges on campus, hosting study sessions, food drives, and community events. Their initiatives connect students with resources like the UW Food Pantry.",
    "logo": "/ig/clubs/uwfslc.jpg",
-   "last_event": "2026-12-09",
-   "fields": [
-    "Sciences"
-   ]
+   "last_event": "2026-12-13",
+   "fields": []
   },
   {
    "name": "Formula Motorsports",
@@ -1505,8 +1503,8 @@
    "instagram": "https://www.instagram.com/huskyhillel/",
    "website": "http://linktr.ee/HillelUW",
    "category": "Faith & Spirituality",
-   "about": "Jewish student community offering Shabbat, holidays, and social events.",
-   "description": "Hillel UW creates a welcoming Jewish community on campus, offering Shabbat meals, holiday celebrations, and social events. Join to connect, learn, and share traditions with fellow Huskies.",
+   "about": "Jewish campus community offering cultural, religious, and social events.",
+   "description": "Hillel UW creates a welcoming space for Jewish students and allies through Shabbat meals, holiday celebrations, and community outings. Their events blend tradition with campus life.",
    "logo": "/ig/clubs/huskyhillel.jpg",
    "last_event": "2026-12-13",
    "fields": []
@@ -2136,8 +2134,8 @@
    "instagram": "https://www.instagram.com/uwlivewell/",
    "website": "https://linktr.ee/uwlivewell",
    "category": "Service",
-   "about": "Promotes student health and well‑being with education, resources, and advocacy.",
-   "description": "UW LiveWell offers workshops on topics like legal rights, vaping, and mental health, often partnering with campus services. The program shares tips for self‑care, movement, and nutrition to support overall wellness.",
+   "about": "Campus health program promoting student well-being through education and resources.",
+   "description": "UW LiveWell supports Husky health with workshops, therapy-dog visits, and resources on topics like vaping and legal rights. All students are invited to relax, learn, and stay healthy.",
    "logo": "/ig/clubs/uwlivewell.jpg",
    "last_event": "2026-11-19",
    "fields": [
@@ -3338,6 +3336,19 @@
    ]
   },
   {
+   "name": "The Biomedical Bulletin",
+   "website": "https://uofwastudents.my.canva.site/bulletin-resources/",
+   "category": "Academic",
+   "about": "The Bulletin holds biomedical journal club meetings every other week, aiming to provide a space where undergraduate…",
+   "description": "The Bulletin holds biomedical journal club meetings every other week, aiming to provide a space where undergraduate students can come together to develop skills in dissecting and analyzing current research papers. All are welcome! Our focus is peer-support for students interested in a career in research. We cover a wide range of biomedical topics including but not limited to cellular/molecular biology, neruro & neuropsychology, virology, immunology and infectious disease transmission.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_638872_Screenshot_20261004_at_42141PM_15535ee8-9a0d-4b7a-a69c-e4c38f333adb_104192249.png",
+   "source": "huskylink",
+   "last_event": "2027-03-09",
+   "fields": [
+    "Sciences"
+   ]
+  },
+  {
    "name": "The Black Student Journal",
    "handle": "uw_bsj",
    "instagram": "https://www.instagram.com/uw_bsj/",
@@ -3765,8 +3776,8 @@
    "instagram": "https://www.instagram.com/washingtonmensgymnastics/",
    "website": "http://wagives.org/organization/wmgf",
    "category": "Sports",
-   "about": "Washington Men’s Gymnastics team representing UW.",
-   "description": "The Washington Men’s Gymnastics team shares season schedules and spotlights freshman athletes, building excitement for upcoming competitions. Fans can follow the team’s progress and get to know the gymnasts through regular posts.",
+   "about": "Men’s gymnastics team representing UW in collegiate competition.",
+   "description": "Washington Men’s Gymnastics showcases student athletes through season updates and member spotlights. Follow for highlights, schedules, and behind-the-scenes content.",
    "logo": "/ig/clubs/washingtonmensgymnastics.jpg",
    "last_event": "2026-12-31",
    "fields": []
@@ -3900,8 +3911,8 @@
    "instagram": "https://www.instagram.com/uwwinfo/",
    "website": "http://linktr.ee/uwwinfo",
    "category": "Tech",
-   "about": "Advances women in tech with hackathons and inclusive events.",
-   "description": "UW Women in Informatics empowers women and all genders to lead in technology through hackathons, workshops, and social events. Their annual hackathon and holiday craft gatherings create a supportive, creative tech community.",
+   "about": "Organization empowering women and all genders in technology leadership.",
+   "description": "UW Women in Informatics offers beginner-friendly hackathons, design workshops, and festive socials to build confidence in tech. Their events welcome participants from any major or background.",
    "logo": "/ig/clubs/uwwinfo.jpg",
    "last_event": "2027-01-31",
    "fields": [
@@ -3978,6 +3989,17 @@
    "fields": [
     "Arts & Humanities"
    ]
+  },
+  {
+   "name": "Zeta Phi Beta Sorority, Incorporated Kappa Nu Chapter",
+   "website": "https://huskylink.washington.edu/kappanu/",
+   "category": "Greek Life",
+   "about": "To foster the ideals of service, charity, scholarship, civic and cultural endeavors, sisterhood, and finer womanhood.",
+   "description": "To foster the ideals of service, charity, scholarship, civic and cultural endeavors, sisterhood, and finer womanhood.",
+   "logo": null,
+   "source": "huskylink",
+   "last_event": "2027-04-09",
+   "fields": []
   }
  ]
 }

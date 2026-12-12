@@ -608,10 +608,12 @@
   "checked": "2026-12-11"
  },
  "Omega Delta Phi Fraternity Inc.": {
-  "status": "new",
+  "status": "none",
   "by": [
    "ALPFA UW (@alpfauw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-12"
  },
  "OpenAI Student Collective": {
   "status": "new",

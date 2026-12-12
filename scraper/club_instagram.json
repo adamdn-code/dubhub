@@ -299,6 +299,11 @@
   "from": "website",
   "checked": "2026-10-24"
  },
+ "American Medical Student Association at UW": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-12"
+ },
  "American Medical Women’s Association at UWSOM Graduate": {
   "handle": null,
   "from": null,
@@ -1079,6 +1084,11 @@
   "from": null,
   "checked": "2026-10-24"
  },
+ "CarePon": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-12"
+ },
  "Case Club at The University of Washington": {
   "handle": "uw_csquared",
   "from": "website",
@@ -1723,6 +1733,11 @@
   "handle": null,
   "from": "guess-none",
   "checked": "2026-11-07"
+ },
+ "Endodontic Interest Group": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-12"
  },
  "Engineering Horizons Club At UW": {
   "handle": null,
@@ -4374,6 +4389,11 @@
   "from": null,
   "checked": "2026-10-24"
  },
+ "Research Literature Club at UW": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-12"
+ },
  "Resonate Church Community": {
   "handle": null,
   "from": "guess-none",
@@ -4598,6 +4618,11 @@
   "handle": "spsuw",
   "from": "manual",
   "checked": "2026-11-07"
+ },
+ "She’s In Sync": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-12"
  },
  "SHIFA: Student Health Initiative for Access": {
   "handle": null,
@@ -5548,6 +5573,11 @@
   "handle": "ubc.uw",
   "from": "website",
   "checked": "2026-10-24"
+ },
+ "Undergraduate Criminal Law Society": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-12"
  },
  "Undergraduate Linguistics Society at the University of Washington": {
   "handle": null,

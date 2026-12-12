@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:01",
+ "updated": "2026-12-12T01:41",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -464,6 +464,14 @@
    "about": "To unleash the potential of students by providing them with marketingrelated resources to develop a future…",
    "description": "To unleash the potential of students by providing them with marketingrelated resources to develop a future professional career while attending college. We cultivate students’ passion for marketing, foster relationships with professional endeavors.",
    "logo": null
+  },
+  {
+   "name": "American Medical Student Association at UW",
+   "website": "https://huskylink.washington.edu/AMSA/",
+   "category": "Academic",
+   "about": "At AMSA, we see a better way forward.",
+   "description": "At AMSA, we see a better way forward. We see opportunities to reshape medicine as future physicians. Our vision is a world where health care is accessible, medicine is affordable, and systems support the diversity we see around us.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_608517_image_16f3cbd3-44ad-4dc9-8fca-62a32175d362_113182043.png"
   },
   {
    "name": "American Medical Women’s Association UW Branch",
@@ -1690,6 +1698,14 @@
    "logo": null
   },
   {
+   "name": "CarePon",
+   "website": "https://huskylink.washington.edu/CPon/",
+   "category": "Social",
+   "about": "Our mission is to empower students to turn small acts of giving into meaningful charitable impact through couponing.",
+   "description": "Our mission is to empower students to turn small acts of giving into meaningful charitable impact through couponing. We aim to inspire students to campaign for a cause and develop necessary financial life skills. Through CarePon, students will be able to fundraise for causes they want to amplify support for and stretch every dollar raised through couponing to maximize the impact of their donations.",
+   "logo": null
+  },
+  {
    "name": "Case Club at The University of Washington",
    "website": "https://linktr.ee/uwcsquared",
    "category": "Business",
@@ -2711,6 +2727,14 @@
    "category": "Service",
    "about": "End Overdose is a nonprofit based out of Los Angeles, California.",
    "description": "End Overdose is a nonprofit based out of Los Angeles, California. Our goal is to end overdoserelated deaths through harm reduction training and the distribution of resources such as Narcan and Fentanyl testing strips.",
+   "logo": null
+  },
+  {
+   "name": "Endodontic Interest Group",
+   "website": "https://huskylink.washington.edu/EIG/",
+   "category": "Academic",
+   "about": "### Mission Statement – Endodontic Interest Group at UW (EIG) The mission of the Endodontic Interest Group at the…",
+   "description": "### Mission Statement – Endodontic Interest Group at UW (EIG) The mission of the Endodontic Interest Group at the University of Washington (EIG at UW) is to foster student interest, knowledge, and clinical excellence in the field of endodontics through education, mentorship, research, and professional development. We aim to bridge the gap between didactic learning and clinical practice by providing hands-on workshops, interactive seminars, evidence-based discussions, and opportunities to engage with endodontic specialists. EIG at UW is committed to promoting collaboration, critical thinking, and innovation while inspiring future dental professionals to deliver high-quality, patient-centered endodontic care.",
    "logo": null
   },
   {
@@ -6898,6 +6922,14 @@
    "logo": null
   },
   {
+   "name": "American Medical Student Association at UW",
+   "website": "https://huskylink.washington.edu/AMSA/",
+   "category": "Academic",
+   "about": "At AMSA, we see a better way forward.",
+   "description": "At AMSA, we see a better way forward. We see opportunities to reshape medicine as future physicians. Our vision is a world where health care is accessible, medicine is affordable, and systems support the diversity we see around us.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_608517_image_16f3cbd3-44ad-4dc9-8fca-62a32175d362_113182043.png"
+  },
+  {
    "name": "Blossom Together at University of Washington",
    "website": "https://huskylink.washington.edu/Blossomtogetheratuw/",
    "category": "Service",
@@ -6911,6 +6943,14 @@
    "category": "Social",
    "about": "We meet as a group to blow bubbles and make people happy.",
    "description": "We meet as a group to blow bubbles and make people happy.",
+   "logo": null
+  },
+  {
+   "name": "CarePon",
+   "website": "https://huskylink.washington.edu/CPon/",
+   "category": "Social",
+   "about": "Our mission is to empower students to turn small acts of giving into meaningful charitable impact through couponing.",
+   "description": "Our mission is to empower students to turn small acts of giving into meaningful charitable impact through couponing. We aim to inspire students to campaign for a cause and develop necessary financial life skills. Through CarePon, students will be able to fundraise for causes they want to amplify support for and stretch every dollar raised through couponing to maximize the impact of their donations.",
    "logo": null
   },
   {
@@ -6936,6 +6976,14 @@
    "about": "Dubs in the NICU is a student-led initiative in collaboration with Dubs READS and the UW Speech and Hearing Clinic.",
    "description": "Dubs in the NICU is a student-led initiative in collaboration with Dubs READS and the UW Speech and Hearing Clinic. Our mission is to bring the power of books to babies and their families in the NICU. Even in the NICU, a baby’s brain is growing rapidly, forming connections with every sound, voice, and moment of care. Reading aloud supports early brain development, reduces family stress, and builds powerful bonds during a time that can feel overwhelming. Our kits will include a high-quality book, a message from a former NICU family, and a handout on the benefits of reading in the NICU, including gentle tips to reduce stress and build language and connection through story time.",
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_610769_01_Dubs_Reading_1e59a2fe-f99e-48bc-ac3f-4f26018bbd81_113194638.png"
+  },
+  {
+   "name": "Endodontic Interest Group",
+   "website": "https://huskylink.washington.edu/EIG/",
+   "category": "Academic",
+   "about": "### Mission Statement – Endodontic Interest Group at UW (EIG) The mission of the Endodontic Interest Group at the…",
+   "description": "### Mission Statement – Endodontic Interest Group at UW (EIG) The mission of the Endodontic Interest Group at the University of Washington (EIG at UW) is to foster student interest, knowledge, and clinical excellence in the field of endodontics through education, mentorship, research, and professional development. We aim to bridge the gap between didactic learning and clinical practice by providing hands-on workshops, interactive seminars, evidence-based discussions, and opportunities to engage with endodontic specialists. EIG at UW is committed to promoting collaboration, critical thinking, and innovation while inspiring future dental professionals to deliver high-quality, patient-centered endodontic care.",
+   "logo": null
   },
   {
    "name": "Ethiopian Eritrean Student Union",
@@ -7058,6 +7106,14 @@
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_604377_9465a880e2354efa8cfcf87652bb18f3_a65ce541-f09f-4a13-9799-e90dabcb5751_11923201.png"
   },
   {
+   "name": "Research Literature Club at UW",
+   "website": "https://huskylink.washington.edu/RLC/",
+   "category": "Engineering",
+   "about": "The Research Literature Club brings together curious minds to explore scientific literature, pursue individual…",
+   "description": "The Research Literature Club brings together curious minds to explore scientific literature, pursue individual interests, and share ideas through creative expression. Through biweekly research discussions, member-led presentations, collaborative writing projects, and guest speakers, we aim to strengthen our research literacy while encouraging members to explore their interests and express their passions creatively. We also strive to produce collaborative publications that bring our curiosity and creativity together into something tangible. Ultimately, we hope to foster a community that inspires intellectual curiosity, creative expression, and a genuine passion for evidence-based discovery.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_618135_Research_Literature_Club_PFPjpg_8ec40b88-7a1b-4657-b0bd-c394e1b6f661_11317319.jpeg"
+  },
+  {
    "name": "Rumi Literary Association at the University of Washington",
    "website": "https://huskylink.washington.edu/RLAatUW/",
    "category": "Social",
@@ -7072,6 +7128,14 @@
    "about": "Our goal is to provide a casual, low stakes environment for science-fiction and fantasy readers of all levels to…",
    "description": "Our goal is to provide a casual, low stakes environment for science-fiction and fantasy readers of all levels to discover new books, meet new people, and share their love for stories. Additionally, we want to cultivate an accepting place for people who don't read, but would like to start!",
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_639186_Logo_2_a0eacc5c-c478-43b3-a2a7-2b6c7edcc563_1171475.png"
+  },
+  {
+   "name": "She’s In Sync",
+   "website": "https://huskylink.washington.edu/SIS/",
+   "category": "Academic",
+   "about": "She’s In Sync aspires to create resources for members to contribute to youth-led advocacy for menstrual cycle awareness.",
+   "description": "She’s In Sync aspires to create resources for members to contribute to youth-led advocacy for menstrual cycle awareness. We also aim to empower students with knowledge regarding the significance that their lifestyle holds in their reproductive, hormonal, and metabolic health.",
+   "logo": null
   },
   {
    "name": "Sprout Up at UW",
@@ -7090,12 +7154,28 @@
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_623127_Screenshot_20261102_at_83725PM_5b3ed73a-66c0-4de8-b527-ec6448b3831e_11223396.png"
   },
   {
+   "name": "Undergraduate Criminal Law Society",
+   "website": "https://huskylink.washington.edu/UCLS/",
+   "category": "Academic",
+   "about": "The Undergraduate Criminal Law Society brings together University of Washington students interested in criminal law,…",
+   "description": "The Undergraduate Criminal Law Society brings together University of Washington students interested in criminal law, the justice system, and legal careers. Through case discussions, guest speakers, and practical workshops, we examine criminal procedure, constitutional protections, prosecution, defense, and criminal justice policy. We encourage respectful debate and develop members' legal reasoning, research, writing, and advocacy skills. Students from all majors and backgrounds are welcome, with no prior legal knowledge required.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_601731_UCLS_Logo_HD_4096_5fa221f1-7c6c-4e50-b7f1-898539040c86_11614217.png"
+  },
+  {
    "name": "Research Computing Club",
    "website": "https://depts.washington.edu/uwrcc/",
    "category": "Social",
    "about": "The purpose of the Research Computing Club is to improve outreach and provide training for all students to improve…",
    "description": "The purpose of the Research Computing Club is to improve outreach and provide training for all students to improve their basic skills and capabilities to use computing resources for independent research and teaching purposes.",
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_600203_logo2026jpg_fc13a143-31e3-4583-8f15-c31791088ad6_922185056.jpeg"
+  },
+  {
+   "name": "Research Literature Club at UW",
+   "website": "https://huskylink.washington.edu/RLC/",
+   "category": "Engineering",
+   "about": "The Research Literature Club brings together curious minds to explore scientific literature, pursue individual…",
+   "description": "The Research Literature Club brings together curious minds to explore scientific literature, pursue individual interests, and share ideas through creative expression. Through biweekly research discussions, member-led presentations, collaborative writing projects, and guest speakers, we aim to strengthen our research literacy while encouraging members to explore their interests and express their passions creatively. We also strive to produce collaborative publications that bring our curiosity and creativity together into something tangible. Ultimately, we hope to foster a community that inspires intellectual curiosity, creative expression, and a genuine passion for evidence-based discovery.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_618135_Research_Literature_Club_PFPjpg_8ec40b88-7a1b-4657-b0bd-c394e1b6f661_11317319.jpeg"
   },
   {
    "name": "Resonate Church Community",
@@ -7431,6 +7511,14 @@
    "category": "Academic",
    "about": "We are an student organization that strives to create a safe space for LGBTQ&#43; undergrads, grads, and faculty…",
    "description": "We are an student organization that strives to create a safe space for LGBTQ&#43; undergrads, grads, and faculty within both the Astronomy and Physics departments. Please email us or check out Discord/Slack if you're interested in joining!",
+   "logo": null
+  },
+  {
+   "name": "She’s In Sync",
+   "website": "https://huskylink.washington.edu/SIS/",
+   "category": "Academic",
+   "about": "She’s In Sync aspires to create resources for members to contribute to youth-led advocacy for menstrual cycle awareness.",
+   "description": "She’s In Sync aspires to create resources for members to contribute to youth-led advocacy for menstrual cycle awareness. We also aim to empower students with knowledge regarding the significance that their lifestyle holds in their reproductive, hormonal, and metabolic health.",
    "logo": null
   },
   {
@@ -8930,6 +9018,14 @@
    "logo": null
   },
   {
+   "name": "Undergraduate Criminal Law Society",
+   "website": "https://huskylink.washington.edu/UCLS/",
+   "category": "Academic",
+   "about": "The Undergraduate Criminal Law Society brings together University of Washington students interested in criminal law,…",
+   "description": "The Undergraduate Criminal Law Society brings together University of Washington students interested in criminal law, the justice system, and legal careers. Through case discussions, guest speakers, and practical workshops, we examine criminal procedure, constitutional protections, prosecution, defense, and criminal justice policy. We encourage respectful debate and develop members' legal reasoning, research, writing, and advocacy skills. Students from all majors and backgrounds are welcome, with no prior legal knowledge required.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_601731_UCLS_Logo_HD_4096_5fa221f1-7c6c-4e50-b7f1-898539040c86_11614217.png"
+  },
+  {
    "name": "Undergraduate Linguistics Society at the University of Washington",
    "website": "https://huskylink.washington.edu/ulsuw/",
    "category": "Academic",
@@ -9755,25 +9851,6 @@
   }
  ],
  "events": [
-  {
-   "id": "hl-375438",
-   "title": "Chinese Translation Club Meeting",
-   "type": "Club",
-   "host": "Chinese Translation Club @ UW",
-   "where": "Gowen Hall",
-   "pos": [
-    47.65633,
-    -122.3077
-   ],
-   "date": "2026-12-11",
-   "start": "15:00",
-   "end": "16:00",
-   "url": "https://huskylink.washington.edu/chinesetranslationclub/rsvp?id=375438",
-   "source": "huskylink",
-   "description": "Meet at Fridays at 3pm in the Asian Languages & Literature Department Lounge (M218) of Gowen Hall. All are welcome!",
-   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_625493_quillauchina2542574_1920jpg_97356529-b868-49c1-9194-fb50579f127b_1016184932.jpeg",
-   "rsvps": 0
-  },
   {
    "id": "hl-375502",
    "title": "Weekly Smash Club Tournament",

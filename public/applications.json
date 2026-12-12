@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:42",
+ "updated": "2026-12-12T02:05",
  "applications": [
   {
    "id": "DggMvJOkiFj",
@@ -228,18 +228,6 @@
    "posted": "2026-11-18",
    "logo": "/ig/clubs/uw_sao.jpg",
    "category": "Other"
-  },
-  {
-   "id": "DfoEsDqyaia",
-   "host": "华大课友 (@uwclassmates)",
-   "for": "Scavenger Hunt Officers",
-   "kind": "Officer & board",
-   "deadline": null,
-   "link": "http://uwclassmate.com/",
-   "post": "https://www.instagram.com/p/DfoEsDqyaia/",
-   "posted": "2026-11-11",
-   "logo": "/ig/clubs/uwclassmates.jpg",
-   "category": "Academic"
   },
   {
    "id": "DfppltniBGA",
@@ -478,6 +466,18 @@
    "link": null,
    "post": "https://www.instagram.com/p/DgweNg5SGs8/",
    "posted": "2026-12-09",
+   "logo": "/ig/clubs/cseeduw.jpg",
+   "category": "Business"
+  },
+  {
+   "id": "DgyvQAXyAJH",
+   "host": "cseed (@cseeduw)",
+   "for": "Officer team",
+   "kind": "Officer & board",
+   "deadline": null,
+   "link": "http://cseed.co",
+   "post": "https://www.instagram.com/p/DgyvQAXyAJH/",
+   "posted": "2026-12-10",
    "logo": "/ig/clubs/cseeduw.jpg",
    "category": "Business"
   }
