@@ -448,10 +448,12 @@
   "checked": "2026-12-11"
  },
  "Kappa Alpha Psi Fraternity, Incorporated, Gamma Eta Chapter": {
-  "status": "new",
+  "status": "none",
   "by": [
    "University of Washington National Pan-Hellenic Council (@uwnphc)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-12"
  },
  "Kappa Lambda Chapter of Phi Beta Sigma Fraternity, Inc.": {
   "status": "none",
