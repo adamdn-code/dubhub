@@ -600,10 +600,12 @@
   "checked": "2026-12-11"
  },
  "OISA": {
-  "status": "new",
+  "status": "none",
   "by": [
    "ASUW MESC (@asuwmesc)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-11"
  },
  "Omega Delta Phi Fraternity Inc.": {
   "status": "new",
@@ -633,6 +635,12 @@
   "status": "new",
   "by": [
    "the list of companies' campus programs"
+  ]
+ },
+ "PHS Pasifika club": {
+  "status": "new",
+  "by": [
+   "UW Polynesian Student Alliance (@psa_uw)"
   ]
  },
  "Q Book Club": {

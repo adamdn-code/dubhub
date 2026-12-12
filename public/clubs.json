@@ -118,8 +118,8 @@
    "instagram": "https://www.instagram.com/uw_akdphi/",
    "website": "https://linktr.ee/uwakdphi",
    "category": "Greek Life",
-   "about": "Alpha Kappa Delta Phi sorority chapter at UW.",
-   "description": "UW's Alpha Kappa Delta Phi chapter shares members' stories, from first‑year biology majors to creative hobbies, and celebrates milestones like Member of the Month. The sorority fosters sisterhood, campus involvement, and fun social activities.",
+   "about": "Fraternity at UW Pi Chapter",
+   "description": "Alpha Kappa Delta Phi is a UW fraternity that welcomes members from diverse majors, sharing personal interests and campus life. Members introduce themselves and connect over hobbies and events.",
    "logo": "/ig/clubs/uw_akdphi.jpg",
    "last_event": "2026-12-03",
    "fields": []
@@ -845,10 +845,10 @@
    "name": "Christian Students Association",
    "handle": "christianstudentsuw",
    "instagram": "https://www.instagram.com/christianstudentsuw/",
-   "website": "http://christianstudentsuw.org",
+   "website": "https://linktr.ee/christianstudentsuw",
    "category": "Faith & Spirituality",
-   "about": "Christian student association for worship, Bible study and fellowship.",
-   "description": "The Christian Students Association meets weekly for worship, free food and community. Join to read the Bible, sing, and enjoy game nights with fellow Huskies.",
+   "about": "Christian fellowship group at UW",
+   "description": "The Christian Students Association gathers UW students for worship, Bible study, and fellowship. Weekly meetings include free food, games, and singing in MEB 248.",
    "logo": "/ig/clubs/christianstudentsuw.jpg",
    "last_event": "2026-11-12",
    "fields": []
@@ -1436,8 +1436,8 @@
    "instagram": "https://www.instagram.com/gpssuw/",
    "website": "http://linktr.ee/gpssuw",
    "category": "Service",
-   "about": "Official graduate student government representing UW grad students.",
-   "description": "GPSS is the official graduate student government at UW, representing grad voices and advocating for their rights. They offer leadership roles like Senator, Liaison, and Committee Member for students who want to get involved.",
+   "about": "Graduate student government at UW",
+   "description": "UW GPSS serves as the graduate student government, representing graduate voices and managing budgets and events. It offers leadership roles such as Budget & Office Director to help run operations.",
    "logo": "/ig/clubs/gpssuw.jpg",
    "last_event": "2027-02-24",
    "fields": []
@@ -1637,13 +1637,11 @@
    "instagram": "https://www.instagram.com/huskyculinaryclub/",
    "website": "https://linktr.ee/huskyculinaryclub",
    "category": "Arts",
-   "about": "Culinary club sharing recipes and reducing food waste.",
-   "description": "The Husky Culinary Club teaches students to create tasty dishes while promoting food‑waste reduction. They host collaborative events with the baking club and invite anyone to join for cooking fun.",
+   "about": "Culinary club for UW students",
+   "description": "The Husky Culinary Club brings students together to explore cooking, host demos, and reduce food waste. Activities include market pop‑ups, recipe sharing, and fun themed gatherings.",
    "logo": "/ig/clubs/huskyculinaryclub.jpg",
-   "last_event": "2026-11-20",
-   "fields": [
-    "Arts & Humanities"
-   ]
+   "last_event": "2026-12-12",
+   "fields": []
   },
   {
    "name": "Husky Flying Club",
@@ -2357,8 +2355,8 @@
    "instagram": "https://www.instagram.com/msauw/",
    "website": "https://linktr.ee/msauw",
    "category": "Faith & Spirituality",
-   "about": "Muslim Student Association fostering community, worship, and service.",
-   "description": "MSA UW brings Muslim students together through worship, community service, and social groups. Join their Discord, volunteer corps, and various activity circles like Jiu‑Jitsu and Pilates.",
+   "about": "Muslim Student Association at UW",
+   "description": "The Muslim Student Association at UW creates a supportive community for Muslim students through prayers, educational posts, and volunteer opportunities. It encourages involvement via leadership roles and shares Islamic knowledge.",
    "logo": "/ig/clubs/msauw.jpg",
    "discord": "https://discord.gg/wb56SYhaF6",
    "discord_server": "MSA UW Seattle",
@@ -2452,8 +2450,8 @@
    "instagram": "https://www.instagram.com/uwknights/",
    "website": "https://forms.gle/RNYziT7ZHn9mXSieA",
    "category": "Greek Life",
-   "about": "Brotherhood emphasizing unity, leadership, integrity, and community service.",
-   "description": "Omega Delta Phi’s Lambda Chapter at UW fosters a brotherhood built on unity, honesty, integrity, and leadership. The fraternity emphasizes service to the community and hosts social events like tailgate gatherings for game days.",
+   "about": "Fraternity emphasizing service and brotherhood",
+   "description": "Omega Delta Phi is a UW fraternity emphasizing unity, honesty, and service, honoring a long‑standing legacy. The chapter hosts alumni tailgates and community‑focused activities.",
    "logo": "/ig/clubs/uwknights.jpg",
    "last_event": "2027-04-18",
    "fields": []

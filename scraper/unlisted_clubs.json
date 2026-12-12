@@ -1132,6 +1132,12 @@
   "why": "doesn't say UW",
   "checked": "2026-11-22"
  },
+ "beerbinding": {
+  "status": "new",
+  "found": [
+   "post by @huskywintersports"
+  ]
+ },
  "bellevuevalkyries": {
   "status": "new",
   "found": [
@@ -2533,6 +2539,12 @@
    "post by @iyouth_uw"
   ]
  },
+ "frambrews": {
+  "status": "new",
+  "found": [
+   "post by @huskywintersports"
+  ]
+ },
  "framer": {
   "status": "new",
   "found": [
@@ -2557,10 +2569,12 @@
   ]
  },
  "fremontbrewing": {
-  "status": "new",
+  "status": "missing",
   "found": [
-   "post by @uwhcdesa"
-  ]
+   "post by @uwhcdesa",
+   "post by @huskywintersports"
+  ],
+  "checked": "2026-12-11"
  },
  "frontline_amphibian": {
   "status": "new",
@@ -5425,6 +5439,12 @@
    "post by @huskysalesclub"
   ]
  },
+ "playitagainsports": {
+  "status": "new",
+  "found": [
+   "post by @huskywintersports"
+  ]
+ },
  "playseattle": {
   "status": "new",
   "found": [
@@ -6044,7 +6064,8 @@
   "found": [
    "post by @uwfslc",
    "bio of @climbuw",
-   "post by @uwunplugged"
+   "post by @uwunplugged",
+   "post by @huskywintersports"
   ],
   "name": "Seattle Bouldering Project",
   "why": "only says Seattle",
@@ -6078,6 +6099,12 @@
   "status": "new",
   "found": [
    "bio of @seattleu.klesis"
+  ]
+ },
+ "seattleudistrictchebahut": {
+  "status": "new",
+  "found": [
+   "post by @huskywintersports"
   ]
  },
  "seattleuesports": {

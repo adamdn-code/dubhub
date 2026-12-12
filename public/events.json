@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:34",
+ "updated": "2026-12-11T18:43",
  "events": [
   {
    "id": "DgnsgXLSU9H-1",
@@ -355,7 +355,7 @@
    "source": "luma",
    "description": "Join Foster Women in Business for our End-of-Year Happy Hour at Bale Breaker & Yonder Cider Taproom in Ballard. It’s a chance to reconnect, enjoy a few drinks, and spend some time together before everyone heads off for winter break. We’ll be covering drinks while our tab lasts!\nAnd if you’re heading to Foster Game Day that evening, stop by for a drink beforehand. You can enjoy both events without missing out!\nWant to add something creative to your evening?\n\nWe’re also offering an optional wreath-making workshop with Petal Baby Floral. You’ll get to create your own holiday wreath with all the materials and guidance provided. There are just 10 spots available, and WiB members will receive priority.\nHappy Hour\nWiB Members: FREE | Non-Members: $15\nOptional Wreath-Making Workshop\nWiB Members: $10 | Non-Members: $15\nAll materials provided and no crafting skills required. Sign up here: https://tinyurl.com/WiB-wreaths\nLet's toast to everything we accomplished this year! 🥂",
    "image": "https://images.lumacdn.com/uploads/89/415d54a0-fb3f-443d-9728-6cd58b3642f0.jpg",
-   "rsvps": 16
+   "rsvps": 15
   },
   {
    "id": "DglvPfGBI8J-0",
@@ -634,6 +634,33 @@
    "comments": null,
    "post_counts": {
     "DggaD_Hsm4o": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dgx1ztQtW-7-0",
+   "title": "Cooking Demo",
+   "type": "Food",
+   "host": "HCCUW (@huskyculinaryclub)",
+   "where": "U-District Farmers Market",
+   "pos": [
+    47.66587,
+    -122.31307
+   ],
+   "date": "2026-12-12",
+   "start": "10:00",
+   "end": "13:00",
+   "url": "https://www.instagram.com/p/Dgx1ztQtW-7/",
+   "source": "instagram",
+   "description": "Join us at the U-District Farmers Market @seattlefarmersmkts this coming Saturday, December 12 for a delicious cooking demo and free samples! We will be making nice hot butternut squash soup for this weeks demo.",
+   "image": "/ig/posts/Dgx1ztQtW-7.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgx1ztQtW-7": [
      null,
      null
     ]
