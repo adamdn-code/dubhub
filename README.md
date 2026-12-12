@@ -10,7 +10,7 @@ No club has to post anything to DubHub. Scrapers collect events from HuskyLink, 
 
 - **Now:** what's on now, soon, later today and this week, shown as the clubs' own flyers.
 - **Map:** campus map with event pins, filters and a "Next up" list.
-- **Clubs:** about 250 student orgs with their Instagram, category and upcoming events, plus an **Applications** view of open club applications and their deadlines.
+- **Clubs:** hundreds of student orgs with their Instagram, category and upcoming events, plus an **Applications** view of open club applications and their deadlines.
 - **My Events:** events you marked going and events from clubs you joined.
 - **Accounts:** sign in with a UW Google account to save events, add friends and fill in a profile.
 - **About:** the team, and a Careers page for joining DubHub.
@@ -38,7 +38,7 @@ npm run lint
 
 The site works locally with just the JSON in `public/`. Sign-in and the `api/` functions also need these environment variables, set in Vercel:
 
-- `VITE_GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_ID`
+- `VITE_GOOGLE_CLIENT_ID`
 - `SESSION_SECRET`
 - `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` (or `KV_REST_API_URL` and `KV_REST_API_TOKEN`)
 - `MODERATOR_EMAILS`
@@ -65,7 +65,7 @@ The logs are in `scraper/state/logs/`, one file per run.
 | `flyer_scraper.py`, `flyer_text.py` | Text on event flyers |
 | `discord_events.py`, `find_discord_servers.py` | Discord server events |
 | `luma_events.py` | UW clubs' Luma calendars |
-| `find_unlisted_clubs.py` | UW clubs that aren't on HuskyLink (`--add` adds names, `--following` imports an Instagram following list) |
+| `find_unlisted_clubs.py` | UW clubs that aren't on HuskyLink (`--add handle1,handle2` adds Instagram accounts by hand, `--following` imports an Instagram following list) |
 | `events_common.py` | Finds events in posts (AI or keywords), places them on campus and writes `public/events.json` |
 
 ### Setup
@@ -73,7 +73,7 @@ The logs are in `scraper/state/logs/`, one file per run.
 You need Python 3.11+ on Windows.
 
 ```bash
-pip install instaloader requests playwright
+pip install instaloader requests
 pip install winrt-runtime winrt-Windows.Media.Ocr winrt-Windows.Graphics.Imaging winrt-Windows.Storage.Streams winrt-Windows.Foundation winrt-Windows.Foundation.Collections winrt-Windows.Globalization
 ```
 
