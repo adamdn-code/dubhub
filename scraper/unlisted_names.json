@@ -39,6 +39,12 @@
   "handle": "aicheuw",
   "checked": "2026-11-26"
  },
+ "Alpha Kappa Alpha Sorority, Incorporated®": {
+  "status": "new",
+  "by": [
+   "Beta Theta Chapter (@aka_betatheta1933)"
+  ]
+ },
  "Alpha Sigma": {
   "status": "none",
   "by": [
@@ -632,10 +638,12 @@
   "checked": "2026-12-12"
  },
  "Pack Ventures": {
-  "status": "new",
+  "status": "none",
   "by": [
    "an event on Luma, on the UW campus"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-12"
  },
  "Panhellenic Community": {
   "status": "new",

@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-12T13:32",
+ "updated": "2026-12-12T20:08",
  "events": [
+  {
+   "id": "Dg168zBuXBU-0",
+   "title": "Teddy Bear Toss vs WSU",
+   "type": "Game night",
+   "host": "Washington Ice Hockey (@uw_icehockey)",
+   "where": "Kraken Community Iceplex",
+   "pos": [
+    47.70626,
+    -122.32523
+   ],
+   "date": "2026-12-12",
+   "start": "08:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/Dg168zBuXBU/",
+   "source": "instagram",
+   "description": "It’s TEDDY BEAR TOSS game day! \n\n⏰: 8:00\n📍: Kraken Community Iceplex (Northgate Station)\n🆚: WSU\n🎟️: linked below or in bio\n📺: YouTube",
+   "image": "/ig/posts/Dg168zBuXBU.jpg",
+   "likes": 46,
+   "comments": 1,
+   "post_counts": {
+    "DfpmOYdRG1A": [
+     46,
+     1
+    ],
+    "Dg168zBuXBU": [
+     null,
+     null
+    ]
+   },
+   "posts": 2,
+   "aliases": [
+    "DfpmOYdRG1A-2"
+   ]
+  },
   {
    "id": "Dgx1ztQtW-7-0",
    "title": "Cooking Demo",
@@ -178,9 +212,13 @@
     "DgwCEf2mmkL": [
      null,
      null
+    ],
+    "Dg3bNV0GCeY": [
+     null,
+     null
     ]
    },
-   "posts": 1
+   "posts": 2
   },
   {
    "id": "DgyLWtcGnly-0",
@@ -202,30 +240,6 @@
     "DgyLWtcGnly": [
      null,
      null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DfpmOYdRG1A-2",
-   "title": "Teddy Bear Toss vs. WSU",
-   "type": "Club",
-   "host": "Washington Ice Hockey (@uw_icehockey)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-12",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DfpmOYdRG1A/",
-   "source": "instagram",
-   "description": "Dawgpack, Pep needs you to bring the passion this weekend and for the rest of 2026. \n\nNov. 13-14 vs. MSU Denver (Kid’s Night Saturday)\nDec. 4-5 vs. WWU (Greek/Student Night Saturday)\nDec. 12/13 vs WSU (Teddy Bear Toss Saturday)\n\n#godawgs",
-   "image": "/ig/posts/DfpmOYdRG1A.jpg",
-   "likes": 46,
-   "comments": 1,
-   "post_counts": {
-    "DfpmOYdRG1A": [
-     46,
-     1
     ]
    },
    "posts": 1
@@ -300,7 +314,10 @@
      null
     ]
    },
-   "posts": 1
+   "posts": 1,
+   "aliases": [
+    "DfpmOYdRG1A-2"
+   ]
   },
   {
    "id": "Dg25bAIGM6d-2",
