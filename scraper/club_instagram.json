@@ -1835,9 +1835,9 @@
   "checked": "2026-10-24"
  },
  "Evergreen Botanicals": {
-  "handle": null,
-  "from": null,
-  "checked": "2026-10-24"
+  "handle": "uwevergreenbotanicals",
+  "from": "mentioned",
+  "checked": "2026-12-14"
  },
  "Exploring Dermatology": {
   "handle": null,
@@ -4865,9 +4865,9 @@
   "checked": "2026-10-24"
  },
  "Sprout Up at UW": {
-  "handle": null,
-  "from": null,
-  "checked": "2026-12-07"
+  "handle": "sproutup_uw",
+  "from": "mentioned",
+  "checked": "2026-12-14"
  },
  "Stage Notes": {
   "handle": "uwstagenotes",
@@ -5060,9 +5060,9 @@
   "checked": "2026-10-24"
  },
  "Students for Global Health": {
-  "handle": null,
-  "from": null,
-  "checked": "2026-10-24"
+  "handle": "uw_sgh",
+  "from": "mentioned",
+  "checked": "2026-12-14"
  },
  "Students for Labor and Employment Justice": {
   "handle": null,

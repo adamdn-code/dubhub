@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-12T20:07",
+ "updated": "2026-12-14T02:40",
  "applications": [
-  {
-   "id": "DggMvJOkiFj",
-   "host": "UW Stage Notes (@uwstagenotes)",
-   "for": "Rent production team",
-   "kind": "Team & staff",
-   "deadline": "2026-12-12",
-   "link": "https://docs.google.com/forms/d/e/1FAIpQLSclG8QvkMxJ6s2xlKxYjd3Fp-wQCt6Py8aKr8Mag7KoF_BIHQ/viewform",
-   "post": "https://www.instagram.com/p/DggMvJOkiFj/",
-   "posted": "2026-12-03",
-   "logo": "/ig/clubs/uwstagenotes.jpg",
-   "category": "Arts"
-  },
-  {
-   "id": "DgoZsNKxQzI",
-   "host": "FASA sa UW (@fasasauw)",
-   "for": "Knowledge Kapamilya cohort",
-   "kind": "Programs",
-   "deadline": "2026-12-12",
-   "link": "https://linktr.ee/fasasauw",
-   "post": "https://www.instagram.com/p/DgoZsNKxQzI/",
-   "posted": "2026-12-06",
-   "logo": "/ig/clubs/fasasauw.jpg",
-   "category": "Cultural"
-  },
   {
    "id": "DgdbhSmh2GM",
    "host": "The Purple Group (@uwpurplegroup)",
@@ -228,42 +204,6 @@
    "posted": "2026-11-18",
    "logo": "/ig/clubs/uw_sao.jpg",
    "category": "Other"
-  },
-  {
-   "id": "DfppltniBGA",
-   "host": "GREY MATTERS JOURNAL (@greymattersjournal)",
-   "for": "NeuroNet mentor",
-   "kind": "Programs",
-   "deadline": null,
-   "link": "https://linktr.ee/GreyMattersJournal",
-   "post": "https://www.instagram.com/p/DfppltniBGA/",
-   "posted": "2026-11-12",
-   "logo": "/ig/clubs/greymattersjournal.jpg",
-   "category": "Academic"
-  },
-  {
-   "id": "DfpqHDkoJp9",
-   "host": "MAPS @ Univ. of Washington (@mapsuw)",
-   "for": "Winter shadowing cohort",
-   "kind": "Programs",
-   "deadline": null,
-   "link": null,
-   "post": "https://www.instagram.com/p/DfpqHDkoJp9/",
-   "posted": "2026-11-12",
-   "logo": "/ig/clubs/mapsuw.jpg",
-   "category": "Academic"
-  },
-  {
-   "id": "DfqHD9HD8d-",
-   "host": "AAIV UW | Asian American InterVarsity (@aaivuw)",
-   "for": "AAIV Teams",
-   "kind": "Team & staff",
-   "deadline": null,
-   "link": "https://linktr.ee/aaivuw",
-   "post": "https://www.instagram.com/p/DfqHD9HD8d-/",
-   "posted": "2026-11-12",
-   "logo": "/ig/clubs/aaivuw.jpg",
-   "category": "Faith & Spirituality"
   },
   {
    "id": "Df3CaccErHH",
@@ -478,6 +418,18 @@
    "link": "http://cseed.co",
    "post": "https://www.instagram.com/p/DgyvQAXyAJH/",
    "posted": "2026-12-10",
+   "logo": "/ig/clubs/cseeduw.jpg",
+   "category": "Business"
+  },
+  {
+   "id": "Dg6Q-Q1uPxQ",
+   "host": "cseed (@cseeduw)",
+   "for": "Officer positions",
+   "kind": "Officer & board",
+   "deadline": null,
+   "link": "http://cseed.co",
+   "post": "https://www.instagram.com/p/Dg6Q-Q1uPxQ/",
+   "posted": "2026-12-13",
    "logo": "/ig/clubs/cseeduw.jpg",
    "category": "Business"
   }

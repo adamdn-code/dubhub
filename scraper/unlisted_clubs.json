@@ -1618,6 +1618,12 @@
    "bio of @uwdelts"
   ]
  },
+ "chemistryofcosmetics": {
+  "status": "new",
+  "found": [
+   "https://sustainability.uw.edu/action/students/groups"
+  ]
+ },
  "cheyennemingo_photography": {
   "status": "new",
   "found": [
@@ -2192,7 +2198,8 @@
  "ecobuilduw": {
   "status": "huskylink",
   "found": [
-   "post by @uw_seed"
+   "post by @uw_seed",
+   "https://sustainability.uw.edu/action/students/groups"
   ],
   "name": "Eco-Build at University of Washington",
   "why": "EcoBuild at the University of Washington",
@@ -6184,6 +6191,17 @@
   "checked": "2026-11-15",
   "why": "Official school/department, not a student-run club"
  },
+ "sei_uw": {
+  "status": "club",
+  "found": [
+   "https://sustainability.uw.edu/action/students/groups"
+  ],
+  "name": "SEI UW",
+  "bio": "☀️Fighting for sustainable education at UW                             ⛰️Check out our brand new website!          https://megp270.wixsite.com/my-site",
+  "latest": "2026-12-01",
+  "checked": "2026-12-14",
+  "why": "student‑run Sustainable Education Initiative RSO"
+ },
  "sernursery": {
   "status": "club",
   "found": [
@@ -6476,6 +6494,17 @@
   "found": [
    "post by @mariachi.uw"
   ]
+ },
+ "sproutup_uw": {
+  "status": "huskylink",
+  "found": [
+   "https://sustainability.uw.edu/action/students/groups"
+  ],
+  "name": "Sprout Up Washington",
+  "bio": "🌱 Providing free environmental education led by volunteers in Washington \n🌎 A chapter of @sprout_up \n☀️ Powered by @environmentalvolunteers",
+  "latest": "2026-11-30",
+  "checked": "2026-12-14",
+  "why": "Sprout Up at UW"
  },
  "sree.pratti": {
   "status": "new",
@@ -7308,6 +7337,17 @@
   "checked": "2026-11-14",
   "why": "Student community with board and events"
  },
+ "uw_aacc": {
+  "status": "club",
+  "found": [
+   "https://sustainability.uw.edu/action/students/groups"
+  ],
+  "name": "UW Animal Action & Conservation Collective",
+  "bio": "UW–student led wildlife support organization \nRescue  • Educate • Protect",
+  "latest": "2026-10-04",
+  "checked": "2026-12-14",
+  "why": "student‑led wildlife organization listed as UW group"
+ },
  "uw_alphadelts": {
   "found": [
    "https://uwifc.squarespace.com/alpha-delta-phi"
@@ -7496,6 +7536,15 @@
   "checked": "2026-11-13",
   "why": "student sustainability group"
  },
+ "uw_sgh": {
+  "status": "huskylink",
+  "found": [
+   "https://sustainability.uw.edu/action/students/groups"
+  ],
+  "name": "Students for Global Health @ UW",
+  "why": "Students for Global Health",
+  "checked": "2026-12-14"
+ },
  "uw_tc_26": {
   "status": "not",
   "found": [
@@ -7673,6 +7722,17 @@
   "name": "Black in Computer Science and Engineering @ UW",
   "why": "latest post none",
   "checked": "2026-11-14"
+ },
+ "uwbeeclub": {
+  "status": "club",
+  "found": [
+   "https://sustainability.uw.edu/action/students/groups"
+  ],
+  "name": "UW Bee Club 🐝✨",
+  "bio": "The bees are back in session!🐝✨",
+  "latest": "2026-12-01",
+  "checked": "2026-12-14",
+  "why": "explicit UW Bee Club with campus events"
  },
  "uwbestbuddies": {
   "status": "huskylink",
@@ -7897,6 +7957,15 @@
   "found": [
    "post by @hcdeuw"
   ]
+ },
+ "uwevergreenbotanicals": {
+  "status": "huskylink",
+  "found": [
+   "https://sustainability.uw.edu/action/students/groups"
+  ],
+  "name": "UW Evergreen Botanicals",
+  "why": "Evergreen Botanicals",
+  "checked": "2026-12-14"
  },
  "uwfarm": {
   "status": "club",
@@ -8197,7 +8266,8 @@
  "uws.ashrae": {
   "status": "huskylink",
   "found": [
-   "post by @me_at_uw"
+   "post by @me_at_uw",
+   "https://sustainability.uw.edu/action/students/groups"
   ],
   "name": "UW ASHRAE Student Chapter",
   "why": "ASHRAE Chapter at University of Washington",

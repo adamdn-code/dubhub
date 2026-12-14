@@ -40,10 +40,12 @@
   "checked": "2026-11-26"
  },
  "Alpha Kappa Alpha Sorority, Incorporated®": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Beta Theta Chapter (@aka_betatheta1933)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-14"
  },
  "Alpha Sigma": {
   "status": "none",

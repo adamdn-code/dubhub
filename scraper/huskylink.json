@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:41",
+ "updated": "2026-12-14T02:09",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -9897,6 +9897,22 @@
    "source": "huskylink",
    "description": "In this meeting, we'll have an icebreaker, a short freewrite, and a feedback session. In a feedback session, we read and discuss someone's creative piece (any genre, any skill level, at most 2k words; it can be an excerpt of a longer work). We only have time to read 1-3 works per meeting, so don't worry if you don't want to share anything.\nNo registration required. All you need is yourself & a device that can access Google Docs. You may also need your Husky card to get into the building. Feel free to drop in, say hi, and absorb some inspiration! :)\nQuestions? Email cwuw@uw.edu, or message @writersinprogressuw on Instagram.",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_603279_1_fe0fd9bc-5b60-4223-94e6-d3a8984bb647_129161156.png",
+   "rsvps": 0
+  },
+  {
+   "id": "hl-375592",
+   "title": "Journal Club Meeting!",
+   "type": "Club",
+   "host": "The Biomedical Bulletin",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-12",
+   "start": "17:00",
+   "end": "18:30",
+   "url": "https://huskylink.washington.edu/thebulletin/rsvp?id=375592",
+   "source": "huskylink",
+   "description": "Come join us to discuss our paper for the week!",
+   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_622074_Copy_of_1_14_26_JC1_Winter_2026_Slidesjpg_8f09033a-9ddb-40f9-bff1-72cb9a9ad7fe_1211203750.jpeg",
    "rsvps": 0
   }
  ]
