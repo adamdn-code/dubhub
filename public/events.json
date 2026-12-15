@@ -1,132 +1,6 @@
 {
- "updated": "2026-12-14T21:08",
+ "updated": "2026-12-15T00:04",
  "events": [
-  {
-   "id": "Df8ER0eRN9F-0",
-   "title": "Food Pantry Open Hours",
-   "type": "Food",
-   "host": "UW Food Pantry (@uwfoodpantry)",
-   "where": "UW Food Pantry",
-   "pos": null,
-   "date": "2026-12-14",
-   "start": "09:30",
-   "end": "16:30",
-   "url": "https://www.instagram.com/p/Df8ER0eRN9F/",
-   "source": "instagram",
-   "description": "Good Luck on Finals Next week Huskies! These are our open hours for the last week of the Quarter. Note we are CLOSED Friday, and Grab & Go Only will be Thursday. If you want to In Pantry Shop, make sure to come in during Monday-Wednesday! \n\n#UofWA #UWFoodPantry #Finals #Fuelforfinals",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Df8ER0eRN9F": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dgs3PNoEuRu-2",
-   "title": "IUGA Finals Week Convenience Store",
-   "type": "Food",
-   "host": "IUGA @ UW (@iuga.info)",
-   "where": "MGH 1st Floor",
-   "pos": [
-    47.65485,
-    -122.30779
-   ],
-   "date": "2026-12-14",
-   "start": "12:00",
-   "end": "16:00",
-   "url": "https://www.instagram.com/p/Dgs3PNoEuRu/",
-   "source": "instagram",
-   "description": "IUGA’s Finals Week Convenience Store is here to keep you fueled (and de-stressed). \n\nGrab Celsius, Shin & Indomie ramen, chips, Rice Krispy treats, tea, eye masks, squishies, and pop-its, all $2 or less!\n\n📍 MGH 1st Floor 🗓️ Thurs 12/10, Fri 12/11 & Mon 12/14 ⏰ 12–4PM\n\nAll purchases support IUGA. Come say hi and treat yourself, you’ve earned it 💜\n\n#IUGA #UW #UWiSchool #FinalsWeek #Fundraiser",
-   "image": "/ig/posts/Dgs3PNoEuRu.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dgs3PNoEuRu": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgvWgJ-pmKS-0",
-   "title": "Food Bank Volunteering",
-   "type": "Club",
-   "host": "American Marketing Association (@uw_ama)",
-   "where": "UDistrict Food Bank",
-   "pos": null,
-   "date": "2026-12-14",
-   "start": "13:00",
-   "end": "16:00",
-   "url": "https://www.instagram.com/p/DgvWgJ-pmKS/",
-   "source": "instagram",
-   "description": "Make a difference this holiday season! 🤝🥫\n\nJoin AMA on Monday from 1–4 PM as we volunteer at the UDistrict Food Bank and support those experiencing food insecurity in our local community. This is a great opportunity to take a break from studying, connect with fellow AMA members, and spend an afternoon giving back. We’d love to see you there and make sure to sign up via the link in our bio! 🧡",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgvWgJ-pmKS": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgqI6OfPy0f-0",
-   "title": "Chipotle Fundraiser",
-   "type": "Food",
-   "host": "Fitness Tech @ University of Washington (@fitnesstech_uw)",
-   "where": "Chipotle, 4229 University Way NE",
-   "pos": [
-    47.65924,
-    -122.31334
-   ],
-   "date": "2026-12-14",
-   "start": "16:00",
-   "end": "20:00",
-   "url": "https://www.instagram.com/p/DgqI6OfPy0f/",
-   "source": "instagram",
-   "description": "CHIPOTLE FUNDRAISER: December 14th from 4-8 PM\nShow this flyer or use the code 78Q4B9B for online pickups to help support Fitness Tech!",
-   "image": "/ig/posts/DgqI6OfPy0f.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgqI6OfPy0f": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgqQwprh2dy-1",
-   "title": "Apple Puck Game",
-   "type": "Game night",
-   "host": "Washington Ice Hockey (@uw_icehockey)",
-   "where": "Home",
-   "pos": null,
-   "date": "2026-12-14",
-   "start": "20:00",
-   "end": null,
-   "url": "https://www.instagram.com/p/DgqQwprh2dy/",
-   "source": "instagram",
-   "description": "It’s Apple Puck GAME WEEK and it’s a special one this year. \n\n@ Home. vs Wazzu. Last game of 2026. \n\nShow up and show out dawg pack.\n\nFriday - 8:30\nSaturday - 8:00 🧸Teddy Bear Toss 🧸",
-   "image": "/ig/posts/DgqQwprh2dy.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgqQwprh2dy": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
   {
    "id": "Dgb5wb-pN-r-0",
    "title": "Scholarship Night Garfield",
@@ -653,6 +527,22 @@
    "posts": 1
   },
   {
+   "id": "hl-375598",
+   "title": "Tryouts",
+   "type": "Hangout",
+   "host": "Men's Basketball Club @ UW",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-08",
+   "start": "15:30",
+   "end": "16:30",
+   "url": "https://huskylink.washington.edu/mensclubbasketball/rsvp?id=375598",
+   "source": "huskylink",
+   "description": "Tryouts for the first ever UW club basketball team!\nDon't worry, everyone will make a team, I just need to see what our skill level looks like so I can place us in the appropriate league\nContact me if you're interested but unable to make it, we will work out alternate arrangements",
+   "image": null,
+   "rsvps": 0
+  },
+  {
    "id": "DgomI18B66e-0",
    "title": "Chi Sigma Alpha Reveal",
    "type": "Club",
@@ -934,6 +824,22 @@
     ]
    },
    "posts": 1
+  },
+  {
+   "id": "hl-375562",
+   "title": "Winter Student Activities Fair",
+   "type": "Club",
+   "host": "Student Activities Office",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-14",
+   "start": "11:00",
+   "end": "13:00",
+   "url": "https://huskylink.washington.edu/SAO/rsvp?id=375562",
+   "source": "huskylink",
+   "description": "Join us for the 2nd Annual Winter Student Activities Fair on January 14th! Come explore and learn about clubs at campus resources at UW!",
+   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_599699_Winter_Student_Activities_Fair_HuskyLink_1_4a2d1a1d-d9cb-436b-b629-9785cb33811a_122123928.png",
+   "rsvps": 0
   },
   {
    "id": "DfNoe-CzN0--1",

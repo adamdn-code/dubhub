@@ -664,10 +664,12 @@
   "checked": "2026-12-14"
  },
  "PHS Pasifika club": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW Polynesian Student Alliance (@psa_uw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-15"
  },
  "Q Book Club": {
   "status": "new",

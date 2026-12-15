@@ -337,10 +337,16 @@
   ]
  },
  "acolvinphotography": {
-  "status": "new",
+  "status": "not",
   "found": [
-   "post by @dubshot_uw"
-  ]
+   "post by @dubshot_uw",
+   "post by @uw_uts"
+  ],
+  "name": "Audrey Colvin Photography",
+  "bio": "Bookings/Questions: Link in bio\n📍Seattle, WA\n@thedailyuw @mesh.uw @mode_uw @dubshot_uw @huskyrecords.uw",
+  "latest": "2026-12-14",
+  "checked": "2026-12-15",
+  "why": "personal photography business, not a UW student club"
  },
  "acts2college": {
   "status": "new",
@@ -4624,10 +4630,13 @@
   ]
  },
  "mimi_mccall_": {
-  "status": "new",
+  "status": "private",
   "found": [
-   "post by @uwcostumeclub"
-  ]
+   "post by @uwcostumeclub",
+   "post by @uw_uts"
+  ],
+  "name": "Amelia (aka Mimi)",
+  "checked": "2026-12-15"
  },
  "mimilwang": {
   "status": "new",

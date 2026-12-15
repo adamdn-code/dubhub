@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:09",
+ "updated": "2026-12-15T00:00",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -9900,6 +9900,22 @@
    "rsvps": 0
   },
   {
+   "id": "hl-375598",
+   "title": "Tryouts",
+   "type": "Hangout",
+   "host": "Men's Basketball Club @ UW",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-08",
+   "start": "15:30",
+   "end": "16:30",
+   "url": "https://huskylink.washington.edu/mensclubbasketball/rsvp?id=375598",
+   "source": "huskylink",
+   "description": "Tryouts for the first ever UW club basketball team!\nDon't worry, everyone will make a team, I just need to see what our skill level looks like so I can place us in the appropriate league\nContact me if you're interested but unable to make it, we will work out alternate arrangements",
+   "image": null,
+   "rsvps": 0
+  },
+  {
    "id": "hl-375592",
    "title": "Journal Club Meeting!",
    "type": "Club",
@@ -9913,6 +9929,22 @@
    "source": "huskylink",
    "description": "Come join us to discuss our paper for the week!",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_622074_Copy_of_1_14_26_JC1_Winter_2026_Slidesjpg_8f09033a-9ddb-40f9-bff1-72cb9a9ad7fe_1211203750.jpeg",
+   "rsvps": 0
+  },
+  {
+   "id": "hl-375562",
+   "title": "Winter Student Activities Fair",
+   "type": "Club",
+   "host": "Student Activities Office",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-14",
+   "start": "11:00",
+   "end": "13:00",
+   "url": "https://huskylink.washington.edu/SAO/rsvp?id=375562",
+   "source": "huskylink",
+   "description": "Join us for the 2nd Annual Winter Student Activities Fair on January 14th! Come explore and learn about clubs at campus resources at UW!",
+   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_599699_Winter_Student_Activities_Fair_HuskyLink_1_4a2d1a1d-d9cb-436b-b629-9785cb33811a_122123928.png",
    "rsvps": 0
   }
  ]

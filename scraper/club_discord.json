@@ -2389,7 +2389,7 @@
  "Google Developer Groups on Campus at UW": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-07"
+  "checked": "2026-12-15"
  },
  "GPSS Elections Committee": {
   "invite": null,
@@ -2552,7 +2552,7 @@
  "Hearts for the Homeless Seattle": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-07"
+  "checked": "2026-12-15"
  },
  "Hearts Of Himmat": {
   "invite": null,
@@ -2706,7 +2706,7 @@
  "Husky Accounting Club": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-07"
+  "checked": "2026-12-15"
  },
  "Husky Archery Club": {
   "invite": "https://discord.gg/t4WHQCKG9e",
@@ -2876,7 +2876,7 @@
  "Husky Padel Club": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-07"
+  "checked": "2026-12-15"
  },
  "Husky Pickleball Club": {
   "invite": null,
@@ -2968,7 +2968,7 @@
  "Husky STEM Buddy": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-07"
+  "checked": "2026-12-15"
  },
  "Husky Surf Club": {
   "invite": null,
@@ -4261,7 +4261,7 @@
  "Oral Medicine Study Club": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-07"
+  "checked": "2026-12-15"
  },
  "Organic Steps": {
   "invite": "https://discord.gg/nNk6pq92Pa",
@@ -5064,6 +5064,11 @@
   "from": null,
   "checked": "2026-12-02"
  },
+ "@sei_uw": {
+  "invite": null,
+  "from": null,
+  "checked": "2026-12-15"
+ },
  "Sekai Beyond 彼世界": {
   "invite": null,
   "from": null,
@@ -5363,7 +5368,7 @@
  "Sprout Up at UW": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-07"
+  "checked": "2026-12-15"
  },
  "Stage Notes": {
   "invite": null,
@@ -5939,7 +5944,7 @@
  "The Pod at UW": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-07"
+  "checked": "2026-12-15"
  },
  "The Purple Group": {
   "invite": null,
@@ -6242,6 +6247,11 @@
   "from": null,
   "checked": "2026-12-08"
  },
+ "@uw_aacc": {
+  "invite": null,
+  "from": null,
+  "checked": "2026-12-15"
+ },
  "@uw_csf": {
   "invite": null,
   "from": null,
@@ -6266,6 +6276,11 @@
   "invite": null,
   "from": null,
   "checked": "2026-12-08"
+ },
+ "@uwbeeclub": {
+  "invite": null,
+  "from": null,
+  "checked": "2026-12-15"
  },
  "@uwccm": {
   "invite": null,
