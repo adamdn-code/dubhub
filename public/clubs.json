@@ -263,9 +263,9 @@
    "handle": "animenationuw",
    "instagram": "https://www.instagram.com/animenationuw/",
    "website": "http://linktr.ee/anuw",
-   "category": "Gaming",
-   "about": "Brings together UW’s anime, manga, and gaming fans.",
-   "description": "Anime Nation UW gathers anime, manga, and gaming enthusiasts for meetings, games, and outings, creating a fun space for fans to connect and share their interests.",
+   "category": "Cultural",
+   "about": "Brings UW anime, manga, and gaming fans together.",
+   "description": "Anime Nation UW unites students who love anime, manga, and gaming. They host regular meet‑ups with games, fan dubs, and fun activities, fostering a lively community on campus.",
    "logo": "/ig/clubs/animenationuw.jpg",
    "discord": "https://discord.gg/JSBdQfM",
    "discord_server": "Anime Nation UW",
@@ -421,6 +421,20 @@
    "fields": [
     "Engineering",
     "Sciences"
+   ]
+  },
+  {
+   "name": "ASUW Arts and Entertainment",
+   "handle": "asuwae",
+   "instagram": "https://www.instagram.com/asuwae/",
+   "website": "http://linktr.ee/asuwartsandentertainment/",
+   "category": "Arts",
+   "about": "Hosts campus entertainment events and DJ opportunities.",
+   "description": "ASUW Arts + Entertainment brings campus entertainment to life with concerts, DJ nights, and speaker events. Members can get involved as DJs, interns, or event planners to shape the UW arts scene.",
+   "logo": "/ig/clubs/asuwae.jpg",
+   "last_event": "2027-02-04",
+   "fields": [
+    "Arts & Humanities"
    ]
   },
   {
@@ -1340,8 +1354,8 @@
    "instagram": "https://www.instagram.com/uwformula/",
    "website": "https://linktr.ee/uwfsae",
    "category": "Engineering",
-   "about": "Student Formula SAE team designing, building, and racing a formula car.",
-   "description": "UWashington Formula Motorsports develops a competition car through subteams like Aerodynamics, Suspension, and Electronics. The team runs crowdfunding campaigns and shares member experiences as they prepare for races in Michigan and Germany.",
+   "about": "Designs, builds, and races a Formula SAE race car.",
+   "description": "UWashington Formula Motorsports designs, builds, and races a Formula SAE car for national competitions. The team includes subteams like Aerodynamics and relies on sponsorship and crowdfunding to support their engineering projects.",
    "logo": "/ig/clubs/uwformula.jpg",
    "last_event": "2026-11-15",
    "fields": [
@@ -1488,9 +1502,9 @@
    "handle": "uwhercampus",
    "instagram": "https://www.instagram.com/uwhercampus/",
    "website": "https://linktr.ee/hercampusuw",
-   "category": "Arts",
-   "about": "Her Campus UW chapter, online magazine for college women.",
-   "description": "Her Campus at UW runs the #1 online magazine for college women, sharing articles and campus life. The chapter meets for casual gatherings, movie nights, and promotes new content via their Instagram.",
+   "category": "Social",
+   "about": "Runs a women‑focused online magazine and campus community events.",
+   "description": "Her Campus UW runs the campus chapter of the #1 online magazine for college women, creating content and hosting relaxed gatherings. The group offers study sessions, movie nights, and a supportive community for members.",
    "logo": "/ig/clubs/uwhercampus.jpg",
    "last_event": "2026-12-07",
    "fields": [
@@ -2472,8 +2486,8 @@
    "instagram": "https://www.instagram.com/ostepsuw/",
    "website": "https://discord.gg/nNk6pq92Pa",
    "category": "Academic",
-   "about": "Provides organic chemistry tutoring and study sessions for UW students.",
-   "description": "Organic Steps UW offers tutoring and workshops focused on organic chemistry topics, helping students master challenging concepts. Sessions are announced via Discord and held in the Bagley chemistry spaces.",
+   "about": "Provides organic chemistry tutoring and study sessions.",
+   "description": "Organic Steps UW offers peer‑led tutoring for organic chemistry, holding regular review sessions in the chemistry study rooms. Students can join their Discord for updates and ask questions anytime.",
    "logo": "/ig/clubs/ostepsuw.jpg",
    "discord": "https://discord.gg/nNk6pq92Pa",
    "discord_server": "Organic Steps",
@@ -3917,10 +3931,10 @@
    "instagram": "https://www.instagram.com/womenshockeyuw/",
    "website": "https://linktr.ee/whockeyuw",
    "category": "Sports",
-   "about": "University women's ice hockey team and community.",
-   "description": "UW Women's Ice Hockey Club fields a competitive team and engages fans with merch and fundraising. Join to support the Huskies on the ice or cheer them at games.",
+   "about": "UW women's ice hockey club competing in ACHA and hosting games.",
+   "description": "The UW Women’s Ice Hockey Club fields a competitive ACHA team and organizes games and community events. Players and fans can support the team through donations, merch, and attending home matches.",
    "logo": "/ig/clubs/womenshockeyuw.jpg",
-   "last_event": "2026-11-21",
+   "last_event": "2027-01-23",
    "fields": []
   },
   {

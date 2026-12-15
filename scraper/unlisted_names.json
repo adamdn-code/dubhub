@@ -672,10 +672,12 @@
   "checked": "2026-12-15"
  },
  "Q Book Club": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW Q Center (@uwqcenter)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-15"
  },
  "Queer Business Alliance": {
   "status": "new",
