@@ -356,8 +356,8 @@
    "instagram": "https://www.instagram.com/uwaacf/",
    "website": "https://www.flowcode.com/page/uwaacf",
    "category": "Faith & Spirituality",
-   "about": "Asian American Christian fellowship offering worship and community gatherings.",
-   "description": "AACF UW gathers Asian American students for worship, fellowship, and service events on campus. Weekly large group meetings and special worship nights foster unity and spiritual growth.",
+   "about": "Asian American Christian Fellowship offers weekly worship and fellowship for UW students.",
+   "description": "Asian American Christian Fellowship gathers students for weekly worship, prayer, and fellowship, fostering a supportive faith community on campus. Highlights include student spotlights and group events.",
    "logo": "/ig/clubs/uwaacf.jpg",
    "last_event": "2027-01-10",
    "fields": []
@@ -1773,10 +1773,10 @@
    "instagram": "https://www.instagram.com/uwhuskytkd/",
    "website": "https://linktr.ee/uwtkd",
    "category": "Sports",
-   "about": "Official Husky Taekwondo team at the University of Washington.",
-   "description": "The Husky Taekwondo Club is UW’s official taekwondo team, competing in regional tournaments and training together. The club also runs fundraisers, like energy‑drink stands, to support equipment upgrades.",
+   "about": "Husky Taekwondo Club offers training, tournaments, and fundraisers for UW students.",
+   "description": "Husky Taekwondo Club trains members in martial arts, competes in tournaments, and runs fundraisers like pizza nights. Join to improve skills, represent UW, and have fun.",
    "logo": "/ig/clubs/uwhuskytkd.jpg",
-   "last_event": "2026-12-02",
+   "last_event": "2026-12-16",
    "fields": []
   },
   {
@@ -1825,8 +1825,8 @@
    "instagram": "https://www.instagram.com/uw_icehockey/",
    "website": "https://www.tickettailor.com/events/washingtonicehockey",
    "category": "Sports",
-   "about": "UW men's ice hockey team, sharing games, tickets, and fan events.",
-   "description": "The Washington Ice Hockey Instagram showcases the Husky men's team, posting game results and upcoming match details. Fans can find links for tickets, jerseys, and special events like the annual Teddy Bear Toss.",
+   "about": "UW men's ice hockey team competing in varsity games and community events.",
+   "description": "Washington Men’s Ice Hockey thrills fans with fast‑paced games and community initiatives like the Teddy Bear Toss. Cheer on the Dawgs and be part of the campus spirit.",
    "logo": "/ig/clubs/uw_icehockey.jpg",
    "last_event": "2026-12-14",
    "fields": []
@@ -2322,9 +2322,9 @@
    "handle": "musicforcharityatuw",
    "instagram": "https://www.instagram.com/musicforcharityatuw/",
    "website": "https://linktr.ee/musicforcharityatuw",
-   "category": "Arts",
-   "about": "Student musicians host concerts to raise awareness and funds for nonprofits.",
-   "description": "Music for Charity brings together UW musicians of all skill levels to perform for a cause. Their free concerts feature fun themes and support nonprofit organizations.",
+   "category": "Service",
+   "about": "Student musicians raising awareness and funds for nonprofits through performances.",
+   "description": "Music for Charity unites musicians of all skill levels to perform concerts that support nonprofit causes. Whether you play in a big band or enjoy a free themed show, everyone’s welcome.",
    "logo": "/ig/clubs/musicforcharityatuw.jpg",
    "discord": "https://discord.gg/DPzkpFhzm2",
    "discord_server": "Music for Charity at UW",
@@ -2393,8 +2393,8 @@
    "instagram": "https://www.instagram.com/uwnstp/",
    "website": "http://linktr.ee/uwfyp",
    "category": "Service",
-   "about": "Supports new and transfer students transitioning to UW",
-   "description": "New Student and Transfer Programs helps first‑year and transfer Huskies adjust to campus life. They host vision‑board workshops, movie nights, and leadership roles like Virtual Orientation Leaders.",
+   "about": "New Student & Transfer Programs help first‑year and transfer students transition at UW.",
+   "description": "New Student & Transfer Programs provide resources, events, and community spaces to help newcomers settle at UW. From vision‑board workshops to cozy movie nights, they support a smooth transition.",
    "logo": "/ig/clubs/uwnstp.jpg",
    "last_event": "2026-12-11",
    "fields": []
@@ -2554,8 +2554,8 @@
    "instagram": "https://www.instagram.com/uwpersiancircle/",
    "website": "https://linktr.ee/uwpersiancircle",
    "category": "Cultural",
-   "about": "A vibrant Persian cultural and social community for UW students.",
-   "description": "UW Persian Circle celebrates Persian heritage with events like Yalda night, potlucks, and fundraisers. Members share poetry, dance, and delicious treats.",
+   "about": "Celebrates Persian culture through events, poetry, dance, and community gatherings.",
+   "description": "The UW Persian Circle brings together students to share Persian traditions, from Yalda celebrations to poetry readings and dance nights. They host fundraisers with treats and collaborate with local Persian organizations. It's a welcoming space for anyone interested in Persian culture.",
    "logo": "/ig/clubs/uwpersiancircle.jpg",
    "last_event": "2026-12-08",
    "fields": []
@@ -3540,13 +3540,11 @@
    "instagram": "https://www.instagram.com/uw_uts/",
    "website": "http://linktr.ee/uwuts/",
    "category": "Arts",
-   "about": "Inclusive undergraduate theatre society producing plays and offering learning opportunities.",
-   "description": "The Undergraduate Theatre Society offers inclusive, student-run productions for all UW undergrads. Their current show, Antigone, runs multiple times a week in Hutch 205 with tickets available online. Get involved on stage or behind the scenes to experience theatre.",
+   "about": "Undergraduate Theatre Society creates inclusive, student‑run productions at UW.",
+   "description": "The Undergraduate Theatre Society offers inclusive, student‑run productions, from classics like Antigone to original works. Get involved on stage or behind the scenes and explore theatre.",
    "logo": "/ig/clubs/uw_uts.jpg",
    "last_event": "2026-12-13",
-   "fields": [
-    "Arts & Humanities"
-   ]
+   "fields": []
   },
   {
    "name": "Undergraduate Women in Business ( UWiB )",
@@ -3648,13 +3646,11 @@
    "instagram": "https://www.instagram.com/uwcounseling/",
    "website": "https://linktr.ee/uwcounseling",
    "category": "Service",
-   "about": "Provides mental health resources and support for UW students.",
-   "description": "UW Counseling Center offers mental‑health services, workshops, and wellness events for Huskies. Visit therapy‑dog sessions, stress‑relief workshops, and get resources to support your well‑being.",
+   "about": "UW Counseling Center provides mental health resources and support for Huskies.",
+   "description": "UW Counseling Center shares mental‑health tips, holiday self‑care ideas, and hosts therapy‑dog visits to support student wellbeing. Reach out for resources and take care of yourself during busy times.",
    "logo": "/ig/clubs/uwcounseling.jpg",
    "last_event": "2026-12-08",
-   "fields": [
-    "Health"
-   ]
+   "fields": []
   },
   {
    "name": "UW GWSS RSO",
@@ -3745,8 +3741,8 @@
    "instagram": "https://www.instagram.com/vsauw/",
    "website": "https://linktr.ee/vsauw",
    "category": "Cultural",
-   "about": "Vietnamese cultural association for UW students fostering community and heritage.",
-   "description": "VSAUW is the official Vietnamese Student Association at UW, creating a space for Vietnamese culture and community. They introduce family leaders, host social events, and celebrate holidays together. It's a great place to meet fellow students and share heritage.",
+   "about": "Vietnamese Student Association fostering community and cultural events at UW.",
+   "description": "VSAUW brings Vietnamese culture to campus with events, family leader programs, and fun activities like the Turkey Bowl. Join the community to celebrate heritage and make new friends.",
    "logo": "/ig/clubs/vsauw.jpg",
    "last_event": "2026-12-01",
    "fields": []

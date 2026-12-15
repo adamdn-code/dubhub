@@ -648,16 +648,20 @@
   "checked": "2026-12-12"
  },
  "Panhellenic Community": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW CHI OMEGA (@uwchiomega)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-14"
  },
  "Perplexity": {
-  "status": "new",
+  "status": "none",
   "by": [
    "the list of companies' campus programs"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-14"
  },
  "PHS Pasifika club": {
   "status": "new",

@@ -1588,6 +1588,12 @@
    "post by @uwtheta"
   ]
  },
+ "charlee.lim": {
+  "status": "new",
+  "found": [
+   "post by @uwalphachi"
+  ]
+ },
  "charlie.grimm730": {
   "status": "new",
   "found": [
@@ -1619,10 +1625,13 @@
   ]
  },
  "chemistryofcosmetics": {
-  "status": "new",
+  "status": "huskylink",
   "found": [
    "https://sustainability.uw.edu/action/students/groups"
-  ]
+  ],
+  "name": "Chemistry of Cosmetics UW",
+  "why": "Chemistry of Cosmetics",
+  "checked": "2026-12-14"
  },
  "cheyennemingo_photography": {
   "status": "new",
@@ -2400,6 +2409,13 @@
   "status": "new",
   "found": [
    "post by @kesem_uw"
+  ]
+ },
+ "environmentalvolunteers": {
+  "status": "new",
+  "found": [
+   "bio of @sproutup_uw",
+   "post by @sproutup_uw"
   ]
  },
  "epsauw": {
@@ -4488,6 +4504,12 @@
    "bio of @uwbrigades"
   ]
  },
+ "megan.barker_": {
+  "status": "new",
+  "found": [
+   "post by @uwalphachi"
+  ]
+ },
  "meitu.app": {
   "status": "not",
   "found": [
@@ -6495,6 +6517,13 @@
    "post by @mariachi.uw"
   ]
  },
+ "sprout_up": {
+  "status": "new",
+  "found": [
+   "bio of @sproutup_uw",
+   "post by @sproutup_uw"
+  ]
+ },
  "sproutup_uw": {
   "status": "huskylink",
   "found": [
@@ -7742,6 +7771,17 @@
   "name": "UW Best Buddies",
   "why": "Best Buddies",
   "checked": "2026-11-23"
+ },
+ "uwbiology": {
+  "status": "not",
+  "found": [
+   "post by @uwevergreenbotanicals"
+  ],
+  "name": "UW Department of Biology",
+  "bio": "University of Washington Department of Biology",
+  "latest": "2026-12-11",
+  "checked": "2026-12-14",
+  "why": "department account, not student-run club"
  },
  "uwbotanicgardens": {
   "status": "not",

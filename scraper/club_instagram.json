@@ -1155,9 +1155,9 @@
   "checked": "2026-10-24"
  },
  "Chemistry of Cosmetics": {
-  "handle": null,
-  "from": null,
-  "checked": "2026-10-24"
+  "handle": "chemistryofcosmetics",
+  "from": "mentioned",
+  "checked": "2026-12-14"
  },
  "Chess Club at UW": {
   "handle": null,

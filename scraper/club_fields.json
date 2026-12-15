@@ -519,7 +519,7 @@
 },
 "asianamericanchristianfellowship": {
 "fields": [],
-"from": "Asian American Christian Fellowship|Asian American Christian fellowship offering worship and community gatherings."
+"from": "Asian American Christian Fellowship|Asian American Christian Fellowship offers weekly worship and fellowship for UW students."
 },
 "asianamericanintervarsitychristianfellowship": {
 "fields": [],
@@ -2745,7 +2745,7 @@
 },
 "huskytaekwondoclub": {
 "fields": [],
-"from": "Husky Taekwondo Club|Official Husky Taekwondo team at the University of Washington."
+"from": "Husky Taekwondo Club|Husky Taekwondo Club offers training, tournaments, and fundraisers for UW students."
 },
 "huskytennisclub": {
 "fields": [],
@@ -2791,7 +2791,7 @@
 },
 "icehockeyclub": {
 "fields": [],
-"from": "Ice Hockey Club at the UW|UW men's ice hockey team, sharing games, tickets, and fan events."
+"from": "Ice Hockey Club at the UW|UW men's ice hockey team competing in varsity games and community events."
 },
 "ieee": {
 "fields": [
@@ -3655,7 +3655,7 @@
 },
 "musicforcharity": {
 "fields": [],
-"from": "Music for Charity at the University of Washington|Student musicians host concerts to raise awareness and funds for nonprofits."
+"from": "Music for Charity at the University of Washington|Student musicians raising awareness and funds for nonprofits through performances."
 },
 "musicinmedicinewwamianchorage": {
 "fields": [
@@ -3829,7 +3829,7 @@
 },
 "newstudentandtransferprograms": {
 "fields": [],
-"from": "New Student and Transfer Programs|Supports new and transfer students transitioning to UW"
+"from": "New Student and Transfer Programs|New Student & Transfer Programs help first‑year and transfer students transition at UW."
 },
 "nikkeistudentunion": {
 "fields": [],
@@ -4047,7 +4047,7 @@
 },
 "persiancircle": {
 "fields": [],
-"from": "Persian Circle|A vibrant Persian cultural and social community for UW students."
+"from": "Persian Circle|Celebrates Persian culture through events, poetry, dance, and community gatherings."
 },
 "personalfinance": {
 "fields": [
@@ -5712,10 +5712,8 @@
 "from": "Undergraduate Physics Mentorship|The purpose of our organization is to create a greater sense of community and belonging in the undergraduate physics…"
 },
 "undergraduatetheatersociety": {
-"fields": [
-"Arts & Humanities"
-],
-"from": "Undergraduate Theater Society|Inclusive undergraduate theatre society producing plays and offering learning opportunities."
+"fields": [],
+"from": "Undergraduate Theater Society|Undergraduate Theatre Society creates inclusive, student‑run productions at UW."
 },
 "undergraduatewomeninbusinessuwib": {
 "fields": [
@@ -5884,7 +5882,7 @@
 },
 "vietnamesestudentassociation": {
 "fields": [],
-"from": "Vietnamese Student Association|Vietnamese cultural association for UW students fostering community and heritage."
+"from": "Vietnamese Student Association|Vietnamese Student Association fostering community and cultural events at UW."
 },
 "virtualbedsideconcerts": {
 "fields": [
@@ -6372,10 +6370,8 @@
 "from": "JSA UW Career|Provides career resources and job‑search support for Japanese‑American students."
 },
 "counselingcenter": {
-"fields": [
-"Health"
-],
-"from": "UW Counseling Center|Provides mental health resources and support for UW students."
+"fields": [],
+"from": "UW Counseling Center|UW Counseling Center provides mental health resources and support for Huskies."
 },
 "msavolunteercorps": {
 "fields": [],
