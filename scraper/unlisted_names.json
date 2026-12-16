@@ -63,6 +63,12 @@
   "handle": null,
   "checked": "2026-11-27"
  },
+ "Asian Mental Health Project": {
+  "status": "new",
+  "by": [
+   "UW Counseling Center (@uwcounseling)"
+  ]
+ },
  "ASUW": {
   "status": "none",
   "by": [
@@ -480,10 +486,12 @@
   "checked": "2026-12-05"
  },
  "KCSARC": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Queer Business Alliance UW (QBA) (@qba.uw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-16"
  },
  "KHB": {
   "status": "none",
