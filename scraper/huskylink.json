@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:00",
+ "updated": "2026-12-16T05:22",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -9852,22 +9852,6 @@
  ],
  "events": [
   {
-   "id": "hl-375502",
-   "title": "Weekly Smash Club Tournament",
-   "type": "Game night",
-   "host": "Smash Club",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-15",
-   "start": "18:00",
-   "end": "22:00",
-   "url": "https://huskylink.washington.edu/smashuw/rsvp?id=375502",
-   "source": "huskylink",
-   "description": "Come play Super Smash Bros. Melee with us every Tuesday!",
-   "image": null,
-   "rsvps": 0
-  },
-  {
    "id": "hl-375253",
    "title": "Commander Night at the Hub!",
    "type": "Game night",
@@ -9900,6 +9884,22 @@
    "rsvps": 0
   },
   {
+   "id": "hl-375503",
+   "title": "Weekly Smash Club Tournament",
+   "type": "Game night",
+   "host": "Smash Club",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-05",
+   "start": "18:00",
+   "end": "22:00",
+   "url": "https://huskylink.washington.edu/smashuw/rsvp?id=375503",
+   "source": "huskylink",
+   "description": "Come play Super Smash Bros. Melee with us every Tuesday!",
+   "image": null,
+   "rsvps": 0
+  },
+  {
    "id": "hl-375598",
    "title": "Tryouts",
    "type": "Hangout",
@@ -9929,7 +9929,7 @@
    "source": "huskylink",
    "description": "Come join us to discuss our paper for the week!",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_622074_Copy_of_1_14_26_JC1_Winter_2026_Slidesjpg_8f09033a-9ddb-40f9-bff1-72cb9a9ad7fe_1211203750.jpeg",
-   "rsvps": 0
+   "rsvps": 1
   },
   {
    "id": "hl-375562",

@@ -366,6 +366,12 @@
    "post by @huskyboxing"
   ]
  },
+ "adagiotcg": {
+  "status": "new",
+  "found": [
+   "post by @wgauw"
+  ]
+ },
  "adalatarte": {
   "status": "new",
   "found": [
@@ -1180,6 +1186,12 @@
    "post by @teaclubuw"
   ]
  },
+ "bgrdq": {
+  "status": "new",
+  "found": [
+   "post by @womenshockeyuw"
+  ]
+ },
  "bhamcommunists": {
   "status": "new",
   "found": [
@@ -1376,6 +1388,12 @@
   "status": "new",
   "found": [
    "post by @uwzeta"
+  ]
+ },
+ "cacheorcard": {
+  "status": "new",
+  "found": [
+   "post by @wgauw"
   ]
  },
  "cailleybiagini": {
@@ -2384,10 +2402,14 @@
   ]
  },
  "emeraldcitycs": {
-  "status": "new",
+  "status": "not",
   "found": [
-   "post by @uwpkmn"
-  ]
+   "post by @uwpkmn",
+   "post by @wgauw"
+  ],
+  "name": "Emerald City Card Show",
+  "why": "doesn't say UW",
+  "checked": "2026-12-15"
  },
  "emmagwelch": {
   "status": "new",
@@ -5596,10 +5618,27 @@
    "post by @uw_step_up"
   ]
  },
+ "qba.uw": {
+  "status": "club",
+  "found": [
+   "named as 'Queer Business Alliance' by Queer Cinema Club at UW (@queercinemaclubuw)"
+  ],
+  "name": "Queer Business Alliance UW (QBA)",
+  "bio": "🌈 By and for queer students at UW Foster\n📩 Contact us at qbauwseattle@gmail.com\n⬇️ Member Interest Form",
+  "latest": "2026-12-02",
+  "checked": "2026-12-15",
+  "why": "clearly a student organization at UW"
+ },
  "qq_tcg": {
   "status": "new",
   "found": [
    "post by @uwpkmn"
+  ]
+ },
+ "queeringconsent": {
+  "status": "new",
+  "found": [
+   "post by @qba.uw"
   ]
  },
  "ra_civicengagement": {
@@ -7057,6 +7096,12 @@
   "status": "new",
   "found": [
    "post by @spsuw"
+  ]
+ },
+ "thingnumbah2": {
+  "status": "new",
+  "found": [
+   "post by @gpssuw"
   ]
  },
  "timber_tucker": {

@@ -118,8 +118,8 @@
    "instagram": "https://www.instagram.com/uw_akdphi/",
    "website": "https://linktr.ee/uwakdphi",
    "category": "Greek Life",
-   "about": "Asian‑interest sorority fostering sisterhood, cultural exchange, and campus involvement.",
-   "description": "Alpha Kappa Delta Phi is an Asian‑interest sorority at UW fostering sisterhood and cultural exchange. Members share personal introductions, interests, and plan social activities together. It's a supportive space for building friendships.",
+   "about": "Alpha Kappa Delta Phi sorority, Pi Chapter at UW.",
+   "description": "Alpha Kappa Delta Phi’s Pi Chapter offers a close‑knit sisterhood for UW women, focusing on friendship and personal growth. Their posts highlight recruitment events, member introductions, and campus involvement. Connect with sisters who share interests in business, concerts, and community.",
    "logo": "/ig/clubs/uw_akdphi.jpg",
    "last_event": "2026-12-03",
    "fields": []
@@ -219,13 +219,13 @@
    "handle": "uwaslclub",
    "instagram": "https://www.instagram.com/uwaslclub/",
    "website": "https://linktr.ee/uwaslclub",
-   "category": "Service",
-   "about": "Club practicing American Sign Language and hosting inclusive social events.",
-   "description": "ASL Club meets weekly to practice sign language and builds community through outings like bowling nights. The group shares resources via a Linktree and welcomes participants of all skill levels.",
+   "category": "Cultural",
+   "about": "Club teaching American Sign Language to beginners and experienced learners.",
+   "description": "The ASL Club meets Mondays in HUB 332 to teach American Sign Language to beginners and seasoned learners. It offers a supportive environment with regular curriculum sessions and fun socials like bowling nights.",
    "logo": "/ig/clubs/uwaslclub.jpg",
    "discord": "https://discord.gg/8j3Av2SMQd",
    "discord_server": "UW ASL Club",
-   "last_event": "2026-12-02",
+   "last_event": "2027-01-04",
    "fields": []
   },
   {
@@ -314,8 +314,8 @@
    "instagram": "https://www.instagram.com/uwarmyrotc/",
    "website": "http://linktr.ee/uwarmyrotc",
    "category": "Service",
-   "about": "Army ROTC program developing future military leaders at UW.",
-   "description": "The UW Army ROTC trains cadets for leadership in the Army while building camaraderie among members. They highlight alumni achievements and welcome prospective students to learn more.",
+   "about": "UW Army ROTC develops student leaders for future Army officer roles.",
+   "description": "UW Army ROTC trains students in leadership, physical fitness, and military skills as part of the Kinnear Husky Battalion. Cadets celebrate milestones like branch ceremonies and prepare for commissioning as Army officers.",
    "logo": "/ig/clubs/uwarmyrotc.jpg",
    "last_event": "2026-11-28",
    "fields": []
@@ -443,8 +443,8 @@
    "instagram": "https://www.instagram.com/asuwbeanbasket/",
    "website": "https://asuweb2.wixsite.com/beanbasket",
    "category": "Service",
-   "about": "Student-run bulk grocery store providing affordable, sustainable food on campus.",
-   "description": "The Bean Basket offers bulk groceries at lower prices, helping students stretch their budgets while choosing sustainable options. Located in Odegaard Library, it keeps the campus stocked with essential items for everyday needs.",
+   "about": "Student‑run bulk grocery store providing sustainable, low‑cost food on campus.",
+   "description": "The Bean Basket is a student‑run bulk grocery store on the ground floor of Odegaard Library, offering sustainable, affordable foods. It keeps students stocked during finals and breaks, and updates its hours to match campus needs.",
    "logo": "/ig/clubs/asuwbeanbasket.jpg",
    "last_event": "2026-12-11",
    "fields": []
@@ -770,8 +770,8 @@
    "instagram": "https://www.instagram.com/uwnewman/",
    "website": "http://uwnewman.org",
    "category": "Faith & Spirituality",
-   "about": "Catholic campus ministry offering worship, fellowship, and spiritual events.",
-   "description": "The Catholic Newman Center provides Mass, prayer groups, and community celebrations such as Our Lady of Guadalupe. Students are invited to join worship and fellowship in a welcoming space.",
+   "about": "Catholic campus ministry offering prayer, fellowship, and study space.",
+   "description": "The Catholic Newman Center provides a space for prayer, study, and fellowship on campus. Their Instagram highlights free snacks for finals study sessions, weekly masses, and celebrations of Catholic feasts.",
    "logo": "/ig/clubs/uwnewman.jpg",
    "last_event": "2026-12-10",
    "fields": []
@@ -782,13 +782,11 @@
    "instagram": "https://www.instagram.com/uwcircle/",
    "website": "https://linktr.ee/uwcircle",
    "category": "Cultural",
-   "about": "Campus department promoting cultural engagement and global awareness.",
-   "description": "UW CIRCLE offers cultural programming, study‑break events with therapy dogs, crafts, and holiday activities to help students recharge during finals. It also shares useful campus resources, such as CPT processing updates for international students.",
+   "about": "CIRCLE promotes cultural engagement and global awareness for Huskies.",
+   "description": "CIRCLE connects Huskies to cultural resources, fostering global awareness and engagement on campus. They host holiday activities, provide study‑break tips, and share important travel information. Visit the office for events, gift‑wrapping, and a warm community vibe.",
    "logo": "/ig/clubs/uwcircle.jpg",
-   "last_event": "2026-12-10",
-   "fields": [
-    "Social Sciences"
-   ]
+   "last_event": "2026-12-19",
+   "fields": []
   },
   {
    "name": "Ceramics Club at the University of Washington",
@@ -810,8 +808,8 @@
    "instagram": "https://www.instagram.com/uwchisigs/",
    "website": "https://linktr.ee/uwchisigs",
    "category": "Greek Life",
-   "about": "Chi Sigma Alpha sorority chapter at UW.",
-   "description": "Chi Sigma Alpha’s Alpha Chapter highlights sisterhood events, birthday shout‑outs, and introduces new classes like Alpha Phi Phantasia. Members enjoy sharing personal interests and staying connected through regular updates.",
+   "about": "Chi Sigma Alpha sorority chapter promoting sisterhood, service, and personal growth.",
+   "description": "Chi Sigma Alpha is the Alpha chapter of a national sorority, emphasizing sisterhood, service, and personal growth. The chapter celebrates members’ milestones and introduces new classes to the UW community.",
    "logo": "/ig/clubs/uwchisigs.jpg",
    "last_event": "2027-01-08",
    "fields": []
@@ -1398,7 +1396,7 @@
    "website": "https://www.uw-wga.org",
    "category": "Gaming",
    "about": "Campus hub for esports, trading card games, and pop‑culture events.",
-   "description": "The Gaming Association at UW connects gamers through esports tournaments, TCG meet‑ups, and pop‑culture gatherings. Follow for updates on events, card shows, and community activities.",
+   "description": "The Gaming Association at UW brings together esports enthusiasts and trading‑card gamers for events and tournaments. Recent activities include a large card show with scavenger hunts, free cards, and community building.",
    "logo": "/ig/clubs/wgauw.jpg",
    "last_event": "2027-04-24",
    "fields": []
@@ -1434,8 +1432,8 @@
    "instagram": "https://www.instagram.com/uwbrigades/",
    "website": "https://linktr.ee/uwbrigades",
    "category": "Service",
-   "about": "Student group providing sustainable medical and dental volunteering abroad.",
-   "description": "UW Global Medical & Dental Brigade empowers communities through international health brigades and fundraising events. Members learn about service opportunities, sign up for summer trips, and support global health initiatives.",
+   "about": "Student organization delivering sustainable medical and dental volunteer projects abroad.",
+   "description": "UW Global Medical & Dental Brigade empowers communities through sustainable volunteer trips in medical and dental care. Members recruit new volunteers, share memories of past service, and plan upcoming summer projects.",
    "logo": "/ig/clubs/uwbrigades.jpg",
    "last_event": "2026-12-03",
    "fields": [
@@ -1448,8 +1446,8 @@
    "instagram": "https://www.instagram.com/gpssuw/",
    "website": "http://linktr.ee/gpssuw",
    "category": "Service",
-   "about": "Graduate student government at UW",
-   "description": "UW GPSS serves as the graduate student government, representing graduate voices and managing budgets and events. It offers leadership roles such as Budget & Office Director to help run operations.",
+   "about": "Graduate student government representing UW graduate community.",
+   "description": "GPSS is the official graduate student government, advocating for graduate student interests across campus. They coordinate budgeting, office operations, and host events like the anticipated GPSS gathering. Join to help shape policies and support fellow grad students.",
    "logo": "/ig/clubs/gpssuw.jpg",
    "last_event": "2027-02-24",
    "fields": []
@@ -1621,10 +1619,10 @@
    "instagram": "https://www.instagram.com/hope.uw/",
    "website": "https://hopeuw.org/prison-visits/",
    "category": "Service",
-   "about": "Student group advocating for prison education access and reform.",
-   "description": "HOPE (Huskies for Opportunities in Prison Education) works to expose and challenge the use of coerced prison labor at UW. The group meets weekly to discuss advocacy, host legislative talks, and raise awareness about prison education.",
+   "about": "Student group expanding education access for incarcerated individuals.",
+   "description": "HOPE meets Mondays to discuss and combat the carceral system by expanding education for incarcerated people. Members organize letter‑writing events, host talks on prison labor, and collaborate with local activist groups.",
    "logo": "/ig/clubs/hope.uw.jpg",
-   "last_event": "2026-12-04",
+   "last_event": "2026-12-19",
    "fields": [
     "Social Sciences"
    ]
@@ -1839,8 +1837,8 @@
    "instagram": "https://www.instagram.com/uw_icehockey/",
    "website": "https://www.tickettailor.com/events/washingtonicehockey",
    "category": "Sports",
-   "about": "UW men's ice hockey team competing in varsity games and community events.",
-   "description": "Washington Men’s Ice Hockey thrills fans with fast‑paced games and community initiatives like the Teddy Bear Toss. Cheer on the Dawgs and be part of the campus spirit.",
+   "about": "UW men's ice hockey team sharing games, fan events, and charitable activities.",
+   "description": "Washington Men’s Ice Hockey shares game highlights and community events that rally Husky fans. Their feed celebrates victories, holiday skates, and charitable Teddy Bear Tosses that give back to the local community.",
    "logo": "/ig/clubs/uw_icehockey.jpg",
    "last_event": "2026-12-14",
    "fields": []
@@ -2148,8 +2146,8 @@
    "instagram": "https://www.instagram.com/uwlivewell/",
    "website": "https://linktr.ee/uwlivewell",
    "category": "Service",
-   "about": "Campus health program promoting student well-being through education and resources.",
-   "description": "UW LiveWell supports Husky health with workshops, therapy-dog visits, and resources on topics like vaping and legal rights. All students are invited to relax, learn, and stay healthy.",
+   "about": "LiveWell provides health promotion, education, and wellness resources.",
+   "description": "LiveWell promotes Husky health through education, prevention, and wellness programs. Their posts offer sleep tips, therapy‑dog visits, and rights workshops to support student well‑being. Check out their resources for a healthier campus life.",
    "logo": "/ig/clubs/uwlivewell.jpg",
    "last_event": "2026-11-19",
    "fields": [
@@ -2871,10 +2869,10 @@
    "name": "RAVISHING Rho Lambda Zeta 💙",
    "handle": "rlz1920",
    "instagram": "https://www.instagram.com/rlz1920/",
-   "website": "https://popup.doublegood.com/event/8cfd3f02-c2e2-11f1-8767-83013825737b",
+   "website": "https://marchforbabies.org/team/rholambdazeta",
    "category": "Greek Life",
-   "about": "Rho Lambda Zeta chapter of Zeta Phi Beta sorority.",
-   "description": "Rho Lambda Zeta is the UW chapter of Zeta Phi Beta sorority, focused on service and sisterhood. The chapter runs donation drives, Thanksgiving turkey giveaways, and partners with community groups for outreach.",
+   "about": "Zeta Phi Beta sorority chapter dedicated to service and empowerment.",
+   "description": "Rho Lambda Zeta, the UW chapter of Zeta Phi Beta, focuses on service projects that support mothers, babies, and those in need. Their posts feature donation drives, winter essentials collections, and community outreach like Thanksgiving turkey giveaways.",
    "logo": "/ig/clubs/rlz1920.jpg",
    "last_event": "2026-11-21",
    "fields": []
@@ -3540,8 +3538,8 @@
    "instagram": "https://www.instagram.com/ubc.uw/",
    "website": "https://linktr.ee/uwubc",
    "category": "Business",
-   "about": "Student org fostering leadership, collaboration, and wellness in Foster Business.",
-   "description": "UBC sparks leadership and builds an inclusive community within the Foster School of Business. They host wellness tables with care kits during finals and partner with other student groups for events.",
+   "about": "Student council fostering leadership, collaboration, and wellness in business.",
+   "description": "The Undergraduate Business Council builds leadership and wellness within the Foster School of Business. They share tips for managing finals stress and host care‑kit tables to help students stay balanced during exam week.",
    "logo": "/ig/clubs/ubc.uw.jpg",
    "last_event": "2027-01-05",
    "fields": [
@@ -3660,10 +3658,10 @@
    "instagram": "https://www.instagram.com/uwcounseling/",
    "website": "https://linktr.ee/uwcounseling",
    "category": "Service",
-   "about": "UW Counseling Center provides mental health resources and support for Huskies.",
-   "description": "UW Counseling Center shares mental‑health tips, holiday self‑care ideas, and hosts therapy‑dog visits to support student wellbeing. Reach out for resources and take care of yourself during busy times.",
+   "about": "Provides mental‑health services and support resources for UW students.",
+   "description": "UW Counseling Center offers mental‑health resources and supportive drop‑in sessions for Husky students. Their posts provide coping tips for holidays, finals, and community‑specific concerns, emphasizing self‑care and peer support.",
    "logo": "/ig/clubs/uwcounseling.jpg",
-   "last_event": "2026-12-08",
+   "last_event": "2026-12-16",
    "fields": []
   },
   {
@@ -3755,8 +3753,8 @@
    "instagram": "https://www.instagram.com/vsauw/",
    "website": "https://linktr.ee/vsauw",
    "category": "Cultural",
-   "about": "Vietnamese Student Association fostering community and cultural events at UW.",
-   "description": "VSAUW brings Vietnamese culture to campus with events, family leader programs, and fun activities like the Turkey Bowl. Join the community to celebrate heritage and make new friends.",
+   "about": "Vietnamese student community promoting culture, events, and family connections.",
+   "description": "VSAUW brings Vietnamese students together through cultural events, friendly competitions, and family gatherings. Their Instagram shows highlights from Turkey Bowl games and introductions of new family leaders, fostering a supportive community on campus.",
    "logo": "/ig/clubs/vsauw.jpg",
    "last_event": "2026-12-01",
    "fields": []
