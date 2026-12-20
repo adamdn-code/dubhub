@@ -767,6 +767,9 @@ def main():
     except SlowDown as e:
         print(f"Stopping: {e}.", flush=True)
         limit = 0
+    except ConnectionException as e:  # e.g. the connection dropped while the computer slept
+        print(f"Stopping: couldn't reach Instagram ({str(e)[:100]}).", flush=True)
+        limit = 0
     todo = sorted((h for h, e in saved.items() if h not in known and due(e, today) and worth_checking(h, e)),
                   key=lambda h: priority(h, saved[h]), reverse=True)
     print(f"{len(saved)} accounts noted; {len(todo)} worth a look; checking {max(0, min(limit, len(todo)))} now"
