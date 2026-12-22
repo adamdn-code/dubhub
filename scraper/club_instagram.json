@@ -989,6 +989,11 @@
   "from": "website",
   "checked": "2026-10-24"
  },
+ "Bridge USA - University of Washington Chapter": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-21"
+ },
  "Bridges International at the University of Washington": {
   "handle": null,
   "from": "guess-none",
@@ -1028,6 +1033,11 @@
   "handle": null,
   "from": null,
   "checked": "2026-10-24"
+ },
+ "Bulgarian Club": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-21"
  },
  "Burma slash Myanmar Student Association": {
   "handle": null,
@@ -3234,6 +3244,11 @@
   "from": null,
   "checked": "2026-10-24"
  },
+ "Let’s End Whale Captivity Club": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-21"
+ },
  "Leukemia and Lymphoma Society": {
   "handle": null,
   "from": null,
@@ -3739,6 +3754,11 @@
   "from": null,
   "checked": "2026-10-24"
  },
+ "New Song Campus at University of Washington": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-21"
+ },
  "New Student and Transfer Programs": {
   "handle": "uwnstp",
   "from": "website-checked",
@@ -4039,6 +4059,11 @@
   "from": "website",
   "checked": "2026-10-24"
  },
+ "Phi Sigma Kappa Lambda Deuteron Chapter": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-21"
+ },
  "Phi Sigma Rho": {
   "handle": "uwphisigmarho",
   "from": "website",
@@ -4323,6 +4348,11 @@
   "handle": null,
   "from": null,
   "checked": "2026-10-24"
+ },
+ "Queer Business Alliance": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-21"
  },
  "Queer Cinema History at the University of Washington": {
   "handle": "queercinemaclubuw",
@@ -4693,6 +4723,11 @@
   "handle": "uwsmash",
   "from": "manual",
   "checked": "2026-11-06"
+ },
+ "Snap Lessons": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-21"
  },
  "snowbee snowboarding club": {
   "handle": null,
@@ -5654,6 +5689,11 @@
   "from": null,
   "checked": "2026-10-24"
  },
+ "Urban Planning Club": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-21"
+ },
  "Urology Interest Group": {
   "handle": null,
   "from": "shared",
@@ -5813,6 +5853,11 @@
   "handle": "sundodgers",
   "from": "manual",
   "checked": "2026-11-06"
+ },
+ "Washington Policy Initiative": {
+  "handle": null,
+  "from": null,
+  "checked": "2026-12-21"
  },
  "Washington Public Interest Research Group": {
   "handle": "washpirg_uw",

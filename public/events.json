@@ -1,405 +1,30 @@
 {
- "updated": "2026-12-16T12:39",
+ "updated": "2026-12-22T00:08",
  "events": [
   {
-   "id": "Dg9HRinGuzZ-1",
-   "title": "Holiday Gift Wrapping",
-   "type": "Hangout",
-   "host": "UW CIRCLE (@uwcircle)",
-   "where": "Schmitz Hall 250",
-   "pos": [
-    47.65647,
-    -122.31271
-   ],
-   "date": "2026-12-16",
-   "start": "10:00",
-   "end": "16:00",
-   "url": "https://www.instagram.com/p/Dg9HRinGuzZ/",
-   "source": "instagram",
-   "description": "Holiday Cheer at CIRCLE! ✨🎁\n\nStop by the CIRCLE office from December 15–19, 10 AM–4 PM, for free gift-wrapping materials!\n\nWhile you're here, enjoy some hot cocoa and coffee, and don't forget to snap a photo with our Christmas tree and Santa Chug! ☕️🐾",
-   "image": "/ig/posts/Dg9HRinGuzZ.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dg9HRinGuzZ": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Df8ER0eRN9F-2",
-   "title": "Food Pantry Open Hours",
-   "type": "Food",
-   "host": "UW Food Pantry (@uwfoodpantry)",
-   "where": "UW Food Pantry",
-   "pos": null,
-   "date": "2026-12-16",
-   "start": "11:30",
-   "end": "17:30",
-   "url": "https://www.instagram.com/p/Df8ER0eRN9F/",
-   "source": "instagram",
-   "description": "Good Luck on Finals Next week Huskies! These are our open hours for the last week of the Quarter. Note we are CLOSED Friday, and Grab & Go Only will be Thursday. If you want to In Pantry Shop, make sure to come in during Monday-Wednesday! \n\n#UofWA #UWFoodPantry #Finals #Fuelforfinals",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Df8ER0eRN9F": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgvjAWyNvBW-0",
-   "title": "Finals Break: Recharge for Finals",
-   "type": "Food",
-   "host": "D Center (@uwdcenter)",
-   "where": "HUB 327",
-   "pos": [
-    47.65537,
-    -122.3051
-   ],
-   "date": "2026-12-16",
-   "start": "14:00",
-   "end": "16:00",
-   "url": "https://www.instagram.com/p/DgvjAWyNvBW/",
-   "source": "instagram",
-   "description": "Need a break from finals? Stop by the D Center on Wednesday 12/16 from 2-4pm for free snacks and warm beverages. #uwdcenter \n\nImage description: A flyer for “Finals Break: Recharge for Finals,” presented by the D Center. The flyer has a white background with bold purple lettering and lavender accents. It advertises an event on Wednesday, December 16, from 2–4 p.m. in HUB 327. A hand-drawn illustration in brown shows several hands holding coffee cups and a mug. The bottom of the flyer has a lavender wavy section with text inviting students to take a break from finals at the D Center, where free coffee, tea, hot chocolate, and snacks will be provided. For more information or to request accommodations, email dcenter@uw.edu",
-   "image": "/ig/posts/DgvjAWyNvBW.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgvjAWyNvBW": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dg_v1Ygxnhd-0",
-   "title": "Let's Talk: Asian Student Community",
+   "id": "DhO-DNZBjnS-0",
+   "title": "HCDEsa event",
    "type": "Club",
-   "host": "UW Counseling Center (@uwcounseling)",
-   "where": "Online",
-   "pos": null,
-   "date": "2026-12-16",
-   "start": "15:30",
-   "end": "17:00",
-   "url": "https://www.instagram.com/p/Dg_v1Ygxnhd/",
-   "source": "instagram",
-   "description": "We recognize that the violence has impacted our Asian American and Asian International student community and we want to offer our support 💜\n\nWe will hold a Let’s Talk session where students can drop in to process the grief, sense of loss, anger, fear and other reactions that are coming up 1:1 with a counselor.  \n\nIf you prefer being able to process with peers, the Asian Mental Health Project has several peer wellness groups 🌱\n \nLet’s Talk: supporting Asian student community\n12/16 (Wed) \n3:30-5 PM\nVirtual over Zoom\n\nVisit our website @uwcounseling for more information and support.\n\n#UWCounselingCenter #UWWellbeing #UWStudents #letstalk #asianstudentcommunity",
-   "image": "/ig/posts/Dg_v1Ygxnhd.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dg_v1Ygxnhd": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "lm-evt-oJJuPbPi3SwAyAz",
-   "title": "Pack Winter Market Social",
-   "type": "Hangout",
-   "host": "Venture Capital Club",
-   "where": "University of Washington Club (UW Club)",
-   "pos": [
-    47.65558,
-    -122.30412
-   ],
-   "date": "2026-12-16",
-   "start": "17:00",
-   "end": "20:00",
-   "url": "https://luma.com/azy1u074",
-   "source": "luma",
-   "description": "Join Pack Ventures founders, LPs, and friends of the fund for a festive winter market social at UW! Come by for a relaxed afternoon of winter market activities, good company, live music, tasty food, and drinks.\nBring the whole family and enjoy activities for all ages. \n\nWhether you’re catching up with familiar faces or meeting someone new, there’ll be plenty of time to mingle and soak up the winter market atmosphere.\nWe are happy to partner with the UW Alumni Association on the event venue!\nLocation: University of Washington Club - 4020 E Stevens Way NE, Seattle, WA 98195\nParking: Padelford Garage or Central Garage have self paid parking.",
-   "image": "https://images.lumacdn.com/uploads/qh/a5a99a77-45c9-4cc5-8ce8-548edb42f74c.png",
-   "rsvps": 112
-  },
-  {
-   "id": "Dg8CZl8IOyD-0",
-   "title": "MOD Pizza Fundraiser",
-   "type": "Food",
-   "host": "Husky Taekwondo Club at UW (@uwhuskytkd)",
-   "where": "MOD Pizza U-District",
-   "pos": [
-    47.65845,
-    -122.31253
-   ],
-   "date": "2026-12-16",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/Dg8CZl8IOyD/",
-   "source": "instagram",
-   "description": "MOD PIZZA FUNDRAISER 💰\nIn our journey to raise 8k we will be hosting a fundraiser at MOD pizza! Please invite all your friends and help support our club!\nHow it works? \nMake sure to let MOD employees your there for the fundraiser. Its no extra cost!\nWhen? \nWednesday December 16th!\nHope to see you all there!",
-   "image": "/ig/posts/Dg8CZl8IOyD.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dg8CZl8IOyD": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dg9HRinGuzZ-2",
-   "title": "Holiday Gift Wrapping",
-   "type": "Hangout",
-   "host": "UW CIRCLE (@uwcircle)",
-   "where": "Schmitz Hall 250",
-   "pos": [
-    47.65647,
-    -122.31271
-   ],
-   "date": "2026-12-17",
-   "start": "10:00",
-   "end": "16:00",
-   "url": "https://www.instagram.com/p/Dg9HRinGuzZ/",
-   "source": "instagram",
-   "description": "Holiday Cheer at CIRCLE! ✨🎁\n\nStop by the CIRCLE office from December 15–19, 10 AM–4 PM, for free gift-wrapping materials!\n\nWhile you're here, enjoy some hot cocoa and coffee, and don't forget to snap a photo with our Christmas tree and Santa Chug! ☕️🐾",
-   "image": "/ig/posts/Dg9HRinGuzZ.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dg9HRinGuzZ": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Df8ER0eRN9F-3",
-   "title": "Food Pantry Grab & Go",
-   "type": "Food",
-   "host": "UW Food Pantry (@uwfoodpantry)",
-   "where": "UW Food Pantry",
-   "pos": null,
-   "date": "2026-12-17",
-   "start": "15:00",
-   "end": "17:00",
-   "url": "https://www.instagram.com/p/Df8ER0eRN9F/",
-   "source": "instagram",
-   "description": "Good Luck on Finals Next week Huskies! These are our open hours for the last week of the Quarter. Note we are CLOSED Friday, and Grab & Go Only will be Thursday. If you want to In Pantry Shop, make sure to come in during Monday-Wednesday! \n\n#UofWA #UWFoodPantry #Finals #Fuelforfinals",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Df8ER0eRN9F": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dg9HRinGuzZ-3",
-   "title": "Holiday Gift Wrapping",
-   "type": "Hangout",
-   "host": "UW CIRCLE (@uwcircle)",
-   "where": "Schmitz Hall 250",
-   "pos": [
-    47.65647,
-    -122.31271
-   ],
-   "date": "2026-12-18",
-   "start": "10:00",
-   "end": "16:00",
-   "url": "https://www.instagram.com/p/Dg9HRinGuzZ/",
-   "source": "instagram",
-   "description": "Holiday Cheer at CIRCLE! ✨🎁\n\nStop by the CIRCLE office from December 15–19, 10 AM–4 PM, for free gift-wrapping materials!\n\nWhile you're here, enjoy some hot cocoa and coffee, and don't forget to snap a photo with our Christmas tree and Santa Chug! ☕️🐾",
-   "image": "/ig/posts/Dg9HRinGuzZ.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dg9HRinGuzZ": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DgwPqYFhIGr-0",
-   "title": "Scholarship Night",
-   "type": "Food",
-   "host": "SHPE University of Washington (@shpeuw)",
-   "where": "Heritage University",
-   "pos": null,
-   "date": "2026-12-18",
-   "start": "17:00",
-   "end": "19:00",
-   "url": "https://www.instagram.com/p/DgwPqYFhIGr/",
-   "source": "instagram",
-   "description": "Join AVELA and SHPE for Scholarship Night at Heritage University! Whether you’re exploring college opportunities or looking for financial support, this is a great opportunity to gain valuable resources and connect with people who can help you succeed.\n\nExplore scholarship opportunities, receive college application guidance, enjoy free food, and enter a raffle for a chance to win prizes!\n\n📅 December 18th\n⏰ 5:00–7:00 PM\n📍 Heritage University | 3240 Fort Rd, Toppenish, WA\n\nRegister by scanning the QR code or visiting:\nhttp://tinyurl.com/AVELA-Heritage-26",
-   "image": "/ig/posts/DgwPqYFhIGr.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgwPqYFhIGr": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dg9HRinGuzZ-4",
-   "title": "Holiday Gift Wrapping",
-   "type": "Hangout",
-   "host": "UW CIRCLE (@uwcircle)",
-   "where": "Schmitz Hall 250",
-   "pos": [
-    47.65647,
-    -122.31271
-   ],
-   "date": "2026-12-19",
-   "start": "10:00",
-   "end": "16:00",
-   "url": "https://www.instagram.com/p/Dg9HRinGuzZ/",
-   "source": "instagram",
-   "description": "Holiday Cheer at CIRCLE! ✨🎁\n\nStop by the CIRCLE office from December 15–19, 10 AM–4 PM, for free gift-wrapping materials!\n\nWhile you're here, enjoy some hot cocoa and coffee, and don't forget to snap a photo with our Christmas tree and Santa Chug! ☕️🐾",
-   "image": "/ig/posts/Dg9HRinGuzZ.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dg9HRinGuzZ": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dg3QDmvTjaz-0",
-   "title": "Purple & Gold Intrasquad",
-   "type": "Game night",
-   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
-   "where": "Online",
-   "pos": null,
-   "date": "2026-12-19",
-   "start": "14:00",
-   "end": null,
-   "url": "https://www.instagram.com/p/Dg3QDmvTjaz/",
-   "source": "instagram",
-   "description": "And so season begins…\n\nPurple & Gold Instrasquad\nOne week away\nLivestreaming at 2:00PM PST",
-   "image": "/ig/posts/Dg3QDmvTjaz.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dg3QDmvTjaz": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dg23gCSsHjH-0",
-   "title": "Political & Letter Writing Orientation",
-   "type": "Club",
-   "host": "huskies for opportunities in prison edu. (@hope.uw)",
-   "where": "The Seattle Center Armory",
-   "pos": null,
-   "date": "2026-12-19",
-   "start": "16:00",
-   "end": "17:00",
-   "url": "https://www.instagram.com/p/Dg23gCSsHjH/",
-   "source": "instagram",
-   "description": "Join Seattle DSA’s Trans Rights & Bodily Autonomy Working Group for a holiday social and letter writing event! Come out and enjoy a free holiday concert put on by the Rainbow City Concert Band & Orchestra as we write holiday letters to people incarcerated at the Monroe Correctional Complex. We are collaborating with @hope.uw and letter writing materials will be provided, but feel free to bring your own stickers!\n\nSaturday, December 19th\n4-5pm Political Orientation and Letter Writing Orientation\n5-7pm Letter Writing, Concert & Social\n@ The Seattle Center Armory\n\nCheck the link in our bio and go to our event calendar to rsvp",
-   "image": "/ig/posts/Dg23gCSsHjH.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dg23gCSsHjH": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dg23gCSsHjH-1",
-   "title": "Letter Writing, Concert & Social",
-   "type": "Hangout",
-   "host": "huskies for opportunities in prison edu. (@hope.uw)",
-   "where": "The Seattle Center Armory",
-   "pos": null,
-   "date": "2026-12-19",
-   "start": "17:00",
-   "end": "19:00",
-   "url": "https://www.instagram.com/p/Dg23gCSsHjH/",
-   "source": "instagram",
-   "description": "Join Seattle DSA’s Trans Rights & Bodily Autonomy Working Group for a holiday social and letter writing event! Come out and enjoy a free holiday concert put on by the Rainbow City Concert Band & Orchestra as we write holiday letters to people incarcerated at the Monroe Correctional Complex. We are collaborating with @hope.uw and letter writing materials will be provided, but feel free to bring your own stickers!\n\nSaturday, December 19th\n4-5pm Political Orientation and Letter Writing Orientation\n5-7pm Letter Writing, Concert & Social\n@ The Seattle Center Armory\n\nCheck the link in our bio and go to our event calendar to rsvp",
-   "image": "/ig/posts/Dg23gCSsHjH.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dg23gCSsHjH": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dgdj6SpBblZ-6",
-   "title": "Christmas Ships",
-   "type": "Club",
-   "host": "Washington Yacht Club (@washingtonyachtclub)",
+   "host": "HCDEsa (@uwhcdesa)",
    "where": null,
    "pos": null,
-   "date": "2026-12-20",
-   "start": "16:00",
-   "end": null,
-   "url": "https://www.instagram.com/p/Dgdj6SpBblZ/",
-   "source": "instagram",
-   "description": "Another busy month here at WYC! Join us to finish off the year with a general meeting, work parties, classes, and most excitingly Christmas Ships!",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dgdj6SpBblZ": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DggaD_Hsm4o-1",
-   "title": "Christmas Ships Celebration",
-   "type": "Hangout",
-   "host": "Washington Yacht Club (@washingtonyachtclub)",
-   "where": "Argosy Cruises",
-   "pos": [
-    47.60507,
-    -122.34033
-   ],
-   "date": "2026-12-20",
+   "date": "2026-12-25",
    "start": null,
    "end": null,
-   "url": "https://www.instagram.com/p/DggaD_Hsm4o/",
+   "url": "https://www.instagram.com/p/DhO-DNZBjnS/",
    "source": "instagram",
-   "description": "It’s tiiime! Christmas Ships season is upon us! Join us December 11th and 20th for our annual holiday celebration with Argosy Cruises. Sign ups and more information are available on our website.",
-   "image": "/ig/posts/DggaD_Hsm4o.jpg",
-   "likes": null,
-   "comments": null,
+   "description": "merch design contest is here 👕✨ your ideas, our next merch drop!\n\n📅 due fri, jan 8\n 🎨 up to 2 original designs, your style\n ✏️ include “HCDEsa 26-27” or “HCDE Student Association 2026-2027” (“Human Centered Design and Engineering” alone doesn’t qualify)\n ✅ keep it school appropriate, artist signatures welcome\n 🗳️ you submit → we check criteria + appropriateness → approved designs get posted on our insta for you to vote\n\nthink creatively & submit through the link in bio! questions? mailto: dvenka@uw.edu",
+   "image": "/ig/posts/DhO-DNZBjnS.jpg",
+   "likes": 10,
+   "comments": 0,
    "post_counts": {
-    "DggaD_Hsm4o": [
-     null,
-     null
+    "DhO-DNZBjnS": [
+     10,
+     0
     ]
    },
-   "posts": 1
+   "posts": 1,
+   "generic": true
   },
   {
    "id": "DgGr5LAht1x-0",
@@ -520,6 +145,31 @@
     ]
    },
    "posts": 1
+  },
+  {
+   "id": "DhGlWovMLQ6-0",
+   "title": "SUPER UW event",
+   "type": "Club",
+   "host": "SUPER UW (@super_uw)",
+   "where": null,
+   "pos": null,
+   "date": "2026-12-31",
+   "start": "20:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DhGlWovMLQ6/",
+   "source": "instagram",
+   "description": "via autonomous organizers: ‼️NEW YEAR SAME GENOCIDE‼️\n\nFriends, comrades, and people of Greater Seattle, we raise our voices in resistance to the expansionist, terr.orist zi.onist entity.\n\nThe occupying enemy continues to spread its terror across the Levant. From Ga.za and all over the Palestinian land to Lebanon, it mar.tyrs people of the land, levels towns and homes to the ground, and destroys all that comes in its path.\n\nWe speak up for the people of the land. \nWe speak up for the honorable resistance.\nWe speak up until our land is free.\n \nDate: Thursday, December 31st, 2026 at 8PM\nLocation: Seattle Center\n\nRESIST • LIBERATE • RETURN \n\n🇵🇸 LONG LIVE PALESTINE 🇵🇸\n🇱🇧 LONG LIVE LEBANON 🇱🇧\n💚 LONG LIVE THE RE.SISTANCE 💛",
+   "image": "/ig/posts/DhGlWovMLQ6.jpg",
+   "likes": 289,
+   "comments": 6,
+   "post_counts": {
+    "DhGlWovMLQ6": [
+     289,
+     6
+    ]
+   },
+   "posts": 1,
+   "generic": true
   },
   {
    "id": "DenkLcPFKOB-2",
@@ -674,6 +324,22 @@
     ]
    },
    "posts": 1
+  },
+  {
+   "id": "hl-375605",
+   "title": "T-Mobile HQ Company Visit",
+   "type": "Club",
+   "host": "The Women's Network at UW",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-08",
+   "start": "08:30",
+   "end": "13:00",
+   "url": "https://huskylink.washington.edu/thewomensnetwork/rsvp?id=375605",
+   "source": "huskylink",
+   "description": "Starting the quarter strong! ✨\nJoin The Women’s Network at UW for an exclusive visit to T-Mobile’s Bellevue Headquarters! Members will have the opportunity to explore T-Mobile’s corporate campus, learn about its workplace culture, connect with UW alumnae currently working there, and hear about their experiences and career journeys.\nSpots are limited, so make sure to RSVP by Tuesday, January 5th via the link below!\nFriday, Jan. 8, 2027\n⏰ 8:30 AM – 1:00 PM\nMeet at Ugly Mug Cafe (heading to T-Mobile Headquarters in Bellevue)\nDress Code: Business Casual",
+   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_625995_tmobile_headquarters_tour_post_1300_x_780_px_d7142772-c4eb-439d-9da5-461e93752220_122116528.png",
+   "rsvps": 0
   },
   {
    "id": "hl-375598",

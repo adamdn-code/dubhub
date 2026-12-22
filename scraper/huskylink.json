@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:22",
+ "updated": "2026-12-21T23:37",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -259,7 +259,7 @@
   },
   {
    "name": "Alpha Delta Phi Fraternity",
-   "website": "http://www.alphadelt.org",
+   "website": "https://alphadeltsuw.com/",
    "category": "Greek Life",
    "about": "The objectives of THE ALPHA DELTA PHI are the cultivation of character, learning, and enduring friendships.",
    "description": "The objectives of THE ALPHA DELTA PHI are the cultivation of character, learning, and enduring friendships.",
@@ -1546,6 +1546,14 @@
    "logo": null
   },
   {
+   "name": "Bridge USA - University of Washington Chapter",
+   "website": "https://huskylink.washington.edu/bridgeuofwa/",
+   "category": "Academic",
+   "about": "BridgeUSA serves to decrease political polarization and promote productive disagreement on our campus, by providing a…",
+   "description": "BridgeUSA serves to decrease political polarization and promote productive disagreement on our campus, by providing a safe space for open dialogue and discourse surrounding issues of modern politics and current events. At Bridge, we believe that understanding, empathy, and the willingness to engage with those of differing viewpoints as us, make our democracy healthier and stronger. We welcome individuals from all political ideologies and beliefs to participate in our events, which range from, but are not limited to: open discussions, to formal debates, to casual non-political Chapter team building events.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_634373_565110699_17909861478247743_5981245239245314226_n_1jpg_880bf3cc-d50c-453a-a62e-65ee5d4ee11f_1110234512.jpeg"
+  },
+  {
    "name": "Bridges International at the University of Washington",
    "website": "https://www.bridgesinternational.com/",
    "category": "Faith & Spirituality",
@@ -1608,6 +1616,14 @@
    "about": "This is just a nice community, and you can learn about different religions from people who attend (and a little…",
    "description": "This is just a nice community, and you can learn about different religions from people who attend (and a little Buddhism).",
    "logo": null
+  },
+  {
+   "name": "Bulgarian Club",
+   "website": "https://huskylink.washington.edu/Bulgaria/",
+   "category": "Cultural",
+   "about": "The purpose of the Bulgarian Club at the University of Washington is to foster a welcoming and inclusive community…",
+   "description": "The purpose of the Bulgarian Club at the University of Washington is to foster a welcoming and inclusive community that celebrates and promotes Bulgarian culture, heritage, and traditions. Through cultural events, social gatherings, and educational activities, the club aims to connect Bulgarian students across all UW campuses and the greater Seattle area, while welcoming anyone interested in learning about Bulgarian culture. The organization seeks to strengthen community connections, encourage cultural exchange, and promote greater awareness and appreciation of Bulgarian heritage within the University of Washington community.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_642803_Flag_of_Bulgariasvg_4da7406c-abbd-48cd-a998-1cd3042320c2_117212551.jpeg"
   },
   {
    "name": "Burma slash Myanmar Student Association",
@@ -5082,6 +5098,14 @@
    "logo": null
   },
   {
+   "name": "Let’s End Whale Captivity Club",
+   "website": "https://huskylink.washington.edu/LEWCC/",
+   "category": "Service",
+   "about": "LEWCC brings together UW Seattle students who want to end the captivity of whales for entertainment.",
+   "description": "LEWCC brings together UW Seattle students who want to end the captivity of whales for entertainment. We educate the campus about the welfare of captive whales and about protecting wild populations, including the Southern Resident orcas of the Pacific Northwest. We also support sanctuary and conservation efforts, and we organize peaceful, lawful advocacy.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_632875_LEWCCjpg_4d611464-7550-453f-9fbc-077cfe7e3497_118171931.jpeg"
+  },
+  {
    "name": "Leukemia and Lymphoma Society",
    "website": "https://huskylink.washington.edu/lls/",
    "category": "Academic",
@@ -5679,7 +5703,7 @@
    "category": "Academic",
    "about": "The Muslim Medical Student Association (MMSA) at UWSoM is dedicated to fostering an inclusive environment for Muslim…",
    "description": "The Muslim Medical Student Association (MMSA) at UWSoM is dedicated to fostering an inclusive environment for Muslim medical students to thrive academically, professionally, and spiritually.",
-   "logo": null
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_602185_Screenshot_20261109_at_54348PM_5d728217-6e61-40f8-8a6e-6a23ac65f684_119204425.png"
   },
   {
    "name": "Muslim PreDental Association at UW",
@@ -5887,6 +5911,14 @@
    "category": "Service",
    "about": "A coalition for pragmatic liberals at UW dedicated to advancing a society of abundance anchored in human freedom and…",
    "description": "A coalition for pragmatic liberals at UW dedicated to advancing a society of abundance anchored in human freedom and agency. This is the UW chapter of the broader Center for New Liberalism.",
+   "logo": null
+  },
+  {
+   "name": "New Song Campus at University of Washington",
+   "website": "https://huskylink.washington.edu/NewSongCampus/",
+   "category": "Social",
+   "about": "New Song Campus is a Christian student organization that exists to build a welcoming community where students can…",
+   "description": "New Song Campus is a Christian student organization that exists to build a welcoming community where students can explore faith, grow spiritually, and care for one another. We gather for worship, Bible study, prayer, fellowship, and service, and we seek to love and serve the University of Washington campus and the surrounding community. Our events are open to all students and members of the public, regardless of background or belief.",
    "logo": null
   },
   {
@@ -6370,6 +6402,14 @@
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_614003_Screenshot_20261110_at_94640PM_fc8a141a-8836-431d-8c90-7c6ed709d6b0_111202811.png"
   },
   {
+   "name": "Phi Sigma Kappa Lambda Deuteron Chapter",
+   "website": "https://huskylink.washington.edu/PSK/",
+   "category": "Greek Life",
+   "about": "Phi Sigma Kappa Lambda Deuteron chapter at University of Washington is committed to the shaping of young men, the…",
+   "description": "Phi Sigma Kappa Lambda Deuteron chapter at University of Washington is committed to the shaping of young men, the prosperity of the local community, and facilitating a caring and respectful environment for all individuals.",
+   "logo": null
+  },
+  {
    "name": "Phi Sigma Rho",
    "website": "http://uwphisigmarho.com/",
    "category": "Greek Life",
@@ -6826,6 +6866,14 @@
    "logo": null
   },
   {
+   "name": "Queer Business Alliance",
+   "website": "https://huskylink.washington.edu/QBA/",
+   "category": "Business",
+   "about": "QBA aims to foster an inclusive, supportive, and empowering community for LGBTQ+ students, faculty, staff, and allies…",
+   "description": "QBA aims to foster an inclusive, supportive, and empowering community for LGBTQ+ students, faculty, staff, and allies within the Foster School of Business and the broader UW community. Our mission is to connect members with professional development opportunities, peer networks, and resources while advancing their business and economic interests. QBA promotes visibility of LGBTQ+ professionals in business, facilitates mentorship and career development, and advocates for equitable and inclusive practices in the business world.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_602608_Copy_of_QBA_UW_LogosBrandingjpg_1ce5560f-3387-47d0-b9e1-bb73e7307b5d_113215853.jpeg"
+  },
+  {
    "name": "Queer Cinema History at the University of Washington",
    "website": "https://www.instagram.com/queercinemaclubuw/",
    "category": "Social",
@@ -6938,12 +6986,28 @@
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_604130_Blossom_Together_at_UW_fe8a3e00-b0dc-4e5b-af89-56b2d038a2d8_115201116.png"
   },
   {
+   "name": "Bridge USA - University of Washington Chapter",
+   "website": "https://huskylink.washington.edu/bridgeuofwa/",
+   "category": "Academic",
+   "about": "BridgeUSA serves to decrease political polarization and promote productive disagreement on our campus, by providing a…",
+   "description": "BridgeUSA serves to decrease political polarization and promote productive disagreement on our campus, by providing a safe space for open dialogue and discourse surrounding issues of modern politics and current events. At Bridge, we believe that understanding, empathy, and the willingness to engage with those of differing viewpoints as us, make our democracy healthier and stronger. We welcome individuals from all political ideologies and beliefs to participate in our events, which range from, but are not limited to: open discussions, to formal debates, to casual non-political Chapter team building events.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_634373_565110699_17909861478247743_5981245239245314226_n_1jpg_880bf3cc-d50c-453a-a62e-65ee5d4ee11f_1110234512.jpeg"
+  },
+  {
    "name": "Bubble Blowing Brigade",
    "website": "https://huskylink.washington.edu/BBB/",
    "category": "Social",
    "about": "We meet as a group to blow bubbles and make people happy.",
    "description": "We meet as a group to blow bubbles and make people happy.",
    "logo": null
+  },
+  {
+   "name": "Bulgarian Club",
+   "website": "https://huskylink.washington.edu/Bulgaria/",
+   "category": "Cultural",
+   "about": "The purpose of the Bulgarian Club at the University of Washington is to foster a welcoming and inclusive community…",
+   "description": "The purpose of the Bulgarian Club at the University of Washington is to foster a welcoming and inclusive community that celebrates and promotes Bulgarian culture, heritage, and traditions. Through cultural events, social gatherings, and educational activities, the club aims to connect Bulgarian students across all UW campuses and the greater Seattle area, while welcoming anyone interested in learning about Bulgarian culture. The organization seeks to strengthen community connections, encourage cultural exchange, and promote greater awareness and appreciation of Bulgarian heritage within the University of Washington community.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_642803_Flag_of_Bulgariasvg_4da7406c-abbd-48cd-a998-1cd3042320c2_117212551.jpeg"
   },
   {
    "name": "CarePon",
@@ -7066,11 +7130,27 @@
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_610281_IMG_4326_imresizer_5125aca1-3f1f-4de0-b3ac-f3810222b37b_113212831.png"
   },
   {
+   "name": "Let’s End Whale Captivity Club",
+   "website": "https://huskylink.washington.edu/LEWCC/",
+   "category": "Service",
+   "about": "LEWCC brings together UW Seattle students who want to end the captivity of whales for entertainment.",
+   "description": "LEWCC brings together UW Seattle students who want to end the captivity of whales for entertainment. We educate the campus about the welfare of captive whales and about protecting wild populations, including the Southern Resident orcas of the Pacific Northwest. We also support sanctuary and conservation efforts, and we organize peaceful, lawful advocacy.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_632875_LEWCCjpg_4d611464-7550-453f-9fbc-077cfe7e3497_118171931.jpeg"
+  },
+  {
    "name": "Medical Spanish Interest Group - Bozeman",
    "website": "https://huskylink.washington.edu/MSIG/",
    "category": "Academic",
    "about": "To provide opportunities for future physicians to develop and improve their clinical spanish through interactive,…",
    "description": "To provide opportunities for future physicians to develop and improve their clinical spanish through interactive, group activities.",
+   "logo": null
+  },
+  {
+   "name": "New Song Campus at University of Washington",
+   "website": "https://huskylink.washington.edu/NewSongCampus/",
+   "category": "Social",
+   "about": "New Song Campus is a Christian student organization that exists to build a welcoming community where students can…",
+   "description": "New Song Campus is a Christian student organization that exists to build a welcoming community where students can explore faith, grow spiritually, and care for one another. We gather for worship, Bible study, prayer, fellowship, and service, and we seek to love and serve the University of Washington campus and the surrounding community. Our events are open to all students and members of the public, regardless of background or belief.",
    "logo": null
   },
   {
@@ -7098,12 +7178,28 @@
    "logo": null
   },
   {
+   "name": "Phi Sigma Kappa Lambda Deuteron Chapter",
+   "website": "https://huskylink.washington.edu/PSK/",
+   "category": "Greek Life",
+   "about": "Phi Sigma Kappa Lambda Deuteron chapter at University of Washington is committed to the shaping of young men, the…",
+   "description": "Phi Sigma Kappa Lambda Deuteron chapter at University of Washington is committed to the shaping of young men, the prosperity of the local community, and facilitating a caring and respectful environment for all individuals.",
+   "logo": null
+  },
+  {
    "name": "Project Mālama",
    "website": "https://huskylink.washington.edu/malama/",
    "category": "Service",
    "about": "Serve communities through hands-on outreach in Seattle while maintaining a connection to Hawaii.",
    "description": "Serve communities through hands-on outreach in Seattle while maintaining a connection to Hawaii. We will address food insecurity directly in Seattle by providing safe food and essential supplies to people in need, as well as organizing fundraisers to support organizations addressing food insecurity, homelessness, and other community needs in Hawaii.",
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_604377_9465a880e2354efa8cfcf87652bb18f3_a65ce541-f09f-4a13-9799-e90dabcb5751_11923201.png"
+  },
+  {
+   "name": "Queer Business Alliance",
+   "website": "https://huskylink.washington.edu/QBA/",
+   "category": "Business",
+   "about": "QBA aims to foster an inclusive, supportive, and empowering community for LGBTQ+ students, faculty, staff, and allies…",
+   "description": "QBA aims to foster an inclusive, supportive, and empowering community for LGBTQ+ students, faculty, staff, and allies within the Foster School of Business and the broader UW community. Our mission is to connect members with professional development opportunities, peer networks, and resources while advancing their business and economic interests. QBA promotes visibility of LGBTQ+ professionals in business, facilitates mentorship and career development, and advocates for equitable and inclusive practices in the business world.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_602608_Copy_of_QBA_UW_LogosBrandingjpg_1ce5560f-3387-47d0-b9e1-bb73e7307b5d_113215853.jpeg"
   },
   {
    "name": "Research Literature Club at UW",
@@ -7138,6 +7234,14 @@
    "logo": null
   },
   {
+   "name": "Snap Lessons",
+   "website": "https://huskylink.washington.edu/snaplessons/",
+   "category": "Social",
+   "about": "Our mission is to foster curiosity and excitement about STEM among children by providing free, interactive, and…",
+   "description": "Our mission is to foster curiosity and excitement about STEM among children by providing free, interactive, and engaging educational activities. We serve children receiving medical care at Seattle Children’s Hospital and staying at the Ronald McDonald House in Seattle, creating accessible opportunities for hands-on learning in a welcoming, group setting. Through our lessons, we aim to bridge educational gaps, encourage exploration, and make STEM learning accessible to children who may otherwise have limited opportunities to participate.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_605756_Snap_Lessons_Logo_449cf76b-e6f1-42c9-9036-b29f94cd7480_119185945.png"
+  },
+  {
    "name": "Sprout Up at UW",
    "website": "https://huskylink.washington.edu/sproutupatuw/",
    "category": "Service",
@@ -7160,6 +7264,22 @@
    "about": "The Undergraduate Criminal Law Society brings together University of Washington students interested in criminal law,…",
    "description": "The Undergraduate Criminal Law Society brings together University of Washington students interested in criminal law, the justice system, and legal careers. Through case discussions, guest speakers, and practical workshops, we examine criminal procedure, constitutional protections, prosecution, defense, and criminal justice policy. We encourage respectful debate and develop members' legal reasoning, research, writing, and advocacy skills. Students from all majors and backgrounds are welcome, with no prior legal knowledge required.",
    "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_601731_UCLS_Logo_HD_4096_5fa221f1-7c6c-4e50-b7f1-898539040c86_11614217.png"
+  },
+  {
+   "name": "Urban Planning Club",
+   "website": "https://huskylink.washington.edu/upclub/",
+   "category": "Service",
+   "about": "Section 1: To educate and foster discussion among students regarding urban and regional planning, land use,…",
+   "description": "Section 1: To educate and foster discussion among students regarding urban and regional planning, land use, transportation, housing, sustainability, economic development, and the key actors involved in these processes. Section 2: To connect members to real-world planning processes and advocacy movements in the Seattle and Puget Sound region, including opportunities to engage with local government and public decision-making. Section 3: To build community among students across disciplines at the University who share a common interest in cities, planning, and the built environment. Section 4: To support members' professional development by connecting them with opportunities, mentorship, professional organizations, and networks in urban planning and related fields.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_606970_Artboard_2alljpg_1677fb49-2326-42fa-a6c2-acc40a16c0fc_111315820.jpeg"
+  },
+  {
+   "name": "Washington Policy Initiative",
+   "website": "https://huskylink.washington.edu/WPI/",
+   "category": "Academic",
+   "about": "Washington Policy Institute is the first undergraduate student-led think tank at UW focused on Washington State policy…",
+   "description": "Washington Policy Institute is the first undergraduate student-led think tank at UW focused on Washington State policy issues. Our mission is to engage students in producing high-quality research that identifies critical policy gaps, and to advocate for equitable change across the state.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_619489_WPI_simple_logo_1jpg_e0a3d0b3-b200-42d0-896f-2d781aaad2d9_1112145445.jpeg"
   },
   {
    "name": "Research Computing Club",
@@ -7648,6 +7768,14 @@
    "about": "The purpose of this club is to provide a social outlet for and to foster the growth of the Super Smash Bros.",
    "description": "The purpose of this club is to provide a social outlet for and to foster the growth of the Super Smash Bros. scene in the greater Seattle area, primarily focused towards University of Washington students. The club will throw",
    "logo": null
+  },
+  {
+   "name": "Snap Lessons",
+   "website": "https://huskylink.washington.edu/snaplessons/",
+   "category": "Social",
+   "about": "Our mission is to foster curiosity and excitement about STEM among children by providing free, interactive, and…",
+   "description": "Our mission is to foster curiosity and excitement about STEM among children by providing free, interactive, and engaging educational activities. We serve children receiving medical care at Seattle Children’s Hospital and staying at the Ronald McDonald House in Seattle, creating accessible opportunities for hands-on learning in a welcoming, group setting. Through our lessons, we aim to bridge educational gaps, encourage exploration, and make STEM learning accessible to children who may otherwise have limited opportunities to participate.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_605756_Snap_Lessons_Logo_449cf76b-e6f1-42c9-9036-b29f94cd7480_119185945.png"
   },
   {
    "name": "snowbee snowboarding club",
@@ -9146,6 +9274,14 @@
    "logo": null
   },
   {
+   "name": "Urban Planning Club",
+   "website": "https://huskylink.washington.edu/upclub/",
+   "category": "Service",
+   "about": "Section 1: To educate and foster discussion among students regarding urban and regional planning, land use,…",
+   "description": "Section 1: To educate and foster discussion among students regarding urban and regional planning, land use, transportation, housing, sustainability, economic development, and the key actors involved in these processes. Section 2: To connect members to real-world planning processes and advocacy movements in the Seattle and Puget Sound region, including opportunities to engage with local government and public decision-making. Section 3: To build community among students across disciplines at the University who share a common interest in cities, planning, and the built environment. Section 4: To support members' professional development by connecting them with opportunities, mentorship, professional organizations, and networks in urban planning and related fields.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_606970_Artboard_2alljpg_1677fb49-2326-42fa-a6c2-acc40a16c0fc_111315820.jpeg"
+  },
+  {
    "name": "Urology Interest Group",
    "website": "https://uwuwib.wixsite.com/uofwa",
    "category": "Academic",
@@ -9384,6 +9520,14 @@
    "about": "To promote the sport of Ultimate Frisbee among the UW community.",
    "description": "To promote the sport of Ultimate Frisbee among the UW community.",
    "logo": null
+  },
+  {
+   "name": "Washington Policy Initiative",
+   "website": "https://huskylink.washington.edu/WPI/",
+   "category": "Academic",
+   "about": "Washington Policy Institute is the first undergraduate student-led think tank at UW focused on Washington State policy…",
+   "description": "Washington Policy Institute is the first undergraduate student-led think tank at UW focused on Washington State policy issues. Our mission is to engage students in producing high-quality research that identifies critical policy gaps, and to advocate for equitable change across the state.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_619489_WPI_simple_logo_1jpg_e0a3d0b3-b200-42d0-896f-2d781aaad2d9_1112145445.jpeg"
   },
   {
    "name": "Washington Public Interest Research Group",
@@ -9735,7 +9879,7 @@
    "category": "Social",
    "about": "Interested in creative writing?",
    "description": "Interested in creative writing? We create a positive, casual space where people interested in a variety of forms of creative writing can meet and provide each other with support and feedback. Bring something to share or just come to chat! :)",
-   "logo": null
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_603279_Screenshot_20261219_123806_913cdd45-23d6-4bd3-9c50-a50da5d4019a_1219153943.png"
   },
   {
    "name": "xpress Dance Crew",
@@ -9897,6 +10041,22 @@
    "source": "huskylink",
    "description": "Come play Super Smash Bros. Melee with us every Tuesday!",
    "image": null,
+   "rsvps": 0
+  },
+  {
+   "id": "hl-375605",
+   "title": "T-Mobile HQ Company Visit",
+   "type": "Club",
+   "host": "The Women's Network at UW",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-08",
+   "start": "08:30",
+   "end": "13:00",
+   "url": "https://huskylink.washington.edu/thewomensnetwork/rsvp?id=375605",
+   "source": "huskylink",
+   "description": "Starting the quarter strong! ✨\nJoin The Women’s Network at UW for an exclusive visit to T-Mobile’s Bellevue Headquarters! Members will have the opportunity to explore T-Mobile’s corporate campus, learn about its workplace culture, connect with UW alumnae currently working there, and hear about their experiences and career journeys.\nSpots are limited, so make sure to RSVP by Tuesday, January 5th via the link below!\nFriday, Jan. 8, 2027\n⏰ 8:30 AM – 1:00 PM\nMeet at Ugly Mug Cafe (heading to T-Mobile Headquarters in Bellevue)\nDress Code: Business Casual",
+   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_625995_tmobile_headquarters_tour_post_1300_x_780_px_d7142772-c4eb-439d-9da5-461e93752220_122116528.png",
    "rsvps": 0
   },
   {

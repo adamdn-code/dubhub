@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-16T12:39",
+ "updated": "2026-12-22T00:07",
  "applications": [
-  {
-   "id": "DgdbhSmh2GM",
-   "host": "The Purple Group (@uwpurplegroup)",
-   "for": "Winter Quarter Book Club",
-   "kind": "Membership",
-   "deadline": "2026-12-18",
-   "link": "https://linktr.ee/purplegroupuw",
-   "post": "https://www.instagram.com/p/DgdbhSmh2GM/",
-   "posted": "2026-12-02",
-   "logo": "/ig/clubs/uwpurplegroup.jpg",
-   "category": "Cultural"
-  },
-  {
-   "id": "DgvuobOmB_P",
-   "host": "Greeks Take Action (@greekstakeactionuw)",
-   "for": "2027 GTA Board of Directors",
-   "kind": "Officer & board",
-   "deadline": "2026-12-18",
-   "link": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=W9229i_wGkSZoBYqxQYL0jG2vaJjqWNHttNvp-q-dzFUM1JQNkY2WkJWRTAwNkowTEU3TVc5SUtXVi4u",
-   "post": "https://www.instagram.com/p/DgvuobOmB_P/",
-   "posted": "2026-12-09",
-   "logo": "/ig/clubs/greekstakeactionuw.jpg",
-   "category": "Greek Life"
-  },
-  {
-   "id": "Dgn1ZNYEw-W",
-   "host": "cseed (@cseeduw)",
-   "for": "Winter officer applications",
-   "kind": "Officer & board",
-   "deadline": "2026-12-19",
-   "link": null,
-   "post": "https://www.instagram.com/p/Dgn1ZNYEw-W/",
-   "posted": "2026-12-06",
-   "logo": "/ig/clubs/cseeduw.jpg",
-   "category": "Business"
-  },
-  {
-   "id": "dcm1580317757961019432",
-   "host": "cseed",
-   "for": "Officer positions",
-   "kind": "Officer & board",
-   "deadline": "2026-12-19",
-   "link": "https://docs.google.com/forms/d/e/1FAIpQLSf9Estn51lJxYqnWOaafX8cFdHxaQXyCkKhomQGzh96LG1SAQ/viewform",
-   "post": "https://discord.com/channels/1198896422221795338/1198896422221795342/1580317757961019432",
-   "posted": "2026-12-09",
-   "logo": null,
-   "category": null
-  },
   {
    "id": "DgL7MgjoY6X",
    "host": "UWROV at UW (@uwrov)",
@@ -182,18 +134,6 @@
    "category": "Academic"
   },
   {
-   "id": "DgtLtqPJt0K",
-   "host": "E-Truck (@uwetruck)",
-   "for": "Structures and ESD subteams",
-   "kind": "Team & staff",
-   "deadline": "2027-01-12",
-   "link": "https://linktr.ee/etruckuw",
-   "post": "https://www.instagram.com/p/DgtLtqPJt0K/",
-   "posted": "2026-12-08",
-   "logo": "/ig/clubs/uwetruck.jpg",
-   "category": "Engineering"
-  },
-  {
    "id": "Df5iJxPGQD8",
    "host": "UW Student Activities Office (@uw_sao)",
    "for": "RSO registration",
@@ -204,54 +144,6 @@
    "posted": "2026-11-18",
    "logo": "/ig/clubs/uw_sao.jpg",
    "category": "Other"
-  },
-  {
-   "id": "Df3CaccErHH",
-   "host": "UW Women's Lacrosse (@uwwomenslax)",
-   "for": "Lacrosse team tryouts",
-   "kind": "Auditions & tryouts",
-   "deadline": null,
-   "link": null,
-   "post": "https://www.instagram.com/p/Df3CaccErHH/",
-   "posted": "2026-11-17",
-   "logo": "/ig/clubs/uwwomenslax.jpg",
-   "category": "Sports"
-  },
-  {
-   "id": "Df5kCNHp_Op",
-   "host": "Hillel UW (@huskyhillel)",
-   "for": "New York spring break",
-   "kind": "Programs",
-   "deadline": null,
-   "link": "http://linktr.ee/HillelUW",
-   "post": "https://www.instagram.com/p/Df5kCNHp_Op/",
-   "posted": "2026-11-18",
-   "logo": "/ig/clubs/huskyhillel.jpg",
-   "category": "Faith & Spirituality"
-  },
-  {
-   "id": "Df8b1Q4xOBT",
-   "host": "UW Husky Table Tennis Club (@uwhuskyttc)",
-   "for": "Officer positions",
-   "kind": "Officer & board",
-   "deadline": null,
-   "link": "https://docs.google.com/forms/u/1/d/e/1FAIpQLSdEJ7OCiGgSpvJeKAloBmaHGc4wyAa5ffKvutDWgiESBfOJPQ/viewform",
-   "post": "https://www.instagram.com/p/Df8b1Q4xOBT/",
-   "posted": "2026-11-19",
-   "logo": "/ig/clubs/uwhuskyttc.jpg",
-   "category": "Sports"
-  },
-  {
-   "id": "Df71wKVSs4_",
-   "host": "SER-UW Native Plant Nursery (@sernursery)",
-   "for": "Winter quarter team",
-   "kind": "Team & staff",
-   "deadline": null,
-   "link": null,
-   "post": "https://www.instagram.com/p/Df71wKVSs4_/",
-   "posted": "2026-11-19",
-   "logo": "/ig/clubs/sernursery.jpg",
-   "category": "Outdoors"
   },
   {
    "id": "DgGVJxaoOLD",
@@ -430,18 +322,6 @@
    "link": "http://cseed.co",
    "post": "https://www.instagram.com/p/DgyvQAXyAJH/",
    "posted": "2026-12-10",
-   "logo": "/ig/clubs/cseeduw.jpg",
-   "category": "Business"
-  },
-  {
-   "id": "Dg6Q-Q1uPxQ",
-   "host": "cseed (@cseeduw)",
-   "for": "Officer positions",
-   "kind": "Officer & board",
-   "deadline": null,
-   "link": "http://cseed.co",
-   "post": "https://www.instagram.com/p/Dg6Q-Q1uPxQ/",
-   "posted": "2026-12-13",
    "logo": "/ig/clubs/cseeduw.jpg",
    "category": "Business"
   }
