@@ -73,7 +73,7 @@ The logs are in `scraper/state/logs/`, one file per run.
 You need Python 3.11+ on Windows.
 
 ```bash
-pip install instaloader requests
+pip install instaloader requests tzdata
 pip install winrt-runtime winrt-Windows.Media.Ocr winrt-Windows.Graphics.Imaging winrt-Windows.Storage.Streams winrt-Windows.Foundation winrt-Windows.Foundation.Collections winrt-Windows.Globalization
 ```
 
