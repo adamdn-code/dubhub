@@ -54,13 +54,15 @@ KEEP_LOGS = 60
 FETCH_TRIES, FETCH_WAIT = 10, 30  # up to ~5 minutes for the internet to come back after waking
 
 # Files the scrapers write. GENERATED ones are rebuilt every run (or, like unlisted_clubs.json,
-# just redone), so leftovers can be thrown away when they'd block getting the latest main;
-# club_instagram.json is partly typed by hand, so it's never thrown away.
+# just redone), so leftovers can be thrown away when they'd block getting the latest main.
+# HAND_EDITED ones are partly typed by hand, so they're never thrown away: their leftovers are
+# merged into GitHub's version club by club instead (see merge_clubs).
 GENERATED = ["public/events.json", "public/clubs.json", "public/applications.json", "public/ig",
              "scraper/club_activity.json", "scraper/club_fields.json", "scraper/huskylink.json", "scraper/discord.json",
              "scraper/unlisted_clubs.json", "scraper/unlisted_names.json", "scraper/luma.json",
              "scraper/club_luma.json"]
-DATA = GENERATED + ["scraper/club_instagram.json", "scraper/club_discord.json"]
+HAND_EDITED = ["scraper/club_instagram.json", "scraper/club_discord.json"]
+DATA = GENERATED + HAND_EDITED
 SNAPSHOT_FILES = [p for p in DATA if p.endswith(".json")]
 
 # Most a step may take before it's stopped (minutes).
@@ -263,13 +265,44 @@ def get_latest_main(dry=False):
     if code:
         # Usually last run's data that never got pushed: rebuild it instead of keeping it.
         log("Couldn't update main with the data files as they are; throwing away last run's leftovers and retrying.")
+        # The hand-edited files are set aside and merged back in after updating. One that can't be
+        # read (a typo in a hand edit) is left alone, so nothing typed by hand is ever lost.
+        mine = {p: read_json(REPO / p) for p in HAND_EDITED}
+        mine = {p: d for p, d in mine.items() if isinstance(d, dict)}
         # (staged ones too: a push that was turned away leaves its data staged)
-        git("restore", "--source=HEAD", "--staged", "--worktree", "--", *GENERATED)
+        git("restore", "--source=HEAD", "--staged", "--worktree", "--", *GENERATED, *mine)
         git("clean", "-fdq", "--", "public/ig")
         code, out = git("merge", "--ff-only", "--quiet", f"origin/{BRANCH}")
+        for p, d in mine.items():
+            theirs = read_json(REPO / p)  # GitHub's now, or (if updating failed anyway) the last commit's
+            keep = merge_clubs(theirs, d) if not code and isinstance(theirs, dict) else d
+            if keep != theirs:
+                write_json(REPO / p, keep)
         if code:
             return f"local changes clash with GitHub's main ({out[:300]})"
     return None
+
+
+def read_json(path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+
+
+def write_json(path, data):
+    path.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
+def merge_clubs(theirs, mine):
+    """{club: entry} from GitHub and from this computer, club by club: an entry typed by hand
+    ("from": "manual") wins, otherwise the one checked most recently; clubs only one side has stay."""
+    rank = lambda e: (e.get("from") == "manual", e.get("checked") or "") if isinstance(e, dict) else (False, "")
+    merged = dict(theirs)
+    for club, entry in mine.items():
+        if club not in merged or rank(entry) > rank(merged[club]):
+            merged[club] = entry
+    return merged
 
 
 def commit_and_push(before, after):
