@@ -407,6 +407,12 @@
   "handle": null,
   "checked": "2026-12-02"
  },
+ "HCBA": {
+  "status": "new",
+  "by": [
+   "an event on Luma, on the UW campus"
+  ]
+ },
  "Husky SafeT": {
   "status": "none",
   "by": [
@@ -720,10 +726,12 @@
   "checked": "2026-12-15"
  },
  "Queering Consent": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Queer Business Alliance UW (QBA) (@qba.uw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-24"
  },
  "RCSA": {
   "status": "new",

@@ -1,31 +1,6 @@
 {
- "updated": "2026-12-22T00:08",
+ "updated": "2026-12-24T10:13",
  "events": [
-  {
-   "id": "DhO-DNZBjnS-0",
-   "title": "HCDEsa event",
-   "type": "Club",
-   "host": "HCDEsa (@uwhcdesa)",
-   "where": null,
-   "pos": null,
-   "date": "2026-12-25",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DhO-DNZBjnS/",
-   "source": "instagram",
-   "description": "merch design contest is here 👕✨ your ideas, our next merch drop!\n\n📅 due fri, jan 8\n 🎨 up to 2 original designs, your style\n ✏️ include “HCDEsa 26-27” or “HCDE Student Association 2026-2027” (“Human Centered Design and Engineering” alone doesn’t qualify)\n ✅ keep it school appropriate, artist signatures welcome\n 🗳️ you submit → we check criteria + appropriateness → approved designs get posted on our insta for you to vote\n\nthink creatively & submit through the link in bio! questions? mailto: dvenka@uw.edu",
-   "image": "/ig/posts/DhO-DNZBjnS.jpg",
-   "likes": 10,
-   "comments": 0,
-   "post_counts": {
-    "DhO-DNZBjnS": [
-     10,
-     0
-    ]
-   },
-   "posts": 1,
-   "generic": true
-  },
   {
    "id": "DgGr5LAht1x-0",
    "title": "Holiday Clinic",
@@ -148,11 +123,14 @@
   },
   {
    "id": "DhGlWovMLQ6-0",
-   "title": "SUPER UW event",
-   "type": "Club",
+   "title": "New Year Same Genocide",
+   "type": "Hangout",
    "host": "SUPER UW (@super_uw)",
-   "where": null,
-   "pos": null,
+   "where": "Seattle Center",
+   "pos": [
+    47.62125,
+    -122.34974
+   ],
    "date": "2026-12-31",
    "start": "20:00",
    "end": null,
@@ -168,8 +146,7 @@
      6
     ]
    },
-   "posts": 1,
-   "generic": true
+   "posts": 1
   },
   {
    "id": "DenkLcPFKOB-2",
@@ -212,12 +189,12 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "post_counts": {
     "Dg9acAYmhNk": [
-     null,
-     null
+     0,
+     0
     ]
    },
    "posts": 1
@@ -255,7 +232,7 @@
    "rsvps": 0
   },
   {
-   "id": "Dgb5wb-pN-r-1",
+   "id": "DgoPl4VJdDZ-0",
    "title": "Scholarship Night Foster",
    "type": "Club",
    "host": "AVELA UW (@avela_uw)",
@@ -264,24 +241,25 @@
    "date": "2027-01-05",
    "start": "17:00",
    "end": "19:00",
-   "url": "https://www.instagram.com/p/Dgb5wb-pN-r/",
+   "url": "https://www.instagram.com/p/DgoPl4VJdDZ/",
    "source": "instagram",
-   "description": "📣 Call for Volunteers!\n\nJoin us for our upcoming Scholarship Nights as we support high school students in navigating college applications, scholarships, and financial aid.\n\n📍 Garfield High School | December 15th\n📍 Foster High School | January 5th\n🕔 5–7 PM\n\nWe also encourage Garfield and Foster students to sign up and take advantage of these resources!\n\nFree food and exciting RAFFLE PRIZES will be available for both students and volunteers!!!!🎉\n\n🔗 Sign up at tinyurl.com/afe-avela-26\n\n#CollegeAccess #AmazonFutureEngineer",
-   "image": "/ig/posts/Dgb5wb-pN-r.jpg",
-   "likes": null,
-   "comments": null,
+   "description": "📣 Call for Volunteers!\n\nJoin us for our upcoming Scholarship Nights as we support high school students in navigating college applications, scholarships, and financial aid.\n\n📍Garfield High School | December 15th\n📍Foster High School | January 5th\n🕜 5-7 PM\n\nWe also encourage Garfield and Foster students to sign up and take advantage of these resources!\n\nFree food and exciting RAFFLE PRIZES will be available for both students and volunteers!!!!🎉\n\n🔗 Sign up at tinyurl.com/afe-avela-26\n\n#CollegeAccess #AmazonFutureEngineer",
+   "image": "/ig/posts/DgoPl4VJdDZ.jpg",
+   "likes": 3,
+   "comments": 0,
    "post_counts": {
-    "Dgb5wb-pN-r": [
-     null,
-     null
-    ],
     "DgoPl4VJdDZ": [
+     3,
+     0
+    ],
+    "Dgb5wb-pN-r": [
      null,
      null
     ]
    },
    "posts": 2,
    "aliases": [
+    "Dgb5wb-pN-r-1",
     "DgoPl4VJdDZ-1"
    ]
   },
@@ -321,6 +299,30 @@
     "DgbMtPtGDkS": [
      null,
      null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dg8tjymvgkk-0",
+   "title": "Winter Recruitment",
+   "type": "Club",
+   "host": "UW alpha Kappa Delta Phi (@uw_akdphi)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-07",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/Dg8tjymvgkk/",
+   "source": "instagram",
+   "description": "ㅤ \nComing Soon \n01.07.27-01.15.27 \n\n#akdphi",
+   "image": "/ig/posts/Dg8tjymvgkk.jpg",
+   "likes": 115,
+   "comments": 25,
+   "post_counts": {
+    "Dg8tjymvgkk": [
+     115,
+     25
     ]
    },
    "posts": 1
@@ -521,12 +523,12 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "post_counts": {
     "Dg9acAYmhNk": [
-     null,
-     null
+     0,
+     0
     ]
    },
    "posts": 1
@@ -783,6 +785,22 @@
    "posts": 1
   },
   {
+   "id": "hl-375587",
+   "title": "Seattle Arknights ONLY 2027",
+   "type": "Hangout",
+   "host": "ACGN Club at UW",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-23",
+   "start": "13:00",
+   "end": "18:00",
+   "url": "https://huskylink.washington.edu/acgnclubatuw/rsvp?id=375587",
+   "source": "huskylink",
+   "description": "A large-scale Arknights fan based gathering event.",
+   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_635344_o2_5e628d81-52f0-4ee2-8207-d46c08a4d98e_127161540.png",
+   "rsvps": 0
+  },
+  {
    "id": "Dg3PxVOk0sf-2",
    "title": "Women's Ice Hockey Home Game",
    "type": "Game night",
@@ -823,12 +841,12 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "post_counts": {
     "Dg9acAYmhNk": [
-     null,
-     null
+     0,
+     0
     ]
    },
    "posts": 1
@@ -1233,6 +1251,33 @@
    "posts": 1
   },
   {
+   "id": "Dg9acAYmhNk-3",
+   "title": "ASL Beginners Meeting",
+   "type": "Club",
+   "host": "ASL Club at the University of Washington (@uwaslclub)",
+   "where": "HUB 332",
+   "pos": [
+    47.65537,
+    -122.3051
+   ],
+   "date": "2027-02-01",
+   "start": "17:00",
+   "end": "19:00",
+   "url": "https://www.instagram.com/p/Dg9acAYmhNk/",
+   "source": "instagram",
+   "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
+   "image": "/ig/posts/Dg9acAYmhNk.jpg",
+   "likes": 0,
+   "comments": 0,
+   "post_counts": {
+    "Dg9acAYmhNk": [
+     0,
+     0
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Dgq6gTqloTI-0",
    "title": "ECC Meeting",
    "type": "Club",
@@ -1257,42 +1302,12 @@
    "posts": 1
   },
   {
-   "id": "Dg9acAYmhNk-3",
-   "title": "ASL Beginners Meeting",
-   "type": "Club",
-   "host": "ASL Club at the University of Washington (@uwaslclub)",
-   "where": "HUB 332",
-   "pos": [
-    47.65537,
-    -122.3051
-   ],
-   "date": "2027-02-01",
-   "start": "17:00",
-   "end": "19:00",
-   "url": "https://www.instagram.com/p/Dg9acAYmhNk/",
-   "source": "instagram",
-   "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
-   "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dg9acAYmhNk": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
    "id": "Dg0kJjQuR9J-0",
    "title": "NVR Ending Sound",
    "type": "Hangout",
-   "host": "ASUW Arts + Entertainment (@asuwae)",
-   "where": "Shell House",
-   "pos": [
-    47.64779,
-    -122.30007
-   ],
+   "host": "Rainy Dawg Radio (@rainydawgradio)",
+   "where": "ASUW Shell House",
+   "pos": null,
    "date": "2027-02-04",
    "start": null,
    "end": null,
@@ -1300,12 +1315,12 @@
    "source": "instagram",
    "description": "THE collab you’ve been waiting for is finally here. ASUW A+E and Rainy Dawg Radio are turning the ASUW Shell House into a boiler room for one night. \n\nNVR Ending Sound, Feb 4.\n\nWe’re looking for 4 UW student DJs to take over the decks. DJ apps close Jan 8. Link is LIVE in our bio.\n\nCue yourself up 🎧 \n#asuwae",
    "image": "/ig/posts/Dg0kJjQuR9J.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 210,
+   "comments": 12,
    "post_counts": {
     "Dg0kJjQuR9J": [
-     null,
-     null
+     210,
+     12
     ]
    },
    "posts": 1
@@ -1402,12 +1417,12 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "post_counts": {
     "Dg9acAYmhNk": [
-     null,
-     null
+     0,
+     0
     ]
    },
    "posts": 1
@@ -1495,30 +1510,6 @@
    "posts": 1
   },
   {
-   "id": "DguFGDLvW3M-3",
-   "title": "Co-Ed Dual Meet",
-   "type": "Game night",
-   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
-   "where": null,
-   "pos": null,
-   "date": "2027-02-21",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DguFGDLvW3M/",
-   "source": "instagram",
-   "description": "Your 2027 Washington Men’s Gymnastics Season Schedule!",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DguFGDLvW3M": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
    "id": "DgyvM2FJW9w-1",
    "title": "AICHacks PRIMETIME",
    "type": "Club",
@@ -1543,6 +1534,30 @@
    "posts": 1
   },
   {
+   "id": "DguFGDLvW3M-3",
+   "title": "Co-Ed Dual Meet",
+   "type": "Game night",
+   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
+   "where": null,
+   "pos": null,
+   "date": "2027-02-21",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DguFGDLvW3M/",
+   "source": "instagram",
+   "description": "Your 2027 Washington Men’s Gymnastics Season Schedule!",
+   "image": null,
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DguFGDLvW3M": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Dg9acAYmhNk-5",
    "title": "ASL Beginners Meeting",
    "type": "Club",
@@ -1559,12 +1574,12 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "post_counts": {
     "Dg9acAYmhNk": [
-     null,
-     null
+     0,
+     0
     ]
    },
    "posts": 1
@@ -1637,12 +1652,12 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "post_counts": {
     "Dg9acAYmhNk": [
-     null,
-     null
+     0,
+     0
     ]
    },
    "posts": 1
@@ -1712,12 +1727,12 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "post_counts": {
     "Dg9acAYmhNk": [
-     null,
-     null
+     0,
+     0
     ]
    },
    "posts": 1
@@ -1850,6 +1865,30 @@
     "DfkpjDjvJRW": [
      24,
      0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dg_m7LMxTFF-0",
+   "title": "March4Babies Event",
+   "type": "Club",
+   "host": "RAVISHING Rho Lambda Zeta 💙 (@rlz1920)",
+   "where": null,
+   "pos": null,
+   "date": "2027-05-01",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/Dg_m7LMxTFF/",
+   "source": "instagram",
+   "description": "Our team, Zeta Phi Beta- Rho Lambda Zeta is part of the movement to create positive change for moms and babies everywhere, especially those most at risk. \n\nThis year we have the goal of $2000 to raise for the annual March4Babies happening May 1st 2027. \n\nWith preterm birth and maternal death rates continuing to rise, we’re committed to raising funds so that every family gets the best possible start. And you can help us. \n\nPlease visit our fundraising page to make a donation and join our fundraising team! Together we’ll be part of a movement to make America a more equitable place and ensure that every mom and baby is healthy.\n\n#marchofdimes \n#westernwashington \n#prematurityawareness \n#pretermbirth \n#zetaphibetasororityinc",
+   "image": "/ig/posts/Dg_m7LMxTFF.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dg_m7LMxTFF": [
+     null,
+     null
     ]
    },
    "posts": 1

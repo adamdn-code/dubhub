@@ -136,7 +136,7 @@
  "@aicheuw": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-14"
+  "checked": "2026-12-24"
  },
  "AIESEC in Seattle": {
   "invite": null,
@@ -455,7 +455,16 @@
  "@ao_dst": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
+ },
+ "Applied Analytics Club at University of Washington": {
+  "invite": "https://discord.gg/pNSczKNSrh",
+  "guild_id": "893606303476363295",
+  "server": "Applied Analytics Club UW",
+  "members": 668,
+  "icon": "https://cdn.discordapp.com/icons/893606303476363295/26a0e5d07d0ca6ccc0f38ecd58c17b60.png?size=128",
+  "from": "website",
+  "checked": "2026-12-24"
  },
  "Applied Mathematics Club": {
   "invite": null,
@@ -930,7 +939,7 @@
  "@bitsatuw": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "BJD Heaven Club": {
   "invite": null,
@@ -1920,7 +1929,7 @@
  "Ethiopian Eritrean Student Union": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "Ethiopian Orthodox Tewahedo Church ( EOTC ) Mahibere Kidusan Campus Ministry at the University of Washington": {
   "invite": null,
@@ -2307,12 +2316,12 @@
  "Google Developer Groups on Campus at UW": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-15"
+  "checked": "2026-12-24"
  },
  "GPSS Elections Committee": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "Graduate and Professional Student Senate of the University of Washington": {
   "invite": null,
@@ -2362,7 +2371,7 @@
  "@greenevans.uw": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "Grey Matters Journal": {
   "invite": "https://discord.gg/4rvZtsQFdW",
@@ -2377,10 +2386,10 @@
   "invite": "https://discord.gg/aEQEx6bUQM",
   "guild_id": "1235271130646843444",
   "server": "GRID",
-  "members": 102,
+  "members": 101,
   "icon": "https://cdn.discordapp.com/icons/1235271130646843444/0ef7cd08ab9d1b4737b98bc650f684ac.png?size=128",
   "from": "instagram-link",
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "GRIT LIFT Bodybuilding Club @UW": {
   "invite": null,
@@ -2470,7 +2479,7 @@
  "Hearts for the Homeless Seattle": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-15"
+  "checked": "2026-12-24"
  },
  "Hearts Of Himmat": {
   "invite": null,
@@ -2624,7 +2633,7 @@
  "Husky Accounting Club": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-15"
+  "checked": "2026-12-24"
  },
  "Husky Archery Club": {
   "invite": "https://discord.gg/bCynya8z6p",
@@ -2782,7 +2791,7 @@
  "Husky Padel Club": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-15"
+  "checked": "2026-12-24"
  },
  "Husky Pickleball Club": {
   "invite": null,
@@ -2870,7 +2879,7 @@
  "Husky STEM Buddy": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-15"
+  "checked": "2026-12-24"
  },
  "Husky Surf Club": {
   "invite": null,
@@ -2958,7 +2967,7 @@
  "@huskyboxing": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "@huskypowerliftingclub": {
   "invite": null,
@@ -4081,7 +4090,7 @@
  "Off Leash News": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-14"
+  "checked": "2026-12-24"
  },
  "Office of Fraternity and Sorority Life": {
   "invite": null,
@@ -4121,7 +4130,7 @@
  "Oral Medicine Study Club": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-15"
+  "checked": "2026-12-24"
  },
  "Organic Steps": {
   "invite": null,
@@ -4619,7 +4628,7 @@
  "@qba.uw": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "Quantum Computing Club at University of Washington": {
   "invite": null,
@@ -4922,7 +4931,7 @@
  "@sei_uw": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-15"
+  "checked": "2026-12-24"
  },
  "Sekai Beyond 彼世界": {
   "invite": null,
@@ -5228,7 +5237,7 @@
  "Sprout Up at UW": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-15"
+  "checked": "2026-12-24"
  },
  "Stage Notes": {
   "invite": null,
@@ -5788,7 +5797,7 @@
  "The Pod at UW": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-15"
+  "checked": "2026-12-24"
  },
  "The Purple Group": {
   "invite": null,
@@ -6086,12 +6095,12 @@
  "@uw.mib": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "@uw_aacc": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-15"
+  "checked": "2026-12-24"
  },
  "@uw_csf": {
   "invite": null,
@@ -6106,7 +6115,7 @@
  "@uw_seed": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "@uwaephi": {
   "invite": null,
@@ -6116,17 +6125,17 @@
  "@uwalphasig": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "@uwbeeclub": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-15"
+  "checked": "2026-12-24"
  },
  "@uwccm": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "@uwdawgdaze": {
   "invite": null,
@@ -6136,7 +6145,7 @@
  "@uwequestrian": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "@uwfarm": {
   "invite": null,
@@ -6151,27 +6160,27 @@
  "@uwfslc": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "@uwgwssrso": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-14"
+  "checked": "2026-12-24"
  },
  "@uwhcdesa": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-14"
+  "checked": "2026-12-24"
  },
  "@uwistartuplab": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-14"
+  "checked": "2026-12-24"
  },
  "@uwkendama": {
   "invite": null,
   "from": "expired",
-  "checked": "2026-12-14"
+  "checked": "2026-12-24"
  },
  "@uwlambdachi": {
   "invite": null,
@@ -6196,12 +6205,12 @@
  "@uwseha": {
   "invite": null,
   "from": "expired",
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "@uwtekes": {
   "invite": null,
   "from": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-24"
  },
  "@uwundivided": {
   "invite": null,

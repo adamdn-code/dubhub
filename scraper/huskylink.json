@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:37",
+ "updated": "2026-12-24T09:33",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -680,6 +680,14 @@
    "about": "Student organization focused on antitrust law, competition policy, and political economy.",
    "description": "Student organization focused on antitrust law, competition policy, and political economy.",
    "logo": null
+  },
+  {
+   "name": "Applied Analytics Club at University of Washington",
+   "website": "http://aacuw.org",
+   "category": "Business",
+   "about": "Please join our discord channel to hear about AACUW's latest news: https://discord.gg/FsKhZ5Tyv Analytics is a fast…",
+   "description": "Please join our discord channel to hear about AACUW's latest news: https://discord.gg/FsKhZ5Tyv Analytics is a fast growing discipline at the intersection of business, technology, economics and data science. The Applied Analytics Club intends to unite these disciplines by focusing on the intensely data-driven decision-making aspects today’s marketplace, professional and academic environment. We study widely-used applications, understand emerging developments and methods, partner with top companies, and learn from theoretical and practicing experts. While applications are focused on business, our club is intended for anyone looking to become involved in the future of analytics irrespective of their field or study.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_621647_aacuw_logo_5a5b1930-0376-4cef-a480-e12d287cc882_114145058.jpeg"
   },
   {
    "name": "Applied Mathematics Club",
@@ -10105,6 +10113,22 @@
    "source": "huskylink",
    "description": "Join us for the 2nd Annual Winter Student Activities Fair on January 14th! Come explore and learn about clubs at campus resources at UW!",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_599699_Winter_Student_Activities_Fair_HuskyLink_1_4a2d1a1d-d9cb-436b-b629-9785cb33811a_122123928.png",
+   "rsvps": 0
+  },
+  {
+   "id": "hl-375587",
+   "title": "Seattle Arknights ONLY 2027",
+   "type": "Hangout",
+   "host": "ACGN Club at UW",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-23",
+   "start": "13:00",
+   "end": "18:00",
+   "url": "https://huskylink.washington.edu/acgnclubatuw/rsvp?id=375587",
+   "source": "huskylink",
+   "description": "A large-scale Arknights fan based gathering event.",
+   "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_635344_o2_5e628d81-52f0-4ee2-8207-d46c08a4d98e_127161540.png",
    "rsvps": 0
   }
  ]

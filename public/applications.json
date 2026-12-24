@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:07",
+ "updated": "2026-12-24T10:09",
  "applications": [
   {
    "id": "DgL7MgjoY6X",
@@ -52,7 +52,7 @@
   {
    "id": "DggY_oHsQ3e",
    "host": "ASUW Queer Student Commission (@asuwqsc)",
-   "for": "Queer Prom performer",
+   "for": "Perform at Queer Prom",
    "kind": "Auditions & tryouts",
    "deadline": "2027-01-01",
    "link": "https://qsc.asuw.org/",
@@ -144,18 +144,6 @@
    "posted": "2026-11-18",
    "logo": "/ig/clubs/uw_sao.jpg",
    "category": "Other"
-  },
-  {
-   "id": "DgGVJxaoOLD",
-   "host": "Future Nurses Club at UW (@futurenursesatuw)",
-   "for": "Essay and resume reviews",
-   "kind": "Programs",
-   "deadline": null,
-   "link": "https://linktr.ee/futurenursesuw",
-   "post": "https://www.instagram.com/p/DgGVJxaoOLD/",
-   "posted": "2026-11-23",
-   "logo": "/ig/clubs/futurenursesatuw.jpg",
-   "category": "Academic"
   },
   {
    "id": "DgJIxX7D7P6",
@@ -256,7 +244,7 @@
   {
    "id": "DgoPl4VJdDZ",
    "host": "AVELA UW (@avela_uw)",
-   "for": "Volunteer for Scholarship Nights",
+   "for": "Scholarship Night Volunteers",
    "kind": "Team & staff",
    "deadline": null,
    "link": "https://tinyurl.com/afe-avela-26",
@@ -302,6 +290,18 @@
    "category": "Greek Life"
   },
   {
+   "id": "DgtLtqPJt0K",
+   "host": "E-Truck (@uwetruck)",
+   "for": "Structures and ESD subteams",
+   "kind": "Team & staff",
+   "deadline": null,
+   "link": null,
+   "post": "https://www.instagram.com/p/DgtLtqPJt0K/",
+   "posted": "2026-12-08",
+   "logo": "/ig/clubs/uwetruck.jpg",
+   "category": "Engineering"
+  },
+  {
    "id": "DgweNg5SGs8",
    "host": "cseed (@cseeduw)",
    "for": "Our team",
@@ -324,6 +324,42 @@
    "posted": "2026-12-10",
    "logo": "/ig/clubs/cseeduw.jpg",
    "category": "Business"
+  },
+  {
+   "id": "Dg6Q-Q1uPxQ",
+   "host": "cseed (@cseeduw)",
+   "for": "new officers",
+   "kind": "Officer & board",
+   "deadline": null,
+   "link": "http://cseed.co",
+   "post": "https://www.instagram.com/p/Dg6Q-Q1uPxQ/",
+   "posted": "2026-12-13",
+   "logo": "/ig/clubs/cseeduw.jpg",
+   "category": "Business"
+  },
+  {
+   "id": "DhHHsZjvN6E",
+   "host": "UW alpha Kappa Delta Phi (@uw_akdphi)",
+   "for": "Winter rush",
+   "kind": "Membership",
+   "deadline": null,
+   "link": "https://linktr.ee/uwakdphi",
+   "post": "https://www.instagram.com/p/DhHHsZjvN6E/",
+   "posted": "2026-12-18",
+   "logo": "/ig/clubs/uw_akdphi.jpg",
+   "category": "Greek Life"
+  },
+  {
+   "id": "DhOhK3Ek-tK",
+   "host": "UW alpha Kappa Delta Phi (@uw_akdphi)",
+   "for": "sorority recruitment",
+   "kind": "Membership",
+   "deadline": null,
+   "link": "https://linktr.ee/uwakdphi",
+   "post": "https://www.instagram.com/p/DhOhK3Ek-tK/",
+   "posted": "2026-12-21",
+   "logo": "/ig/clubs/uw_akdphi.jpg",
+   "category": "Greek Life"
   }
  ]
 }
