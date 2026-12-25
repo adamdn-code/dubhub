@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:09",
+ "updated": "2026-12-24T22:02",
  "applications": [
   {
    "id": "DgL7MgjoY6X",
@@ -64,7 +64,7 @@
   {
    "id": "Dgvt-qRtM2y",
    "host": "East African Student Association at UW (@uweasa)",
-   "for": "EASA board",
+   "for": "EASA board positions",
    "kind": "Officer & board",
    "deadline": "2027-01-01",
    "link": "http://linktr.ee/uweasa",
@@ -254,6 +254,18 @@
    "category": "Engineering"
   },
   {
+   "id": "DgqKumtGF91",
+   "host": "Delta Chi - Washington Chapter (@uw_deltachi)",
+   "for": "Rush recruitment",
+   "kind": "Membership",
+   "deadline": null,
+   "link": "https://hopp.bio/uw-deltachi",
+   "post": "https://www.instagram.com/p/DgqKumtGF91/",
+   "posted": "2026-12-07",
+   "logo": "/ig/clubs/uw_deltachi.jpg",
+   "category": "Greek Life"
+  },
+  {
    "id": "DgrGJIYj5iW",
    "host": "New Student and Transfer Programs (@uwnstp)",
    "for": "Virtual Orientation Leaders and FIG Leaders",
@@ -278,18 +290,6 @@
    "category": "Engineering"
   },
   {
-   "id": "DgqKumtGF91",
-   "host": "Delta Chi - Washington Chapter (@uw_deltachi)",
-   "for": "Rush recruitment",
-   "kind": "Membership",
-   "deadline": null,
-   "link": "https://hopp.bio/uw-deltachi",
-   "post": "https://www.instagram.com/p/DgqKumtGF91/",
-   "posted": "2026-12-07",
-   "logo": "/ig/clubs/uw_deltachi.jpg",
-   "category": "Greek Life"
-  },
-  {
    "id": "DgtLtqPJt0K",
    "host": "E-Truck (@uwetruck)",
    "for": "Structures and ESD subteams",
@@ -300,6 +300,18 @@
    "posted": "2026-12-08",
    "logo": "/ig/clubs/uwetruck.jpg",
    "category": "Engineering"
+  },
+  {
+   "id": "Dgs20IgTMNm",
+   "host": "Early Entrance Drama Society (@eedramasociety)",
+   "for": "Auditions for CLUE",
+   "kind": "Auditions & tryouts",
+   "deadline": null,
+   "link": "https://urldefense.com/v3/__https://docs.google.com/document/d/1pHgZx-BvEABmMAVabLLcYjwzr08Dm7s2boiVCLJVukU/edit?tab=t.3lphhm7nahu5__;!!K-Hz7m0Vt54!h6khTmWhUokOSnprYSlf0Jo8DkNlaf2JpBD4myreGomqkqS50WGzP4094Mw4Law8jP2sWqV46Y5qqWQ$",
+   "post": "https://www.instagram.com/p/Dgs20IgTMNm/",
+   "posted": "2026-12-08",
+   "logo": "/ig/clubs/eedramasociety.jpg",
+   "category": "Arts"
   },
   {
    "id": "DgweNg5SGs8",
@@ -350,6 +362,54 @@
    "category": "Greek Life"
   },
   {
+   "id": "DhGTDbCGNf6",
+   "host": "Ceramics Club at University of Washington (@ceramicsclubatuw)",
+   "for": "Winter studio classes",
+   "kind": "Other",
+   "deadline": null,
+   "link": "https://linktr.ee/ceramicsclubatuw",
+   "post": "https://www.instagram.com/p/DhGTDbCGNf6/",
+   "posted": "2026-12-18",
+   "logo": "/ig/clubs/ceramicsclubatuw.jpg",
+   "category": "Social"
+  },
+  {
+   "id": "DhGZoVMEkEO",
+   "host": "UW Chi Sigma Alpha (@uwchisigs)",
+   "for": "Winter 27 Recruitment",
+   "kind": "Membership",
+   "deadline": null,
+   "link": "https://linktr.ee/uwchisigs",
+   "post": "https://www.instagram.com/p/DhGZoVMEkEO/",
+   "posted": "2026-12-18",
+   "logo": "/ig/clubs/uwchisigs.jpg",
+   "category": "Greek Life"
+  },
+  {
+   "id": "DhJPihwyEyN",
+   "host": "UW Chi Sigma Alpha (@uwchisigs)",
+   "for": "Winter recruitment",
+   "kind": "Membership",
+   "deadline": null,
+   "link": "https://linktr.ee/uwchisigs",
+   "post": "https://www.instagram.com/p/DhJPihwyEyN/",
+   "posted": "2026-12-19",
+   "logo": "/ig/clubs/uwchisigs.jpg",
+   "category": "Greek Life"
+  },
+  {
+   "id": "DhKd0jsSsoa",
+   "host": "UW Chi Sigma Alpha (@uwchisigs)",
+   "for": "Chi Sigma Alpha recruitment",
+   "kind": "Membership",
+   "deadline": null,
+   "link": "https://linktr.ee/uwchisigs",
+   "post": "https://www.instagram.com/p/DhKd0jsSsoa/",
+   "posted": "2026-12-20",
+   "logo": "/ig/clubs/uwchisigs.jpg",
+   "category": "Greek Life"
+  },
+  {
    "id": "DhOhK3Ek-tK",
    "host": "UW alpha Kappa Delta Phi (@uw_akdphi)",
    "for": "sorority recruitment",
@@ -359,6 +419,18 @@
    "post": "https://www.instagram.com/p/DhOhK3Ek-tK/",
    "posted": "2026-12-21",
    "logo": "/ig/clubs/uw_akdphi.jpg",
+   "category": "Greek Life"
+  },
+  {
+   "id": "DhN9wVSEf7A",
+   "host": "UW Chi Sigma Alpha (@uwchisigs)",
+   "for": "Chi Sigma Alpha rush",
+   "kind": "Membership",
+   "deadline": null,
+   "link": "https://linktr.ee/uwchisigs",
+   "post": "https://www.instagram.com/p/DhN9wVSEf7A/",
+   "posted": "2026-12-21",
+   "logo": "/ig/clubs/uwchisigs.jpg",
    "category": "Greek Life"
   }
  ]

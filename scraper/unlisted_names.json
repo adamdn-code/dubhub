@@ -408,10 +408,12 @@
   "checked": "2026-12-02"
  },
  "HCBA": {
-  "status": "new",
+  "status": "none",
   "by": [
    "an event on Luma, on the UW campus"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-24"
  },
  "Husky SafeT": {
   "status": "none",

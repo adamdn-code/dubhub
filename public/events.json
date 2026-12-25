@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-24T10:13",
+ "updated": "2026-12-24T22:06",
  "events": [
+  {
+   "id": "Dg9HRinGuzZ-0",
+   "title": "Holiday Cheer Gift Wrapping",
+   "type": "Hangout",
+   "host": "UW CIRCLE (@uwcircle)",
+   "where": "Schmitz Hall 250",
+   "pos": [
+    47.65647,
+    -122.31271
+   ],
+   "date": "2026-12-24",
+   "start": "10:00",
+   "end": "16:00",
+   "url": "https://www.instagram.com/p/Dg9HRinGuzZ/",
+   "source": "instagram",
+   "description": "Holiday Cheer at CIRCLE! ✨🎁\n\nStop by the CIRCLE office from December 15–19, 10 AM–4 PM, for free gift-wrapping materials!\n\nWhile you're here, enjoy some hot cocoa and coffee, and don't forget to snap a photo with our Christmas tree and Santa Chug! ☕️🐾",
+   "image": "/ig/posts/Dg9HRinGuzZ.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dg9HRinGuzZ": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
   {
    "id": "DgGr5LAht1x-0",
    "title": "Holiday Clinic",
@@ -232,6 +259,57 @@
    "rsvps": 0
   },
   {
+   "id": "DhQyHvLGCTv-0",
+   "title": "CISB Tabling Event",
+   "type": "Club",
+   "host": "Certificate of International Studies in Business (@cisbuw)",
+   "where": "PACCAR Hearth",
+   "pos": [
+    47.65909,
+    -122.30867
+   ],
+   "date": "2027-01-05",
+   "start": "12:30",
+   "end": "13:30",
+   "url": "https://www.instagram.com/p/DhQyHvLGCTv/",
+   "source": "instagram",
+   "description": "Join CISB for a tabling event during Week of Welcome (WOW)! 🐾\nWe’re looking for CISB student volunteers to help out and connect with fellow students!\n\n📅 Date: January 5th 📍 Location: PACCAR Hearth ⏰ Time: Foster Lunch Hour\n\n✨ Volunteer hours will count toward your service hours!\nRegister through the CISB Canvas page or scan the QR code on the flyer! \n#cisb #weekofwelcome #uofw #uwfoster",
+   "image": "/ig/posts/DhQyHvLGCTv.jpg",
+   "likes": 13,
+   "comments": 0,
+   "post_counts": {
+    "DhQyHvLGCTv": [
+     13,
+     0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DhGTDbCGNf6-0",
+   "title": "Beginner Wheel Throwing - Tuesday",
+   "type": "Club",
+   "host": "Ceramics Club at University of Washington (@ceramicsclubatuw)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-05",
+   "start": "15:30",
+   "end": "17:30",
+   "url": "https://www.instagram.com/p/DhGTDbCGNf6/",
+   "source": "instagram",
+   "description": "WINTER STUDIO CLASSES ARE HERE!\n\nWe’re kicking off the new year with three 8-week beginner wheel throwing classes through Ceramics Club at UW!\n\nTuesdays from 3:30-5:30 PM\nStarting January 5\n\nFridays from 4:00-6:00 PM\nStarting January 8\n\nSundays from 3:30-5:30 PM\nStarting January 10\n\nWhether you’re completely new to ceramics or already have some experience, come make some stuff with Third Place Pottery this quarter. It’s $295 + tax for all 8 weeks, including clay, tools, glazes and 24/7 studio access. Need a scholarship? Applications are open to UW Students!\n\nSpots are limited , so sign up and find the scholarship form through the link in our bio! **Scholarships will only be offered for the Friday and Sunday studio sessions",
+   "image": "/ig/posts/DhGTDbCGNf6.jpg",
+   "likes": 29,
+   "comments": 0,
+   "post_counts": {
+    "DhGTDbCGNf6": [
+     29,
+     0
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgoPl4VJdDZ-0",
    "title": "Scholarship Night Foster",
    "type": "Club",
@@ -304,6 +382,87 @@
    "posts": 1
   },
   {
+   "id": "Dg519Baoere-0",
+   "title": "Vision Boards & Vibes",
+   "type": "Club",
+   "host": "COM²: Computing Community at UW (@uwcom2)",
+   "where": "CSE1 305",
+   "pos": [
+    47.65323,
+    -122.3059
+   ],
+   "date": "2027-01-06",
+   "start": "17:00",
+   "end": "19:00",
+   "url": "https://www.instagram.com/p/Dg519Baoere/",
+   "source": "instagram",
+   "description": "Looking to start 2027 off strong? \n\nJoin COM2 for Vision Boards & Vibes 🌟🎨✂️! Get creative and kick off winter quarter by making your own mini zine or bingo card filled with fun goals for the quarter. All you need to bring is yourself – pull up with a vision for the new year, or find inspiration from peers. While crafting, sip on a drink from the DIY mocktail bar, treat yourself to the dessert bar, or both! Hope to see you there 🌟\n\n📅 Wed, Jan 6\n⏰ 5:00–7:00 PM\n📍 CSE1 305\n📋 RSVP: https://tinyurl.com/mrx6zny7 (link in bio!)\n\nWe’re committed to making our events and programs accessible so everyone has an equal opportunity to participate. If you need an accommodation or have any questions or concerns, email us at com2-officers@cs.washington.edu. Reaching out early helps us support you better!",
+   "image": "/ig/posts/Dg519Baoere.jpg",
+   "likes": 20,
+   "comments": 0,
+   "post_counts": {
+    "Dg519Baoere": [
+     20,
+     0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DhHRYEOpsCx-0",
+   "title": "Community Care Night",
+   "type": "Hangout",
+   "host": "Ethnic Cultural Center (ECC) (@uw_ecc)",
+   "where": "Kelly ECC",
+   "pos": [
+    47.65509,
+    -122.31484
+   ],
+   "date": "2027-01-07",
+   "start": "17:00",
+   "end": "19:00",
+   "url": "https://www.instagram.com/p/DhHRYEOpsCx/",
+   "source": "instagram",
+   "description": "Community Care Night this year: WARM FOR THE WINTER ❄️ 🌲\n\nSettle back into Winter Quarter with the Kelly ECC and a night of activities to keep you warm! Drop by between 5-7pm on Thursday, January 7th at the Kelly ECC Cuddle up with some furry critters in our outdoor petting Zoo by Animal Encounters Seattle, paint a mug, grab some celebratory sweets & coffee, and more. Reflecting on our 55th Anniversary Year, the Kelly ECC can’t think of a better way to celebrate than to share the warmth of home with our student leaders!\n\nPlease note that ECC Staff will be moderating line management, but we will have other activities and goodies for you to check out while you wait for your turn with the critters, brought by Animal Encounters Seattle.\nKelly ECC events are open to all Huskies! If you need accommodations or have any questions, reach out to us at eccprgms@uw.edu",
+   "image": "/ig/posts/DhHRYEOpsCx.jpg",
+   "likes": 93,
+   "comments": 0,
+   "post_counts": {
+    "DhHRYEOpsCx": [
+     93,
+     0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DhGZoVMEkEO-0",
+   "title": "Info Night I",
+   "type": "Club",
+   "host": "UW Chi Sigma Alpha (@uwchisigs)",
+   "where": "Odegaard Flagpole",
+   "pos": [
+    47.65647,
+    -122.31042
+   ],
+   "date": "2027-01-07",
+   "start": "18:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/DhGZoVMEkEO/",
+   "source": "instagram",
+   "description": "✮⋆˙Winter 27 Recruitment is here!˙⋆✮\n\nWe can’t wait to meet you and make lasting memories! Don’t forget to fill out the rush interest form linked in our bio!\n\nOnce a Chi Sig, 4EVER a CHI SIG ˙⋆✮⋆˚࿔\n\nINFO NIGHT I - Thursday 01/07\nHey, doll! Meet our sisters, learn about our sisterhood, and enjoy a Thai tea on us!\n\nBRUNCH COUTURE - Saturday 01/09\nThe menu is set; the looks are serving! Enjoy brunch, charcuterie, and new connections with Chi Sigs!\n\nA Little Glam, A Lot of Love - Monday 01/11\nGiving back never goes out of style! Create wish charms supporting Make-A-Wish and celebrating wishes since 1986.\n\nINFO NIGHT II - Tuesday 01/12\nOops, did you miss us, doll? There’s still time! Meet our sisters, learn about Chi Sigs, and enjoy another round of Thai tea!\n\nGIRLZ NIGHT OUT W/ LTA - Wednesday 01/13\nIt’s a girls’ world! Join Chi Sigs and Lambda Theta Alpha for a fun-filled game night with laughs and new connections!\n\n4 EVER CHI SIGZ - Thursday 01/14\nDon’t theorize, accessorize! Customize your own claw clip with gems, stickers, and all things glam!\n\nThings to note:\n💋 Meet at the Odegaard Flagpole @ 6:30PM (excluding brunch).\n💋 Food and transportation provided with no obligation to join.\n💋 1 info night + 1 social event required for interview eligibility.\n💋 Invite-only interviews: Saturday 01/16 & Sunday 01/17.\n\nQuestions? Contact our rush chairs!\n𑣲⋆ Nancy Hoang | IG: @ncy.h | (253) 334-3395\n𑣲⋆ Hannah Nguyen | IG: @hannahngyn \n𑣲⋆ Annabelle Tungjarern | IG: @annabelletungjarern \n\nConnect with us!\nInstagram: @uwchisigs\nYouTube: www.youtube.com/@uwchisigs\nFacebook: Chi Sigma Alpha - Alpha Chapter UW\nEmail: chisigmaalpharush@gmail.com\nWebsite: www.uwchisigmaalpha.com",
+   "image": "/ig/posts/DhGZoVMEkEO.jpg",
+   "likes": 22,
+   "comments": 5,
+   "post_counts": {
+    "DhGZoVMEkEO": [
+     22,
+     5
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Dg8tjymvgkk-0",
    "title": "Winter Recruitment",
    "type": "Club",
@@ -344,6 +503,30 @@
    "rsvps": 0
   },
   {
+   "id": "Dgs20IgTMNm-0",
+   "title": "CLUE Auditions",
+   "type": "Club",
+   "host": "Early Entrance Drama Society (@eedramasociety)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-08",
+   "start": "12:00",
+   "end": "15:00",
+   "url": "https://www.instagram.com/p/Dgs20IgTMNm/",
+   "source": "instagram",
+   "description": "Auditions are happening Jan. 8th for CLUE, Early Entrance Drama Society’s 2026-27 play!\n\nLink for audition monologues and form:\nhttps://urldefense.com/v3/__https://docs.google.com/document/d/1pHgZx-BvEABmMAVabLLcYjwzr08Dm7s2boiVCLJVukU/edit?tab=t.3lphhm7nahu5__;!!K-Hz7m0Vt54!h6khTmWhUokOSnprYSlf0Jo8DkNlaf2JpBD4myreGomqkqS50WGzP4094Mw4Law8jP2sWqV46Y5qqWQ$",
+   "image": "/ig/posts/Dgs20IgTMNm.jpg",
+   "likes": 5,
+   "comments": 1,
+   "post_counts": {
+    "Dgs20IgTMNm": [
+     5,
+     1
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "hl-375598",
    "title": "Tryouts",
    "type": "Hangout",
@@ -360,25 +543,52 @@
    "rsvps": 0
   },
   {
+   "id": "DhGTDbCGNf6-1",
+   "title": "Beginner Wheel Throwing - Friday",
+   "type": "Club",
+   "host": "Ceramics Club at University of Washington (@ceramicsclubatuw)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-08",
+   "start": "16:00",
+   "end": "18:00",
+   "url": "https://www.instagram.com/p/DhGTDbCGNf6/",
+   "source": "instagram",
+   "description": "WINTER STUDIO CLASSES ARE HERE!\n\nWe’re kicking off the new year with three 8-week beginner wheel throwing classes through Ceramics Club at UW!\n\nTuesdays from 3:30-5:30 PM\nStarting January 5\n\nFridays from 4:00-6:00 PM\nStarting January 8\n\nSundays from 3:30-5:30 PM\nStarting January 10\n\nWhether you’re completely new to ceramics or already have some experience, come make some stuff with Third Place Pottery this quarter. It’s $295 + tax for all 8 weeks, including clay, tools, glazes and 24/7 studio access. Need a scholarship? Applications are open to UW Students!\n\nSpots are limited , so sign up and find the scholarship form through the link in our bio! **Scholarships will only be offered for the Friday and Sunday studio sessions",
+   "image": "/ig/posts/DhGTDbCGNf6.jpg",
+   "likes": 29,
+   "comments": 0,
+   "post_counts": {
+    "DhGTDbCGNf6": [
+     29,
+     0
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgomI18B66e-0",
    "title": "Chi Sigma Alpha Reveal",
    "type": "Club",
    "host": "UW Chi Sigma Alpha (@uwchisigs)",
-   "where": null,
-   "pos": null,
+   "where": "Bagley 131",
+   "pos": [
+    47.65349,
+    -122.30885
+   ],
    "date": "2027-01-08",
-   "start": "20:00",
+   "start": "19:45",
    "end": null,
    "url": "https://www.instagram.com/p/DgomI18B66e/",
    "source": "instagram",
-   "description": "🧚🏻𝑪𝒉𝒊 𝑺𝒊𝒈𝒎𝒂 𝑨𝒍𝒑𝒉𝒂 𝑹𝒆𝒗𝒆𝒂𝒍 🧚🏻\n\nThe sisters of Chi Sigma Alpha National Sorority Inc. would like to introduce our newest class, the “Alpha Phi Phantasia” to the community! \n\nUpdates on the location will be released as it gets closer to the date, so stay tuned! \n\n📅 Date: Friday, January 8th 2027\n📍Location: TBA\n⏰ Time: Doors open at 8:00 PM\n\nWelcome to the pond our new baby koi’s 💙\n\n~\n\n#uwchisigs #uwchisigmaalpha #uwmgc #newmemberpresentation #reveals",
+   "description": "🧚🏻𝑪𝒉𝒊 𝑺𝒊𝒈𝒎𝒂 𝑨𝒍𝒑𝒉𝒂 𝑹𝒆𝒗𝒆𝒂𝒍 🧚🏻\n\nThe sisters of Chi Sigma Alpha National Sorority Inc. would like to introduce our newest class, the “Alpha Phi Phantasia” to the community! \n\nUpdates on the location will be released as it gets closer to the date, so stay tuned! \n\n📅 Date: Friday, January 8th 2027\n📍Location: Bagley 131\n⏰ Time: Doors open at 7:45 PM\n\nWelcome to the pond our new baby koi’s 💙\n\n~\n\n#uwchisigs #uwchisigmaalpha #uwmgc #newmemberpresentation #reveals",
    "image": "/ig/posts/DgomI18B66e.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 134,
+   "comments": 35,
    "post_counts": {
     "DgomI18B66e": [
-     null,
-     null
+     134,
+     35
     ]
    },
    "posts": 1
@@ -403,6 +613,30 @@
     "DfWlu4XG2mW": [
      19,
      0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DhGZoVMEkEO-1",
+   "title": "Brunch Couture",
+   "type": "Food",
+   "host": "UW Chi Sigma Alpha (@uwchisigs)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-09",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DhGZoVMEkEO/",
+   "source": "instagram",
+   "description": "✮⋆˙Winter 27 Recruitment is here!˙⋆✮\n\nWe can’t wait to meet you and make lasting memories! Don’t forget to fill out the rush interest form linked in our bio!\n\nOnce a Chi Sig, 4EVER a CHI SIG ˙⋆✮⋆˚࿔\n\nINFO NIGHT I - Thursday 01/07\nHey, doll! Meet our sisters, learn about our sisterhood, and enjoy a Thai tea on us!\n\nBRUNCH COUTURE - Saturday 01/09\nThe menu is set; the looks are serving! Enjoy brunch, charcuterie, and new connections with Chi Sigs!\n\nA Little Glam, A Lot of Love - Monday 01/11\nGiving back never goes out of style! Create wish charms supporting Make-A-Wish and celebrating wishes since 1986.\n\nINFO NIGHT II - Tuesday 01/12\nOops, did you miss us, doll? There’s still time! Meet our sisters, learn about Chi Sigs, and enjoy another round of Thai tea!\n\nGIRLZ NIGHT OUT W/ LTA - Wednesday 01/13\nIt’s a girls’ world! Join Chi Sigs and Lambda Theta Alpha for a fun-filled game night with laughs and new connections!\n\n4 EVER CHI SIGZ - Thursday 01/14\nDon’t theorize, accessorize! Customize your own claw clip with gems, stickers, and all things glam!\n\nThings to note:\n💋 Meet at the Odegaard Flagpole @ 6:30PM (excluding brunch).\n💋 Food and transportation provided with no obligation to join.\n💋 1 info night + 1 social event required for interview eligibility.\n💋 Invite-only interviews: Saturday 01/16 & Sunday 01/17.\n\nQuestions? Contact our rush chairs!\n𑣲⋆ Nancy Hoang | IG: @ncy.h | (253) 334-3395\n𑣲⋆ Hannah Nguyen | IG: @hannahngyn \n𑣲⋆ Annabelle Tungjarern | IG: @annabelletungjarern \n\nConnect with us!\nInstagram: @uwchisigs\nYouTube: www.youtube.com/@uwchisigs\nFacebook: Chi Sigma Alpha - Alpha Chapter UW\nEmail: chisigmaalpharush@gmail.com\nWebsite: www.uwchisigmaalpha.com",
+   "image": "/ig/posts/DhGZoVMEkEO.jpg",
+   "likes": 22,
+   "comments": 5,
+   "post_counts": {
+    "DhGZoVMEkEO": [
+     22,
+     5
     ]
    },
    "posts": 1
@@ -483,6 +717,30 @@
    "posts": 1
   },
   {
+   "id": "DhGTDbCGNf6-2",
+   "title": "Beginner Wheel Throwing - Sunday",
+   "type": "Club",
+   "host": "Ceramics Club at University of Washington (@ceramicsclubatuw)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-10",
+   "start": "15:30",
+   "end": "17:30",
+   "url": "https://www.instagram.com/p/DhGTDbCGNf6/",
+   "source": "instagram",
+   "description": "WINTER STUDIO CLASSES ARE HERE!\n\nWe’re kicking off the new year with three 8-week beginner wheel throwing classes through Ceramics Club at UW!\n\nTuesdays from 3:30-5:30 PM\nStarting January 5\n\nFridays from 4:00-6:00 PM\nStarting January 8\n\nSundays from 3:30-5:30 PM\nStarting January 10\n\nWhether you’re completely new to ceramics or already have some experience, come make some stuff with Third Place Pottery this quarter. It’s $295 + tax for all 8 weeks, including clay, tools, glazes and 24/7 studio access. Need a scholarship? Applications are open to UW Students!\n\nSpots are limited , so sign up and find the scholarship form through the link in our bio! **Scholarships will only be offered for the Friday and Sunday studio sessions",
+   "image": "/ig/posts/DhGTDbCGNf6.jpg",
+   "likes": 29,
+   "comments": 0,
+   "post_counts": {
+    "DhGTDbCGNf6": [
+     29,
+     0
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DfWlu4XG2mW-2",
    "title": "AACF 2027 WINTER RETREAT",
    "type": "Club",
@@ -534,6 +792,30 @@
    "posts": 1
   },
   {
+   "id": "DhGZoVMEkEO-2",
+   "title": "A Little Glam, A Lot of Love",
+   "type": "Club",
+   "host": "UW Chi Sigma Alpha (@uwchisigs)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-11",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DhGZoVMEkEO/",
+   "source": "instagram",
+   "description": "✮⋆˙Winter 27 Recruitment is here!˙⋆✮\n\nWe can’t wait to meet you and make lasting memories! Don’t forget to fill out the rush interest form linked in our bio!\n\nOnce a Chi Sig, 4EVER a CHI SIG ˙⋆✮⋆˚࿔\n\nINFO NIGHT I - Thursday 01/07\nHey, doll! Meet our sisters, learn about our sisterhood, and enjoy a Thai tea on us!\n\nBRUNCH COUTURE - Saturday 01/09\nThe menu is set; the looks are serving! Enjoy brunch, charcuterie, and new connections with Chi Sigs!\n\nA Little Glam, A Lot of Love - Monday 01/11\nGiving back never goes out of style! Create wish charms supporting Make-A-Wish and celebrating wishes since 1986.\n\nINFO NIGHT II - Tuesday 01/12\nOops, did you miss us, doll? There’s still time! Meet our sisters, learn about Chi Sigs, and enjoy another round of Thai tea!\n\nGIRLZ NIGHT OUT W/ LTA - Wednesday 01/13\nIt’s a girls’ world! Join Chi Sigs and Lambda Theta Alpha for a fun-filled game night with laughs and new connections!\n\n4 EVER CHI SIGZ - Thursday 01/14\nDon’t theorize, accessorize! Customize your own claw clip with gems, stickers, and all things glam!\n\nThings to note:\n💋 Meet at the Odegaard Flagpole @ 6:30PM (excluding brunch).\n💋 Food and transportation provided with no obligation to join.\n💋 1 info night + 1 social event required for interview eligibility.\n💋 Invite-only interviews: Saturday 01/16 & Sunday 01/17.\n\nQuestions? Contact our rush chairs!\n𑣲⋆ Nancy Hoang | IG: @ncy.h | (253) 334-3395\n𑣲⋆ Hannah Nguyen | IG: @hannahngyn \n𑣲⋆ Annabelle Tungjarern | IG: @annabelletungjarern \n\nConnect with us!\nInstagram: @uwchisigs\nYouTube: www.youtube.com/@uwchisigs\nFacebook: Chi Sigma Alpha - Alpha Chapter UW\nEmail: chisigmaalpharush@gmail.com\nWebsite: www.uwchisigmaalpha.com",
+   "image": "/ig/posts/DhGZoVMEkEO.jpg",
+   "likes": 22,
+   "comments": 5,
+   "post_counts": {
+    "DhGZoVMEkEO": [
+     22,
+     5
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "hl-375592",
    "title": "Journal Club Meeting!",
    "type": "Club",
@@ -548,6 +830,33 @@
    "description": "Come join us to discuss our paper for the week!",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_622074_Copy_of_1_14_26_JC1_Winter_2026_Slidesjpg_8f09033a-9ddb-40f9-bff1-72cb9a9ad7fe_1211203750.jpeg",
    "rsvps": 1
+  },
+  {
+   "id": "DhGZoVMEkEO-3",
+   "title": "Info Night II",
+   "type": "Club",
+   "host": "UW Chi Sigma Alpha (@uwchisigs)",
+   "where": "Odegaard Flagpole",
+   "pos": [
+    47.65647,
+    -122.31042
+   ],
+   "date": "2027-01-12",
+   "start": "18:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/DhGZoVMEkEO/",
+   "source": "instagram",
+   "description": "✮⋆˙Winter 27 Recruitment is here!˙⋆✮\n\nWe can’t wait to meet you and make lasting memories! Don’t forget to fill out the rush interest form linked in our bio!\n\nOnce a Chi Sig, 4EVER a CHI SIG ˙⋆✮⋆˚࿔\n\nINFO NIGHT I - Thursday 01/07\nHey, doll! Meet our sisters, learn about our sisterhood, and enjoy a Thai tea on us!\n\nBRUNCH COUTURE - Saturday 01/09\nThe menu is set; the looks are serving! Enjoy brunch, charcuterie, and new connections with Chi Sigs!\n\nA Little Glam, A Lot of Love - Monday 01/11\nGiving back never goes out of style! Create wish charms supporting Make-A-Wish and celebrating wishes since 1986.\n\nINFO NIGHT II - Tuesday 01/12\nOops, did you miss us, doll? There’s still time! Meet our sisters, learn about Chi Sigs, and enjoy another round of Thai tea!\n\nGIRLZ NIGHT OUT W/ LTA - Wednesday 01/13\nIt’s a girls’ world! Join Chi Sigs and Lambda Theta Alpha for a fun-filled game night with laughs and new connections!\n\n4 EVER CHI SIGZ - Thursday 01/14\nDon’t theorize, accessorize! Customize your own claw clip with gems, stickers, and all things glam!\n\nThings to note:\n💋 Meet at the Odegaard Flagpole @ 6:30PM (excluding brunch).\n💋 Food and transportation provided with no obligation to join.\n💋 1 info night + 1 social event required for interview eligibility.\n💋 Invite-only interviews: Saturday 01/16 & Sunday 01/17.\n\nQuestions? Contact our rush chairs!\n𑣲⋆ Nancy Hoang | IG: @ncy.h | (253) 334-3395\n𑣲⋆ Hannah Nguyen | IG: @hannahngyn \n𑣲⋆ Annabelle Tungjarern | IG: @annabelletungjarern \n\nConnect with us!\nInstagram: @uwchisigs\nYouTube: www.youtube.com/@uwchisigs\nFacebook: Chi Sigma Alpha - Alpha Chapter UW\nEmail: chisigmaalpharush@gmail.com\nWebsite: www.uwchisigmaalpha.com",
+   "image": "/ig/posts/DhGZoVMEkEO.jpg",
+   "likes": 22,
+   "comments": 5,
+   "post_counts": {
+    "DhGZoVMEkEO": [
+     22,
+     5
+    ]
+   },
+   "posts": 1
   },
   {
    "id": "DgsqRY9NTwt-0",
@@ -622,6 +931,33 @@
    "posts": 1
   },
   {
+   "id": "DhGZoVMEkEO-4",
+   "title": "Girlz Night Out w/ LTA",
+   "type": "Game night",
+   "host": "UW Chi Sigma Alpha (@uwchisigs)",
+   "where": "Odegaard Flagpole",
+   "pos": [
+    47.65647,
+    -122.31042
+   ],
+   "date": "2027-01-13",
+   "start": "18:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/DhGZoVMEkEO/",
+   "source": "instagram",
+   "description": "✮⋆˙Winter 27 Recruitment is here!˙⋆✮\n\nWe can’t wait to meet you and make lasting memories! Don’t forget to fill out the rush interest form linked in our bio!\n\nOnce a Chi Sig, 4EVER a CHI SIG ˙⋆✮⋆˚࿔\n\nINFO NIGHT I - Thursday 01/07\nHey, doll! Meet our sisters, learn about our sisterhood, and enjoy a Thai tea on us!\n\nBRUNCH COUTURE - Saturday 01/09\nThe menu is set; the looks are serving! Enjoy brunch, charcuterie, and new connections with Chi Sigs!\n\nA Little Glam, A Lot of Love - Monday 01/11\nGiving back never goes out of style! Create wish charms supporting Make-A-Wish and celebrating wishes since 1986.\n\nINFO NIGHT II - Tuesday 01/12\nOops, did you miss us, doll? There’s still time! Meet our sisters, learn about Chi Sigs, and enjoy another round of Thai tea!\n\nGIRLZ NIGHT OUT W/ LTA - Wednesday 01/13\nIt’s a girls’ world! Join Chi Sigs and Lambda Theta Alpha for a fun-filled game night with laughs and new connections!\n\n4 EVER CHI SIGZ - Thursday 01/14\nDon’t theorize, accessorize! Customize your own claw clip with gems, stickers, and all things glam!\n\nThings to note:\n💋 Meet at the Odegaard Flagpole @ 6:30PM (excluding brunch).\n💋 Food and transportation provided with no obligation to join.\n💋 1 info night + 1 social event required for interview eligibility.\n💋 Invite-only interviews: Saturday 01/16 & Sunday 01/17.\n\nQuestions? Contact our rush chairs!\n𑣲⋆ Nancy Hoang | IG: @ncy.h | (253) 334-3395\n𑣲⋆ Hannah Nguyen | IG: @hannahngyn \n𑣲⋆ Annabelle Tungjarern | IG: @annabelletungjarern \n\nConnect with us!\nInstagram: @uwchisigs\nYouTube: www.youtube.com/@uwchisigs\nFacebook: Chi Sigma Alpha - Alpha Chapter UW\nEmail: chisigmaalpharush@gmail.com\nWebsite: www.uwchisigmaalpha.com",
+   "image": "/ig/posts/DhGZoVMEkEO.jpg",
+   "likes": 22,
+   "comments": 5,
+   "post_counts": {
+    "DhGZoVMEkEO": [
+     22,
+     5
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgsqRY9NTwt-1",
    "title": "ATSA Virtual Career Fair US",
    "type": "Club",
@@ -684,6 +1020,30 @@
    "description": "Join us for the 2nd Annual Winter Student Activities Fair on January 14th! Come explore and learn about clubs at campus resources at UW!",
    "image": "https://huskylink.washington.edu/upload/washington/2026/e3_image_upload_599699_Winter_Student_Activities_Fair_HuskyLink_1_4a2d1a1d-d9cb-436b-b629-9785cb33811a_122123928.png",
    "rsvps": 0
+  },
+  {
+   "id": "DhGZoVMEkEO-5",
+   "title": "4 Ever Chi Sigz",
+   "type": "Club",
+   "host": "UW Chi Sigma Alpha (@uwchisigs)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-14",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DhGZoVMEkEO/",
+   "source": "instagram",
+   "description": "✮⋆˙Winter 27 Recruitment is here!˙⋆✮\n\nWe can’t wait to meet you and make lasting memories! Don’t forget to fill out the rush interest form linked in our bio!\n\nOnce a Chi Sig, 4EVER a CHI SIG ˙⋆✮⋆˚࿔\n\nINFO NIGHT I - Thursday 01/07\nHey, doll! Meet our sisters, learn about our sisterhood, and enjoy a Thai tea on us!\n\nBRUNCH COUTURE - Saturday 01/09\nThe menu is set; the looks are serving! Enjoy brunch, charcuterie, and new connections with Chi Sigs!\n\nA Little Glam, A Lot of Love - Monday 01/11\nGiving back never goes out of style! Create wish charms supporting Make-A-Wish and celebrating wishes since 1986.\n\nINFO NIGHT II - Tuesday 01/12\nOops, did you miss us, doll? There’s still time! Meet our sisters, learn about Chi Sigs, and enjoy another round of Thai tea!\n\nGIRLZ NIGHT OUT W/ LTA - Wednesday 01/13\nIt’s a girls’ world! Join Chi Sigs and Lambda Theta Alpha for a fun-filled game night with laughs and new connections!\n\n4 EVER CHI SIGZ - Thursday 01/14\nDon’t theorize, accessorize! Customize your own claw clip with gems, stickers, and all things glam!\n\nThings to note:\n💋 Meet at the Odegaard Flagpole @ 6:30PM (excluding brunch).\n💋 Food and transportation provided with no obligation to join.\n💋 1 info night + 1 social event required for interview eligibility.\n💋 Invite-only interviews: Saturday 01/16 & Sunday 01/17.\n\nQuestions? Contact our rush chairs!\n𑣲⋆ Nancy Hoang | IG: @ncy.h | (253) 334-3395\n𑣲⋆ Hannah Nguyen | IG: @hannahngyn \n𑣲⋆ Annabelle Tungjarern | IG: @annabelletungjarern \n\nConnect with us!\nInstagram: @uwchisigs\nYouTube: www.youtube.com/@uwchisigs\nFacebook: Chi Sigma Alpha - Alpha Chapter UW\nEmail: chisigmaalpharush@gmail.com\nWebsite: www.uwchisigmaalpha.com",
+   "image": "/ig/posts/DhGZoVMEkEO.jpg",
+   "likes": 22,
+   "comments": 5,
+   "post_counts": {
+    "DhGZoVMEkEO": [
+     22,
+     5
+    ]
+   },
+   "posts": 1
   },
   {
    "id": "DfNoe-CzN0--1",
@@ -756,6 +1116,30 @@
     "DgbMtPtGDkS": [
      null,
      null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DhOxElQP-Y6-0",
+   "title": "Internship Series: Apply",
+   "type": "Club",
+   "host": "CELE Center (@uwcelecenter)",
+   "where": "Career and Internship Center Lobby",
+   "pos": null,
+   "date": "2027-01-20",
+   "start": "11:30",
+   "end": "13:30",
+   "url": "https://www.instagram.com/p/DhOxElQP-Y6/",
+   "source": "instagram",
+   "description": "Looking for an internship? Join us for a hands-on session focused on building strong application materials and preparing for interviews!\n\nInternship Series: Apply \nWed., Jan. 20\n11:30 a.m.–1:30 p.m.\nCareer and Internship Center Lobby\n\nLearn how to craft an impactful resume and cover letter and gain tips to confidently navigate the interview process.\n\nClick the link in our bio to register!\n\n-\n\nThis event, hosted by the Career & Internship Center and Community Engagement & Leadership Education (CELE) Center, is designed to help you stand out and succeed in your internship search.",
+   "image": "/ig/posts/DhOxElQP-Y6.jpg",
+   "likes": 44,
+   "comments": 0,
+   "post_counts": {
+    "DhOxElQP-Y6": [
+     44,
+     0
     ]
    },
    "posts": 1
@@ -852,6 +1236,33 @@
    "posts": 1
   },
   {
+   "id": "Dgn7CIwsIkn-0",
+   "title": "UNIFY Case Competition",
+   "type": "Club",
+   "host": "UW Consulting Association (@uwconsultingassociation)",
+   "where": "University of Washington",
+   "pos": [
+    47.65543,
+    -122.30017
+   ],
+   "date": "2027-01-26",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
+   "source": "instagram",
+   "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
+   "image": "/ig/posts/Dgn7CIwsIkn.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgn7CIwsIkn": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Dga5YGbIWgs-0",
    "title": "UNIFY Case Competition",
    "type": "Club",
@@ -879,22 +1290,22 @@
    "posts": 1
   },
   {
-   "id": "Dgn7CIwsIkn-0",
+   "id": "Dgn7CIwsIkn-1",
    "title": "UNIFY Case Competition",
    "type": "Club",
-   "host": "Montlake Consulting Group (@montlake.consulting)",
+   "host": "UW Consulting Association (@uwconsultingassociation)",
    "where": "University of Washington",
    "pos": [
     47.65543,
     -122.30017
    ],
-   "date": "2027-01-26",
+   "date": "2027-01-27",
    "start": null,
    "end": null,
    "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
    "source": "instagram",
    "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
-   "image": null,
+   "image": "/ig/posts/Dgn7CIwsIkn.jpg",
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -933,22 +1344,22 @@
    "posts": 1
   },
   {
-   "id": "Dgn7CIwsIkn-1",
+   "id": "Dgn7CIwsIkn-2",
    "title": "UNIFY Case Competition",
    "type": "Club",
-   "host": "Montlake Consulting Group (@montlake.consulting)",
+   "host": "UW Consulting Association (@uwconsultingassociation)",
    "where": "University of Washington",
    "pos": [
     47.65543,
     -122.30017
    ],
-   "date": "2027-01-27",
+   "date": "2027-01-28",
    "start": null,
    "end": null,
    "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
    "source": "instagram",
    "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
-   "image": null,
+   "image": "/ig/posts/Dgn7CIwsIkn.jpg",
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -987,33 +1398,6 @@
    "posts": 1
   },
   {
-   "id": "Dgn7CIwsIkn-2",
-   "title": "UNIFY Case Competition",
-   "type": "Club",
-   "host": "Montlake Consulting Group (@montlake.consulting)",
-   "where": "University of Washington",
-   "pos": [
-    47.65543,
-    -122.30017
-   ],
-   "date": "2027-01-28",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
-   "source": "instagram",
-   "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dgn7CIwsIkn": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
    "id": "DfNoe-CzN0--2",
    "title": "Husky House Team Game",
    "type": "Game night",
@@ -1041,6 +1425,33 @@
    "posts": 1
   },
   {
+   "id": "Dgn7CIwsIkn-3",
+   "title": "UNIFY Case Competition",
+   "type": "Club",
+   "host": "UW Consulting Association (@uwconsultingassociation)",
+   "where": "University of Washington",
+   "pos": [
+    47.65543,
+    -122.30017
+   ],
+   "date": "2027-01-29",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
+   "source": "instagram",
+   "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
+   "image": "/ig/posts/Dgn7CIwsIkn.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgn7CIwsIkn": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Dga5YGbIWgs-3",
    "title": "UNIFY Case Competition",
    "type": "Club",
@@ -1061,33 +1472,6 @@
    "comments": null,
    "post_counts": {
     "Dga5YGbIWgs": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dgn7CIwsIkn-3",
-   "title": "UNIFY Case Competition",
-   "type": "Club",
-   "host": "Montlake Consulting Group (@montlake.consulting)",
-   "where": "University of Washington",
-   "pos": [
-    47.65543,
-    -122.30017
-   ],
-   "date": "2027-01-29",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
-   "source": "instagram",
-   "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dgn7CIwsIkn": [
      null,
      null
     ]
@@ -1291,12 +1675,12 @@
    "source": "instagram",
    "description": "Thank you to everyone who joined us for the Kelly ECC SAB Alumni Panel last week! And a big thank you to the alumni who joined us! It’s empowering to be with current and former student leaders within our Kelly ECC community!\n \nWe hope to see you next time at our next meeting on February 1st from 5-7pm in the ECC Unity Suite! Be on the lookout for more information! As always, if there are any questions, please email eccadmin@uw.edu!",
    "image": "/ig/posts/Dgq6gTqloTI.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 46,
+   "comments": 0,
    "post_counts": {
     "Dgq6gTqloTI": [
-     null,
-     null
+     46,
+     0
     ]
    },
    "posts": 1
@@ -1327,7 +1711,7 @@
   },
   {
    "id": "Dgs_P8wBtq7-0",
-   "title": "CSA Formal",
+   "title": "CSA Annual Formal",
    "type": "Hangout",
    "host": "CSA UW (@csauw)",
    "where": null,
@@ -1339,12 +1723,12 @@
    "source": "instagram",
    "description": "🪷 Save the date!\n\nCSA x TSA x JSA x KSA x ThaiSA present our annual Formal! Join us on February 5th, 2027 for a night of florals, fits and friends. More details coming soon! 🪻",
    "image": "/ig/posts/Dgs_P8wBtq7.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 212,
+   "comments": 8,
    "post_counts": {
     "Dgs_P8wBtq7": [
-     null,
-     null
+     212,
+     8
     ]
    },
    "posts": 1

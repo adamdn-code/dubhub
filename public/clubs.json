@@ -685,8 +685,8 @@
    "instagram": "https://www.instagram.com/bricolageuw/",
    "website": "http://linktr.ee/bricolageuw",
    "category": "Arts",
-   "about": "Publishes a literary and visual arts journal for UW students",
-   "description": "Bricolage showcases student writing, poetry, photography, and artwork in a quarterly journal. It provides a creative outlet and platform for emerging UW artists to share their work.",
+   "about": "Student‑run literary and visual arts journal publishing poetry, prose, and art.",
+   "description": "Bricolage is the campus literary and visual arts journal, publishing poetry, prose, and artwork from students. With over 40 years of history, it welcomes submissions each semester and showcases creative voices across the university.",
    "logo": "/ig/clubs/bricolageuw.jpg",
    "discord": "https://discord.gg/y24aJH3b5C",
    "discord_server": "Bricolage Literary & Visual Arts Journal",
@@ -701,8 +701,8 @@
    "instagram": "https://www.instagram.com/businessimpactgroupuw/",
    "website": "https://linktr.ee/uwbig",
    "category": "Business",
-   "about": "Student group focused on business impact and entrepreneurship at UW",
-   "description": "Business Impact Group connects students interested in business, social impact, and entrepreneurship. Members discuss ideas, develop projects, and network with peers to create positive change.",
+   "about": "Undergraduate consulting organization helping startups, small businesses, and nonprofits grow.",
+   "description": "Business Impact Group connects UW undergraduates with startups, small businesses, and social organizations to provide consulting support. Members gain real‑world experience while helping clients accelerate growth.",
    "logo": "/ig/clubs/businessimpactgroupuw.jpg",
    "last_event": "2026-11-20",
    "fields": [
@@ -715,8 +715,8 @@
    "instagram": "https://www.instagram.com/kesem_uw/",
    "website": "https://linktr.ee/uwashington",
    "category": "Service",
-   "about": "Runs a free camp for kids affected by cancer.",
-   "description": "Camp Kesem at UW Seattle organizes a free summer camp for children whose families have been impacted by cancer, driven by student volunteers.",
+   "about": "Supports children affected by a parent's cancer with free camps and peer support.",
+   "description": "Kesem provides free summer camps and year‑round peer support for kids whose parents have cancer. The club also hosts fundraising events and alumni activities to keep the community strong.",
    "logo": "/ig/clubs/kesem_uw.jpg",
    "last_event": "2026-12-06",
    "fields": []
@@ -726,9 +726,9 @@
    "handle": "uwcareercenter",
    "instagram": "https://www.instagram.com/uwcareercenter/",
    "website": "http://linktr.ee/uwcic",
-   "category": "Business",
-   "about": "Career and Internship Center aids student professional growth.",
-   "description": "UW's Career and Internship Center helps students explore career paths, develop job-search skills, and connect with internship opportunities. Staff offer counseling, workshops, and employer networking events.",
+   "category": "Service",
+   "about": "Provides career counseling and internship resources for UW students.",
+   "description": "The UW Career & Internship Center offers resume help, interview prep, and networking advice. It supports undergraduates, graduates, and recent alumni in navigating their professional paths.",
    "logo": "/ig/clubs/uwcareercenter.jpg",
    "last_event": "2026-11-27",
    "fields": []
@@ -739,8 +739,8 @@
    "instagram": "https://www.instagram.com/uw_csquared/",
    "website": "https://linktr.ee/uwcsquared",
    "category": "Business",
-   "about": "Focuses on case study competitions and business problem solving.",
-   "description": "Case Club is a UW student organization dedicated to case study analysis and competitions. Members work together to solve real‑world business challenges and develop consulting skills. It's ideal for students interested in consulting and strategic thinking.",
+   "about": "Hosts case competitions for students to develop problem‑solving skills.",
+   "description": "UW Case Club (C²) runs campus‑wide case competitions, letting students tackle real‑world business challenges. It’s a great place to build analytical and teamwork abilities while connecting with peers.",
    "logo": "/ig/clubs/uw_csquared.jpg",
    "last_event": "2026-11-16",
    "fields": [
@@ -753,8 +753,8 @@
    "instagram": "https://www.instagram.com/uwnewman/",
    "website": "http://uwnewman.org",
    "category": "Faith & Spirituality",
-   "about": "Catholic community and ministry for UW students",
-   "description": "The Catholic Newman Center offers worship, spiritual formation, and community events for Catholic students at UW.",
+   "about": "Catholic community offering worship, fellowship, and study space.",
+   "description": "The Catholic Newman Center provides a welcoming place for prayer, study sessions, and social gatherings. Students can attend Mass, enjoy free snacks during finals, and connect with peers in a faith‑focused environment.",
    "logo": "/ig/clubs/uwnewman.jpg",
    "last_event": "2026-12-10",
    "fields": []
@@ -765,8 +765,8 @@
    "instagram": "https://www.instagram.com/uwcircle/",
    "website": "https://linktr.ee/uwcircle",
    "category": "Cultural",
-   "about": "Promotes international relations and cultural leadership among students.",
-   "description": "The Center for International Relations and Cultural Leadership Exchange brings together students interested in global affairs and cultural dialogue. Members explore international topics through discussions, workshops, and collaborative projects.",
+   "about": "Promotes cultural engagement and global awareness for Huskies.",
+   "description": "UW CIRCLE creates events and resources that celebrate cultural diversity and prepare students for a global future. Join to meet new friends, explore traditions, and engage in meaningful conversations.",
    "logo": "/ig/clubs/uwcircle.jpg",
    "last_event": "2026-12-19",
    "fields": [
@@ -779,12 +779,26 @@
    "instagram": "https://www.instagram.com/ceramicsclubatuw/",
    "website": "https://linktr.ee/ceramicsclubatuw",
    "category": "Arts",
-   "about": "A community for students to create and share ceramic art.",
-   "description": "The Ceramics Club offers a space for UW students to work with clay, learn techniques, and showcase their pieces. Whether you're a beginner or experienced, you’re welcome to join the studio.",
+   "about": "Provides a space for students and faculty to create and learn ceramics.",
+   "description": "The Ceramics Club offers studio space and beginner wheel‑throwing classes for all skill levels. It's a welcoming community where anyone passionate about pottery can explore their creativity.",
    "logo": "/ig/clubs/ceramicsclubatuw.jpg",
-   "last_event": "2026-11-21",
+   "last_event": "2027-01-10",
    "fields": [
     "Arts & Humanities"
+   ]
+  },
+  {
+   "name": "Certificate of International Studies in Business",
+   "handle": "cisbuw",
+   "instagram": "https://www.instagram.com/cisbuw/",
+   "website": "https://linktr.ee/cisbuwsocials",
+   "category": "Business",
+   "about": "Prepares students for global business through language, culture, and study abroad.",
+   "description": "The Certificate of International Studies in Business equips future leaders with cross‑cultural skills and international connections. Members volunteer, attend tabling events, and share study‑abroad experiences around the world.",
+   "logo": "/ig/clubs/cisbuw.jpg",
+   "last_event": "2027-01-05",
+   "fields": [
+    "Business"
    ]
   },
   {
@@ -793,10 +807,10 @@
    "instagram": "https://www.instagram.com/uwchisigs/",
    "website": "https://linktr.ee/uwchisigs",
    "category": "Greek Life",
-   "about": "Chi Sigma Alpha is a national sorority at UW.",
-   "description": "Chi Sigma Alpha National Sorority, Inc. provides a sisterhood for UW students focused on academic achievement, leadership, and community service.",
+   "about": "Sisterhood sorority focused on lasting friendships and shared memories.",
+   "description": "UW Chi Sigma Alpha celebrates sisterhood through supportive events, holiday traditions, and personal connections. Members share stories and create lasting bonds that extend beyond college.",
    "logo": "/ig/clubs/uwchisigs.jpg",
-   "last_event": "2027-01-08",
+   "last_event": "2027-01-14",
    "fields": []
   },
   {
@@ -805,8 +819,8 @@
    "instagram": "https://www.instagram.com/csauw/",
    "website": "https://linktr.ee/csauw",
    "category": "Cultural",
-   "about": "A group celebrating Chinese culture and supporting Chinese students.",
-   "description": "The Chinese Student Association hosts cultural events, language exchanges, and social gatherings for the UW community. It's a great way to experience traditions and meet new friends.",
+   "about": "Celebrates Chinese culture and connects Chinese students at UW.",
+   "description": "CSA UW brings together Chinese students and allies through cultural events and collaborations with other Asian societies. The group also highlights student leadership with regular officer introductions.",
    "logo": "/ig/clubs/csauw.jpg",
    "last_event": "2027-02-05",
    "fields": []
@@ -830,8 +844,8 @@
    "instagram": "https://www.instagram.com/cbluw/",
    "website": "https://linktr.ee/cbltree",
    "category": "Faith & Spirituality",
-   "about": "A student group exploring Christian perspectives in business leadership.",
-   "description": "Christian Business Leaders connects students who want to grow their business skills while honoring their faith. Join to network, discuss ethical entrepreneurship, and support one another.",
+   "about": "Student group supporting Christian perspectives in business and the workplace.",
+   "description": "Christian Business Leaders offers a space for UW students to explore how faith intersects with the workplace. The group hosts study nights and networking events to support Christian professionals.",
    "logo": "/ig/clubs/cbluw.jpg",
    "last_event": "2026-12-02",
    "fields": [
@@ -844,8 +858,8 @@
    "instagram": "https://www.instagram.com/christianstudentsuw/",
    "website": "https://linktr.ee/christianstudentsuw",
    "category": "Faith & Spirituality",
-   "about": "A campus organization for Christian students to worship and serve.",
-   "description": "The Christian Students Association provides worship gatherings, Bible studies, and service opportunities for UW students. Join to connect with peers who share your beliefs.",
+   "about": "Fellowship focused on worship, Bible study, and community for Christian students.",
+   "description": "Christian Students Association gathers UW believers for worship, Bible study, and fellowship. Activities include group discussions, meals, and occasional outings like bowling nights.",
    "logo": "/ig/clubs/christianstudentsuw.jpg",
    "last_event": "2026-11-12",
    "fields": []
@@ -856,8 +870,8 @@
    "instagram": "https://www.instagram.com/christiansinseattleatuw/",
    "website": "http://cisuw.com",
    "category": "Faith & Spirituality",
-   "about": "A fellowship for Christian students in the Seattle area.",
-   "description": "Christians in Seattle gathers UW students to share faith, support each other, and engage in community activities. It's a welcoming place to grow spiritually together.",
+   "about": "Christian community for UW students in Seattle.",
+   "description": "Our organization welcomes all UW students who are interested in knowing God. Our unique focus is to bring UW students into a mature, full, and subjective knowledge of who God is.",
    "logo": "/ig/clubs/christiansinseattleatuw.jpg",
    "discord": "https://discord.gg/KaU6RJ3ZWE",
    "discord_server": "Christians in Seattle UW",
@@ -870,8 +884,8 @@
    "instagram": "https://www.instagram.com/uwcki/",
    "website": "https://linktr.ee/circlkuw",
    "category": "Service",
-   "about": "Service club dedicated to community projects and leadership development.",
-   "description": "Circle K International at UW is a service‑oriented club that encourages members to give back to the community. Through volunteer projects and leadership opportunities, students make a positive impact locally and globally.",
+   "about": "Student‑led volunteer club serving UW and Seattle community.",
+   "description": "Circle K International at UW organizes service projects and community outreach throughout Seattle. Members meet weekly to plan initiatives that make a positive impact locally.",
    "logo": "/ig/clubs/uwcki.jpg",
    "last_event": "2026-12-02",
    "fields": []
@@ -896,9 +910,9 @@
    "handle": "climbuw",
    "instagram": "https://www.instagram.com/climbuw/",
    "website": "https://linktr.ee/climbuw",
-   "category": "Outdoors",
-   "about": "A student team that climbs indoor walls and outdoor crags together.",
-   "description": "The Climbing Team brings together UW students who love bouldering and rope climbing. Members train, share tips, and plan trips to explore local climbing spots.",
+   "category": "Sports",
+   "about": "Competitive rock climbing team training at local gyms for UW students.",
+   "description": "The Climbing Team is UW’s competitive rock‑climbing squad, training multiple nights a week at local gyms. Members of all skill levels can join, compete, and support each other on the wall.",
    "logo": "/ig/clubs/climbuw.jpg",
    "last_event": "2026-12-07",
    "fields": []
@@ -909,8 +923,8 @@
    "instagram": "https://www.instagram.com/uwcelecenter/",
    "website": "https://linktr.ee/celecenter",
    "category": "Service",
-   "about": "Center fosters community engagement and leadership education.",
-   "description": "The Community Engagement and Leadership Education Center at UW offers programs that develop student leadership and encourage civic involvement. It partners with community organizations for service‑learning experiences.",
+   "about": "Offers programs to develop skills for thriving communities and career readiness.",
+   "description": "CELE Center provides workshops such as internship preparation sessions, helping students craft resumes and interview confidently. Its mission is to equip participants with knowledge and attitudes for community impact.",
    "logo": "/ig/clubs/uwcelecenter.jpg",
    "last_event": "2027-02-24",
    "fields": [
@@ -923,10 +937,10 @@
    "instagram": "https://www.instagram.com/uwcom2/",
    "website": "https://linktr.ee/uwcom2",
    "category": "Tech",
-   "about": "Community for computing enthusiasts to share projects, learn, and collaborate.",
-   "description": "Computing Community @ UW gathers students passionate about programming, hardware, and tech innovation. Members collaborate on projects, host workshops, and support each other's learning journeys.",
+   "about": "Builds a welcoming community for computing students at UW.",
+   "description": "COM² connects Allen School students through social events, creative workshops, and a sense of home on campus. Activities like Vision Boards & Vibes help members set goals and bond over shared interests.",
    "logo": "/ig/clubs/uwcom2.jpg",
-   "last_event": "2026-12-08",
+   "last_event": "2027-01-06",
    "fields": [
     "Computing & Math"
    ]
@@ -937,8 +951,8 @@
    "instagram": "https://www.instagram.com/uwconsultingassociation/",
    "website": "https://linktr.ee/uwconsultingassociation",
    "category": "Business",
-   "about": "Student organization focused on consulting skills, case practice, and networking.",
-   "description": "Consulting Association at UW helps students develop consulting expertise through case studies and networking events. It's a great place to build analytical skills and connect with industry professionals.",
+   "about": "Connects students with consulting resources and professional development.",
+   "description": "The UW Consulting Association prepares members for consulting careers through case workshops, speaker panels, and networking events. It offers mentorship and real‑world insights from industry professionals.",
    "logo": "/ig/clubs/uwconsultingassociation.jpg",
    "last_event": "2026-11-06",
    "fields": [
@@ -951,8 +965,8 @@
    "instagram": "https://www.instagram.com/uw_clba/",
    "website": "https://linktr.ee/uwclba",
    "category": "Business",
-   "about": "Connects students interested in corporate law and business.",
-   "description": "The Corporate Law and Business Association brings together UW students passionate about corporate law and business practices. It offers networking, discussions, and resources for those exploring legal and business careers. Members can learn from peers and professionals.",
+   "about": "Bridges business and law to develop well‑rounded leaders.",
+   "description": "The Corporate Law & Business Association explores the overlap of business and legal studies, preparing members for leadership roles. Open to all majors, the group hosts events and discussions to build well‑rounded professional skills.",
    "logo": "/ig/clubs/uw_clba.jpg",
    "last_event": "2026-11-23",
    "fields": [
@@ -965,8 +979,8 @@
    "instagram": "https://www.instagram.com/uwcostumeclub/",
    "website": "https://linktr.ee/uwcostumeclub",
    "category": "Arts",
-   "about": "Club for designing, creating, and showcasing costumes for events and fun.",
-   "description": "Costume Club celebrates creativity by designing and making costumes for events and fun. Members share techniques, work on projects together, and showcase their creations.",
+   "about": "Sewing and crafting club for costume design enthusiasts.",
+   "description": "Costume Club at UW gathers students who love to design, sew, and craft costumes. Meet Thursdays to work on projects, share techniques, and have fun creating wearable art.",
    "logo": "/ig/clubs/uwcostumeclub.jpg",
    "discord": "https://discord.gg/j6GfwUa58x",
    "discord_server": "UW Costume Club",
@@ -981,8 +995,8 @@
    "instagram": "https://www.instagram.com/uwcru/",
    "website": "https://linktr.ee/uwcru",
    "category": "Faith & Spirituality",
-   "about": "Christian fellowship offering worship, community, and service for UW students.",
-   "description": "Cru at UW is a Christian fellowship that brings students together for worship, community, and service. It offers a space for faith‑based connection and spiritual growth.",
+   "about": "Multicultural Christian community focused on faith and fellowship.",
+   "description": "Cru at UW provides a welcoming space for students to explore Christianity together. Through events, small groups, and service, members grow spiritually and build lasting friendships.",
    "logo": "/ig/clubs/uwcru.jpg",
    "last_event": "2026-12-10",
    "fields": []
@@ -1009,11 +1023,13 @@
    "instagram": "https://www.instagram.com/uw.dsa/",
    "website": "https://linktr.ee/uwdsa",
    "category": "Arts",
-   "about": "Student organization for dance enthusiasts.",
-   "description": "The Dance Student Association brings together students who love dancing, offering a community to share and explore various dance styles.",
+   "about": "Student dance club offering classes, performances, and social events.",
+   "description": "The Dance Student Association offers a welcoming space for dancers of all levels to learn, rehearse, and perform. Join classes like the holiday‑themed jazz session and connect with fellow dance enthusiasts on campus.",
    "logo": "/ig/clubs/uw.dsa.jpg",
    "last_event": "2026-12-12",
-   "fields": []
+   "fields": [
+    "Arts & Humanities"
+   ]
   },
   {
    "name": "Data Science Society at UW",
@@ -1036,7 +1052,7 @@
    "website": "https://linktr.ee/uwdds",
    "category": "Academic",
    "about": "Pre‑dental society for students interested in dentistry.",
-   "description": "The mission of Delta Delta Sigma is to introduce students to the dental profession and provide a helpful environment for success in their predental academics.",
+   "description": "Delta Delta Sigma is the official pre‑dental society at UW, open to anyone interested in dentistry. Members meet to share resources, learn about dental careers, and support each other through the application process.",
    "logo": "/ig/clubs/uw.dds.jpg",
    "last_event": "2026-12-04",
    "fields": [
@@ -1049,8 +1065,8 @@
    "instagram": "https://www.instagram.com/dem_alphakappa/",
    "website": "http://demuw.com",
    "category": "Academic",
-   "about": "A pre‑health honor society for students pursuing medical careers.",
-   "description": "Delta Epsilon Mu supports UW students interested in health professions through networking, mentorship, and service. Members collaborate on academic enrichment and community health projects.",
+   "about": "Professional pre‑health fraternity supporting students pursuing health careers.",
+   "description": "Delta Epsilon Mu is a pre‑health professional fraternity that unites students pursuing medical and health careers. It offers mentorship, networking, and community events for future healthcare professionals.",
    "logo": "/ig/clubs/dem_alphakappa.jpg",
    "last_event": "2026-12-04",
    "fields": [
@@ -1063,8 +1079,8 @@
    "instagram": "https://www.instagram.com/uwdelts/",
    "website": "https://forms.gle/dxoNa8YXvVwTEZ8u6",
    "category": "Greek Life",
-   "about": "Social fraternity fostering brotherhood, leadership, and campus involvement.",
-   "description": "Delta Tau Delta is a social fraternity that connects members through brotherhood and campus activities. It offers opportunities for leadership, service, and networking.",
+   "about": "Brotherhood fraternity emphasizing truth, courage, faith, and power.",
+   "description": "Delta Tau Delta’s Gamma Mu chapter fosters lifelong friendships and personal growth through its core values. Members engage in service, leadership, and social activities while upholding a tradition of excellence.",
    "logo": "/ig/clubs/uwdelts.jpg",
    "last_event": "2026-11-14",
    "fields": []
@@ -1074,9 +1090,9 @@
    "handle": "uwdcenter",
    "instagram": "https://www.instagram.com/uwdcenter/",
    "website": "https://linktr.ee/dcenteruw",
-   "category": "Cultural",
-   "about": "Celebrates Deaf culture and advocates for disability inclusion on campus.",
-   "description": "The Disability and Deaf Cultural Center celebrates Deaf culture and advocates for disability inclusion. It hosts events and resources that raise awareness and foster community.",
+   "category": "Service",
+   "about": "Provides resources and community space for disability and Deaf culture.",
+   "description": "The D Center offers a welcoming hub for students with disabilities and Deaf culture, featuring study areas, snacks, and events. It’s a place to relax, connect, and find support on campus.",
    "logo": "/ig/clubs/uwdcenter.jpg",
    "last_event": "2026-12-16",
    "fields": []
@@ -1087,8 +1103,8 @@
    "instagram": "https://www.instagram.com/uwclubbaseball/",
    "website": "https://linktr.ee/uwclubbaseball.links",
    "category": "Sports",
-   "about": "Student-run baseball team offering recreational play and skill development.",
-   "description": "Dub Club Baseball provides a welcoming environment for students to play baseball recreationally. Whether you're a seasoned player or new to the sport, join for games, practice, and team camaraderie.",
+   "about": "Club baseball team competing in NCBA Division I.",
+   "description": "UW Club Baseball fields a competitive team in the NCBA Northern Pacific West Conference. Players enjoy high‑level baseball, travel, and camaraderie on and off the field.",
    "logo": "/ig/clubs/uwclubbaseball.jpg",
    "last_event": "2026-11-15",
    "fields": []
@@ -1099,8 +1115,8 @@
    "instagram": "https://www.instagram.com/dubshot_uw/",
    "website": "https://linktr.ee/dubshot",
    "category": "Arts",
-   "about": "A club for students to practice and showcase photography.",
-   "description": "Dubshot Photography Club invites UW students to capture images, learn techniques, and share their work. Meet fellow photographers for shoots, critiques, and exhibitions.",
+   "about": "Photography club hosting photowalks and sharing student work across UW.",
+   "description": "Dubshot Photography Club brings together UW photographers of all levels for photowalks, workshops, and showcases. Share your shots with #uwdubshot for a chance to be featured on the club’s feed.",
    "logo": "/ig/clubs/dubshot_uw.jpg",
    "last_event": "2026-12-06",
    "fields": [
@@ -1113,13 +1129,26 @@
    "instagram": "https://www.instagram.com/dubstechuw/",
    "website": "https://linktr.ee/dubstech",
    "category": "Tech",
-   "about": "Student group exploring technology projects and learning new tech skills.",
-   "description": "DubsTech is the largest tech community at UW. We aim to help students grow their tech skills by organizing a variety of opentoall workshops, competitions, talks, and more. Irrespective of your major, background, or skill level, everyone is welcome!",
+   "about": "UW's largest tech community offering workshops, hackathons, and talks on data science.",
+   "description": "Dubstech is UW’s biggest tech hub where students learn and create together. From beginner workshops to full‑scale hackathons, members explore design, data science, and software engineering in a collaborative environment.",
    "logo": "/ig/clubs/dubstechuw.jpg",
    "last_event": "2026-11-13",
    "fields": [
-    "Engineering",
     "Computing & Math"
+   ]
+  },
+  {
+   "name": "Early Entrance Drama Society",
+   "handle": "eedramasociety",
+   "instagram": "https://www.instagram.com/eedramasociety/",
+   "website": "http://edramasociety.wixsite.com/uweds/",
+   "category": "Arts",
+   "about": "UW theatre club offering productions, auditions, and performance experience.",
+   "description": "Early Entrance Drama Society, based in the Robinson Center, stages student‑run plays and holds open auditions. It provides a creative outlet for actors, directors, and crew members on campus.",
+   "logo": "/ig/clubs/eedramasociety.jpg",
+   "last_event": "2027-01-08",
+   "fields": [
+    "Arts & Humanities"
    ]
   },
   {
@@ -1128,13 +1157,12 @@
    "instagram": "https://www.instagram.com/eeriatuw/",
    "website": "https://linktr.ee/eeriatuw?utm_source=qr_code&utm_medium=desktop_profile",
    "category": "Engineering",
-   "about": "Research group focused on earthquake engineering and related studies.",
-   "description": "The purpose of EERI UW is to prepare future leaders in earthquake engineering, science, and policy through interdisciplinary dialogue, professional engagement, and public outreach.",
+   "about": "Focuses on earthquake engineering research and education.",
+   "description": "Rising to the challenge, one skyscraper at a time",
    "logo": "/ig/clubs/eeriatuw.jpg",
    "last_event": "2026-11-16",
    "fields": [
-    "Engineering",
-    "Sciences"
+    "Engineering"
    ]
   },
   {
@@ -1143,11 +1171,12 @@
    "instagram": "https://www.instagram.com/epsauw/",
    "website": "https://linktr.ee/epsa_uw",
    "category": "Academic",
-   "about": "Student organization discussing environmental policy and sustainability issues.",
-   "description": "Join us for weekly meetings to engage with peers, professors, and professionals on a range of environmental policy and activism topics! We aim to center intersectionality, climate justice, & environmental justice at the heart of environmental policy.",
+   "about": "Student group discussing environmental justice, sustainability, climate, and policy.",
+   "description": "The Environmental Policy Student Association brings together students passionate about climate, sustainability, and social justice. Meet weekly to discuss policy developments and collaborate on solutions for a greener future.",
    "logo": "/ig/clubs/epsauw.jpg",
    "last_event": "2026-12-02",
    "fields": [
+    "Sciences",
     "Social Sciences"
    ]
   },
@@ -1157,8 +1186,8 @@
    "instagram": "https://www.instagram.com/uwessgeoclub/",
    "website": "https://linktr.ee/essgeoclub",
    "category": "Academic",
-   "about": "Student group exploring geology and Earth sciences through trips and projects.",
-   "description": "ESS GeoClub at UW gathers students interested in geology and Earth sciences. Members explore field trips, talks, and hands‑on projects related to the planet.",
+   "about": "Student group meeting weekly to explore geology topics.",
+   "description": "The UW ESS Geoclub gathers every Wednesday for discussions, presentations, and field‑related activities in geology. It’s a great way for Earth and Space Sciences students to deepen their knowledge and network.",
    "logo": "/ig/clubs/uwessgeoclub.jpg",
    "last_event": "2026-12-04",
    "fields": [
@@ -1171,8 +1200,8 @@
    "instagram": "https://www.instagram.com/uw_ecc/",
    "website": "https://linktr.ee/uw_ecc",
    "category": "Cultural",
-   "about": "Celebrates diverse ethnic cultures on campus.",
-   "description": "The Ethnic Cultural Center promotes cultural awareness and community at UW by showcasing diverse ethnic traditions. It hosts events, displays, and gatherings that celebrate multicultural heritage. Students can learn about and share their cultural backgrounds.",
+   "about": "Fosters inclusion and community support at the Ethnic Cultural Center.",
+   "description": "The ECC creates a welcoming environment for diverse student groups, hosting events like Community Care Night and offering drop‑in hours for resources and advising. It promotes kindness and inclusion across campus.",
    "logo": "/ig/clubs/uw_ecc.jpg",
    "last_event": "2027-02-01",
    "fields": []
@@ -1183,8 +1212,8 @@
    "instagram": "https://www.instagram.com/uwfigureskating/",
    "website": "https://linktr.ee/uwfigureskating",
    "category": "Sports",
-   "about": "Figure skating club supporting training, competition, and community for skaters.",
-   "description": "Figure Skating at UW supports skaters of all levels in training and competition. The club offers coaching, ice time, and a community for figure skating enthusiasts.",
+   "about": "Intercollegiate figure skating team competing nationally.",
+   "description": "UW Figure Skating Team trains and competes at the intercollegiate level, showcasing talent on the ice. Members also volunteer, such as gift‑wrapping events, and represent the university with pride.",
    "logo": "/ig/clubs/uwfigureskating.jpg",
    "last_event": "2026-11-13",
    "fields": []
@@ -1195,8 +1224,8 @@
    "instagram": "https://www.instagram.com/fasasauw/",
    "website": "https://linktr.ee/fasasauw",
    "category": "Cultural",
-   "about": "Cultural group celebrating Filipino American heritage and community.",
-   "description": "The mission of the Filipino American Student Association at the University of Washington shall be to foster unity and pride among its members and surrounding community through educational, political, cultural and social advancement.",
+   "about": "Celebrates Filipino heritage and culture through events and education.",
+   "description": "FASA connects Filipino American students and allies through cultural events, heritage trips, and community projects. Join the Knowledge Kapamilya cohort to explore Filipino artifacts at the Burke Museum and even earn independent study credit.",
    "logo": "/ig/clubs/fasasauw.jpg",
    "last_event": "2026-12-03",
    "fields": []
