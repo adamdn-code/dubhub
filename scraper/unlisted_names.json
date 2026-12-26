@@ -263,6 +263,12 @@
   "handle": null,
   "checked": "2026-11-15"
  },
+ "Devout Young Kind Evangelicals (DYKE)": {
+  "status": "new",
+  "by": [
+   "Off Leash News (@offleashnews)"
+  ]
+ },
  "Disability & d/Deaf Cultural Center": {
   "status": "none",
   "by": [
@@ -278,6 +284,12 @@
   ],
   "handle": null,
   "checked": "2026-11-23"
+ },
+ "Engineering Peer Educators": {
+  "status": "new",
+  "by": [
+   "New Student and Transfer Programs (@uwnstp)"
+  ]
  },
  "Esec Team": {
   "status": "none",
@@ -302,6 +314,12 @@
   ],
   "handle": null,
   "checked": "2026-12-01"
+ },
+ "FIG Leaders": {
+  "status": "new",
+  "by": [
+   "New Student and Transfer Programs (@uwnstp)"
+  ]
  },
  "Figma": {
   "status": "known",
@@ -414,6 +432,12 @@
   ],
   "handle": null,
   "checked": "2026-12-24"
+ },
+ "HOSA": {
+  "status": "new",
+  "by": [
+   "Origami Club at UW (@uw_origamiclub)"
+  ]
  },
  "Husky SafeT": {
   "status": "none",
@@ -687,6 +711,18 @@
   "handle": null,
   "checked": "2026-12-14"
  },
+ "Peer Health Educators": {
+  "status": "new",
+  "by": [
+   "UW LiveWell (@uwlivewell)"
+  ]
+ },
+ "Peer Wellness Coaches": {
+  "status": "new",
+  "by": [
+   "UW LiveWell (@uwlivewell)"
+  ]
+ },
  "Perplexity": {
   "status": "none",
   "by": [
@@ -752,10 +788,12 @@
   "checked": "2026-12-25"
  },
  "RecoverED Project": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Active Minds @ UW Seattle (@activeminds.uw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-26"
  },
  "Replit": {
   "status": "new",
@@ -993,6 +1031,12 @@
   "status": "new",
   "by": [
    "UW Consulting Association (@uwconsultingassociation)"
+  ]
+ },
+ "Virtual Orientation Leaders": {
+  "status": "new",
+  "by": [
+   "New Student and Transfer Programs (@uwnstp)"
   ]
  },
  "Washington Gaming Association": {

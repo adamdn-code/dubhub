@@ -4062,7 +4062,7 @@
 "fields": [
 "Social Sciences"
 ],
-"from": "Phi Alpha Delta PreLaw Fraternity|A pre-law fraternity supporting students interested in legal careers."
+"from": "Phi Alpha Delta PreLaw Fraternity|Undergraduate pre‑law academic fraternity supporting future law students."
 },
 "phibetasigmafraternityincorporatedkappalambda": {
 "fields": [],
@@ -4072,7 +4072,7 @@
 "fields": [
 "Business"
 ],
-"from": "Phi Chi Theta|Business fraternity for finance and entrepreneurship"
+"from": "Phi Chi Theta|Co‑ed professional business fraternity open to all majors."
 },
 "phideltaepsiloninternationalmedicalfraternity": {
 "fields": [
@@ -4138,7 +4138,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "Physicists of Underrepresented Genders|Community for physicists of underrepresented genders."
+"from": "Physicists of Underrepresented Genders|Inclusive community for physicists of underrepresented genders."
 },
 "physicsgraduatestudentcouncil": {
 "fields": [
@@ -4209,21 +4209,21 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Poetry Club at the University of Washington|Club for sharing and creating poetry"
+"from": "Poetry Club at the University of Washington|Student‑run poetry club meeting Tuesdays, open to all UW students."
 },
 "pokemontrainerclub": {
 "fields": [],
-"from": "Pokemon Trainer Club at UW|Club for fans of Pokémon games"
+"from": "Pokemon Trainer Club at UW|Campus Pokémon club hosting tournaments, meetups, and art events."
 },
 "polynesianstudentalliance": {
 "fields": [],
-"from": "Polynesian Student Alliance|Celebrates Polynesian cultures and community at UW."
+"from": "Polynesian Student Alliance|Empowering Pacific Islander students through community and cultural pride."
 },
 "portraitsofhumanity": {
 "fields": [
-"Arts & Humanities"
+"Health"
 ],
-"from": "Portraits of Humanity|Group dedicated to human portrait photography."
+"from": "Portraits of Humanity|Humanizing healthcare through storytelling and medical humanities."
 },
 "predentalclub": {
 "fields": [
@@ -4241,19 +4241,20 @@
 "fields": [
 "Health"
 ],
-"from": "PrePA Club at UW|Supports students preparing for physician assistant programs."
+"from": "PrePA Club at UW|Supportive network and resource for students pursuing a PA career."
 },
 "prepharmacyclub": {
 "fields": [
 "Health"
 ],
-"from": "PrePharmacy Club|Supports students preparing for pharmacy school."
+"from": "PrePharmacy Club|Undergraduate group supporting students passionate about pharmacy."
 },
 "prephysicianscientistclub": {
 "fields": [
-"Health"
+"Health",
+"Sciences"
 ],
-"from": "PrePhysician Scientist Club at UW|Pre‑physician group for science students"
+"from": "PrePhysician Scientist Club at UW|Pre‑physician scientist club for aspiring medical researchers."
 },
 "preveterinarysociety": {
 "fields": [
@@ -4291,7 +4292,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "Program on Climate Change Undergraduate Cohort|Undergraduate cohort studying climate change"
+"from": "Program on Climate Change Undergraduate Cohort|Connecting undergraduates with a climate science community at UW."
 },
 "progressivestudentunion": {
 "fields": [],

@@ -330,6 +330,12 @@
    "post by @huskyflying"
   ]
  },
+ "abner_hernandez17": {
+  "status": "new",
+  "found": [
+   "post by @uwclubsoccer"
+  ]
+ },
  "acha1photo": {
   "status": "new",
   "found": [
@@ -553,6 +559,12 @@
   "status": "new",
   "found": [
    "post by @uwalphasig"
+  ]
+ },
+ "alexanderjacobsen13": {
+  "status": "new",
+  "found": [
+   "post by @uwkappasig"
   ]
  },
  "alexandermario_": {
@@ -2746,10 +2758,14 @@
   ]
  },
  "geekwire": {
-  "status": "new",
+  "status": "not",
   "found": [
-   "post by @cseeduw"
-  ]
+   "post by @cseeduw",
+   "post by @me_at_uw"
+  ],
+  "name": "GeekWire",
+  "why": "only says Seattle",
+  "checked": "2026-12-26"
  },
  "geeky.stop": {
   "status": "new",
@@ -3603,6 +3619,12 @@
   "status": "new",
   "found": [
    "post by @uwmensvball"
+  ]
+ },
+ "jnj": {
+  "status": "new",
+  "found": [
+   "post by @gh_nupes"
   ]
  },
  "johwen": {
@@ -5667,6 +5689,12 @@
    "post by @uwzeta"
   ]
  },
+ "prodbyjayden_": {
+  "status": "new",
+  "found": [
+   "post by @mach.uw"
+  ]
+ },
  "profnance": {
   "status": "new",
   "found": [
@@ -6360,6 +6388,12 @@
   "latest": "2026-10-18",
   "checked": "2026-11-14",
   "why": "student society operating a native plant nursery on campus"
+ },
+ "sethbphotography": {
+  "status": "new",
+  "found": [
+   "post by @uwluxvideo"
+  ]
  },
  "sevans.16": {
   "status": "new",

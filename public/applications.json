@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:02",
+ "updated": "2026-12-26T00:10",
  "applications": [
   {
    "id": "DgL7MgjoY6X",
@@ -419,6 +419,18 @@
    "post": "https://www.instagram.com/p/DhKd0jsSsoa/",
    "posted": "2026-12-20",
    "logo": "/ig/clubs/uwchisigs.jpg",
+   "category": "Greek Life"
+  },
+  {
+   "id": "DhMDD_IAdwD",
+   "host": "UW Pi Kappa Alpha | ΠΚA (@uwpike)",
+   "for": "Winter Rush",
+   "kind": "Membership",
+   "deadline": null,
+   "link": "https://betabeta.pikes.org/",
+   "post": "https://www.instagram.com/p/DhMDD_IAdwD/",
+   "posted": "2026-12-20",
+   "logo": "/ig/clubs/uwpike.jpg",
    "category": "Greek Life"
   },
   {
