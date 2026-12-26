@@ -16,10 +16,12 @@
   "checked": "2026-11-28"
  },
  "ADPi Co-ed team": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW Phi Delta Theta (@uwphidelt)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-26"
  },
  "AEPi": {
   "status": "none",

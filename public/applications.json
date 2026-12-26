@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:16",
+ "updated": "2026-12-26T12:24",
  "applications": [
   {
    "id": "DgL7MgjoY6X",
@@ -144,6 +144,18 @@
    "posted": "2026-11-27",
    "logo": "/ig/clubs/uw_phcc.jpg",
    "category": "Academic"
+  },
+  {
+   "id": "DhOuXyQNfnw",
+   "host": "THE KOMPANY (@thekompanyuw)",
+   "for": "Kreative Team",
+   "kind": "Team & staff",
+   "deadline": "2027-01-09",
+   "link": "https://linktr.ee/thekompanyuw",
+   "post": "https://www.instagram.com/p/DhOuXyQNfnw/",
+   "posted": "2026-12-21",
+   "logo": "/ig/clubs/thekompanyuw.jpg",
+   "category": "Arts"
   },
   {
    "id": "Df5iJxPGQD8",
@@ -432,6 +444,18 @@
    "posted": "2026-12-20",
    "logo": "/ig/clubs/uwpike.jpg",
    "category": "Greek Life"
+  },
+  {
+   "id": "DhMivaUu30J",
+   "host": "Undergraduate Theatre Society @ University of Washington (@uw_uts)",
+   "for": "Noises Off production",
+   "kind": "Auditions & tryouts",
+   "deadline": null,
+   "link": "http://linktr.ee/uwuts/",
+   "post": "https://www.instagram.com/p/DhMivaUu30J/",
+   "posted": "2026-12-20",
+   "logo": "/ig/clubs/uw_uts.jpg",
+   "category": "Arts"
   },
   {
    "id": "DhOhK3Ek-tK",

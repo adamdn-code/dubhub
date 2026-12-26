@@ -3078,8 +3078,8 @@
    "instagram": "https://www.instagram.com/uwstagenotes/",
    "website": "https://docs.google.com/forms/d/e/1FAIpQLSclG8QvkMxJ6s2xlKxYjd3Fp-wQCt6Py8aKr8Mag7KoF_BIHQ/viewform",
    "category": "Arts",
-   "about": "Supports theater and performance arts on campus.",
-   "description": "Stage Notes connects students interested in acting, directing, and backstage work, sharing news and resources for campus productions.",
+   "about": "Student‑run musical theatre club producing shows and workshops.",
+   "description": "UW Stage Notes is the university’s first student‑run musical theatre organization, staging productions like Rocky Horror Picture Show. Members collaborate on performance, backstage work, and community events.",
    "logo": "/ig/clubs/uwstagenotes.jpg",
    "last_event": "2026-12-05",
    "fields": [
@@ -3105,8 +3105,8 @@
    "instagram": "https://www.instagram.com/uwsls/",
    "website": "https://linktr.ee/uwsls",
    "category": "Service",
-   "about": "Provides legal assistance and resources to students.",
-   "description": "Student Legal Services offers free or low‑cost legal advice, workshops, and resources to help UW students navigate legal issues.",
+   "about": "Provides free legal consultations and low‑cost representation for UW students.",
+   "description": "UW Student Legal Services offers 40‑minute free consultations to students across Seattle, Bothell, and Tacoma campuses. They also provide affordable ongoing legal representation when needed.",
    "logo": "/ig/clubs/uwsls.jpg",
    "last_event": "2026-11-19",
    "fields": [
@@ -3132,8 +3132,8 @@
    "instagram": "https://www.instagram.com/scphuw/",
    "website": "https://linktr.ee/uwscph",
    "category": "Service",
-   "about": "Advocates public health issues among students of color.",
-   "description": "SCPH is dedicated to providing a space for students of color interested in public health. We strive to promote health within marginalized communities through education, service, professional development, social justice, and empowerment.",
+   "about": "Support network for students of color in public health.",
+   "description": "Students of Color for Public Health provides academic, professional, and social support, hosting networking events, research connections, and creative activities like health‑themed movie discussions.",
    "logo": "/ig/clubs/scphuw.jpg",
    "last_event": "2026-12-02",
    "fields": [
@@ -3146,8 +3146,8 @@
    "instagram": "https://www.instagram.com/soc_in_lis_uw/",
    "website": "https://linktr.ee/SOCLISUW",
    "category": "Academic",
-   "about": "Supports students of color in Library & Information Science.",
-   "description": "The purpose of this organization shall be to help support students of color in the Master of Library and Information Science program at the University of Washington iSchool.",
+   "about": "Support group for students of color in UW's LIS program.",
+   "description": "Students of Color in LIS offers study‑buddy co‑working sessions, both in‑person and virtual, to help graduate students stay accountable and build community within the iSchool.",
    "logo": "/ig/clubs/soc_in_lis_uw.jpg",
    "last_event": "2026-11-14",
    "fields": [
@@ -3223,8 +3223,8 @@
    "instagram": "https://www.instagram.com/tosauw/",
    "website": "https://linktr.ee/tosauw",
    "category": "Cultural",
-   "about": "Connects Taiwanese overseas students at UW.",
-   "description": "Taiwanese Overseas Student Association (TOSA) is a nonprofit,\nstudentrun organization at the University of Washington.",
+   "about": "Association for Taiwanese overseas students at UW.",
+   "description": "TOSA_UW provides a supportive community for Taiwanese overseas students at the University of Washington, fostering cultural connections and shared experiences.",
    "logo": "/ig/clubs/tosauw.jpg",
    "last_event": "2026-11-21",
    "fields": []
@@ -3235,8 +3235,8 @@
    "instagram": "https://www.instagram.com/tsauw/",
    "website": "https://docs.google.com/forms/d/e/1FAIpQLSdPqJ9kXFMTrgtS2UtALPDrW-42abLKW4la44c-LumNvOCQLg/viewform",
    "category": "Cultural",
-   "about": "Brings together Taiwanese students at UW.",
-   "description": "The Taiwanese Student Association at UW is dedicated to promoting Taiwan's rich culture and heritage at the University of Washington and in the Greater Seattle area. We are home to the annual UW Night Market, the largest studentrun event at our school!",
+   "about": "Taiwanese Student Association at UW fostering community and culture.",
+   "description": "TSAUW is the Taiwanese Student Association at UW, offering resources, cultural events, and community gatherings such as night markets. It serves as a hub for Taiwanese students to connect and celebrate their heritage.",
    "logo": "/ig/clubs/tsauw.jpg",
    "last_event": "2026-12-05",
    "fields": []
@@ -3246,9 +3246,9 @@
    "handle": "teaclubuw",
    "instagram": "https://www.instagram.com/teaclubuw/",
    "website": "https://linktr.ee/teaclubuw",
-   "category": "Cultural",
-   "about": "Explores tea culture and appreciation among UW members.",
-   "description": "The UW Tea Club is a student organization that creates a safe space for connection, mindfulness, and relaxation through learning and experiencing tea and tea culture. We are open to students of all majors and backgrounds who are interested in drinking or learning more about tea! Whether you're a casual, serious, or competitive enjoyer of tea, be sure to join our discord to stay up to date on our weekly member hosted tea time, or for details on events hosted by one of our many local company sponsors! We welcome any and all who wish to share in our hospitali-tea! Join our Discord For Announcements of Meeting Times https://discord.gg/9CkbPemrH Follow our Instagram https://www.instagram.com/teaclubuw/",
+   "category": "Social",
+   "about": "Campus tea club welcoming all to share tea and conversation.",
+   "description": "The Tea Club is the official campus group for tea enthusiasts, open to everyone. They share meeting info via Discord and welcome members to enjoy tea together and discuss a variety of topics.",
    "logo": "/ig/clubs/teaclubuw.jpg",
    "last_event": "2026-12-04",
    "fields": []
@@ -3258,12 +3258,13 @@
    "handle": "tbauw",
    "instagram": "https://www.instagram.com/tbauw/",
    "website": "https://docs.google.com/forms/d/e/1FAIpQLSfcJVEHQNmG3LAZYN-rLNIO_23GMHVjYGPk5nMpwqQ7Tc1dVw/viewform?usp=publish-editor",
-   "category": "Business",
-   "about": "Bridges technology and business interests for UW students.",
-   "description": "Through organizing events and producing original content, we aim to provide a platform to connect students with industry professionals where they can exchange ideas about technology and business and support a smooth transition from academia to career.",
+   "category": "Tech",
+   "about": "Student group linking technology and business at UW.",
+   "description": "The Technology & Business Association (TBA) is a UW‑registered student organization founded in 2013. It connects students interested in both tech and entrepreneurship through panels, workshops, and networking events. Join to explore the intersection of innovation and business.",
    "logo": "/ig/clubs/tbauw.jpg",
    "last_event": "2026-11-12",
    "fields": [
+    "Engineering",
     "Computing & Math",
     "Business"
    ]
@@ -3274,8 +3275,8 @@
    "instagram": "https://www.instagram.com/tedxuofw/",
    "website": "https://linktr.ee/tedxuofw_",
    "category": "Academic",
-   "about": "Hosts TEDx talks to share ideas across campus.",
-   "description": "TEDxUofW is established to bring inspirational and informative TED style talks to the University of Washington. Since 2012, our organization has sought to give amazing speakers a receptive audience to share their passion. Learn more at https://tedxatuofw.com/ If you are interested in joining our 2026-27 team, please apply here: tinyurl.com/TEDxUofW-26-27",
+   "about": "Student‑run TEDx chapter sparking ideas on campus.",
+   "description": "TEDxUofW is a student‑run chapter that brings TED‑style talks to the UW community. It aims to magnify ideas and inspire conversations at the crossroads of TED and university life.",
    "logo": "/ig/clubs/tedxuofw.jpg",
    "last_event": "2027-04-10",
    "fields": []
@@ -3286,8 +3287,8 @@
    "instagram": "https://www.instagram.com/thaisauw/",
    "website": "https://docs.google.com/forms/d/1fVHNHJI_xMgubMMWT6MeE1EWPEVz0_c9pc-iJcR909A/edit",
    "category": "Cultural",
-   "about": "Celebrates Thai culture and community for UW students.",
-   "description": "ThaiSA is established to promote knowledge of Thai culture, traditions, and to foster ties between Thai students at the UW and the UW community. ThaiSA hosts cultural events and activities in which the student body is welcomed to join.",
+   "about": "Thai Student Association for UW students.",
+   "description": "ThaiSA UW celebrates Thai culture on campus, shares student life, and connects members with career opportunities through virtual events like the ATSA Career Fair.",
    "logo": "/ig/clubs/thaisauw.jpg",
    "last_event": "2027-01-14",
    "fields": []
@@ -3298,8 +3299,8 @@
    "instagram": "https://www.instagram.com/aliss_uw/",
    "website": "https://linktr.ee/alissuw",
    "category": "Academic",
-   "about": "Student association for Library & Information Science majors.",
-   "description": "The Association of Library and Information Science Students connects UW LIS students through networking, workshops, and professional development. It offers a community for sharing resources and exploring careers in libraries and information services.",
+   "about": "Organization for library and information science students at UW.",
+   "description": "We are the organization for library and information science students at the University of Washington.",
    "logo": "/ig/clubs/aliss_uw.jpg",
    "last_event": "2026-11-18",
    "fields": [
@@ -3311,12 +3312,14 @@
    "handle": "thebasementuw",
    "instagram": "https://www.instagram.com/thebasementuw/",
    "website": "https://thebasement.cargo.site",
-   "category": "Social",
-   "about": "A student group that hosts informal gatherings and events.",
-   "description": "The Basement is an online gallery publication created for and by students at the University of Washington School of Art + Art History + Design to share their art and other creative works; and to have a common space to connect with peers.",
+   "category": "Arts",
+   "about": "Student‑run gallery and publication space for visual arts.",
+   "description": "the BASEMENT runs student‑curated gallery shows and publishes a magazine featuring emerging artists. Their publications highlight diverse visual works, and they invite the community to subscribe to their newsletter.",
    "logo": "/ig/clubs/thebasementuw.jpg",
    "last_event": "2026-11-20",
-   "fields": []
+   "fields": [
+    "Arts & Humanities"
+   ]
   },
   {
    "name": "The Biomedical Bulletin",
@@ -3337,11 +3340,13 @@
    "instagram": "https://www.instagram.com/uw_bsj/",
    "website": "https://linktr.ee/uwbsj",
    "category": "Cultural",
-   "about": "Publishes student writing and perspectives on Black experiences.",
-   "description": "The Black Student Journal is a student‑run publication at UW that highlights Black voices and stories. It provides a platform for writing, journalism, and discussion on topics relevant to the Black community. Join to contribute or read insightful pieces.",
+   "about": "Student-run journal highlighting Black creative voices at UW.",
+   "description": "The Black Student Journal invites Black creatives—writers, poets, photographers, illustrators—to submit work and share perspectives. It serves the UW Seattle campus and beyond.",
    "logo": "/ig/clubs/uw_bsj.jpg",
    "last_event": "2026-11-30",
-   "fields": []
+   "fields": [
+    "Arts & Humanities"
+   ]
   },
   {
    "name": "The Collective Improv Troupe",
@@ -3349,8 +3354,8 @@
    "instagram": "https://www.instagram.com/uwimprov/",
    "website": "https://linktr.ee/TheCollectiveUW",
    "category": "Arts",
-   "about": "Student improv troupe creating spontaneous comedy performances.",
-   "description": "The Collective Improv Troupe explores the art of improvisational theater, meeting to develop games, sketches, and live shows. It provides a fun, supportive space for students to practice quick thinking and performance skills.",
+   "about": "Improv troupe at UW offering performances and workshops.",
+   "description": "The Collective is UW’s improv group that stages shows, welcomes new members, and shares the joy of spontaneous comedy.",
    "logo": "/ig/clubs/uwimprov.jpg",
    "last_event": "2026-12-04",
    "fields": [
@@ -3363,8 +3368,8 @@
    "instagram": "https://www.instagram.com/uwfarmdirtydozen/",
    "website": "https://linktr.ee/uw_dirty_dozen",
    "category": "Outdoors",
-   "about": "Student‑run farm focused on sustainable agriculture and local food education.",
-   "description": "The Dirty Dozen Student Farm Club runs a student‑managed farm focused on sustainable agriculture. It provides hands‑on learning and promotes local food initiatives.",
+   "about": "Student farm group engaging in the full food system cycle at UW.",
+   "description": "The Dirty Dozen, part of UW Farm, connects students with agriculture through hands‑on projects and community events, like movie nights at the clubhouse.",
    "logo": "/ig/clubs/uwfarmdirtydozen.jpg",
    "last_event": "2026-12-11",
    "fields": [
@@ -3388,8 +3393,8 @@
    "instagram": "https://www.instagram.com/hikingclubuw/",
    "website": "https://discord.com/invite/q2YJhRwxPQ",
    "category": "Outdoors",
-   "about": "Student group that organizes hikes and outdoor adventures around Seattle.",
-   "description": "The Hiking Club welcomes anyone who wants to explore trails and enjoy the Pacific Northwest outdoors. Join regular hikes, meet fellow outdoor enthusiasts, and discover new scenic spots.",
+   "about": "Student hiking club exploring Washington trails.",
+   "description": "UW Hiking Club brings students together for year‑round hikes across Washington, with a Discord community for planning and sharing trail experiences.",
    "logo": "/ig/clubs/hikingclubuw.jpg",
    "last_event": "2026-11-08",
    "fields": []
@@ -3399,13 +3404,13 @@
    "handle": "thekompanyuw",
    "instagram": "https://www.instagram.com/thekompanyuw/",
    "website": "https://linktr.ee/thekompanyuw",
-   "category": "Business",
-   "about": "Student organization focused on business networking and entrepreneurship.",
-   "description": "THE KOMPANY is a KPop dance company formed to provide learning opportunities for those interested in KPop and HipHop dance, as well as performing and filming opportunities for those interested in participating in video dance cover production.",
+   "category": "Arts",
+   "about": "UW K‑Pop dance cover group creating performances and choreography.",
+   "description": "THE KOMPANY is UW’s first and only K‑Pop dance cover company, producing YouTube covers, live performances, and original choreography. They regularly recruit creative members to join their team and showcase Korean pop dance culture.",
    "logo": "/ig/clubs/thekompanyuw.jpg",
    "last_event": "2026-11-19",
    "fields": [
-    "Business"
+    "Arts & Humanities"
    ]
   },
   {
@@ -3413,9 +3418,9 @@
    "handle": "uwpurplegroup",
    "instagram": "https://www.instagram.com/uwpurplegroup/",
    "website": "https://linktr.ee/purplegroupuw",
-   "category": "Social",
-   "about": "A student group called The Purple Group.",
-   "description": "The Purple Group provides a peer support network for undocumented students that meet weekly to foster community building, connect with allies, share resources, participate in workshops, and discuss issues affecting immigrant communities today.",
+   "category": "Service",
+   "about": "Peer support network for undocumented and DACA students at UW.",
+   "description": "The Purple Group offers a welcoming community for undocumented and DACA students, with allies encouraged to join. It provides peer support and study sessions to help members navigate campus life.",
    "logo": "/ig/clubs/uwpurplegroup.jpg",
    "last_event": "2026-12-09",
    "fields": []
@@ -3426,8 +3431,8 @@
    "instagram": "https://www.instagram.com/thewomensnetwork_uw/",
    "website": "https://linktr.ee/thewomensnetworkuw",
    "category": "Social",
-   "about": "A community supporting women students at UW.",
-   "description": "The Women’s Network is an organization that encourages and promotes the empowerment of women. The mission of the club is to inspire and empower women of all ages, backgrounds and interests to act on their own ambitions.",
+   "about": "Women-led network fostering ambition at UW.",
+   "description": "The Women's Network at UW is a women‑led community that hosts podcasts, career visits such as T‑Mobile HQ tours, and social events to empower and connect members.",
    "logo": "/ig/clubs/thewomensnetwork_uw.jpg",
    "last_event": "2027-01-08",
    "fields": []
@@ -3438,8 +3443,8 @@
    "instagram": "https://www.instagram.com/uwthetaxi/",
    "website": "https://uwthetaxi.com",
    "category": "Greek Life",
-   "about": "A fraternity emphasizing brotherhood and personal growth.",
-   "description": "Theta Xi is a UW fraternity that offers a supportive brotherhood, leadership opportunities, and community involvement.",
+   "about": "Social fraternity focused on leadership and service.",
+   "description": "Theta Xi’s Upsilon Chapter at UW emphasizes leadership and service among its members. The fraternity celebrates brotherhood and maintains a record of zero violations in recent years.",
    "logo": "/ig/clubs/uwthetaxi.jpg",
    "last_event": "2026-11-13",
    "fields": []
@@ -3449,14 +3454,12 @@
    "handle": "tcduw",
    "instagram": "https://www.instagram.com/tcduw/",
    "website": "https://linktr.ee/tcduw",
-   "category": "Arts",
-   "about": "Shows and teaches traditional Chinese dance at UW.",
-   "description": "Traditional Chinese Dance at UW aims to spread Chinese culture to the people of UW by building a community of passionate dancers and providing an inclusive, supporting, and energizing environment for students to learn diverse ethnic Chinese dance styles.",
+   "category": "Cultural",
+   "about": "UW traditional Chinese dance team sharing cultural performances.",
+   "description": "The Traditional Chinese Dance team at UW, established in 2021, showcases Chinese dance pieces and collaborates on workshops. Their posts highlight performances and cultural exchanges, inviting members to celebrate heritage through movement.",
    "logo": "/ig/clubs/tcduw.jpg",
    "last_event": "2026-12-01",
-   "fields": [
-    "Arts & Humanities"
-   ]
+   "fields": []
   },
   {
    "name": "Trans Collective at University of Washington",
@@ -3464,8 +3467,8 @@
    "instagram": "https://www.instagram.com/uwtranscollective/",
    "website": "http://linktr.ee/uwtranscollective",
    "category": "Social",
-   "about": "Creates community for trans and nonbinary students.",
-   "description": "The Trans Collective provides a supportive space, resources, and events for transgender, nonbinary, and gender‑diverse students at UW.",
+   "about": "Fosters trans, nonbinary, and GNC community with weekly meetings.",
+   "description": "The Trans Collective at UW creates a supportive space for trans, nonbinary, and gender‑nonconforming students in Seattle. Weekly meetings include low‑key study and chill sessions to help members relax during busy times.",
    "logo": "/ig/clubs/uwtranscollective.jpg",
    "last_event": "2026-12-11",
    "fields": []
@@ -3476,12 +3479,13 @@
    "instagram": "https://www.instagram.com/uw_triangle/",
    "website": "https://linktr.ee/triangle_uw",
    "category": "Greek Life",
-   "about": "A fraternity for engineering students promoting brotherhood and leadership.",
-   "description": "Triangle Fraternity brings together engineering majors to build lasting friendships and professional skills. Members engage in networking, service, and campus activities.",
+   "about": "Fraternity for engineering, science, and architecture students at UW.",
+   "description": "Triangle Fraternity brings together engineers, scientists, and architects for social events, community service, and professional development. Prospective members can meet brothers and enjoy free food at rush events.",
    "logo": "/ig/clubs/uw_triangle.jpg",
    "last_event": "2026-11-20",
    "fields": [
-    "Engineering"
+    "Engineering",
+    "Sciences"
    ]
   },
   {
@@ -3490,8 +3494,8 @@
    "instagram": "https://www.instagram.com/tzuching_seattle/",
    "website": "http://linktr.ee/tzuchingseattle",
    "category": "Faith & Spirituality",
-   "about": "Student chapter of Tzu Chi promoting humanitarian service.",
-   "description": "The Tzu Chi Collegiate Association at Seattle (Seattle & UW Tzu Ching) is the servicebased collegiate organization that carries out the missions of the Tzu Chi Foundation. The Tzu Ching club provides an opportunity for volunteer work in the local area.",
+   "about": "Local humanitarian and volunteer organization serving Seattle area.",
+   "description": "Seattle Tzu Ching (TCCA) is a student group at UW dedicated to humanitarian and volunteer projects in the Seattle community. Join their Discord to connect and get involved.",
    "logo": "/ig/clubs/tzuching_seattle.jpg",
    "last_event": "2026-11-19",
    "fields": []
@@ -3502,8 +3506,8 @@
    "instagram": "https://www.instagram.com/ubc.uw/",
    "website": "https://linktr.ee/uwubc",
    "category": "Business",
-   "about": "Student council representing undergraduate business interests.",
-   "description": "To foster our community by building unity, collaboration, and leadership amongst Foster RSOs by providing opportunities, supports and resources to aid their success in cultivating our community.",
+   "about": "Student council promoting leadership and collaboration in UW's Foster School of Business.",
+   "description": "The Undergraduate Business Council ignites leadership, fosters collaboration, and builds an inclusive community for business students. They host wellness initiatives like care kits during finals.",
    "logo": "/ig/clubs/ubc.uw.jpg",
    "last_event": "2027-01-05",
    "fields": [
@@ -3516,10 +3520,10 @@
    "instagram": "https://www.instagram.com/uw_uts/",
    "website": "http://linktr.ee/uwuts/",
    "category": "Arts",
-   "about": "A student organization producing theatrical performances.",
-   "description": "The Undergraduate Theater Society creates and stages plays for the campus community. It welcomes actors, directors, designers, and anyone passionate about theater.",
+   "about": "Inclusive undergraduate theatre group at UW.",
+   "description": "The Undergraduate Theatre Society creates inclusive, student‑run productions for all undergraduates, offering auditions, design opportunities, and performances on campus.",
    "logo": "/ig/clubs/uw_uts.jpg",
-   "last_event": "2026-12-13",
+   "last_event": "2027-01-06",
    "fields": [
     "Arts & Humanities"
    ]
@@ -3530,8 +3534,8 @@
    "instagram": "https://www.instagram.com/uw_uwib/",
    "website": "https://linktr.ee/uwuwib",
    "category": "Business",
-   "about": "A group supporting undergraduate women pursuing business careers.",
-   "description": "Undergraduate Women in Business connects female business students for networking, mentorship, and professional growth. Members share resources and host events.",
+   "about": "Women-focused business organization supporting undergraduate members at UW.",
+   "description": "UW Undergraduate Women in Business (UWiB) is a non‑profit RSO in the Foster School that hosts speakers, socials, and networking events for women in business.",
    "logo": "/ig/clubs/uw_uwib.jpg",
    "last_event": "2026-12-08",
    "fields": [
@@ -3626,8 +3630,8 @@
    "instagram": "https://www.instagram.com/uwcounseling/",
    "website": "https://linktr.ee/uwcounseling",
    "category": "Service",
-   "about": "Provides confidential counseling and mental health support for UW students.",
-   "description": "The UW Counseling Center offers confidential mental health support for students. It provides counseling services and resources to promote well‑being on campus.",
+   "about": "UW Counseling Center offers mental health services and resources to Huskies.",
+   "description": "The UW Counseling Center provides mental‑health support, holiday well‑being tips, and remote services during breaks for UW Seattle students.",
    "logo": "/ig/clubs/uwcounseling.jpg",
    "last_event": "2026-12-16",
    "fields": [
@@ -3654,8 +3658,8 @@
    "instagram": "https://www.instagram.com/uwrecreation/",
    "website": "http://linktr.ee/uwrecreation",
    "category": "Outdoors",
-   "about": "Offers campus fitness and outdoor activities.",
-   "description": "UW Recreation organizes intramural sports, fitness classes, and outdoor adventures for students.",
+   "about": "Offers safe, accessible recreation and fitness programs for student wellbeing.",
+   "description": "UW Recreation creates dynamic recreation experiences, from group fitness to mindfulness classes, to promote growth and wellbeing. Students can join free classes and enjoy a variety of activities throughout the quarter.",
    "logo": "/ig/clubs/uwrecreation.jpg",
    "last_event": "2027-01-09",
    "fields": []
@@ -3707,8 +3711,8 @@
    "instagram": "https://www.instagram.com/uwpreoptclub/",
    "website": "https://linktr.ee/uwpreoptclub",
    "category": "Academic",
-   "about": "Pre‑optometry club for aspiring eye care professionals",
-   "description": "VisionEyes PreOptometry Club supports students interested in optometry through networking, informational sessions, and community outreach.",
+   "about": "Provides resources, connections, and tips for aspiring optometrists.",
+   "description": "The UW Pre‑Optometry Club helps future optometrists find information and networking opportunities. It supports students interested in pursuing optometry careers.",
    "logo": "/ig/clubs/uwpreoptclub.jpg",
    "last_event": "2026-11-23",
    "fields": [
@@ -3733,8 +3737,8 @@
    "instagram": "https://www.instagram.com/washington_igem/",
    "website": "https://drive.google.com/file/d/1KrXHjzd5A1JXgHz7DJQ_9xqIDkReQ2qF/view?usp=sharing",
    "category": "Tech",
-   "about": "A student team competing in the iGEM synthetic biology competition.",
-   "description": "International Genetically Engineering Machine (iGEM) is the premier international synthetic biology student research competition. Started at MIT in 2004, it now includes over 300 student teams from all over the world.",
+   "about": "Undergraduate interdisciplinary synthetic biology research team.",
+   "description": "Washington iGEM is an undergraduate team conducting synthetic biology research for the international iGEM competition. The group blends multiple disciplines to develop innovative bio‑engineering projects.",
    "logo": "/ig/clubs/washington_igem.jpg",
    "last_event": "2026-11-11",
    "fields": [
@@ -3747,10 +3751,22 @@
    "instagram": "https://www.instagram.com/washingtonmensgymnastics/",
    "website": "http://wagives.org/organization/wmgf",
    "category": "Sports",
-   "about": "A club for men’s gymnastics athletes at UW.",
-   "description": null,
+   "about": "University's varsity men's gymnastics team.",
+   "description": "Washington Men's Gymnastics is the university's varsity men's gymnastics team. They share member spotlights and stream competitions for fans. Follow for updates on the season and athlete highlights.",
    "logo": "/ig/clubs/washingtonmensgymnastics.jpg",
    "last_event": "2026-12-31",
+   "fields": []
+  },
+  {
+   "name": "Washington Men’s Ultimate Frisbee",
+   "handle": "sundodgers",
+   "instagram": "https://www.instagram.com/sundodgers/",
+   "website": "https://forms.gle/8wGsfpsBxAD5HLKTA",
+   "category": "Sports",
+   "about": "UW men's ultimate frisbee team.",
+   "description": "Sundodgers Ultimate is the University of Washington's men's ultimate frisbee team. They host social tournaments, welcome players 18+ as free agents or in groups, and keep the community active throughout the school year.",
+   "logo": "/ig/clubs/sundodgers.jpg",
+   "last_event": "2027-01-02",
    "fields": []
   },
   {
@@ -3759,8 +3775,8 @@
    "instagram": "https://www.instagram.com/washpirg_uw/",
    "website": "https://forms.gle/zm1cTwGdfwK3sVfT7",
    "category": "Service",
-   "about": "A student group focused on public‑interest research and advocacy.",
-   "description": "WashPIRG is a a nonpartisan, studentrun organization dedicated to making a difference on issues students care about. We give students the skills and opportunities to mobilize and advocate for social change.\nGet involved at washpirgstudents.org!",
+   "about": "Student public interest research and activism group.",
+   "description": "WashPIRG at UW is a student‑run public interest research group that advocates for environmental and social issues. Since 1976 they organize campaigns like wildlife crossing legislation and host regular meetings on campus. Members are recognized for their contributions, such as Andrea from the Earth & Energy Campaign.",
    "logo": "/ig/clubs/washpirg_uw.jpg",
    "last_event": "2026-12-07",
    "fields": [

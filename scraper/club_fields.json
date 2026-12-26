@@ -4968,7 +4968,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Stage Notes|Supports theater and performance arts on campus."
+"from": "Stage Notes|Student‑run musical theatre club producing shows and workshops."
 },
 "starwarsclub": {
 "fields": [],
@@ -5091,7 +5091,7 @@
 "fields": [
 "Social Sciences"
 ],
-"from": "Student Legal Services|Provides legal assistance and resources to students."
+"from": "Student Legal Services|Provides free legal consultations and low‑cost representation for UW students."
 },
 "studentmycologyclub": {
 "fields": [
@@ -5187,13 +5187,13 @@
 "fields": [
 "Health"
 ],
-"from": "Students of Color for Public Health|Advocates public health issues among students of color."
+"from": "Students of Color for Public Health|Support network for students of color in public health."
 },
 "studentsofcolorinlis": {
 "fields": [
 "Computing & Math"
 ],
-"from": "Students of Color in LIS at the University of Washington|Supports students of color in Library & Information Science."
+"from": "Students of Color in LIS at the University of Washington|Support group for students of color in UW's LIS program."
 },
 "studentscare": {
 "fields": [
@@ -5271,11 +5271,11 @@
 },
 "taiwaneseoverseasstudentassociation": {
 "fields": [],
-"from": "Taiwanese Overseas Student Association|Connects Taiwanese overseas students at UW."
+"from": "Taiwanese Overseas Student Association|Association for Taiwanese overseas students at UW."
 },
 "taiwanesestudentassociation": {
 "fields": [],
-"from": "Taiwanese Student Association|Brings together Taiwanese students at UW."
+"from": "Taiwanese Student Association|Taiwanese Student Association at UW fostering community and culture."
 },
 "taiwaneseyouthallianceofpacificnorthwest": {
 "fields": [],
@@ -5313,7 +5313,7 @@
 },
 "teaclub": {
 "fields": [],
-"from": "Tea Club|Explores tea culture and appreciation among UW members."
+"from": "Tea Club|Campus tea club welcoming all to share tea and conversation."
 },
 "teambao": {
 "fields": [],
@@ -5327,10 +5327,11 @@
 },
 "technologyandbusinessassociation": {
 "fields": [
+"Engineering",
 "Computing & Math",
 "Business"
 ],
-"from": "Technology and Business Association|Bridges technology and business interests for UW students."
+"from": "Technology and Business Association|Student group linking technology and business at UW."
 },
 "technologyconsultingassociation": {
 "fields": [
@@ -5347,11 +5348,11 @@
 },
 "tedxatuofw": {
 "fields": [],
-"from": "TEDx at UofW|Hosts TEDx talks to share ideas across campus."
+"from": "TEDx at UofW|Student‑run TEDx chapter sparking ideas on campus."
 },
 "thaistudentassociation": {
 "fields": [],
-"from": "Thai Student Association at University of Washington|Celebrates Thai culture and community for UW students."
+"from": "Thai Student Association at University of Washington|Thai Student Association for UW students."
 },
 "actuaryclub": {
 "fields": [
@@ -5376,11 +5377,13 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "The Association of Library and Information Science Students at the University of Washington|Student association for Library & Information Science majors."
+"from": "The Association of Library and Information Science Students at the University of Washington|Organization for library and information science students at UW."
 },
 "basement": {
-"fields": [],
-"from": "the BASEMENT|A student group that hosts informal gatherings and events."
+"fields": [
+"Arts & Humanities"
+],
+"from": "the BASEMENT|Student‑run gallery and publication space for visual arts."
 },
 "biomedicalbulletin": {
 "fields": [
@@ -5389,8 +5392,10 @@
 "from": "The Biomedical Bulletin|The Bulletin holds biomedical journal club meetings every other week, aiming to provide a space where undergraduate…"
 },
 "blackstudentjournal": {
-"fields": [],
-"from": "The Black Student Journal|Publishes student writing and perspectives on Black experiences."
+"fields": [
+"Arts & Humanities"
+],
+"from": "The Black Student Journal|Student-run journal highlighting Black creative voices at UW."
 },
 "booknook": {
 "fields": [
@@ -5418,7 +5423,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "The Collective Improv Troupe|Student improv troupe creating spontaneous comedy performances."
+"from": "The Collective Improv Troupe|Improv troupe at UW offering performances and workshops."
 },
 "diabeteslink": {
 "fields": [
@@ -5430,7 +5435,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "The Dirty Dozen Student Farm Club|Student‑run farm focused on sustainable agriculture and local food education."
+"from": "The Dirty Dozen Student Farm Club|Student farm group engaging in the full food system cycle at UW."
 },
 "dwellingplace": {
 "fields": [],
@@ -5474,7 +5479,7 @@
 },
 "hikingclub": {
 "fields": [],
-"from": "The Hiking Club at UW|Student group that organizes hikes and outdoor adventures around Seattle."
+"from": "The Hiking Club at UW|Student hiking club exploring Washington trails."
 },
 "historicalreview": {
 "fields": [
@@ -5490,9 +5495,9 @@
 },
 "kompany": {
 "fields": [
-"Business"
+"Arts & Humanities"
 ],
-"from": "THE KOMPANY|Student organization focused on business networking and entrepreneurship."
+"from": "THE KOMPANY|UW K‑Pop dance cover group creating performances and choreography."
 },
 "lettuceeatingclub": {
 "fields": [],
@@ -5518,7 +5523,7 @@
 },
 "purplegroup": {
 "fields": [],
-"from": "The Purple Group|A student group called The Purple Group."
+"from": "The Purple Group|Peer support network for undocumented and DACA students at UW."
 },
 "pursuitnwyoungadults": {
 "fields": [],
@@ -5567,7 +5572,7 @@
 },
 "womensnetwork": {
 "fields": [],
-"from": "The Women’s Network at UW|A community supporting women students at UW."
+"from": "The Women’s Network at UW|Women-led network fostering ambition at UW."
 },
 "xochimehofnorth": {
 "fields": [],
@@ -5589,7 +5594,7 @@
 },
 "thetaxifraternity": {
 "fields": [],
-"from": "Theta Xi Fraternity|A fraternity emphasizing brotherhood and personal growth."
+"from": "Theta Xi Fraternity|Social fraternity focused on leadership and service."
 },
 "thinkcyber": {
 "fields": [
@@ -5646,20 +5651,19 @@
 "from": "Traces|The purpose of Traces is to provide a reflective and inclusive space for the sharing, archiving, and uplifting of…"
 },
 "traditionalchinesedance": {
-"fields": [
-"Arts & Humanities"
-],
-"from": "Traditional Chinese Dance|Shows and teaches traditional Chinese dance at UW."
+"fields": [],
+"from": "Traditional Chinese Dance|UW traditional Chinese dance team sharing cultural performances."
 },
 "transcollective": {
 "fields": [],
-"from": "Trans Collective at University of Washington|Creates community for trans and nonbinary students."
+"from": "Trans Collective at University of Washington|Fosters trans, nonbinary, and GNC community with weekly meetings."
 },
 "trianglefraternity": {
 "fields": [
-"Engineering"
+"Engineering",
+"Sciences"
 ],
-"from": "Triangle Fraternity|A fraternity for engineering students promoting brotherhood and leadership."
+"from": "Triangle Fraternity|Fraternity for engineering, science, and architecture students at UW."
 },
 "turkishstudentassociation": {
 "fields": [],
@@ -5671,7 +5675,7 @@
 },
 "tzuchicollegiateassociationseattle": {
 "fields": [],
-"from": "Tzu Chi Collegiate Association Seattle Chapter|Student chapter of Tzu Chi promoting humanitarian service."
+"from": "Tzu Chi Collegiate Association Seattle Chapter|Local humanitarian and volunteer organization serving Seattle area."
 },
 "ultrasoundinterestgroup": {
 "fields": [
@@ -5689,7 +5693,7 @@
 "fields": [
 "Business"
 ],
-"from": "Undergraduate Business Council|Student council representing undergraduate business interests."
+"from": "Undergraduate Business Council|Student council promoting leadership and collaboration in UW's Foster School of Business."
 },
 "undergraduatelinguisticssociety": {
 "fields": [
@@ -5707,13 +5711,13 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Undergraduate Theater Society|A student organization producing theatrical performances."
+"from": "Undergraduate Theater Society|Inclusive undergraduate theatre group at UW."
 },
 "undergraduatewomeninbusinessuwib": {
 "fields": [
 "Business"
 ],
-"from": "Undergraduate Women in Business ( UWiB )|A group supporting undergraduate women pursuing business careers."
+"from": "Undergraduate Women in Business ( UWiB )|Women-focused business organization supporting undergraduate members at UW."
 },
 "underwaterremotelyoperatedvehiclesuwrovteam": {
 "fields": [
@@ -5788,7 +5792,7 @@
 },
 "recreation": {
 "fields": [],
-"from": "UW Recreation|Offers campus fitness and outdoor activities."
+"from": "UW Recreation|Offers safe, accessible recreation and fitness programs for student wellbeing."
 },
 "cbc": {
 "fields": [],
@@ -5886,7 +5890,7 @@
 "fields": [
 "Health"
 ],
-"from": "VisionEyes PreOptometry Club|Pre‑optometry club for aspiring eye care professionals"
+"from": "VisionEyes PreOptometry Club|Provides resources, connections, and tips for aspiring optometrists."
 },
 "visualartssociety": {
 "fields": [
@@ -5948,7 +5952,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "Washington iGEM|A student team competing in the iGEM synthetic biology competition."
+"from": "Washington iGEM|Undergraduate interdisciplinary synthetic biology research team."
 },
 "washingtonjournaloflawtechnologyandarts": {
 "fields": [
@@ -5959,17 +5963,17 @@
 },
 "washingtonmensgymnastics": {
 "fields": [],
-"from": "Washington Men’s Gymnastics|A club for men’s gymnastics athletes at UW."
+"from": "Washington Men’s Gymnastics|University's varsity men's gymnastics team."
 },
 "washingtonmensultimatefrisbee": {
 "fields": [],
-"from": "Washington Men’s Ultimate Frisbee|To promote the sport of Ultimate Frisbee among the UW community."
+"from": "Washington Men’s Ultimate Frisbee|UW men's ultimate frisbee team."
 },
 "washingtonpublicinterestresearchgroup": {
 "fields": [
 "Social Sciences"
 ],
-"from": "Washington Public Interest Research Group|A student group focused on public‑interest research and advocacy."
+"from": "Washington Public Interest Research Group|Student public interest research and activism group."
 },
 "washingtonstatepharmacyassociationstudent": {
 "fields": [
@@ -6366,7 +6370,7 @@
 "fields": [
 "Health"
 ],
-"from": "UW Counseling Center|Provides confidential counseling and mental health support for UW students."
+"from": "UW Counseling Center|UW Counseling Center offers mental health services and resources to Huskies."
 },
 "msavolunteercorps": {
 "fields": [],
