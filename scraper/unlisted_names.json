@@ -744,10 +744,12 @@
   "checked": "2026-12-25"
  },
  "recoverED project": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Active Minds @ UW Seattle (@activeminds.uw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-25"
  },
  "RecoverED Project": {
   "status": "new",

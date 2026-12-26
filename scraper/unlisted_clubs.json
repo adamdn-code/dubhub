@@ -785,6 +785,12 @@
    "post by @homeroomuw"
   ]
  },
+ "annabelletungjarern": {
+  "status": "new",
+  "found": [
+   "post by @uwchisigs"
+  ]
+ },
  "annakromholtz": {
   "status": "new",
   "found": [
@@ -2407,6 +2413,12 @@
    "post by @dem_alphakappa"
   ]
  },
+ "ellyprincipi": {
+  "status": "new",
+  "found": [
+   "post by @uwgphi"
+  ]
+ },
  "elsa__1124": {
   "status": "new",
   "found": [
@@ -3006,6 +3018,12 @@
    "post by @uw_sds"
   ]
  },
+ "hannahngyn": {
+  "status": "new",
+  "found": [
+   "post by @uwchisigs"
+  ]
+ },
  "hannahthao_16": {
   "status": "new",
   "found": [
@@ -3132,6 +3150,12 @@
   "status": "new",
   "found": [
    "post by @communistsatuw"
+  ]
+ },
+ "hillelintl": {
+  "status": "new",
+  "found": [
+   "post by @huskyhillel"
   ]
  },
  "hirschmanvisuals": {
@@ -4292,6 +4316,12 @@
    "post by @uwtridelta"
   ]
  },
+ "macy.dambrosio": {
+  "status": "new",
+  "found": [
+   "post by @uwtridelta"
+  ]
+ },
  "maddishom": {
   "status": "new",
   "found": [
@@ -4952,6 +4982,12 @@
   "status": "new",
   "found": [
    "post by @uwhuskyttc"
+  ]
+ },
+ "ncy.h": {
+  "status": "new",
+  "found": [
+   "post by @uwchisigs"
   ]
  },
  "nebi444t": {
@@ -7228,10 +7264,14 @@
   "checked": "2026-11-26"
  },
  "ubookstoreseattle": {
-  "status": "new",
+  "status": "not",
   "found": [
-   "post by @uwartclub"
-  ]
+   "post by @uwartclub",
+   "post by @uwfigureskating"
+  ],
+  "name": "University Book Store",
+  "why": "names another school",
+  "checked": "2026-12-25"
  },
  "ucbi_uw": {
   "status": "not",
@@ -7960,7 +8000,8 @@
   "found": [
    "post by @uwtranscollective",
    "post by @uwqcenter",
-   "post by @uw_csf"
+   "post by @uw_csf",
+   "post by @uwcircle"
   ],
   "name": "UW Counseling Center",
   "why": "UW Counseling Center",
@@ -8016,7 +8057,8 @@
  "uwdining": {
   "status": "not",
   "found": [
-   "post by @uwfarm"
+   "post by @uwfarm",
+   "post by @uwrcsa"
   ],
   "name": "UW Dining",
   "bio": "A Husky's guide to on-campus dining @uofwa \nFollow our Residential Life account: @uw_huskyhome \n💜💛",
@@ -8508,7 +8550,8 @@
    "post by @uwtranscollective",
    "post by @uwarmyrotc",
    "post by @uwqcenter",
-   "post by @uwfarm"
+   "post by @uwfarm",
+   "post by @uwfigureskating"
   ],
   "name": "UW Student Life",
   "bio": "The Division of Student life supports students in their path to explore, learn and grow at UW. Tag us or use #UWStudentLife to share your photos!",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:37",
+ "updated": "2026-12-25T21:09",
  "events": [
   {
    "id": "Dg-xcTMxine-0",
@@ -297,12 +297,12 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "post_counts": {
     "Dg9acAYmhNk": [
-     null,
-     null
+     0,
+     0
     ]
    },
    "posts": 1
@@ -391,7 +391,7 @@
    "posts": 1
   },
   {
-   "id": "Dgb5wb-pN-r-1",
+   "id": "DgoPl4VJdDZ-0",
    "title": "Scholarship Night Foster",
    "type": "Club",
    "host": "AVELA UW (@avela_uw)",
@@ -400,25 +400,25 @@
    "date": "2027-01-05",
    "start": "17:00",
    "end": "19:00",
-   "url": "https://www.instagram.com/p/Dgb5wb-pN-r/",
+   "url": "https://www.instagram.com/p/DgoPl4VJdDZ/",
    "source": "instagram",
-   "description": "📣 Call for Volunteers!\n\nJoin us for our upcoming Scholarship Nights as we support high school students in navigating college applications, scholarships, and financial aid.\n\n📍 Garfield High School | December 15th\n📍 Foster High School | January 5th\n🕔 5–7 PM\n\nWe also encourage Garfield and Foster students to sign up and take advantage of these resources!\n\nFree food and exciting RAFFLE PRIZES will be available for both students and volunteers!!!!🎉\n\n🔗 Sign up at tinyurl.com/afe-avela-26\n\n#CollegeAccess #AmazonFutureEngineer",
+   "description": "📣 Call for Volunteers!\n\nJoin us for our upcoming Scholarship Nights as we support high school students in navigating college applications, scholarships, and financial aid.\n\n📍Garfield High School | December 15th\n📍Foster High School | January 5th\n🕜 5-7 PM\n\nWe also encourage Garfield and Foster students to sign up and take advantage of these resources!\n\nFree food and exciting RAFFLE PRIZES will be available for both students and volunteers!!!!🎉\n\n🔗 Sign up at tinyurl.com/afe-avela-26\n\n#CollegeAccess #AmazonFutureEngineer",
    "image": "/ig/posts/DgoPl4VJdDZ.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 3,
+   "comments": 0,
    "post_counts": {
-    "Dgb5wb-pN-r": [
-     null,
-     null
-    ],
     "DgoPl4VJdDZ": [
+     3,
+     0
+    ],
+    "Dgb5wb-pN-r": [
      null,
      null
     ]
    },
    "posts": 2,
    "aliases": [
-    "DgoPl4VJdDZ-0",
+    "Dgb5wb-pN-r-1",
     "DgoPl4VJdDZ-1"
    ]
   },
@@ -494,8 +494,11 @@
    "title": "Community Care Night",
    "type": "Hangout",
    "host": "Ethnic Cultural Center (ECC) (@uw_ecc)",
-   "where": "Kelly ECC Unity Suite / Back Patio",
-   "pos": null,
+   "where": "Kelly ECC",
+   "pos": [
+    47.65509,
+    -122.31484
+   ],
    "date": "2027-01-07",
    "start": "17:00",
    "end": "19:00",
@@ -503,12 +506,12 @@
    "source": "instagram",
    "description": "Community Care Night this year: WARM FOR THE WINTER ❄️ 🌲\n\nSettle back into Winter Quarter with the Kelly ECC and a night of activities to keep you warm! Drop by between 5-7pm on Thursday, January 7th at the Kelly ECC Cuddle up with some furry critters in our outdoor petting Zoo by Animal Encounters Seattle, paint a mug, grab some celebratory sweets & coffee, and more. Reflecting on our 55th Anniversary Year, the Kelly ECC can’t think of a better way to celebrate than to share the warmth of home with our student leaders!\n\nPlease note that ECC Staff will be moderating line management, but we will have other activities and goodies for you to check out while you wait for your turn with the critters, brought by Animal Encounters Seattle.\nKelly ECC events are open to all Huskies! If you need accommodations or have any questions, reach out to us at eccprgms@uw.edu",
    "image": "/ig/posts/DhHRYEOpsCx.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 93,
+   "comments": 0,
    "post_counts": {
     "DhHRYEOpsCx": [
-     null,
-     null
+     93,
+     0
     ]
    },
    "posts": 1
@@ -536,6 +539,30 @@
     "DhGZoVMEkEO": [
      22,
      5
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dg8tjymvgkk-0",
+   "title": "Winter Recruitment",
+   "type": "Club",
+   "host": "UW alpha Kappa Delta Phi (@uw_akdphi)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-07",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/Dg8tjymvgkk/",
+   "source": "instagram",
+   "description": "ㅤ \nComing Soon \n01.07.27-01.15.27 \n\n#akdphi",
+   "image": "/ig/posts/Dg8tjymvgkk.jpg",
+   "likes": 115,
+   "comments": 25,
+   "post_counts": {
+    "Dg8tjymvgkk": [
+     115,
+     25
     ]
    },
    "posts": 1
@@ -625,21 +652,24 @@
    "title": "Chi Sigma Alpha Reveal",
    "type": "Club",
    "host": "UW Chi Sigma Alpha (@uwchisigs)",
-   "where": null,
-   "pos": null,
+   "where": "Bagley 131",
+   "pos": [
+    47.65349,
+    -122.30885
+   ],
    "date": "2027-01-08",
-   "start": "20:00",
+   "start": "19:45",
    "end": null,
    "url": "https://www.instagram.com/p/DgomI18B66e/",
    "source": "instagram",
-   "description": "🧚🏻𝑪𝒉𝒊 𝑺𝒊𝒈𝒎𝒂 𝑨𝒍𝒑𝒉𝒂 𝑹𝒆𝒗𝒆𝒂𝒍 🧚🏻\n\nThe sisters of Chi Sigma Alpha National Sorority Inc. would like to introduce our newest class, the “Alpha Phi Phantasia” to the community! \n\nUpdates on the location will be released as it gets closer to the date, so stay tuned! \n\n📅 Date: Friday, January 8th 2027\n📍Location: TBA\n⏰ Time: Doors open at 8:00 PM\n\nWelcome to the pond our new baby koi’s 💙\n\n~\n\n#uwchisigs #uwchisigmaalpha #uwmgc #newmemberpresentation #reveals",
+   "description": "🧚🏻𝑪𝒉𝒊 𝑺𝒊𝒈𝒎𝒂 𝑨𝒍𝒑𝒉𝒂 𝑹𝒆𝒗𝒆𝒂𝒍 🧚🏻\n\nThe sisters of Chi Sigma Alpha National Sorority Inc. would like to introduce our newest class, the “Alpha Phi Phantasia” to the community! \n\nUpdates on the location will be released as it gets closer to the date, so stay tuned! \n\n📅 Date: Friday, January 8th 2027\n📍Location: Bagley 131\n⏰ Time: Doors open at 7:45 PM\n\nWelcome to the pond our new baby koi’s 💙\n\n~\n\n#uwchisigs #uwchisigmaalpha #uwmgc #newmemberpresentation #reveals",
    "image": "/ig/posts/DgomI18B66e.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 134,
+   "comments": 35,
    "post_counts": {
     "DgomI18B66e": [
-     null,
-     null
+     134,
+     35
     ]
    },
    "posts": 1
@@ -664,6 +694,30 @@
     "DfWlu4XG2mW": [
      19,
      0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DhGZoVMEkEO-1",
+   "title": "Brunch Couture",
+   "type": "Food",
+   "host": "UW Chi Sigma Alpha (@uwchisigs)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-09",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DhGZoVMEkEO/",
+   "source": "instagram",
+   "description": "✮⋆˙Winter 27 Recruitment is here!˙⋆✮\n\nWe can’t wait to meet you and make lasting memories! Don’t forget to fill out the rush interest form linked in our bio!\n\nOnce a Chi Sig, 4EVER a CHI SIG ˙⋆✮⋆˚࿔\n\nINFO NIGHT I - Thursday 01/07\nHey, doll! Meet our sisters, learn about our sisterhood, and enjoy a Thai tea on us!\n\nBRUNCH COUTURE - Saturday 01/09\nThe menu is set; the looks are serving! Enjoy brunch, charcuterie, and new connections with Chi Sigs!\n\nA Little Glam, A Lot of Love - Monday 01/11\nGiving back never goes out of style! Create wish charms supporting Make-A-Wish and celebrating wishes since 1986.\n\nINFO NIGHT II - Tuesday 01/12\nOops, did you miss us, doll? There’s still time! Meet our sisters, learn about Chi Sigs, and enjoy another round of Thai tea!\n\nGIRLZ NIGHT OUT W/ LTA - Wednesday 01/13\nIt’s a girls’ world! Join Chi Sigs and Lambda Theta Alpha for a fun-filled game night with laughs and new connections!\n\n4 EVER CHI SIGZ - Thursday 01/14\nDon’t theorize, accessorize! Customize your own claw clip with gems, stickers, and all things glam!\n\nThings to note:\n💋 Meet at the Odegaard Flagpole @ 6:30PM (excluding brunch).\n💋 Food and transportation provided with no obligation to join.\n💋 1 info night + 1 social event required for interview eligibility.\n💋 Invite-only interviews: Saturday 01/16 & Sunday 01/17.\n\nQuestions? Contact our rush chairs!\n𑣲⋆ Nancy Hoang | IG: @ncy.h | (253) 334-3395\n𑣲⋆ Hannah Nguyen | IG: @hannahngyn \n𑣲⋆ Annabelle Tungjarern | IG: @annabelletungjarern \n\nConnect with us!\nInstagram: @uwchisigs\nYouTube: www.youtube.com/@uwchisigs\nFacebook: Chi Sigma Alpha - Alpha Chapter UW\nEmail: chisigmaalpharush@gmail.com\nWebsite: www.uwchisigmaalpha.com",
+   "image": "/ig/posts/DhGZoVMEkEO.jpg",
+   "likes": 22,
+   "comments": 5,
+   "post_counts": {
+    "DhGZoVMEkEO": [
+     22,
+     5
     ]
    },
    "posts": 1
@@ -744,30 +798,6 @@
    "posts": 1
   },
   {
-   "id": "DhGZoVMEkEO-1",
-   "title": "Brunch Couture",
-   "type": "Food",
-   "host": "UW Chi Sigma Alpha (@uwchisigs)",
-   "where": null,
-   "pos": null,
-   "date": "2027-01-09",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DhGZoVMEkEO/",
-   "source": "instagram",
-   "description": "✮⋆˙Winter 27 Recruitment is here!˙⋆✮\n\nWe can’t wait to meet you and make lasting memories! Don’t forget to fill out the rush interest form linked in our bio!\n\nOnce a Chi Sig, 4EVER a CHI SIG ˙⋆✮⋆˚࿔\n\nINFO NIGHT I - Thursday 01/07\nHey, doll! Meet our sisters, learn about our sisterhood, and enjoy a Thai tea on us!\n\nBRUNCH COUTURE - Saturday 01/09\nThe menu is set; the looks are serving! Enjoy brunch, charcuterie, and new connections with Chi Sigs!\n\nA Little Glam, A Lot of Love - Monday 01/11\nGiving back never goes out of style! Create wish charms supporting Make-A-Wish and celebrating wishes since 1986.\n\nINFO NIGHT II - Tuesday 01/12\nOops, did you miss us, doll? There’s still time! Meet our sisters, learn about Chi Sigs, and enjoy another round of Thai tea!\n\nGIRLZ NIGHT OUT W/ LTA - Wednesday 01/13\nIt’s a girls’ world! Join Chi Sigs and Lambda Theta Alpha for a fun-filled game night with laughs and new connections!\n\n4 EVER CHI SIGZ - Thursday 01/14\nDon’t theorize, accessorize! Customize your own claw clip with gems, stickers, and all things glam!\n\nThings to note:\n💋 Meet at the Odegaard Flagpole @ 6:30PM (excluding brunch).\n💋 Food and transportation provided with no obligation to join.\n💋 1 info night + 1 social event required for interview eligibility.\n💋 Invite-only interviews: Saturday 01/16 & Sunday 01/17.\n\nQuestions? Contact our rush chairs!\n𑣲⋆ Nancy Hoang | IG: @ncy.h | (253) 334-3395\n𑣲⋆ Hannah Nguyen | IG: @hannahngyn \n𑣲⋆ Annabelle Tungjarern | IG: @annabelletungjarern \n\nConnect with us!\nInstagram: @uwchisigs\nYouTube: www.youtube.com/@uwchisigs\nFacebook: Chi Sigma Alpha - Alpha Chapter UW\nEmail: chisigmaalpharush@gmail.com\nWebsite: www.uwchisigmaalpha.com",
-   "image": "/ig/posts/DhGZoVMEkEO.jpg",
-   "likes": 22,
-   "comments": 5,
-   "post_counts": {
-    "DhGZoVMEkEO": [
-     22,
-     5
-    ]
-   },
-   "posts": 1
-  },
-  {
    "id": "DhGTDbCGNf6-2",
    "title": "Beginner Wheel Throwing - Sunday",
    "type": "Club",
@@ -832,12 +862,12 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "post_counts": {
     "Dg9acAYmhNk": [
-     null,
-     null
+     0,
+     0
     ]
    },
    "posts": 1
@@ -1300,10 +1330,37 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
+   "likes": 0,
+   "comments": 0,
+   "post_counts": {
+    "Dg9acAYmhNk": [
+     0,
+     0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dgn7CIwsIkn-0",
+   "title": "UNIFY Case Competition",
+   "type": "Club",
+   "host": "UW Consulting Association (@uwconsultingassociation)",
+   "where": "University of Washington",
+   "pos": [
+    47.65543,
+    -122.30017
+   ],
+   "date": "2027-01-26",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
+   "source": "instagram",
+   "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
+   "image": "/ig/posts/Dgn7CIwsIkn.jpg",
    "likes": null,
    "comments": null,
    "post_counts": {
-    "Dg9acAYmhNk": [
+    "Dgn7CIwsIkn": [
      null,
      null
     ]
@@ -1338,22 +1395,22 @@
    "posts": 1
   },
   {
-   "id": "Dgn7CIwsIkn-0",
+   "id": "Dgn7CIwsIkn-1",
    "title": "UNIFY Case Competition",
    "type": "Club",
-   "host": "Montlake Consulting Group (@montlake.consulting)",
+   "host": "UW Consulting Association (@uwconsultingassociation)",
    "where": "University of Washington",
    "pos": [
     47.65543,
     -122.30017
    ],
-   "date": "2027-01-26",
+   "date": "2027-01-27",
    "start": null,
    "end": null,
    "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
    "source": "instagram",
    "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
-   "image": null,
+   "image": "/ig/posts/Dgn7CIwsIkn.jpg",
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -1392,22 +1449,22 @@
    "posts": 1
   },
   {
-   "id": "Dgn7CIwsIkn-1",
+   "id": "Dgn7CIwsIkn-2",
    "title": "UNIFY Case Competition",
    "type": "Club",
-   "host": "Montlake Consulting Group (@montlake.consulting)",
+   "host": "UW Consulting Association (@uwconsultingassociation)",
    "where": "University of Washington",
    "pos": [
     47.65543,
     -122.30017
    ],
-   "date": "2027-01-27",
+   "date": "2027-01-28",
    "start": null,
    "end": null,
    "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
    "source": "instagram",
    "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
-   "image": null,
+   "image": "/ig/posts/Dgn7CIwsIkn.jpg",
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -1446,33 +1503,6 @@
    "posts": 1
   },
   {
-   "id": "Dgn7CIwsIkn-2",
-   "title": "UNIFY Case Competition",
-   "type": "Club",
-   "host": "Montlake Consulting Group (@montlake.consulting)",
-   "where": "University of Washington",
-   "pos": [
-    47.65543,
-    -122.30017
-   ],
-   "date": "2027-01-28",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
-   "source": "instagram",
-   "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dgn7CIwsIkn": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
    "id": "DfNoe-CzN0--2",
    "title": "Husky House Team Game",
    "type": "Game night",
@@ -1500,6 +1530,33 @@
    "posts": 1
   },
   {
+   "id": "Dgn7CIwsIkn-3",
+   "title": "UNIFY Case Competition",
+   "type": "Club",
+   "host": "UW Consulting Association (@uwconsultingassociation)",
+   "where": "University of Washington",
+   "pos": [
+    47.65543,
+    -122.30017
+   ],
+   "date": "2027-01-29",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
+   "source": "instagram",
+   "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
+   "image": "/ig/posts/Dgn7CIwsIkn.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dgn7CIwsIkn": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Dga5YGbIWgs-3",
    "title": "UNIFY Case Competition",
    "type": "Club",
@@ -1520,33 +1577,6 @@
    "comments": null,
    "post_counts": {
     "Dga5YGbIWgs": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dgn7CIwsIkn-3",
-   "title": "UNIFY Case Competition",
-   "type": "Club",
-   "host": "Montlake Consulting Group (@montlake.consulting)",
-   "where": "University of Washington",
-   "pos": [
-    47.65543,
-    -122.30017
-   ],
-   "date": "2027-01-29",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
-   "source": "instagram",
-   "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dgn7CIwsIkn": [
      null,
      null
     ]
@@ -1710,30 +1740,6 @@
    "posts": 1
   },
   {
-   "id": "Dgq6gTqloTI-0",
-   "title": "ECC Meeting",
-   "type": "Club",
-   "host": "Ethnic Cultural Center (ECC) (@uw_ecc)",
-   "where": "ECC Unity Suite",
-   "pos": null,
-   "date": "2027-02-01",
-   "start": "17:00",
-   "end": "19:00",
-   "url": "https://www.instagram.com/p/Dgq6gTqloTI/",
-   "source": "instagram",
-   "description": "Thank you to everyone who joined us for the Kelly ECC SAB Alumni Panel last week! And a big thank you to the alumni who joined us! It’s empowering to be with current and former student leaders within our Kelly ECC community!\n \nWe hope to see you next time at our next meeting on February 1st from 5-7pm in the ECC Unity Suite! Be on the lookout for more information! As always, if there are any questions, please email eccadmin@uw.edu!",
-   "image": "/ig/posts/Dgq6gTqloTI.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dgq6gTqloTI": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
    "id": "Dg9acAYmhNk-3",
    "title": "ASL Beginners Meeting",
    "type": "Club",
@@ -1750,12 +1756,36 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "post_counts": {
     "Dg9acAYmhNk": [
-     null,
-     null
+     0,
+     0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dgq6gTqloTI-0",
+   "title": "ECC Meeting",
+   "type": "Club",
+   "host": "Ethnic Cultural Center (ECC) (@uw_ecc)",
+   "where": "ECC Unity Suite",
+   "pos": null,
+   "date": "2027-02-01",
+   "start": "17:00",
+   "end": "19:00",
+   "url": "https://www.instagram.com/p/Dgq6gTqloTI/",
+   "source": "instagram",
+   "description": "Thank you to everyone who joined us for the Kelly ECC SAB Alumni Panel last week! And a big thank you to the alumni who joined us! It’s empowering to be with current and former student leaders within our Kelly ECC community!\n \nWe hope to see you next time at our next meeting on February 1st from 5-7pm in the ECC Unity Suite! Be on the lookout for more information! As always, if there are any questions, please email eccadmin@uw.edu!",
+   "image": "/ig/posts/Dgq6gTqloTI.jpg",
+   "likes": 46,
+   "comments": 0,
+   "post_counts": {
+    "Dgq6gTqloTI": [
+     46,
+     0
     ]
    },
    "posts": 1
@@ -1764,12 +1794,9 @@
    "id": "Dg0kJjQuR9J-0",
    "title": "NVR Ending Sound",
    "type": "Hangout",
-   "host": "ASUW Arts + Entertainment (@asuwae)",
-   "where": "Shell House",
-   "pos": [
-    47.64779,
-    -122.30007
-   ],
+   "host": "Rainy Dawg Radio (@rainydawgradio)",
+   "where": "ASUW Shell House",
+   "pos": null,
    "date": "2027-02-04",
    "start": null,
    "end": null,
@@ -1777,19 +1804,19 @@
    "source": "instagram",
    "description": "THE collab you’ve been waiting for is finally here. ASUW A+E and Rainy Dawg Radio are turning the ASUW Shell House into a boiler room for one night. \n\nNVR Ending Sound, Feb 4.\n\nWe’re looking for 4 UW student DJs to take over the decks. DJ apps close Jan 8. Link is LIVE in our bio.\n\nCue yourself up 🎧 \n#asuwae",
    "image": "/ig/posts/Dg0kJjQuR9J.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 210,
+   "comments": 12,
    "post_counts": {
     "Dg0kJjQuR9J": [
-     null,
-     null
+     210,
+     12
     ]
    },
    "posts": 1
   },
   {
    "id": "Dgs_P8wBtq7-0",
-   "title": "CSA Formal",
+   "title": "CSA Annual Formal",
    "type": "Hangout",
    "host": "CSA UW (@csauw)",
    "where": null,
@@ -1801,12 +1828,12 @@
    "source": "instagram",
    "description": "🪷 Save the date!\n\nCSA x TSA x JSA x KSA x ThaiSA present our annual Formal! Join us on February 5th, 2027 for a night of florals, fits and friends. More details coming soon! 🪻",
    "image": "/ig/posts/Dgs_P8wBtq7.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 212,
+   "comments": 8,
    "post_counts": {
     "Dgs_P8wBtq7": [
-     null,
-     null
+     212,
+     8
     ]
    },
    "posts": 1
@@ -1879,12 +1906,12 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "post_counts": {
     "Dg9acAYmhNk": [
-     null,
-     null
+     0,
+     0
     ]
    },
    "posts": 1
@@ -1972,30 +1999,6 @@
    "posts": 1
   },
   {
-   "id": "DguFGDLvW3M-3",
-   "title": "Co-Ed Dual Meet",
-   "type": "Game night",
-   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
-   "where": null,
-   "pos": null,
-   "date": "2027-02-21",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DguFGDLvW3M/",
-   "source": "instagram",
-   "description": "Your 2027 Washington Men’s Gymnastics Season Schedule!",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DguFGDLvW3M": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
    "id": "DgyvM2FJW9w-1",
    "title": "AICHacks PRIMETIME",
    "type": "Club",
@@ -2020,6 +2023,30 @@
    "posts": 1
   },
   {
+   "id": "DguFGDLvW3M-3",
+   "title": "Co-Ed Dual Meet",
+   "type": "Game night",
+   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
+   "where": null,
+   "pos": null,
+   "date": "2027-02-21",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DguFGDLvW3M/",
+   "source": "instagram",
+   "description": "Your 2027 Washington Men’s Gymnastics Season Schedule!",
+   "image": null,
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DguFGDLvW3M": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "Dg9acAYmhNk-5",
    "title": "ASL Beginners Meeting",
    "type": "Club",
@@ -2036,12 +2063,12 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "post_counts": {
     "Dg9acAYmhNk": [
-     null,
-     null
+     0,
+     0
     ]
    },
    "posts": 1
@@ -2114,12 +2141,12 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "post_counts": {
     "Dg9acAYmhNk": [
-     null,
-     null
+     0,
+     0
     ]
    },
    "posts": 1
@@ -2189,12 +2216,12 @@
    "source": "instagram",
    "description": "Does studying for fall quarter finals have you down in the dumps? Then here’s something to look forward to: ASL Club’s winter quarter meeting schedule! Our beginners meeting curriculum will restart, so if you’ve never attended a meeting, Jan. 4th is the perfect time to start learning with us! \n\nWe’ll continue meeting every Monday, 5-7pm in the HUB, but make sure to follow our Instagram to stay updated on our biweekly Wednesday outings. We can’t wait to start winter quarter with you all, and good luck on your finals!",
    "image": "/ig/posts/Dg9acAYmhNk.jpg",
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "post_counts": {
     "Dg9acAYmhNk": [
-     null,
-     null
+     0,
+     0
     ]
    },
    "posts": 1
@@ -2327,6 +2354,30 @@
     "DfkpjDjvJRW": [
      24,
      0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dg_m7LMxTFF-0",
+   "title": "March4Babies Event",
+   "type": "Club",
+   "host": "RAVISHING Rho Lambda Zeta 💙 (@rlz1920)",
+   "where": null,
+   "pos": null,
+   "date": "2027-05-01",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/Dg_m7LMxTFF/",
+   "source": "instagram",
+   "description": "Our team, Zeta Phi Beta- Rho Lambda Zeta is part of the movement to create positive change for moms and babies everywhere, especially those most at risk. \n\nThis year we have the goal of $2000 to raise for the annual March4Babies happening May 1st 2027. \n\nWith preterm birth and maternal death rates continuing to rise, we’re committed to raising funds so that every family gets the best possible start. And you can help us. \n\nPlease visit our fundraising page to make a donation and join our fundraising team! Together we’ll be part of a movement to make America a more equitable place and ensure that every mom and baby is healthy.\n\n#marchofdimes \n#westernwashington \n#prematurityawareness \n#pretermbirth \n#zetaphibetasororityinc",
+   "image": "/ig/posts/Dg_m7LMxTFF.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "Dg_m7LMxTFF": [
+     null,
+     null
     ]
    },
    "posts": 1
