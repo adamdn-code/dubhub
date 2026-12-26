@@ -2797,20 +2797,22 @@
    "instagram": "https://www.instagram.com/pupsupport/",
    "website": "https://forms.gle/Tn9wighBiGqo8ncH7",
    "category": "Service",
-   "about": "Advocates for dog welfare and supports canine‑related causes.",
-   "description": "Social Media based organization communicating mental health resources and tips through our husky artwork digitally. We aim to break the barriers that college students face with their mental health. Linktree: https://linktr.ee/pupsupport",
+   "about": "Shares mental‑health resources and art for Husky community.",
+   "description": "Pup Support uses husky‑themed digital artwork to spread mental‑health resources and tips across campus. Follow for educational posts and creative reminders to prioritize wellbeing.",
    "logo": "/ig/clubs/pupsupport.jpg",
    "last_event": "2026-11-20",
-   "fields": []
+   "fields": [
+    "Health"
+   ]
   },
   {
    "name": "Q Center",
    "handle": "uwqcenter",
    "instagram": "https://www.instagram.com/uwqcenter/",
    "website": "https://linktr.ee/uwqcenter1",
-   "category": "Cultural",
-   "about": "Campus center for queer students.",
-   "description": "The Q Center offers resources, community, and events for LGBTQ+ students at UW.",
+   "category": "Service",
+   "about": "Affirming space for queer, trans, and allied students.",
+   "description": "The UW Q Center offers a welcoming, affirming space for queer, trans, and allied Huskies. Open Monday‑Thursday in HUB 315, it provides a place to study, relax, and connect with the Q‑crew. All students are welcome to drop by for support and community.",
    "logo": "/ig/clubs/uwqcenter.jpg",
    "last_event": "2027-01-19",
    "fields": []
@@ -2820,14 +2822,12 @@
    "handle": "uw_qpp",
    "instagram": "https://www.instagram.com/uw_qpp/",
    "website": "https://qppatuw.github.io/links",
-   "category": "Tech",
-   "about": "A student group focused on programming and software development.",
-   "description": "Q plus plus gathers students who love coding and tech projects. Members collaborate on programming challenges, share knowledge, and explore new technologies.",
+   "category": "Social",
+   "about": "Supporting LGBTQ+ students in the Allen School community.",
+   "description": "Q++ builds an inclusive space for LGBTQ+ students within the Allen School, offering community events and representation. The group fosters connection and support among queer tech students.",
    "logo": "/ig/clubs/uw_qpp.jpg",
    "last_event": "2026-11-18",
-   "fields": [
-    "Computing & Math"
-   ]
+   "fields": []
   },
   {
    "name": "Queer Cinema History at the University of Washington",
@@ -2835,13 +2835,11 @@
    "instagram": "https://www.instagram.com/queercinemaclubuw/",
    "website": "https://www.instagram.com/queercinemaclubuw/",
    "category": "Arts",
-   "about": "Explores queer cinema history through screenings and discussion.",
-   "description": "Watching and discussing movies that have significancy in the history of queer cinema worldwide.",
+   "about": "Screens queer films for students each Wednesday.",
+   "description": "The Queer Cinema Club hosts weekly screenings of LGBTQ+ movies in SAV 138. Join Wednesdays at 7 PM to watch, discuss, and celebrate queer storytelling on campus.",
    "logo": "/ig/clubs/queercinemaclubuw.jpg",
    "last_event": "2026-12-02",
-   "fields": [
-    "Arts & Humanities"
-   ]
+   "fields": []
   },
   {
    "name": "RAVISHING Rho Lambda Zeta 💙",
@@ -2861,8 +2859,8 @@
    "instagram": "https://www.instagram.com/ruf_uw/",
    "website": "https://linktr.ee/uw.ruf",
    "category": "Faith & Spirituality",
-   "about": "Christian fellowship for UW students.",
-   "description": "RUF is a group of students on the campus of the University of Washington that long to know and love Christ, be changed by him through community, live for a cause greater than themselves, and learn how the gospel impacts every aspect of the culture at UW.",
+   "about": "Christian campus ministry fostering fellowship and faith.",
+   "description": "Reformed University Fellowship is a Christian ministry at UW offering fellowship and opportunities to explore faith. Connect with peers for worship, discussion, and community.",
    "logo": "/ig/clubs/ruf_uw.jpg",
    "discord": "https://discord.gg/Z5gkJ4TUcB",
    "discord_server": "RUF UW",
@@ -2875,8 +2873,8 @@
    "instagram": "https://www.instagram.com/uwsalsa/",
    "website": "https://linktr.ee/uwsalsaclub",
    "category": "Arts",
-   "about": "Teaches and practices salsa dancing.",
-   "description": "The Salsa Club brings together students to learn and enjoy salsa dancing through regular socials and workshops.",
+   "about": "Weekly salsa and bachata lessons for all levels, no partner needed.",
+   "description": "Salsa Club offers weekly salsa and bachata lessons open to all skill levels, no partner needed. Come dance, learn new moves, and enjoy the rhythm with fellow students.",
    "logo": "/ig/clubs/uwsalsa.jpg",
    "last_event": "2026-12-05",
    "fields": []
@@ -2887,8 +2885,8 @@
    "instagram": "https://www.instagram.com/sapphicsocialclubuw/",
    "website": "https://linktr.ee/sapphicsocialclubuw",
    "category": "Social",
-   "about": "Social space for sapphic-identified UW students.",
-   "description": "We strive to create community through shared experiences with the sapphic identity, facilitate education and curiosity, and foster inclusivity.",
+   "about": "Community for sapphic‑identifying UW students.",
+   "description": "The Sapphic Social Club provides a welcoming space for students who identify as sapphic. Meet every other Tuesday at 6:30 PM in Gould 435 to connect, share experiences, and build community.",
    "logo": "/ig/clubs/sapphicsocialclubuw.jpg",
    "last_event": "2026-11-17",
    "fields": []
@@ -2899,8 +2897,8 @@
    "instagram": "https://www.instagram.com/uw.sof/",
    "website": "https://linktr.ee/scholarsoffinanceuw",
    "category": "Business",
-   "about": "Student group exploring finance and investment topics.",
-   "description": "Scholars of Finance provides a community for students interested in finance, offering learning resources and networking opportunities.",
+   "about": "Developing finance leaders with character and integrity.",
+   "description": "Scholars of Finance cultivates future finance leaders by emphasizing character, integrity, and professional growth. Events feature speaker talks, mentorship, and opportunities to engage with the finance community.",
    "logo": "/ig/clubs/uw.sof.jpg",
    "last_event": "2026-12-10",
    "fields": [
@@ -2913,8 +2911,8 @@
    "instagram": "https://www.instagram.com/spsuw/",
    "website": "https://linktr.ee/sherepunjab?utm_source=linktree_admin_share",
    "category": "Cultural",
-   "about": "Celebrates Punjabi culture and community at UW.",
-   "description": "SherePunjab Society UW strives to spread awareness of Punjabi culture. At SPS UW, we aim to create a supportive environment to familiarize UW students with the longstanding history and rich cultural heritage of Punjab.",
+   "about": "Celebrating and promoting Punjabi culture at UW.",
+   "description": "The Sher‑E‑Punjab Society celebrates Punjabi heritage through cultural events, food, and performances. Members share traditions and build community for anyone interested in Punjabi culture.",
    "logo": "/ig/clubs/spsuw.jpg",
    "last_event": "2026-11-10",
    "fields": []
@@ -2925,8 +2923,8 @@
    "instagram": "https://www.instagram.com/uwsyz/",
    "website": "http://linktr.ee/uwsyz",
    "category": "Greek Life",
-   "about": "A multicultural sorority focused on sisterhood and service.",
-   "description": "Sigma Psi Zeta is a Greek‑letter sorority that fosters leadership, cultural awareness, and community service among its members.",
+   "about": "Greek life fraternity promoting brotherhood and tradition.",
+   "description": "UW Sigma Psi Zeta is a Greek‑life organization at the University of Washington, founded in 2003. The fraternity celebrates its red and gold colors and fosters lasting bonds among its members through shared traditions and activities.",
    "logo": "/ig/clubs/uwsyz.jpg",
    "last_event": "2026-11-16",
    "fields": []
@@ -2937,8 +2935,8 @@
    "instagram": "https://www.instagram.com/ssa_uw/",
    "website": "https://linktr.ee/uwssa",
    "category": "Faith & Spirituality",
-   "about": "Supports Sikh students and promotes Sikh heritage at UW.",
-   "description": "Sikh Student Association is a student based organization whose mission is to educate both Sikh and nonSikhs on campus all while promoting main tenets of Sikhism, including community service, equality, and interfaith dialogue.",
+   "about": "Promoting Sikh heritage and education for all UW students.",
+   "description": "The Sikh Student Association educates both Sikhs and the broader campus about Sikh holidays, history, and values. Activities focus on fostering understanding and uplifting the spirit of Chardi Kala.",
    "logo": "/ig/clubs/ssa_uw.jpg",
    "last_event": "2026-11-20",
    "fields": []
@@ -2962,8 +2960,8 @@
    "instagram": "https://www.instagram.com/ser.uw/",
    "website": "https://linktr.ee/seruw",
    "category": "Service",
-   "about": "Promotes ecological restoration projects and education.",
-   "description": "SER works to increase biodiversity and cultivate native plant communities on UW’s campus while connecting students to campus green spaces through invasive species removal and plant installations. The organization is also a networking community among UW and regional restoration students, researchers, practitioners and other organizations, and shares information and job/research opportunities related to restoration ecology.",
+   "about": "Volunteer group focused on ecological restoration projects.",
+   "description": "The SER UW Chapter engages students in ecological restoration through volunteer work parties and social events. Join potluck gatherings and hands‑on projects to help restore local ecosystems.",
    "logo": "/ig/clubs/ser.uw.jpg",
    "discord": "https://discord.gg/Zr5gUmgJp8",
    "discord_server": "SER-UW",
@@ -2979,7 +2977,7 @@
    "website": "https://linktr.ee/saseuw",
    "category": "Engineering",
    "about": "Supports Asian students in science and engineering fields.",
-   "description": "SASE's mission is to prepare STEMpursuing students for success in the professional industry, to celebrate diversity on campus, and to provide opportunities for members to make contributions to their local communities.",
+   "description": "SASE UW connects Asian‑heritage students pursuing science and engineering through mentorship, networking, and events. Participate in the mentor‑mentee program and exclusive winter activities.",
    "logo": "/ig/clubs/saseuw.jpg",
    "last_event": "2026-12-01",
    "fields": [
@@ -2993,8 +2991,8 @@
    "instagram": "https://www.instagram.com/shpeuw/",
    "website": "https://linktr.ee/shpeuw",
    "category": "Engineering",
-   "about": "Network for Hispanic engineering students and professionals.",
-   "description": "SHPE is the leading socialtechnical organization whose primary function is to enhance and achieve the potential of underrepresented students in engineering, math and science.",
+   "about": "Empowering Latinx students in STEM through education and service.",
+   "description": "SHPE UW brings together Latinx students interested in science, technology, engineering, and math. Through workshops, mentorship, and service projects, the club creates a supportive community for all Huskies.",
    "logo": "/ig/clubs/shpeuw.jpg",
    "last_event": "2026-12-18",
    "fields": [
@@ -3024,12 +3022,13 @@
    "instagram": "https://www.instagram.com/uwswe/",
    "website": "https://linktr.ee/sweuw",
    "category": "Engineering",
-   "about": "Promotes women in engineering through networking and events.",
-   "description": "The Society of Women Engineers at UW provides community, professional development, and outreach for female engineering students.",
+   "about": "Supports women and nonbinary students in tech and engineering.",
+   "description": "SWE UW is the University of Washington’s Society of Women Engineers, the top registered student organization for women and nonbinary students in tech and engineering. It provides a supportive community, networking opportunities, and resources to help members succeed in their fields.",
    "logo": "/ig/clubs/uwswe.jpg",
    "last_event": "2026-12-09",
    "fields": [
-    "Engineering"
+    "Engineering",
+    "Computing & Math"
    ]
   },
   {
@@ -3038,8 +3037,8 @@
    "instagram": "https://www.instagram.com/swecc.uw/",
    "website": "https://discord.com/invite/Pbk4sCEWDY",
    "category": "Tech",
-   "about": "Provides resources and networking for software engineering careers.",
-   "description": "The goal of the club is to be a space for people that want to pursue SWE as a career. Within this space, the club hopes to help develop skills and provide resources that can improve your odds of being successful in your future SWE career.",
+   "about": "Guiding UW students toward software engineering careers.",
+   "description": "The UW Software Engineering Career Club helps students explore software engineering pathways with guidance, networking, and resources. Join to connect with peers and learn about career development in tech.",
    "logo": "/ig/clubs/swecc.uw.jpg",
    "discord": "https://discord.gg/Z8ZDcdRqrs",
    "discord_server": "Software Engineering Career Club @ UW",
@@ -3055,8 +3054,8 @@
    "instagram": "https://www.instagram.com/uw_ssa/",
    "website": "https://www.uwssa.org/",
    "category": "Cultural",
-   "about": "A community for Somali students and those interested in Somali culture.",
-   "description": "The Somali Student Association celebrates Somali heritage on campus. It provides a space for cultural exchange, events, and support among members.",
+   "about": "Connecting Somali students and sharing culture at UW.",
+   "description": "The Somali Student Association unites Somali students and allies to celebrate Somali culture and heritage. Events and gatherings create a welcoming environment for sharing traditions.",
    "logo": "/ig/clubs/uw_ssa.jpg",
    "last_event": "2026-12-04",
    "fields": []
@@ -3067,8 +3066,8 @@
    "instagram": "https://www.instagram.com/sasauw/",
    "website": "https://linktr.ee/sasauw",
    "category": "Cultural",
-   "about": "Celebrates South Asian cultures and community at UW.",
-   "description": "SASA aims to spread awareness about the diverse culture of South Asia to the UW community and the greater Seattle area. We represent 6 different South Asian countries: Bangladesh, Bhutan, India, Nepal, Pakistan, Sri Lanka.",
+   "about": "Celebrates South Asian culture for UW students.",
+   "description": "SASA brings South Asian culture, traditions, and community to the UW campus. Join events, cultural showcases, and networking opportunities with fellow students.",
    "logo": "/ig/clubs/sasauw.jpg",
    "last_event": "2026-12-08",
    "fields": []

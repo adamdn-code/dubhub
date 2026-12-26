@@ -4393,8 +4393,10 @@
 "from": "Punjabi Cultural Association|The purpose and motivation behind PCA will be to help educate the Seattle region on Punjabi Culture, History, and…"
 },
 "pupsupport": {
-"fields": [],
-"from": "Pup Support|Advocates for dog welfare and supports canine‑related causes."
+"fields": [
+"Health"
+],
+"from": "Pup Support|Shares mental‑health resources and art for Husky community."
 },
 "purpleambassadors": {
 "fields": [
@@ -4404,13 +4406,11 @@
 },
 "qcenter": {
 "fields": [],
-"from": "Q Center|Campus center for queer students."
+"from": "Q Center|Affirming space for queer, trans, and allied students."
 },
 "qplusplus": {
-"fields": [
-"Computing & Math"
-],
-"from": "Q plus plus|A student group focused on programming and software development."
+"fields": [],
+"from": "Q plus plus|Supporting LGBTQ+ students in the Allen School community."
 },
 "quantumcomputingclub": {
 "fields": [
@@ -4426,10 +4426,8 @@
 "from": "Quantum Understanding and Architecture Club|Inspired by Vikram Prakash’s Arch 498 Seminar, Quantum Mechanics and Architectural Thinking."
 },
 "queercinemahistory": {
-"fields": [
-"Arts & Humanities"
-],
-"from": "Queer Cinema History at the University of Washington|Explores queer cinema history through screenings and discussion."
+"fields": [],
+"from": "Queer Cinema History at the University of Washington|Screens queer films for students each Wednesday."
 },
 "queertranssportsclub": {
 "fields": [],
@@ -4473,7 +4471,7 @@
 },
 "reformeduniversityfellowship": {
 "fields": [],
-"from": "Reformed University Fellowship|Christian fellowship for UW students."
+"from": "Reformed University Fellowship|Christian campus ministry fostering fellowship and faith."
 },
 "regenerationfieldinstitute": {
 "fields": [
@@ -4568,7 +4566,7 @@
 },
 "salsaclub": {
 "fields": [],
-"from": "Salsa Club at UW|Teaches and practices salsa dancing."
+"from": "Salsa Club at UW|Weekly salsa and bachata lessons for all levels, no partner needed."
 },
 "sandsharkmusic": {
 "fields": [
@@ -4584,7 +4582,7 @@
 },
 "sapphicsocialclub": {
 "fields": [],
-"from": "Sapphic Social Club|Social space for sapphic-identified UW students."
+"from": "Sapphic Social Club|Community for sapphic‑identifying UW students."
 },
 "saudistudentassociation": {
 "fields": [],
@@ -4604,7 +4602,7 @@
 "fields": [
 "Business"
 ],
-"from": "Scholars of Finance at UW|Student group exploring finance and investment topics."
+"from": "Scholars of Finance at UW|Developing finance leaders with character and integrity."
 },
 "scholarspursuingacademicandcelestialexploration": {
 "fields": [
@@ -4719,7 +4717,7 @@
 },
 "sherepunjabsociety": {
 "fields": [],
-"from": "SherePunjab Society at University of Washington|Celebrates Punjabi culture and community at UW."
+"from": "SherePunjab Society at University of Washington|Celebrating and promoting Punjabi culture at UW."
 },
 "shifastudenthealthinitiativeforaccess": {
 "fields": [
@@ -4753,11 +4751,11 @@
 },
 "sigmapsizeta": {
 "fields": [],
-"from": "Sigma Psi Zeta|A multicultural sorority focused on sisterhood and service."
+"from": "Sigma Psi Zeta|Greek life fraternity promoting brotherhood and tradition."
 },
 "sikhstudentassociation": {
 "fields": [],
-"from": "Sikh Student Association|Supports Sikh students and promotes Sikh heritage at UW."
+"from": "Sikh Student Association|Promoting Sikh heritage and education for all UW students."
 },
 "singaporestudentassociation": {
 "fields": [],
@@ -4807,7 +4805,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "Society for Ecological Restoration, UW Chapter|Promotes ecological restoration projects and education."
+"from": "Society for Ecological Restoration, UW Chapter|Volunteer group focused on ecological restoration projects."
 },
 "societyforgeographyanddatascience": {
 "fields": [
@@ -4857,7 +4855,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "Society of Hispanic Professional Engineers|Network for Hispanic engineering students and professionals."
+"from": "Society of Hispanic Professional Engineers|Empowering Latinx students in STEM through education and service."
 },
 "societyofmusiceducators": {
 "fields": [
@@ -4879,16 +4877,17 @@
 },
 "societyofwomenengineers": {
 "fields": [
-"Engineering"
+"Engineering",
+"Computing & Math"
 ],
-"from": "Society of Women Engineers at UW|Promotes women in engineering through networking and events."
+"from": "Society of Women Engineers at UW|Supports women and nonbinary students in tech and engineering."
 },
 "softwareengineeringcareerclub": {
 "fields": [
 "Engineering",
 "Computing & Math"
 ],
-"from": "Software Engineering Career Club|Provides resources and networking for software engineering careers."
+"from": "Software Engineering Career Club|Guiding UW students toward software engineering careers."
 },
 "sojourncampusministry": {
 "fields": [],
@@ -4914,7 +4913,7 @@
 },
 "somalistudentassociation": {
 "fields": [],
-"from": "Somali Student Association|A community for Somali students and those interested in Somali culture."
+"from": "Somali Student Association|Connecting Somali students and sharing culture at UW."
 },
 "sonmentorship": {
 "fields": [
@@ -4930,7 +4929,7 @@
 },
 "southasianstudentassociation": {
 "fields": [],
-"from": "South Asian Student Association at UW|Celebrates South Asian cultures and community at UW."
+"from": "South Asian Student Association at UW|Celebrates South Asian culture for UW students."
 },
 "spanishclub": {
 "fields": [],

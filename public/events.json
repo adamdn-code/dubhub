@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T00:11",
+ "updated": "2026-12-26T06:18",
  "events": [
   {
    "id": "Dg-xcTMxine-0",
-   "title": "Study Hours",
+   "title": "Q Center Study Hours",
    "type": "Study",
    "host": "UW Q Center (@uwqcenter)",
    "where": "HUB 315",
@@ -54,7 +54,7 @@
   },
   {
    "id": "Dg-xcTMxine-1",
-   "title": "Study Hours",
+   "title": "Q Center Study Hours",
    "type": "Study",
    "host": "UW Q Center (@uwqcenter)",
    "where": "HUB 315",
@@ -129,7 +129,7 @@
   },
   {
    "id": "Dg-xcTMxine-2",
-   "title": "Study Hours",
+   "title": "Q Center Study Hours",
    "type": "Study",
    "host": "UW Q Center (@uwqcenter)",
    "where": "HUB 315",
@@ -204,7 +204,7 @@
   },
   {
    "id": "Dg-xcTMxine-3",
-   "title": "Study Hours",
+   "title": "Q Center Study Hours",
    "type": "Study",
    "host": "UW Q Center (@uwqcenter)",
    "where": "HUB 315",
@@ -1178,30 +1178,6 @@
    "posts": 1
   },
   {
-   "id": "DgbMtPtGDkS-1",
-   "title": "AI Bootcamp",
-   "type": "Club",
-   "host": "Undergraduate Business Council (UBC) (@ubc.uw)",
-   "where": null,
-   "pos": null,
-   "date": "2027-01-19",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DgbMtPtGDkS/",
-   "source": "instagram",
-   "description": "Build your AI and leadership skills this winter! 🐾\n\nThe Foster Leadership Academy x AI is a winter quarter program for Foster students who want to build practical AI and leadership skills.\n\nWhat’s involved:\n- 5 in-person events, including an AI Bootcamp and Demo Day\n- 3 AI activities of your choice\n- Certificate and LinkedIn badge when you finish\n\nKick-off: Tuesday, Jan 5\nOpen to undergraduate Foster majors and minors\n\n⭐️ Apply through the link in our bio!",
-   "image": "/ig/posts/DgbMtPtGDkS.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgbMtPtGDkS": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
    "id": "Dg-aFotCYsz-0",
    "title": "Gender Inclusive Housing Q&A",
    "type": "Club",
@@ -1219,6 +1195,30 @@
    "comments": null,
    "post_counts": {
     "Dg-aFotCYsz": [
+     null,
+     null
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DgbMtPtGDkS-1",
+   "title": "AI Bootcamp",
+   "type": "Club",
+   "host": "Undergraduate Business Council (UBC) (@ubc.uw)",
+   "where": null,
+   "pos": null,
+   "date": "2027-01-19",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DgbMtPtGDkS/",
+   "source": "instagram",
+   "description": "Build your AI and leadership skills this winter! 🐾\n\nThe Foster Leadership Academy x AI is a winter quarter program for Foster students who want to build practical AI and leadership skills.\n\nWhat’s involved:\n- 5 in-person events, including an AI Bootcamp and Demo Day\n- 3 AI activities of your choice\n- Certificate and LinkedIn badge when you finish\n\nKick-off: Tuesday, Jan 5\nOpen to undergraduate Foster majors and minors\n\n⭐️ Apply through the link in our bio!",
+   "image": "/ig/posts/DgbMtPtGDkS.jpg",
+   "likes": null,
+   "comments": null,
+   "post_counts": {
+    "DgbMtPtGDkS": [
      null,
      null
     ]

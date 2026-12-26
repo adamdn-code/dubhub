@@ -15,6 +15,12 @@
   "handle": null,
   "checked": "2026-11-28"
  },
+ "ADPi Co-ed team": {
+  "status": "new",
+  "by": [
+   "UW Phi Delta Theta (@uwphidelt)"
+  ]
+ },
  "AEPi": {
   "status": "none",
   "by": [
@@ -264,10 +270,12 @@
   "checked": "2026-11-15"
  },
  "Devout Young Kind Evangelicals (DYKE)": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Off Leash News (@offleashnews)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-26"
  },
  "Disability & d/Deaf Cultural Center": {
   "status": "none",

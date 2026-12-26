@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:10",
+ "updated": "2026-12-26T06:16",
  "applications": [
   {
    "id": "DgL7MgjoY6X",
@@ -280,7 +280,7 @@
   {
    "id": "Dgqo4mYGB-X",
    "host": "SASE UW (@saseuw)",
-   "for": "Mentor mentee program",
+   "for": "Mentorship program",
    "kind": "Programs",
    "deadline": null,
    "link": "https://linktr.ee/saseuw",
@@ -455,6 +455,30 @@
    "post": "https://www.instagram.com/p/DhN9wVSEf7A/",
    "posted": "2026-12-21",
    "logo": "/ig/clubs/uwchisigs.jpg",
+   "category": "Greek Life"
+  },
+  {
+   "id": "DhWDmiZDVFC",
+   "host": "Sigma Alpha Epsilon UW (@uwsae)",
+   "for": "Winter Rush",
+   "kind": "Membership",
+   "deadline": null,
+   "link": null,
+   "post": "https://www.instagram.com/p/DhWDmiZDVFC/",
+   "posted": "2026-12-24",
+   "logo": "/ig/clubs/uwsae.jpg",
+   "category": "Greek Life"
+  },
+  {
+   "id": "DhYlh2_FBqW",
+   "host": "UW Sigma Psi Zeta (@uwsyz)",
+   "for": "Winter 2027 Recruitment",
+   "kind": "Membership",
+   "deadline": null,
+   "link": "http://linktr.ee/uwsyz",
+   "post": "https://www.instagram.com/p/DhYlh2_FBqW/",
+   "posted": "2026-12-25",
+   "logo": "/ig/clubs/uwsyz.jpg",
    "category": "Greek Life"
   }
  ]
