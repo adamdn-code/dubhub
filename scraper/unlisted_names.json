@@ -736,10 +736,12 @@
   "checked": "2026-12-24"
  },
  "RCSA": {
-  "status": "new",
+  "status": "found",
   "by": [
    "Phi Alpha Delta | UW (@uw_pad)"
-  ]
+  ],
+  "handle": "uwrcsa",
+  "checked": "2026-12-25"
  },
  "recoverED project": {
   "status": "new",

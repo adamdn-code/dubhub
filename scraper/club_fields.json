@@ -99,7 +99,7 @@
 },
 "africancaribbeanstudentassociation": {
 "fields": [],
-"from": "African Caribbean Student Association|Celebrates African and Caribbean cultures on campus."
+"from": "African Caribbean Student Association|Celebrates African and Caribbean culture through events and community."
 },
 "africanyouthresearchprogram": {
 "fields": [],
@@ -195,7 +195,7 @@
 "fields": [
 "Health"
 ],
-"from": "Alpha Epsilon Delta PreHealth Honor Society|Pre‑medical honor society for UW students."
+"from": "Alpha Epsilon Delta PreHealth Honor Society|Pre‑medical honor society for students pursuing medicine."
 },
 "alphaepsilonpichideuteron": {
 "fields": [],
@@ -207,11 +207,11 @@
 },
 "alphakappaalphasororityincorporatedbetatheta": {
 "fields": [],
-"from": "Alpha Kappa Alpha Sorority, Incorporated Beta Theta Chapter|Alpha Kappa Alpha sorority chapter focused on service and sisterhood."
+"from": "Alpha Kappa Alpha Sorority, Incorporated Beta Theta Chapter|Alpha Kappa Alpha sorority chapter promoting sisterhood, leadership, and service."
 },
 "alphakappadeltaphi": {
 "fields": [],
-"from": "alpha Kappa Delta Phi at University of Washington|Asian‑interest sorority fostering sisterhood and cultural connections."
+"from": "alpha Kappa Delta Phi at University of Washington|Alpha Kappa Delta Phi sorority, Pi Chapter at UW."
 },
 "alphakappapsibusinessfraternity": {
 "fields": [
@@ -235,11 +235,11 @@
 },
 "alphaphialphafraternityincorporated": {
 "fields": [],
-"from": "Alpha Phi Alpha Fraternity Incorporated|Fraternity chapter fostering brotherhood, scholarship, leadership, and service."
+"from": "Alpha Phi Alpha Fraternity Incorporated|A historically Black fraternity chapter promoting brotherhood, scholarship, leadership, and service."
 },
 "alphaphiomegagammaalpha": {
 "fields": [],
-"from": "Alpha Phi Omega Gamma Alpha|Co‑ed service fraternity promoting leadership and community work."
+"from": "Alpha Phi Omega Gamma Alpha|Co-ed service fraternity promoting leadership and community service at UW."
 },
 "alphasigmaphi": {
 "fields": [],
@@ -249,7 +249,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "Alpha Theta Delta|Interdisciplinary design fraternity for UW students."
+"from": "Alpha Theta Delta|Interdisciplinary design fraternity promoting creative projects."
 },
 "americanassociationofpsychiatricpharmacistscollegiate": {
 "fields": [
@@ -316,7 +316,7 @@
 "fields": [
 "Business"
 ],
-"from": "American Marketing Association, UW Chapter|Student marketing organization promoting people‑powered marketing."
+"from": "American Marketing Association, UW Chapter|Student chapter focusing on marketing skills and community service."
 },
 "americanmedicalwomensassociationatuwsomgraduate": {
 "fields": [
@@ -347,8 +347,10 @@
 "from": "American Red Cross at UW|The American Red Cross at UW is an affiliated chapter of the national humanitarian organization, focusing on emergency…"
 },
 "americansignlanguageclub": {
-"fields": [],
-"from": "American Sign Language Club at University of Washington|Learns and practices American Sign Language together."
+"fields": [
+"Arts & Humanities"
+],
+"from": "American Sign Language Club at University of Washington|Club teaching American Sign Language to beginners and experienced learners."
 },
 "americansocietyformicrobiology": {
 "fields": [
@@ -360,7 +362,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "American Society of Civil Engineers UW Student Chapter|UW chapter of ASCE linking civil engineering students with projects."
+"from": "American Society of Civil Engineers UW Student Chapter|Civil engineering student chapter offering networking, workshops, and competitions."
 },
 "americansocietyofhealthsystempharmacists": {
 "fields": [
@@ -378,7 +380,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "American Society of Mechanical Engineers University of Washington Chapter|Student chapter of the American Society of Mechanical Engineers."
+"from": "American Society of Mechanical Engineers University of Washington Chapter|ASME student chapter offering mechanical engineering networking and events."
 },
 "americanstudentdentalassociation": {
 "fields": [
@@ -440,7 +442,7 @@
 },
 "animenation": {
 "fields": [],
-"from": "Anime Nation at the University of Washington|Community for UW anime, manga, and gaming fans."
+"from": "Anime Nation at the University of Washington|Brings UW Seattle students together for anime, manga, and gaming."
 },
 "anticinemacinemaclub": {
 "fields": [
@@ -469,7 +471,7 @@
 },
 "arabstudentassociation": {
 "fields": [],
-"from": "Arab Student Association at The University of Washington|Arab student association fostering community and culture at UW."
+"from": "Arab Student Association at The University of Washington|Arab Student Association links Arab students through cultural events and social gatherings."
 },
 "arabiclanguageandcultureassociation": {
 "fields": [],
@@ -487,13 +489,13 @@
 },
 "armyrotc": {
 "fields": [],
-"from": "ARMY ROTC at UW|Army ROTC program developing future military leaders at UW."
+"from": "ARMY ROTC at UW|UW Army ROTC develops student leaders for future Army officer roles."
 },
 "artificialintelligencestudentcollective": {
 "fields": [
 "Computing & Math"
 ],
-"from": "Artificial Intelligence Student Collective @ UW|Student network democratizing AI with projects, workshops, and events."
+"from": "Artificial Intelligence Student Collective @ UW|Student network exploring AI through workshops, project cycles, and hackathons."
 },
 "artsandcraftsclub": {
 "fields": [
@@ -515,15 +517,15 @@
 "fields": [
 "Health"
 ],
-"from": "Asian Alliance for Mental Health|Raises awareness of Asian mental health through storytelling and events."
+"from": "Asian Alliance for Mental Health|Raises awareness of Asian mental health issues through storytelling at UW."
 },
 "asianamericanchristianfellowship": {
 "fields": [],
-"from": "Asian American Christian Fellowship|Asian American Christian fellowship offering worship and community at UW."
+"from": "Asian American Christian Fellowship|Asian American Christian Fellowship offers weekly worship and fellowship for UW students."
 },
 "asianamericanintervarsitychristianfellowship": {
 "fields": [],
-"from": "Asian American Intervarsity Christian Fellowship|Christian fellowship empowering Asian American students on campus."
+"from": "Asian American Intervarsity Christian Fellowship|Christian fellowship for Asian American students, focusing on faith, community, service."
 },
 "asianboardgameclub": {
 "fields": [],
@@ -607,7 +609,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Association for Computing Education|Community for those interested in computing education and outreach."
+"from": "Association for Computing Education|Club for people interested in computing education."
 },
 "associationforresearchonracialjustice": {
 "fields": [
@@ -631,13 +633,11 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Association of Information Management Students|Student association for information management majors at UW."
+"from": "Association of Information Management Students|Info Management student association hosting events, networking, and wellness activities."
 },
 "associationoflatinoprofessionalsforamerica": {
-"fields": [
-"Business"
-],
-"from": "Association of Latino Professionals for America|Latino professional organization empowering future leaders at UW."
+"fields": [],
+"from": "Association of Latino Professionals for America|Latino professional association fostering leadership and networking."
 },
 "associationofmedicalspecialties": {
 "fields": [
@@ -673,8 +673,10 @@
 "from": "ASUW American Indian Student Commission|"
 },
 "asuwartsandentertainment": {
-"fields": [],
-"from": "ASUW Arts and Entertainment|Hosts entertainment events for UW students."
+"fields": [
+"Arts & Humanities"
+],
+"from": "ASUW Arts and Entertainment|Hosts campus entertainment events and DJ opportunities."
 },
 "asuwasianstudentcommission": {
 "fields": [],
@@ -682,7 +684,7 @@
 },
 "asuwbeanbasket": {
 "fields": [],
-"from": "ASUW Bean Basket|Student‑run bulk grocery store offering sustainable, low‑cost food."
+"from": "ASUW Bean Basket|Student‑run bulk grocery store providing sustainable, low‑cost food on campus."
 },
 "asuwbikeshop": {
 "fields": [],
@@ -698,7 +700,7 @@
 },
 "asuwgenderequitycommission": {
 "fields": [],
-"from": "ASUW Gender Equity Commission|Promotes gender equity and supports trans community at UW."
+"from": "ASUW Gender Equity Commission|Promotes gender equity and supports an inclusive UW community."
 },
 "asuwlatinestudentcommission": {
 "fields": [],
@@ -706,15 +708,19 @@
 },
 "asuwmiddleeasternstudentcommission": {
 "fields": [],
-"from": "ASUW Middle Eastern Student Commission|Middle Eastern Student Commission fostering community and culture."
+"from": "ASUW Middle Eastern Student Commission|Middle Eastern student commission promoting culture, food, and community."
 },
 "asuwofficeofgovernmentrelations": {
-"fields": [],
-"from": "ASUW Office of Government Relations|Advocates for UW student interests in government."
+"fields": [
+"Social Sciences"
+],
+"from": "ASUW Office of Government Relations|Advocates for UW students in government and voter engagement."
 },
 "asuwofficeofinclusivedesign": {
-"fields": [],
-"from": "ASUW Office of Inclusive Design|Supports inclusive event design and funding for UW."
+"fields": [
+"Engineering"
+],
+"from": "ASUW Office of Inclusive Design|Campus office assisting students with inclusive event design and accessibility."
 },
 "asuwofficeofinternationalstudentadvocacy": {
 "fields": [],
@@ -732,11 +738,13 @@
 },
 "asuwqueerstudentcommission": {
 "fields": [],
-"from": "ASUW Queer Student Commission|Advocates and supports queer community at UW."
+"from": "ASUW Queer Student Commission|Advocacy group uplifting queer students at UW."
 },
 "asuwrainydawgradio": {
-"fields": [],
-"from": "ASUW Rainy Dawg Radio|Student‑run radio station sharing music, shows, and DJ opportunities."
+"fields": [
+"Arts & Humanities"
+],
+"from": "ASUW Rainy Dawg Radio|Student-run campus radio offering music programming and DJ opportunities."
 },
 "asuwsexualassaultandrelationshipviolenceactivists": {
 "fields": [],
@@ -788,7 +796,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "AVELA A Vision for Engineering Literacy and Access|Promotes engineering literacy and access through workshops, camps, and panels."
+"from": "AVELA A Vision for Engineering Literacy and Access|Group advancing engineering literacy through workshops, camps, and panels."
 },
 "awaaz": {
 "fields": [],
@@ -814,7 +822,7 @@
 },
 "barbellclub": {
 "fields": [],
-"from": "Barbell Club at the University of Washington|Social lifting club for UW students to work out together."
+"from": "Barbell Club at the University of Washington|Social lifting club for UW students to work out together weekly."
 },
 "barteringclub": {
 "fields": [],
@@ -824,11 +832,11 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Batman’s Kitchen|Cybersecurity and ethical hacking RSO for UW students."
+"from": "Batman’s Kitchen|Cybersecurity and ethical hacking student organization at UW."
 },
 "beautifyudub": {
 "fields": [],
-"from": "BeautifyUdub|Student group organizing campus trash pick‑ups and clean‑up events."
+"from": "BeautifyUdub|Organizes weekly campus clean‑ups, rewarding volunteers with cocoa for trash."
 },
 "beekeepingclub": {
 "fields": [
@@ -838,11 +846,11 @@
 },
 "bengalistudentsassociation": {
 "fields": [],
-"from": "Bengali Students Association|Community for Bengali students to celebrate culture at UW."
+"from": "Bengali Students Association|Promotes Bengali culture and community through events and student leadership."
 },
 "bestbuddies": {
 "fields": [],
-"from": "Best Buddies|Creates friendships between students with and without disabilities."
+"from": "Best Buddies|Creates friendships between students with and without intellectual or developmental disabilities."
 },
 "betaalphapsi": {
 "fields": [
@@ -952,7 +960,7 @@
 },
 "blackstudentunion": {
 "fields": [],
-"from": "Black Student Union|Supports Black students with community, advocacy, and cultural events."
+"from": "Black Student Union|Fosters community and support for Black students at UW."
 },
 "blockchainsociety": {
 "fields": [
@@ -1008,7 +1016,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Bricolage: Literary and Visual Arts Journal|Student‑run literary and visual arts journal publishing poetry, prose, and art."
+"from": "Bricolage: Literary and Visual Arts Journal|Student‑run literary and visual arts journal publishing creative work at UW."
 },
 "bridgesinternational": {
 "fields": [],
@@ -1062,7 +1070,7 @@
 "fields": [
 "Business"
 ],
-"from": "Business Impact Group at UW|Undergraduate consulting organization helping startups, small businesses, and nonprofits grow."
+"from": "Business Impact Group at UW|Undergraduate consulting organization helping startups and nonprofits."
 },
 "businessinformationtechnologysociety": {
 "fields": [
@@ -1077,7 +1085,7 @@
 },
 "campkesem": {
 "fields": [],
-"from": "Camp Kesem at UW Seattle|Supports children affected by a parent's cancer with free camps and peer support."
+"from": "Camp Kesem at UW Seattle|Provides free camps and support for kids affected by a parent’s cancer."
 },
 "cannaclub": {
 "fields": [
@@ -1099,7 +1107,7 @@
 },
 "careerandinternshipcenter": {
 "fields": [],
-"from": "Career and Internship Center|Provides career counseling and internship resources for UW students."
+"from": "Career and Internship Center|Career counseling, internship guidance, and free professional attire resources."
 },
 "careerwomin": {
 "fields": [
@@ -1111,17 +1119,15 @@
 "fields": [
 "Business"
 ],
-"from": "Case Club at The University of Washington|Hosts case competitions for students to develop problem‑solving skills."
+"from": "Case Club at The University of Washington|Student-run group hosting case competitions and consulting workshops."
 },
 "catholicnewmancenter": {
 "fields": [],
-"from": "Catholic Newman Center at the UW|Catholic community offering worship, fellowship, and study space."
+"from": "Catholic Newman Center at the UW|Catholic campus ministry offering prayer, fellowship, and study space."
 },
 "centerforinternationalrelationsandculturalleadershipexchange": {
-"fields": [
-"Social Sciences"
-],
-"from": "Center for International Relations and Cultural Leadership Exchange|Promotes cultural engagement and global awareness for Huskies."
+"fields": [],
+"from": "Center for International Relations and Cultural Leadership Exchange|CIRCLE promotes cultural engagement and global awareness for Huskies."
 },
 "centralasianstudentassociation": {
 "fields": [],
@@ -1131,13 +1137,13 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Ceramics Club at the University of Washington|Provides a space for students and faculty to create and learn ceramics."
+"from": "Ceramics Club at the University of Washington|Community for students to create and learn ceramics."
 },
 "certificateofinternationalstudiesinbusiness": {
 "fields": [
 "Business"
 ],
-"from": "Certificate of International Studies in Business|Prepares students for global business through language, culture, and study abroad."
+"from": "Certificate of International Studies in Business|Certificate program preparing students for global business via language and study abroad."
 },
 "chabadjewishstudentgroup": {
 "fields": [],
@@ -1200,7 +1206,7 @@
 },
 "chisigmaalphanationalsororityinc": {
 "fields": [],
-"from": "Chi Sigma Alpha National Sorority, Inc.|Sisterhood sorority focused on lasting friendships and shared memories."
+"from": "Chi Sigma Alpha National Sorority, Inc.|Chi Sigma Alpha sorority chapter promoting sisterhood, service, and personal growth."
 },
 "chicanosslashlatinxforcommunitymedicine": {
 "fields": [
@@ -1234,7 +1240,7 @@
 },
 "chinesestudentassociation": {
 "fields": [],
-"from": "Chinese Student Association at the University of Washington|Celebrates Chinese culture and connects Chinese students at UW."
+"from": "Chinese Student Association at the University of Washington|Promotes Chinese culture and community at UW."
 },
 "chinesestudentsandscholarsassociation": {
 "fields": [],
@@ -1262,19 +1268,19 @@
 "fields": [
 "Business"
 ],
-"from": "Christian Business Leaders|Student group supporting Christian perspectives in business and the workplace."
+"from": "Christian Business Leaders|Faith‑based group helping students integrate Christian values with business careers."
 },
 "christianstudentsassociation": {
 "fields": [],
-"from": "Christian Students Association|Fellowship focused on worship, Bible study, and community for Christian students."
+"from": "Christian Students Association|Fellowships students for worship, Bible study, and community activities."
 },
 "christiansinseattle": {
 "fields": [],
-"from": "Christians in Seattle|Christian community for UW students in Seattle."
+"from": "Christians in Seattle|Christian fellowship, Bible study, and worship for UW students."
 },
 "circlekinternational": {
 "fields": [],
-"from": "Circle K International at the University of Washington|Student‑led volunteer club serving UW and Seattle community."
+"from": "Circle K International at the University of Washington|Student-led service club volunteering in UW and Seattle communities."
 },
 "civillibertiesclub": {
 "fields": [
@@ -1307,7 +1313,7 @@
 },
 "climbingteam": {
 "fields": [],
-"from": "Climbing Team at the University of Washington|Competitive rock climbing team training at local gyms for UW students."
+"from": "Climbing Team at the University of Washington|Competitive rock climbing team at UW."
 },
 "collectiveyouthprogram": {
 "fields": [],
@@ -1344,10 +1350,8 @@
 "from": "Communists At University of Washington|We, Communists at UW, are an organization of likeminded students who understand the need to fight to overthrow…"
 },
 "communityengagementandleadershipeducationcenter": {
-"fields": [
-"Social Sciences"
-],
-"from": "Community Engagement and Leadership Education Center|Offers programs to develop skills for thriving communities and career readiness."
+"fields": [],
+"from": "Community Engagement and Leadership Education Center|Student center fostering community skills and service opportunities."
 },
 "communityforneuroethicscomputationandtechnology": {
 "fields": [
@@ -1380,7 +1384,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Computing Community @ the University of Washington|Builds a welcoming community for computing students at UW."
+"from": "Computing Community @ the University of Washington|Computing community building a supportive home for Allen School students."
 },
 "computingforenvironmentalandsocialadvocacy": {
 "fields": [
@@ -1414,7 +1418,7 @@
 "fields": [
 "Business"
 ],
-"from": "Consulting Association at UW|Connects students with consulting resources and professional development."
+"from": "Consulting Association at UW|Consulting club linking students with professional development and industry insights."
 },
 "corporatebankingclub": {
 "fields": [
@@ -1426,13 +1430,13 @@
 "fields": [
 "Business"
 ],
-"from": "Corporate Law and Business Association|Bridges business and law to develop well‑rounded leaders."
+"from": "Corporate Law and Business Association|Corporate Law & Business Association explores the blend of law and business."
 },
 "costumeclub": {
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Costume Club|Sewing and crafting club for costume design enthusiasts."
+"from": "Costume Club|Costume Club for sewing, crafting, and cosplay enthusiasts."
 },
 "crafticians": {
 "fields": [],
@@ -1452,13 +1456,13 @@
 },
 "cru": {
 "fields": [],
-"from": "Cru at UW|Multicultural Christian community focused on faith and fellowship."
+"from": "Cru at UW|Multicultural Christian community at UW focused on connection, worship, and service."
 },
 "cseed": {
 "fields": [
 "Engineering"
 ],
-"from": "cseed|Inspires engineering and design students to innovate and build community."
+"from": "cseed|Inspires engineering and design students through storytelling and marketing projects."
 },
 "cseeduw": {
 "fields": [],
@@ -1501,16 +1505,14 @@
 "from": "Dance Marathon at the University of Washington|Students spend a year learning invaluable leadership and life skills while raising funds and interacting with Seattle…"
 },
 "dancestudentassociation": {
-"fields": [
-"Arts & Humanities"
-],
-"from": "Dance Student Association|Student dance club offering classes, performances, and social events."
+"fields": [],
+"from": "Dance Student Association|Student-run dance club offering classes and performances."
 },
 "datasciencesociety": {
 "fields": [
 "Computing & Math"
 ],
-"from": "Data Science Society at UW|Student society exploring data science via projects, teams, and meetings."
+"from": "Data Science Society at UW|Student group exploring data science, ML, and analytics through talks and projects."
 },
 "dawgpack": {
 "fields": [],
@@ -1558,13 +1560,13 @@
 "fields": [
 "Health"
 ],
-"from": "Delta Delta Sigma PreDental Society|Pre‑dental society for students interested in dentistry."
+"from": "Delta Delta Sigma PreDental Society|Pre‑dental society supporting students interested in dental school."
 },
 "deltaepsilonmuincalphakappa": {
 "fields": [
 "Health"
 ],
-"from": "Delta Epsilon Mu, Inc. Alpha Kappa Chapter|Professional pre‑health fraternity supporting students pursuing health careers."
+"from": "Delta Epsilon Mu, Inc. Alpha Kappa Chapter|Professional pre‑health fraternity for UW students."
 },
 "deltagammasorority": {
 "fields": [],
@@ -1594,7 +1596,7 @@
 },
 "deltataudelta": {
 "fields": [],
-"from": "Delta Tau Delta|Brotherhood fraternity emphasizing truth, courage, faith, and power."
+"from": "Delta Tau Delta|Delta Tau Delta Gamma Mu chapter at UW."
 },
 "deltaupsilon": {
 "fields": [],
@@ -1669,7 +1671,7 @@
 },
 "disabilityanddeafculturalcenter": {
 "fields": [],
-"from": "Disability and Deaf Cultural Center|Provides resources and community space for disability and Deaf culture."
+"from": "Disability and Deaf Cultural Center|Disability & d/Deaf Cultural Center providing resources and community support."
 },
 "diversityinbusiness": {
 "fields": [
@@ -1713,13 +1715,13 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Dubshot Photography Club|Photography club hosting photowalks and sharing student work across UW."
+"from": "Dubshot Photography Club|Photography club for UW students of all skill levels."
 },
 "dubstech": {
 "fields": [
 "Computing & Math"
 ],
-"from": "DubsTech|UW's largest tech community offering workshops, hackathons, and talks on data science."
+"from": "DubsTech|UW's largest tech community offering workshops, hackathons, and talks."
 },
 "dubsartclub": {
 "fields": [
@@ -1731,13 +1733,13 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Early Entrance Drama Society|UW theatre club offering productions, auditions, and performance experience."
+"from": "Early Entrance Drama Society|Student theatre group performing plays at UW's Robinson Center."
 },
 "earthquakeengineeringresearchinstitute": {
 "fields": [
 "Engineering"
 ],
-"from": "Earthquake Engineering Research Institute at UW|Focuses on earthquake engineering research and education."
+"from": "Earthquake Engineering Research Institute at UW|Student group focused on earthquake engineering and seismic design."
 },
 "eastafricanstudentassociation": {
 "fields": [],
@@ -1833,16 +1835,15 @@
 },
 "environmentalpolicystudentassociation": {
 "fields": [
-"Sciences",
 "Social Sciences"
 ],
-"from": "Environmental Policy Student Association|Student group discussing environmental justice, sustainability, climate, and policy."
+"from": "Environmental Policy Student Association|Explores environmental justice, sustainability, and climate policy through student meetings."
 },
 "essgeoclub": {
 "fields": [
 "Sciences"
 ],
-"from": "ESS GeoClub at UW|Student group meeting weekly to explore geology topics."
+"from": "ESS GeoClub at UW|Geology club for ESS students with talks, trips, and social events."
 },
 "esteam": {
 "fields": [
@@ -1869,7 +1870,7 @@
 },
 "ethnicculturalcenter": {
 "fields": [],
-"from": "Ethnic Cultural Center|Fosters inclusion and community support at the Ethnic Cultural Center."
+"from": "Ethnic Cultural Center|Center promoting cultural inclusion and community at UW."
 },
 "ethnomusicologysociety": {
 "fields": [
@@ -1927,7 +1928,7 @@
 },
 "figureskating": {
 "fields": [],
-"from": "Figure Skating at UW|Intercollegiate figure skating team competing nationally."
+"from": "Figure Skating at UW|Intercollegiate figure skating team competing nationally for UW."
 },
 "filamsacbe": {
 "fields": [
@@ -1937,25 +1938,25 @@
 },
 "filipinoamericanstudentassociation": {
 "fields": [],
-"from": "Filipino American Student Association|Celebrates Filipino heritage and culture through events and education."
+"from": "Filipino American Student Association|Filipino American Student Association celebrating heritage and community."
 },
 "filipinxassociationforhealthcareers": {
 "fields": [
 "Health"
 ],
-"from": "Filipinx Association for Health Careers|Community for Filipinx students pursuing health-related careers."
+"from": "Filipinx Association for Health Careers|FAHC connects Filipinx students interested in health careers through networking and service."
 },
 "filmclub": {
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Film Club at the UW|Club for film enthusiasts to watch, discuss, and create movies."
+"from": "Film Club at the UW|RSO that watches and discusses films with fellow cinephiles each Thursday."
 },
 "firstgenerationbusinessleaders": {
 "fields": [
 "Business"
 ],
-"from": "First Generation Business Leaders|Supports first‑generation students pursuing business leadership."
+"from": "First Generation Business Leaders|First‑generation student group fostering business leadership and community."
 },
 "firstgenerationdentalstudentassociation": {
 "fields": [
@@ -1973,7 +1974,7 @@
 "fields": [
 "Social Sciences"
 ],
-"from": "First Generation Leaders in preLaw|Network supporting first‑generation students interested in pre‑law paths."
+"from": "First Generation Leaders in preLaw|Support underrepresented pre-law students with mentorship and networking."
 },
 "firstlove": {
 "fields": [],
@@ -1981,7 +1982,7 @@
 },
 "firstnations": {
 "fields": [],
-"from": "First Nations at UW|Organization promoting First Nations cultures and community at UW."
+"from": "First Nations at UW|Inter‑tribal Native student organization preserving and sharing Indigenous culture."
 },
 "fishandturtleclub": {
 "fields": [
@@ -1995,10 +1996,10 @@
 },
 "fitnesstech": {
 "fields": [
-"Health",
-"Engineering"
+"Engineering",
+"Computing & Math"
 ],
-"from": "Fitness Tech|Explores technology in fitness and health."
+"from": "Fitness Tech|Student group creating fitness‑focused technology projects."
 },
 "fitted": {
 "fields": [],
@@ -2126,7 +2127,7 @@
 "fields": [
 "Health"
 ],
-"from": "Future Nurses Club at the University of Washington|Supports students pursuing nursing careers."
+"from": "Future Nurses Club at the University of Washington|Mentorship club for current and prospective UW nursing students."
 },
 "futureschoolpsychologistsofcolor": {
 "fields": [
@@ -2135,8 +2136,10 @@
 "from": "Future School Psychologists of Color|FSPoC is a graduate student affinity group at UW."
 },
 "gamingassociation": {
-"fields": [],
-"from": "Gaming Association at UW|A student group for gaming enthusiasts at UW."
+"fields": [
+"Computing & Math"
+],
+"from": "Gaming Association at UW|Campus hub for esports, trading card games, and pop‑culture events."
 },
 "gammaalphaomegasororityincorporated": {
 "fields": [],
@@ -2185,7 +2188,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Girls Who Code College Loops UW Chapter|Promotes coding education for women."
+"from": "Girls Who Code College Loops UW Chapter|Student group teaching coding and tech skills to UW students."
 },
 "girlzgonewildwomxnsoutdoorscollective": {
 "fields": [],
@@ -2211,7 +2214,7 @@
 "fields": [
 "Health"
 ],
-"from": "Global Medical and Dental Brigades UW Chapter|Medical and Dental Brigades provides health outreach abroad."
+"from": "Global Medical and Dental Brigades UW Chapter|Student organization delivering sustainable medical and dental volunteer projects abroad."
 },
 "globalmedicalmissionsalliance": {
 "fields": [
@@ -2249,7 +2252,7 @@
 },
 "graduateandprofessionalstudentsenateof": {
 "fields": [],
-"from": "Graduate and Professional Student Senate of the University of Washington|Represents graduate and professional student interests."
+"from": "Graduate and Professional Student Senate of the University of Washington|Graduate student government representing UW graduate community."
 },
 "graduatechristianfellowship": {
 "fields": [],
@@ -2279,7 +2282,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "Green Greek Representative Program|Links Greek life with sustainability initiatives."
+"from": "Green Greek Representative Program|Promotes sustainability on campus through clean‑ups and thrift events."
 },
 "greenpasturescollegefellowship": {
 "fields": [],
@@ -2293,9 +2296,9 @@
 },
 "greymattersjournal": {
 "fields": [
-"Arts & Humanities"
+"Sciences"
 ],
-"from": "Grey Matters Journal|Publishes student literary and artistic works."
+"from": "Grey Matters Journal|Student‑run neuroscience journal creating accessible content."
 },
 "gritliftbodybuildingclub": {
 "fields": [
@@ -2403,11 +2406,11 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Her Campus UW Chapter|Student chapter of Her Campus, a media platform for women."
+"from": "Her Campus UW Chapter|Runs a women‑focused online magazine and campus community events."
 },
 "hilleljewishcenterforcampuslife": {
 "fields": [],
-"from": "Hillel at the UW: Jewish Center for Campus Life|A Jewish student organization fostering community and cultural events."
+"from": "Hillel at the UW: Jewish Center for Campus Life|Creates a welcoming Jewish community with Shabbat meals, holidays, and discussions."
 },
 "hinduyuva": {
 "fields": [],
@@ -2417,7 +2420,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Hip Hop Student Association|Student group celebrating hip‑hop culture through music and dance."
+"from": "Hip Hop Student Association|Student group promoting hip‑hop culture with dance workshops and events."
 },
 "hispanicslashlatinxorganizationfornursingstudents": {
 "fields": [
@@ -2446,8 +2449,10 @@
 "from": "HOARDER Arts and Publishing|HOARDER is an art collective that works together to produce, edit, and distribute a monthly zine and other highquality…"
 },
 "homeroom": {
-"fields": [],
-"from": "HOMEROOM|Community space for students to connect, relax, and share experiences."
+"fields": [
+"Arts & Humanities"
+],
+"from": "HOMEROOM|Asian-descent student collective creating art, design, and advocacy projects."
 },
 "hongkongstudentassociation": {
 "fields": [],
@@ -2457,13 +2462,13 @@
 "fields": [
 "Health"
 ],
-"from": "HOSA: Future Health Professionals, UW Chapter|Prepares students for health careers through education and competitions."
+"from": "HOSA: Future Health Professionals, UW Chapter|Student organization preparing future health professionals through events and volunteering."
 },
 "houndsofmusicacappella": {
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Hounds of Music A Cappella|University a cappella group performing vocal arrangements."
+"from": "Hounds of Music A Cappella|Co-ed a cappella group performing concerts and covering popular songs."
 },
 "huapsychologyclub": {
 "fields": [
@@ -2473,13 +2478,14 @@
 },
 "huihoalohaulanahawaiiclub": {
 "fields": [],
-"from": "Hui Hoaloha ’Ulana Hawai’i Club|Celebrates Hawaiian culture and community."
+"from": "Hui Hoaloha ’Ulana Hawai’i Club|UW Hawai‘i Club sharing culture through mixers and celebrations."
 },
 "humancentereddesignandengineeringstudentassociationforundergraduates": {
 "fields": [
-"Engineering"
+"Engineering",
+"Computing & Math"
 ],
-"from": "Human Centered Design and Engineering Student Association for Undergraduates|Undergraduate association focused on human‑centered design and engineering."
+"from": "Human Centered Design and Engineering Student Association for Undergraduates|HCDE students advancing human‑centered design and engineering research."
 },
 "humanfactorsandergonomicssocietystudent": {
 "fields": [
@@ -2527,7 +2533,7 @@
 },
 "huskiesforopportunitiesinprisoneducation": {
 "fields": [],
-"from": "Huskies for Opportunities in Prison Education|Student organization promoting education opportunities for incarcerated individuals."
+"from": "Huskies for Opportunities in Prison Education|Student group expanding education access for incarcerated individuals."
 },
 "huskiesforprebornlives": {
 "fields": [
@@ -2547,7 +2553,7 @@
 },
 "huskybadmintonclub": {
 "fields": [],
-"from": "Husky Badminton Club|Club for students who play and enjoy badminton on campus."
+"from": "Husky Badminton Club|Campus badminton club offering regular open play and tournaments."
 },
 "huskybakingclub": {
 "fields": [],
@@ -2573,7 +2579,7 @@
 },
 "huskyculinaryclub": {
 "fields": [],
-"from": "Husky Culinary Club|Club for students who love cooking, sharing recipes, and exploring culinary skills."
+"from": "Husky Culinary Club|Culinary club for UW students"
 },
 "huskycyclingclub": {
 "fields": [],
@@ -2591,7 +2597,7 @@
 "fields": [
 "Engineering"
 ],
-"from": "Husky Flying Club|A club for students interested in aviation and flight experiences."
+"from": "Husky Flying Club|Student aviation club building aircraft and exploring flight engineering."
 },
 "huskyfreeandopensourcesoftwareandlinuxusersgroup": {
 "fields": [
@@ -2609,7 +2615,7 @@
 },
 "huskygeoguessrclub": {
 "fields": [],
-"from": "Husky Geoguessr Club|A group that plays the geography guessing game Geoguessr together."
+"from": "Husky Geoguessr Club|Student club that plays Geoguessr together on campus."
 },
 "huskyhealthandwellnessclub": {
 "fields": [
@@ -2631,7 +2637,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Husky Math Club|A club for students who enjoy exploring and discussing mathematics."
+"from": "Husky Math Club|Math club for UW students to study, solve problems, and host talks."
 },
 "huskymicromouse": {
 "fields": [
@@ -2681,7 +2687,7 @@
 },
 "huskyroundnetclub": {
 "fields": [],
-"from": "Husky Roundnet Club|A club dedicated to playing and promoting roundnet (Spikeball)."
+"from": "Husky Roundnet Club|Weekly roundnet (Spikeball) pickups for all skill levels at Denny Field."
 },
 "huskyrugbyclub": {
 "fields": [],
@@ -2689,7 +2695,7 @@
 },
 "huskyrunningclub": {
 "fields": [],
-"from": "Husky Running Club|A community for students who enjoy running and organizing runs."
+"from": "Husky Running Club|Campus running club organizing regular group runs and social events."
 },
 "huskysailingteam": {
 "fields": [],
@@ -2699,7 +2705,7 @@
 "fields": [
 "Business"
 ],
-"from": "Husky Sales Club|A club focused on developing sales skills and networking."
+"from": "Husky Sales Club|UW Husky Sales Club provides networking, sales training, and career insights."
 },
 "huskysatellitelab": {
 "fields": [
@@ -2743,7 +2749,7 @@
 },
 "huskytaekwondoclub": {
 "fields": [],
-"from": "Husky Taekwondo Club|Student club practicing Taekwondo martial arts."
+"from": "Husky Taekwondo Club|Husky Taekwondo Club offers training, tournaments, and fundraisers for UW students."
 },
 "huskytennisclub": {
 "fields": [],
@@ -2759,7 +2765,7 @@
 },
 "huskyunionbuilding": {
 "fields": [],
-"from": "Husky Union Building|Student‑run hub that supports campus life and provides resources for Huskies."
+"from": "Husky Union Building|The HUB provides events, snacks, and a creative space for Husky students."
 },
 "huskywaterpolo": {
 "fields": [],
@@ -2771,7 +2777,7 @@
 },
 "huskywintersports": {
 "fields": [],
-"from": "Husky Winter Sports|A club for students participating in winter sports activities."
+"from": "Husky Winter Sports|Club teaching skiing and snowboarding while hosting gear raffles and events."
 },
 "huskywrestlingclub": {
 "fields": [],
@@ -2782,12 +2788,15 @@
 "from": "Husky Wushu Club|The purpose of this organization to provide and develop a community committed to the"
 },
 "huskyadapt": {
-"fields": [],
-"from": "HuskyADAPT|Group dedicated to making campus more accessible and inclusive for all students."
+"fields": [
+"Engineering",
+"Health"
+],
+"from": "HuskyADAPT|Adapting toys and designs for accessibility through student projects."
 },
 "icehockeyclub": {
 "fields": [],
-"from": "Ice Hockey Club at the UW|Student‑run club for playing and enjoying ice hockey."
+"from": "Ice Hockey Club at the UW|UW men's ice hockey team sharing games, fan events, and charitable activities."
 },
 "ieee": {
 "fields": [
@@ -2822,8 +2831,10 @@
 "from": "implement at UW|Implement at UW is a studentrun club where UW students from all majors work on real projects, gain handson experience…"
 },
 "imuslims": {
-"fields": [],
-"from": "iMuslims|Community for Muslim students at UW."
+"fields": [
+"Computing & Math"
+],
+"from": "iMuslims|Muslim student community at UW iSchool promoting tech involvement."
 },
 "incarceratedmothersadvocacyproject": {
 "fields": [
@@ -2839,7 +2850,7 @@
 },
 "indianstudentassociation": {
 "fields": [],
-"from": "Indian Student Association at University of Washington|Student organization celebrating Indian culture and community."
+"from": "Indian Student Association at University of Washington|Student group celebrating Indian culture and community on campus."
 },
 "indigenousstudentsoflatinamerica": {
 "fields": [],
@@ -2847,7 +2858,7 @@
 },
 "indonesianstudentassociation": {
 "fields": [],
-"from": "Indonesian Student Association at the University of Washington|Celebrates Indonesian culture for UW students."
+"from": "Indonesian Student Association at the University of Washington|Indonesian Student Association fostering community and culture at UW."
 },
 "industrialdesignerssocietyofamerica": {
 "fields": [
@@ -2878,7 +2889,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Informatics Undergraduate Association at the University of Washington|Supports informatics undergraduates at UW."
+"from": "Informatics Undergraduate Association at the University of Washington|Informatics Undergraduate Association supporting UW informatics majors."
 },
 "informationconsultinggroup": {
 "fields": [
@@ -2916,25 +2927,26 @@
 },
 "instituteofindustrialandsystemsengineers": {
 "fields": [
-"Engineering"
+"Engineering",
+"Business"
 ],
-"from": "Institute of Industrial and Systems Engineers|Student org for industrial & systems engineering majors"
+"from": "Institute of Industrial and Systems Engineers|Official page for UW's Industrial & Systems Engineering department."
 },
 "instituteoftransportationengineers": {
 "fields": [
 "Engineering"
 ],
-"from": "Institute of Transportation Engineers at the University of Washington|Student chapter focused on transportation engineering."
+"from": "Institute of Transportation Engineers at the University of Washington|Student chapter connecting UW students with transportation industry professionals."
 },
 "institutionalclimateaction": {
 "fields": [],
-"from": "Institutional Climate Action UW Chapter|Promotes climate action initiatives on campus."
+"from": "Institutional Climate Action UW Chapter|Student activist group demanding UW cut ties with fossil fuels and military."
 },
 "interactiondesignassociationixda": {
 "fields": [
-"Computing & Math"
+"Arts & Humanities"
 ],
-"from": "Interaction Design Association at University of Washington ( IxDA UW )|Club focused on interaction design and UX."
+"from": "Interaction Design Association at University of Washington ( IxDA UW )|UW chapter of the Interaction Design Association, linking design students with industry."
 },
 "interactiveintelligence": {
 "fields": [
@@ -2997,7 +3009,7 @@
 },
 "iyouth": {
 "fields": [],
-"from": "iYouth|Youth‑focused service organization at UW."
+"from": "iYouth|Student org linking youth services resources and career preparation at UW iSchool."
 },
 "jacksonschooljournalofinternationalstudies": {
 "fields": [
@@ -3023,7 +3035,7 @@
 },
 "japanesestudentassociation": {
 "fields": [],
-"from": "Japanese Student Association at the University of Washington|Promotes Japanese culture for UW students."
+"from": "Japanese Student Association at the University of Washington|Promotes Japanese culture with events, food, and community activities."
 },
 "jewishlawstudentsassociation": {
 "fields": [
@@ -3079,7 +3091,7 @@
 },
 "kappaalphapsiincgammaeta": {
 "fields": [],
-"from": "Kappa Alpha Psi Inc. Gamma Eta Chapter|Brotherhood fraternity chapter."
+"from": "Kappa Alpha Psi Inc. Gamma Eta Chapter|Brotherhood fraternity focusing on leadership, service, and networking."
 },
 "kappaalphatheta": {
 "fields": [],
@@ -3091,7 +3103,7 @@
 },
 "kappadeltachi": {
 "fields": [],
-"from": "Kappa Delta Chi|Multicultural sorority fostering sisterhood and service"
+"from": "Kappa Delta Chi|Sorority focused on sisterhood, academics, and service"
 },
 "kappakappagamma": {
 "fields": [],
@@ -3129,7 +3141,7 @@
 },
 "khmerstudentassociation": {
 "fields": [],
-"from": "Khmer Student Association|Celebrates Khmer culture and community at UW."
+"from": "Khmer Student Association|Khmer Student Association celebrates Khmer culture and leadership at UW."
 },
 "kinspire": {
 "fields": [],
@@ -3174,7 +3186,7 @@
 },
 "kpopclub": {
 "fields": [],
-"from": "Kpop Club @ UW|Promotes K‑pop music and fandom at UW."
+"from": "Kpop Club @ UW|Campus club celebrating K‑pop music, fan events, and community gatherings."
 },
 "kungfuslashtaichiclub": {
 "fields": [],
@@ -3186,7 +3198,7 @@
 },
 "lambdathetaalphalatinsororityincorporated": {
 "fields": [],
-"from": "Lambda Theta Alpha Latin Sorority, Incorporated.|Latin‑based sorority fostering sisterhood and service at UW."
+"from": "Lambda Theta Alpha Latin Sorority, Incorporated.|Latin sorority fostering unity, love, and respect among UW students."
 },
 "lambdathetaphilatinfraternityincdeltamu": {
 "fields": [],
@@ -3194,11 +3206,11 @@
 },
 "laostudentassociation": {
 "fields": [],
-"from": "Lao Student Association|Fosters Lao culture and community among UW students."
+"from": "Lao Student Association|Promotes and preserves Lao culture on campus."
 },
 "latinestudentunion": {
 "fields": [],
-"from": "Latine Student Union at the University of Washington|Community for Latinx students at UW"
+"from": "Latine Student Union at the University of Washington|Latine Student Union builds community for Latinx students at UW."
 },
 "latinesunitedforcommunityhealthadvancement": {
 "fields": [
@@ -3222,7 +3234,7 @@
 "fields": [
 "Social Sciences"
 ],
-"from": "Latinx Law Student Association|Supports Latinx students interested in law at UW."
+"from": "Latinx Law Student Association|LatinX Law Student Association supporting law students and community."
 },
 "latterdaysaintstudentassociation": {
 "fields": [],
@@ -3314,7 +3326,7 @@
 "fields": [
 "Health"
 ],
-"from": "LiveWell|Promotes health and wellness among UW students"
+"from": "LiveWell|LiveWell provides health promotion, education, and wellness resources."
 },
 "livingwaterfellowship": {
 "fields": [],
@@ -3330,13 +3342,13 @@
 },
 "lutherancampusministry": {
 "fields": [],
-"from": "Lutheran Campus Ministry @ UW|Lutheran faith community for UW students"
+"from": "Lutheran Campus Ministry @ UW|Progressive, inclusive UW faith community offering weekly dinner and fellowship."
 },
 "luxfilmproductionclub": {
 "fields": [
 "Arts & Humanities"
 ],
-"from": "LUX: Film Production Club|Student club creating films and video projects"
+"from": "LUX: Film Production Club|Student‑run club making and screening films."
 },
 "machmotorcycleclub": {
 "fields": [],
@@ -3352,9 +3364,10 @@
 },
 "makers": {
 "fields": [
-"Engineering"
+"Engineering",
+"Computing & Math"
 ],
-"from": "Makers at UW|Encourages making, DIY projects, and creative engineering at UW."
+"from": "Makers at UW|Student‑led club building real projects, prototypes, and ideas"
 },
 "malaysianstudentassociation": {
 "fields": [],
@@ -3502,7 +3515,7 @@
 },
 "menssoccerclub": {
 "fields": [],
-"from": "Men’s Soccer Club at the University of Washington|Men's soccer club for competitive and casual play among UW students."
+"from": "Men’s Soccer Club at the University of Washington|Student soccer club competing in men's club league."
 },
 "mensvolleyballclub": {
 "fields": [],
@@ -3516,7 +3529,7 @@
 },
 "micronesianislandsclub": {
 "fields": [],
-"from": "Micronesian Islands Club|Celebrates Micronesian heritage and community at UW."
+"from": "Micronesian Islands Club|Celebrates Micronesian heritage and community service."
 },
 "microphilesjournal": {
 "fields": [
@@ -3544,13 +3557,13 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Minorities in Tech|Connects minority students pursuing technology careers at UW."
+"from": "Minorities in Tech|Community for underrepresented tech students offering networking, resources, and events."
 },
 "minorityassociationofpremedicalstudents": {
 "fields": [
 "Health"
 ],
-"from": "Minority Association of PreMedical Students at UW|Supports minority pre‑medical students through resources and community."
+"from": "Minority Association of PreMedical Students at UW|Minority-focused pre‑medical student association."
 },
 "minoritylawstudentsassociation": {
 "fields": [
@@ -3624,7 +3637,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Muse|Celebrates creativity and inspiration across arts and culture."
+"from": "Muse|Student‑run media group creating publications and visual content."
 },
 "museologyunionforstudenteventsandresources": {
 "fields": [
@@ -3646,7 +3659,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Music for Charity at the University of Washington|Uses music performances to raise funds for charitable causes."
+"from": "Music for Charity at the University of Washington|Student musicians raising awareness and funds for nonprofits through performances."
 },
 "musicinmedicinewwamianchorage": {
 "fields": [
@@ -3676,7 +3689,7 @@
 },
 "muslimstudentsassociation": {
 "fields": [],
-"from": "Muslim Students Association at the University of Washington|Supports Muslim students through community and faith activities."
+"from": "Muslim Students Association at the University of Washington|Muslim Student Association at UW"
 },
 "muslimsatfoster": {
 "fields": [],
@@ -3758,7 +3771,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Natya at UW|Promotes Indian classical dance and cultural heritage on campus."
+"from": "Natya at UW|Premier Indian classical dance team at UW"
 },
 "ncoda": {
 "fields": [
@@ -3780,7 +3793,7 @@
 "fields": [
 "Business"
 ],
-"from": "Net Impact UW Undergraduate Chapter|Explores business strategies for social and environmental impact."
+"from": "Net Impact UW Undergraduate Chapter|Sustainable business club connecting students with activism and career resources."
 },
 "networkai": {
 "fields": [
@@ -3820,11 +3833,11 @@
 },
 "newstudentandtransferprograms": {
 "fields": [],
-"from": "New Student and Transfer Programs|Supports new and transfer students at UW"
+"from": "New Student and Transfer Programs|New Student & Transfer Programs help first‑year and transfer students transition at UW."
 },
 "nikkeistudentunion": {
 "fields": [],
-"from": "Nikkei Student Union at UW|Fosters Japanese-American culture and community among students."
+"from": "Nikkei Student Union at UW|Community for Japanese American students fostering cultural unity."
 },
 "nmdp": {
 "fields": [
@@ -3878,7 +3891,7 @@
 },
 "omegadeltaphifraternityinclambda": {
 "fields": [],
-"from": "Omega Delta Phi Fraternity, Inc. Lambda Chapter|Brotherhood focused on cultural awareness and service"
+"from": "Omega Delta Phi Fraternity, Inc. Lambda Chapter|Fraternity emphasizing service and brotherhood"
 },
 "omegapsiphifraternityinccampus": {
 "fields": [],
@@ -3888,7 +3901,7 @@
 "fields": [
 "Health"
 ],
-"from": "Operation Smile UW Chapter|Raises awareness and funds for cleft surgery programs worldwide."
+"from": "Operation Smile UW Chapter|Student chapter supporting cleft‑condition care and awareness."
 },
 "operationsandsupplychainmanagementclub": {
 "fields": [
@@ -3906,11 +3919,11 @@
 "fields": [
 "Sciences"
 ],
-"from": "Organic Steps|Promotes organic living and sustainability initiatives."
+"from": "Organic Steps|Provides organic chemistry tutoring and study sessions."
 },
 "organizationofhuaclassmates": {
 "fields": [],
-"from": "Organization of Hua Classmates|Connects Hua classmates for networking, cultural events, and alumni ties."
+"from": "Organization of Hua Classmates|Connects UW international students with classmates and campus resources."
 },
 "organizationofstudentsocialworkers": {
 "fields": [
@@ -3926,7 +3939,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Origami Club|A club for folding paper into artistic designs."
+"from": "Origami Club|Campus origami club welcoming all skill levels to learn paper folding arts."
 },
 "originslifeinuniverse": {
 "fields": [
@@ -3978,7 +3991,7 @@
 },
 "pakistanistudentsassociation": {
 "fields": [],
-"from": "Pakistani Students Association at the UW|Supports Pakistani students and shares cultural heritage."
+"from": "Pakistani Students Association at the UW|Pakistani student community sharing culture and events at UW."
 },
 "panhellenicassociation": {
 "fields": [],
@@ -3994,11 +4007,11 @@
 "fields": [
 "Health"
 ],
-"from": "Partners in Health Engage at UW|Engages students in health‑related service and outreach."
+"from": "Partners in Health Engage at UW|Student group advocating health equity, community building, and fundraising for global causes."
 },
 "peaksandprofessors": {
 "fields": [],
-"from": "Peaks and Professors at UW|Connects students and faculty through outdoor adventures."
+"from": "Peaks and Professors at UW|Organizes outdoor adventures that connect UW students with faculty."
 },
 "pediatricinterestgroup": {
 "fields": [
@@ -4038,13 +4051,13 @@
 },
 "persiancircle": {
 "fields": [],
-"from": "Persian Circle|Community celebrating Persian culture"
+"from": "Persian Circle|Celebrates Persian culture through events, poetry, dance, and community gatherings."
 },
 "personalfinance": {
 "fields": [
 "Business"
 ],
-"from": "Personal Finance at UW|Provides resources and education on personal finance topics."
+"from": "Personal Finance at UW|Student group teaching personal finance and wealth‑management careers."
 },
 "pharmacistsforreproductiveeducationandsexualhealth": {
 "fields": [
@@ -4056,7 +4069,7 @@
 "fields": [
 "Social Sciences"
 ],
-"from": "Phi Alpha Delta PreLaw Fraternity|A pre-law fraternity supporting students interested in legal careers."
+"from": "Phi Alpha Delta PreLaw Fraternity|Pre‑law academic fraternity offering networking and professional development."
 },
 "phibetasigmafraternityincorporatedkappalambda": {
 "fields": [],
@@ -4066,7 +4079,7 @@
 "fields": [
 "Business"
 ],
-"from": "Phi Chi Theta|Business fraternity for finance and entrepreneurship"
+"from": "Phi Chi Theta|Co-ed professional business fraternity offering networking and career development."
 },
 "phideltaepsiloninternationalmedicalfraternity": {
 "fields": [
@@ -4132,7 +4145,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "Physicists of Underrepresented Genders|Community for physicists of underrepresented genders."
+"from": "Physicists of Underrepresented Genders|Inclusive community for underrepresented gender physicists at UW."
 },
 "physicsgraduatestudentcouncil": {
 "fields": [
@@ -4203,21 +4216,21 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Poetry Club at the University of Washington|Club for sharing and creating poetry"
+"from": "Poetry Club at the University of Washington|Student‑run poetry club at UW, open Tuesdays 5:30‑6:30 pm."
 },
 "pokemontrainerclub": {
 "fields": [],
-"from": "Pokemon Trainer Club at UW|Club for fans of Pokémon games"
+"from": "Pokemon Trainer Club at UW|Club for UW students who love Pokémon games and community"
 },
 "polynesianstudentalliance": {
 "fields": [],
-"from": "Polynesian Student Alliance|Celebrates Polynesian cultures and community at UW."
+"from": "Polynesian Student Alliance|Group celebrating Pacific Islander culture and building community on campus."
 },
 "portraitsofhumanity": {
 "fields": [
-"Arts & Humanities"
+"Health"
 ],
-"from": "Portraits of Humanity|Group dedicated to human portrait photography."
+"from": "Portraits of Humanity|Uses storytelling to humanize healthcare and support patients."
 },
 "predentalclub": {
 "fields": [
@@ -4235,19 +4248,19 @@
 "fields": [
 "Health"
 ],
-"from": "PrePA Club at UW|Supports students preparing for physician assistant programs."
+"from": "PrePA Club at UW|Pre‑PA network providing resources, Q&A sessions, and fundraising for aspiring physician assistants."
 },
 "prepharmacyclub": {
 "fields": [
 "Health"
 ],
-"from": "PrePharmacy Club|Supports students preparing for pharmacy school."
+"from": "PrePharmacy Club|UW Pre‑Pharmacy Club supports students interested in pharmacy."
 },
 "prephysicianscientistclub": {
 "fields": [
 "Health"
 ],
-"from": "PrePhysician Scientist Club at UW|Pre‑physician group for science students"
+"from": "PrePhysician Scientist Club at UW|Pre‑physician club offering workshops and networking for future medical researchers."
 },
 "preveterinarysociety": {
 "fields": [
@@ -4276,15 +4289,16 @@
 },
 "productspace": {
 "fields": [
-"Business"
+"Business",
+"Computing & Math"
 ],
-"from": "Product Space|Develops product leadership skills for students interested in tech and business."
+"from": "Product Space|Student community focused on product management and tech leadership."
 },
 "programonclimatechangeundergraduatecohort": {
 "fields": [
 "Sciences"
 ],
-"from": "Program on Climate Change Undergraduate Cohort|Undergraduate cohort studying climate change"
+"from": "Program on Climate Change Undergraduate Cohort|Undergrad community linking students to climate science research and advocacy."
 },
 "progressivestudentunion": {
 "fields": [],
@@ -4294,7 +4308,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "Project IF|Student‑run indoor hydroponic farm at UW"
+"from": "Project IF|Student-run indoor hydroponic farm providing fresh produce and a study space."
 },
 "projectlink": {
 "fields": [
@@ -4384,8 +4398,10 @@
 "from": "Punjabi Cultural Association|The purpose and motivation behind PCA will be to help educate the Seattle region on Punjabi Culture, History, and…"
 },
 "pupsupport": {
-"fields": [],
-"from": "Pup Support|Advocates for dog welfare and supports canine‑related causes."
+"fields": [
+"Health"
+],
+"from": "Pup Support|Share mental health resources through husky artwork and creative events."
 },
 "purpleambassadors": {
 "fields": [
@@ -4395,14 +4411,11 @@
 },
 "qcenter": {
 "fields": [],
-"from": "Q Center|Campus center for queer students."
+"from": "Q Center|Affirming space for queer, trans, and allied UW students."
 },
 "qplusplus": {
-"fields": [
-"Computing & Math",
-"Engineering"
-],
-"from": "Q plus plus|A student group focused on programming and software development."
+"fields": [],
+"from": "Q plus plus|LGBTQ+ community events for Allen School students."
 },
 "quantumcomputingclub": {
 "fields": [
@@ -4421,7 +4434,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Queer Cinema History at the University of Washington|Explores queer cinema history through screenings and discussion."
+"from": "Queer Cinema History at the University of Washington|Weekly queer film screenings and discussions."
 },
 "queertranssportsclub": {
 "fields": [],
@@ -4465,7 +4478,7 @@
 },
 "reformeduniversityfellowship": {
 "fields": [],
-"from": "Reformed University Fellowship|Christian fellowship for UW students."
+"from": "Reformed University Fellowship|Christian fellowship and Bible study community."
 },
 "regenerationfieldinstitute": {
 "fields": [
@@ -4560,7 +4573,7 @@
 },
 "salsaclub": {
 "fields": [],
-"from": "Salsa Club at UW|Teaches and practices salsa dancing."
+"from": "Salsa Club at UW|Salsa Club – weekly salsa and bachata lessons for all levels."
 },
 "sandsharkmusic": {
 "fields": [
@@ -4576,7 +4589,7 @@
 },
 "sapphicsocialclub": {
 "fields": [],
-"from": "Sapphic Social Club|Social space for sapphic-identified UW students."
+"from": "Sapphic Social Club|Social club for sapphic-identifying students offering relaxed gatherings."
 },
 "saudistudentassociation": {
 "fields": [],
@@ -4596,7 +4609,7 @@
 "fields": [
 "Business"
 ],
-"from": "Scholars of Finance at UW|Student group exploring finance and investment topics."
+"from": "Scholars of Finance at UW|Develops finance leadership and character among students."
 },
 "scholarspursuingacademicandcelestialexploration": {
 "fields": [
@@ -4711,7 +4724,7 @@
 },
 "sherepunjabsociety": {
 "fields": [],
-"from": "SherePunjab Society at University of Washington|Celebrates Punjabi culture and community at UW."
+"from": "SherePunjab Society at University of Washington|Society celebrating Punjabi culture on campus."
 },
 "shifastudenthealthinitiativeforaccess": {
 "fields": [
@@ -4745,11 +4758,11 @@
 },
 "sigmapsizeta": {
 "fields": [],
-"from": "Sigma Psi Zeta|A multicultural sorority focused on sisterhood and service."
+"from": "Sigma Psi Zeta|Sigma Psi Zeta sorority chapter promoting sisterhood, leadership, and service."
 },
 "sikhstudentassociation": {
 "fields": [],
-"from": "Sikh Student Association|Supports Sikh students and promotes Sikh heritage at UW."
+"from": "Sikh Student Association|Promotes Sikh holidays, tenets, and history through events and kirtan."
 },
 "singaporestudentassociation": {
 "fields": [],
@@ -4799,7 +4812,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "Society for Ecological Restoration, UW Chapter|Promotes ecological restoration projects and education."
+"from": "Society for Ecological Restoration, UW Chapter|Society for Ecological Restoration chapter promoting campus ecological stewardship."
 },
 "societyforgeographyanddatascience": {
 "fields": [
@@ -4843,13 +4856,13 @@
 "Engineering",
 "Sciences"
 ],
-"from": "Society of Asian Scientists and Engineers|Supports Asian students in science and engineering fields."
+"from": "Society of Asian Scientists and Engineers|Support network for Asian students in science and engineering."
 },
 "societyofhispanicprofessionalengineers": {
 "fields": [
 "Engineering"
 ],
-"from": "Society of Hispanic Professional Engineers|Network for Hispanic engineering students and professionals."
+"from": "Society of Hispanic Professional Engineers|SHPE UW empowers Latinx students in STEM through networking and service."
 },
 "societyofmusiceducators": {
 "fields": [
@@ -4873,14 +4886,14 @@
 "fields": [
 "Engineering"
 ],
-"from": "Society of Women Engineers at UW|Promotes women in engineering through networking and events."
+"from": "Society of Women Engineers at UW|Student chapter supporting women and nonbinary engineers with events and resources."
 },
 "softwareengineeringcareerclub": {
 "fields": [
 "Engineering",
 "Computing & Math"
 ],
-"from": "Software Engineering Career Club|Provides resources and networking for software engineering careers."
+"from": "Software Engineering Career Club|Guides UW students toward software engineering careers with workshops."
 },
 "sojourncampusministry": {
 "fields": [],
@@ -4906,7 +4919,7 @@
 },
 "somalistudentassociation": {
 "fields": [],
-"from": "Somali Student Association|A community for Somali students and those interested in Somali culture."
+"from": "Somali Student Association|Celebrates Somali culture and community on campus."
 },
 "sonmentorship": {
 "fields": [
@@ -4922,7 +4935,7 @@
 },
 "southasianstudentassociation": {
 "fields": [],
-"from": "South Asian Student Association at UW|Celebrates South Asian cultures and community at UW."
+"from": "South Asian Student Association at UW|Celebrates South Asian culture with events, speakers, and community gatherings."
 },
 "spanishclub": {
 "fields": [],
@@ -4961,7 +4974,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Stage Notes|Supports theater and performance arts on campus."
+"from": "Stage Notes|Student‑run musical theatre club producing shows and workshops."
 },
 "starwarsclub": {
 "fields": [],
@@ -5084,7 +5097,7 @@
 "fields": [
 "Social Sciences"
 ],
-"from": "Student Legal Services|Provides legal assistance and resources to students."
+"from": "Student Legal Services|Free legal consultations and low-cost representation for UW students."
 },
 "studentmycologyclub": {
 "fields": [
@@ -5180,13 +5193,13 @@
 "fields": [
 "Health"
 ],
-"from": "Students of Color for Public Health|Advocates public health issues among students of color."
+"from": "Students of Color for Public Health|Provides support for students of color in public health."
 },
 "studentsofcolorinlis": {
 "fields": [
 "Computing & Math"
 ],
-"from": "Students of Color in LIS at the University of Washington|Supports students of color in Library & Information Science."
+"from": "Students of Color in LIS at the University of Washington|Supports students of color in UW's Master of Library & Information Science program."
 },
 "studentscare": {
 "fields": [
@@ -5264,11 +5277,11 @@
 },
 "taiwaneseoverseasstudentassociation": {
 "fields": [],
-"from": "Taiwanese Overseas Student Association|Connects Taiwanese overseas students at UW."
+"from": "Taiwanese Overseas Student Association|Connects Taiwanese students with cultural events and member discount perks."
 },
 "taiwanesestudentassociation": {
 "fields": [],
-"from": "Taiwanese Student Association|Brings together Taiwanese students at UW."
+"from": "Taiwanese Student Association|Taiwanese student association sharing culture, food, and campus events."
 },
 "taiwaneseyouthallianceofpacificnorthwest": {
 "fields": [],
@@ -5306,7 +5319,7 @@
 },
 "teaclub": {
 "fields": [],
-"from": "Tea Club|Explores tea culture and appreciation among UW members."
+"from": "Tea Club|Student tea club hosting relaxed gatherings to share tea and conversation."
 },
 "teambao": {
 "fields": [],
@@ -5323,7 +5336,7 @@
 "Computing & Math",
 "Business"
 ],
-"from": "Technology and Business Association|Bridges technology and business interests for UW students."
+"from": "Technology and Business Association|Discusses technology and business trends through panels and interactive talks."
 },
 "technologyconsultingassociation": {
 "fields": [
@@ -5340,11 +5353,11 @@
 },
 "tedxatuofw": {
 "fields": [],
-"from": "TEDx at UofW|Hosts TEDx talks to share ideas across campus."
+"from": "TEDx at UofW|Student‑run TEDx event sharing ideas."
 },
 "thaistudentassociation": {
 "fields": [],
-"from": "Thai Student Association at University of Washington|Celebrates Thai culture and community for UW students."
+"from": "Thai Student Association at University of Washington|Celebrates Thai culture and connects students through events."
 },
 "actuaryclub": {
 "fields": [
@@ -5367,13 +5380,15 @@
 },
 "associationoflibraryandinformationsciencestudents": {
 "fields": [
-"Arts & Humanities"
+"Computing & Math"
 ],
-"from": "The Association of Library and Information Science Students at the University of Washington|Student association for Library & Information Science majors."
+"from": "The Association of Library and Information Science Students at the University of Washington|Supports UW library and information science students."
 },
 "basement": {
-"fields": [],
-"from": "the BASEMENT|A student group that hosts informal gatherings and events."
+"fields": [
+"Arts & Humanities"
+],
+"from": "the BASEMENT|Student‑run gallery that hosts art shows and publishes magazines."
 },
 "biomedicalbulletin": {
 "fields": [
@@ -5382,8 +5397,10 @@
 "from": "The Biomedical Bulletin|The Bulletin holds biomedical journal club meetings every other week, aiming to provide a space where undergraduate…"
 },
 "blackstudentjournal": {
-"fields": [],
-"from": "The Black Student Journal|Publishes student writing and perspectives on Black experiences."
+"fields": [
+"Arts & Humanities"
+],
+"from": "The Black Student Journal|Publishes Black student writing and hosts reading discussions."
 },
 "booknook": {
 "fields": [
@@ -5411,7 +5428,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "The Collective Improv Troupe|Student improv troupe creating spontaneous comedy performances."
+"from": "The Collective Improv Troupe|UW improv troupe performing comedy shows and workshops."
 },
 "diabeteslink": {
 "fields": [
@@ -5423,7 +5440,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "The Dirty Dozen Student Farm Club|Student‑run farm focused on sustainable agriculture and local food education."
+"from": "The Dirty Dozen Student Farm Club|UW student farm organization focusing on the food system."
 },
 "dwellingplace": {
 "fields": [],
@@ -5467,7 +5484,7 @@
 },
 "hikingclub": {
 "fields": [],
-"from": "The Hiking Club at UW|Student group that organizes hikes and outdoor adventures around Seattle."
+"from": "The Hiking Club at UW|Student hiking club exploring Washington trails year‑round."
 },
 "historicalreview": {
 "fields": [
@@ -5482,10 +5499,8 @@
 "from": "The Husky Business Journal|The Husky Business Journal enhances UW students' understanding of business in Seattle through a YT channel featuring…"
 },
 "kompany": {
-"fields": [
-"Business"
-],
-"from": "THE KOMPANY|Student organization focused on business networking and entrepreneurship."
+"fields": [],
+"from": "THE KOMPANY|UW’s first K‑Pop dance crew producing cover videos, performances, and original choreography."
 },
 "lettuceeatingclub": {
 "fields": [],
@@ -5511,7 +5526,7 @@
 },
 "purplegroup": {
 "fields": [],
-"from": "The Purple Group|A student group called The Purple Group."
+"from": "The Purple Group|Peer support network for undocumented and DACA students at UW."
 },
 "pursuitnwyoungadults": {
 "fields": [],
@@ -5560,7 +5575,7 @@
 },
 "womensnetwork": {
 "fields": [],
-"from": "The Women’s Network at UW|A community supporting women students at UW."
+"from": "The Women’s Network at UW|Women’s Network at UW advancing ambition with podcasts, socials, and wellness."
 },
 "xochimehofnorth": {
 "fields": [],
@@ -5582,7 +5597,7 @@
 },
 "thetaxifraternity": {
 "fields": [],
-"from": "Theta Xi Fraternity|A fraternity emphasizing brotherhood and personal growth."
+"from": "Theta Xi Fraternity|Fraternity dedicated to leadership, service, and brotherhood."
 },
 "thinkcyber": {
 "fields": [
@@ -5642,17 +5657,18 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Traditional Chinese Dance|Shows and teaches traditional Chinese dance at UW."
+"from": "Traditional Chinese Dance|Performs and teaches traditional Chinese dance."
 },
 "transcollective": {
 "fields": [],
-"from": "Trans Collective at University of Washington|Creates community for trans and nonbinary students."
+"from": "Trans Collective at University of Washington|Trans, nonbinary, and GNC community group fostering joy at UW."
 },
 "trianglefraternity": {
 "fields": [
-"Engineering"
+"Engineering",
+"Sciences"
 ],
-"from": "Triangle Fraternity|A fraternity for engineering students promoting brotherhood and leadership."
+"from": "Triangle Fraternity|Engineering, science, and architecture fraternity for UW students."
 },
 "turkishstudentassociation": {
 "fields": [],
@@ -5664,7 +5680,7 @@
 },
 "tzuchicollegiateassociationseattle": {
 "fields": [],
-"from": "Tzu Chi Collegiate Association Seattle Chapter|Student chapter of Tzu Chi promoting humanitarian service."
+"from": "Tzu Chi Collegiate Association Seattle Chapter|Student humanitarian group volunteering on community projects and animal welfare."
 },
 "ultrasoundinterestgroup": {
 "fields": [
@@ -5682,7 +5698,7 @@
 "fields": [
 "Business"
 ],
-"from": "Undergraduate Business Council|Student council representing undergraduate business interests."
+"from": "Undergraduate Business Council|Student council fostering leadership, collaboration, and wellness in business."
 },
 "undergraduatelinguisticssociety": {
 "fields": [
@@ -5700,13 +5716,13 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "Undergraduate Theater Society|A student organization producing theatrical performances."
+"from": "Undergraduate Theater Society|Undergraduate Theatre Society creates inclusive, student‑run productions at UW."
 },
 "undergraduatewomeninbusinessuwib": {
 "fields": [
 "Business"
 ],
-"from": "Undergraduate Women in Business ( UWiB )|A group supporting undergraduate women pursuing business careers."
+"from": "Undergraduate Women in Business ( UWiB )|Undergraduate Women in Business, a UW nonprofit fostering business skills for women."
 },
 "underwaterremotelyoperatedvehiclesuwrovteam": {
 "fields": [
@@ -5751,7 +5767,7 @@
 "fields": [
 "Business"
 ],
-"from": "Investment Group at the University of Washington|Student investing club hosting stock pitch competitions and speaker events."
+"from": "Investment Group at the University of Washington|Student club focused on finance and investing education."
 },
 "unleashedacappella": {
 "fields": [],
@@ -5781,7 +5797,7 @@
 },
 "recreation": {
 "fields": [],
-"from": "UW Recreation|Offers campus fitness and outdoor activities."
+"from": "UW Recreation|Provides free fitness, wellness, and recreation classes for students"
 },
 "cbc": {
 "fields": [],
@@ -5867,7 +5883,7 @@
 },
 "vietnamesestudentassociation": {
 "fields": [],
-"from": "Vietnamese Student Association|Vietnamese student association celebrating culture and community at UW."
+"from": "Vietnamese Student Association|Vietnamese student community promoting culture, events, and family connections."
 },
 "virtualbedsideconcerts": {
 "fields": [
@@ -5879,7 +5895,7 @@
 "fields": [
 "Health"
 ],
-"from": "VisionEyes PreOptometry Club|Pre‑optometry club for aspiring eye care professionals"
+"from": "VisionEyes PreOptometry Club|Provides resources, connections, and tips for students pursuing optometry."
 },
 "visualartssociety": {
 "fields": [
@@ -5941,7 +5957,7 @@
 "fields": [
 "Sciences"
 ],
-"from": "Washington iGEM|A student team competing in the iGEM synthetic biology competition."
+"from": "Washington iGEM|Undergraduate synthetic biology team competing in iGEM, doing interdisciplinary research."
 },
 "washingtonjournaloflawtechnologyandarts": {
 "fields": [
@@ -5952,17 +5968,15 @@
 },
 "washingtonmensgymnastics": {
 "fields": [],
-"from": "Washington Men’s Gymnastics|A club for men’s gymnastics athletes at UW."
+"from": "Washington Men’s Gymnastics|University men's gymnastics team competing in NCAA."
 },
 "washingtonmensultimatefrisbee": {
 "fields": [],
 "from": "Washington Men’s Ultimate Frisbee|To promote the sport of Ultimate Frisbee among the UW community."
 },
 "washingtonpublicinterestresearchgroup": {
-"fields": [
-"Social Sciences"
-],
-"from": "Washington Public Interest Research Group|A student group focused on public‑interest research and advocacy."
+"fields": [],
+"from": "Washington Public Interest Research Group|Student public interest research group focusing on activism and policy."
 },
 "washingtonstatepharmacyassociationstudent": {
 "fields": [
@@ -5988,15 +6002,15 @@
 },
 "washingtonwomenslacrosseclub": {
 "fields": [],
-"from": "Washington Women’s Lacrosse Club|A club for women’s lacrosse players at UW."
+"from": "Washington Women’s Lacrosse Club|Competitive women's lacrosse team with multiple regional championships."
 },
 "washingtonwomensultimatefrisbee": {
 "fields": [],
-"from": "Washington Women’s Ultimate Frisbee|Women's ultimate frisbee team promoting fitness, teamwork, and fun."
+"from": "Washington Women’s Ultimate Frisbee|Women's ultimate frisbee team competing nationally and supporting the sport."
 },
 "washingtonyachtclub": {
 "fields": [],
-"from": "Washington Yacht Club|A club for sailing and yachting enthusiasts at UW."
+"from": "Washington Yacht Club|Student‑run sailing club teaching sailing and hosting events."
 },
 "wasiancultureclub": {
 "fields": [],
@@ -6068,23 +6082,25 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "WiUX: Women in User Experience|A UW club supporting women interested in user experience design."
+"from": "WiUX: Women in User Experience|Empowers and connects women in UX and related fields."
 },
 "womenempowermentthroughcollaborationsawarenessandresourcesforeducation": {
-"fields": [],
-"from": "Women Empowerment through Collaborations, Awareness, and Resources for Education|A student organization promoting women’s empowerment through education and resources."
+"fields": [
+"Health"
+],
+"from": "Women Empowerment through Collaborations, Awareness, and Resources for Education|Advances women’s health education and community service initiatives."
 },
 "womeninchemicalengineering": {
 "fields": [
 "Engineering"
 ],
-"from": "Women in Chemical Engineering at the University of Washington|A club supporting women in chemical engineering at UW."
+"from": "Women in Chemical Engineering at the University of Washington|Supports women in chemical engineering through mentorship and events."
 },
 "womenincomputing": {
 "fields": [
 "Computing & Math"
 ],
-"from": "Women in Computing|Organization supporting women in computing fields."
+"from": "Women in Computing|RSO for women and non‑binary computing students at UW."
 },
 "womeninconsultingatwashington": {
 "fields": [
@@ -6096,7 +6112,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Women in Informatics|Supports women pursuing computer science and related fields."
+"from": "Women in Informatics|Organization empowering women and all genders in technology leadership."
 },
 "womeninlawsociety": {
 "fields": [
@@ -6144,7 +6160,7 @@
 },
 "womensicehockeyclub": {
 "fields": [],
-"from": "Women’s Ice Hockey Club UW Chapter|A UW club for women who play ice hockey."
+"from": "Women’s Ice Hockey Club UW Chapter|UW women's ice hockey club competing in ACHA and hosting games."
 },
 "womenslawcaucus": {
 "fields": [
@@ -6154,7 +6170,7 @@
 },
 "womensrugby": {
 "fields": [],
-"from": "Women’s Rugby at UW|A club for women’s rugby players at UW."
+"from": "Women’s Rugby at UW|UW women's rugby club welcoming all players to train and compete together."
 },
 "womensrunclub": {
 "fields": [],
@@ -6162,7 +6178,7 @@
 },
 "womenswaterpoloclub": {
 "fields": [],
-"from": "Women’s Water Polo Club at University of Washington|Student‑run club for women's water polo."
+"from": "Women’s Water Polo Club at University of Washington|Competitive women’s water polo team representing UW in the Northwest Division."
 },
 "woof3d": {
 "fields": [
@@ -6324,79 +6340,77 @@
 },
 "huskysnowclub": {
 "fields": [],
-"from": "Husky Snow Club|Student community for skiing, snowboarding, and gear waxing."
+"from": "Husky Snow Club|UW mountain community for skiing and snowboarding enthusiasts to share gear and tips."
 },
 "foodsystemsleadershipcoalition": {
 "fields": [
 "Sciences"
 ],
-"from": "Food Systems Leadership Coalition|Student coalition improving UW food system and fostering community."
+"from": "Food Systems Leadership Coalition|Student coalition improving UW’s food system and community outreach."
 },
 "bits": {
 "fields": [
 "Business",
 "Computing & Math"
 ],
-"from": "BITS at UW|Student organization blending business and technology opportunities."
+"from": "BITS at UW|Student organization linking business and technology opportunities."
 },
 "nsbhp": {
 "fields": [
 "Health"
 ],
-"from": "NSBHP|UW chapter of the National Society of Black Health Professionals"
+"from": "NSBHP|Supports Black health professionals with networking and lab tours."
 },
 "ravishingrholambdazeta": {
 "fields": [],
-"from": "RAVISHING Rho Lambda Zeta 💙|Zeta Phi Beta sorority chapter supporting mothers and babies."
+"from": "RAVISHING Rho Lambda Zeta 💙|Zeta Phi Beta sorority chapter dedicated to service and empowerment."
 },
 "jsacareer": {
 "fields": [],
-"from": "JSA UW Career|Career resources for JSA members"
+"from": "JSA UW Career|Provides career resources and job‑search support for Japanese‑American students."
 },
 "counselingcenter": {
 "fields": [
 "Health"
 ],
-"from": "UW Counseling Center|Provides confidential counseling and mental health support for UW students."
+"from": "UW Counseling Center|Provides mental‑health services and support resources for UW students."
 },
 "msavolunteercorps": {
 "fields": [],
-"from": "MSA Volunteer Corps|MSA volunteer group doing charitable service"
+"from": "MSA Volunteer Corps|Student volunteer group offering sandwich and hygiene kit drives for neighbors."
 },
 "super": {
 "fields": [],
-"from": "SUPER UW|Student activist group supporting Palestinian equality and awareness."
+"from": "SUPER UW|Student group advocating for Palestinian equality and return."
 },
 "sds": {
 "fields": [],
-"from": "University of Washington SDS|Student chapter advocating democratic society and Palestinian solidarity."
+"from": "University of Washington SDS|Student activist collective focusing on social justice and progressive causes."
 },
 "gwssrso": {
-"fields": [
-"Social Sciences"
-],
-"from": "UW GWSS RSO|Creates community around feminist, queer, and intersectional initiatives."
+"fields": [],
+"from": "UW GWSS RSO|Student org fostering feminist, queer, and intersectional community work."
 },
 "claudebuilderclubseattle": {
 "fields": [
 "Engineering",
 "Computing & Math"
 ],
-"from": "Claude Builder Club @ UW Seattle|Learns and builds AI projects using Claude AI platform."
+"from": "Claude Builder Club @ UW Seattle|Learn AI and build projects with Claude."
 },
 "boxing": {
 "fields": [],
-"from": "UW BOXING|UW Husky Boxing Team training and competing"
+"from": "UW BOXING|UW Husky Boxing Team competing and training together."
 },
 "alphaomicronof": {
 "fields": [],
-"from": "Alpha Omicron Chapter of ΔΣΘ|Delta Sigma Theta sorority chapter fostering sisterhood and service."
+"from": "Alpha Omicron Chapter of ΔΣΘ|Sorority dedicated to sisterhood, scholarship, service, and social action."
 },
 "ccm": {
 "fields": [
 "Health"
 ],
-"from": "University of Washington CCM|Student organization improving community health and access to care."
+"from": "University of Washington CCM|Student group working to improve community health and access to care."
 },
 "uwashingtonformulamotorsports": {
 "fields": [
@@ -6409,19 +6423,19 @@
 "fields": [
 "Business"
 ],
-"from": "Muslim in Business at the University of Washington|Community for Muslim and all students interested in business."
+"from": "Muslim in Business at the University of Washington|Community for Muslim students interested in business."
 },
 "aiche": {
 "fields": [
 "Engineering"
 ],
-"from": "UW AIChE|UW chapter of the American Institute of Chemical Engineers."
+"from": "UW AIChE|Student chapter of AIChE connecting chemical engineering students with industry."
 },
 "hcdesa": {
 "fields": [
 "Engineering",
 "Computing & Math"
 ],
-"from": "HCDEsa|Undergraduate association for Human Centered Design & Engineering students."
+"from": "HCDEsa|Undergraduate association for Human‑Centered Design & Engineering students."
 }
 }
