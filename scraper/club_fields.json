@@ -211,7 +211,7 @@
 },
 "alphakappadeltaphi": {
 "fields": [],
-"from": "alpha Kappa Delta Phi at University of Washington|Asian‑interest sorority fostering sisterhood and cultural connections."
+"from": "alpha Kappa Delta Phi at University of Washington|Alpha Kappa Delta Phi Asian-interest fraternity, Pi Chapter at UW."
 },
 "alphakappapsibusinessfraternity": {
 "fields": [
@@ -1199,7 +1199,7 @@
 },
 "chisigmaalphanationalsororityinc": {
 "fields": [],
-"from": "Chi Sigma Alpha National Sorority, Inc.|Sisterhood sorority focused on lasting friendships and shared memories."
+"from": "Chi Sigma Alpha National Sorority, Inc.|Chi Sigma Alpha sorority, Alpha Chapter, promoting sisterhood at UW."
 },
 "chicanosslashlatinxforcommunitymedicine": {
 "fields": [
@@ -2127,10 +2127,8 @@
 "from": "Future School Psychologists of Color|FSPoC is a graduate student affinity group at UW."
 },
 "gamingassociation": {
-"fields": [
-"Computing & Math"
-],
-"from": "Gaming Association at UW|Campus hub for esports, gaming, and pop‑culture events."
+"fields": [],
+"from": "Gaming Association at UW|Campus hub for esports and gaming clubs, sharing events and pop‑culture content."
 },
 "gammaalphaomegasororityincorporated": {
 "fields": [],
@@ -5878,7 +5876,7 @@
 },
 "vietnamesestudentassociation": {
 "fields": [],
-"from": "Vietnamese Student Association|Vietnamese student association celebrating culture and community at UW."
+"from": "Vietnamese Student Association|Vietnamese Student Association fostering community and culture at UW."
 },
 "virtualbedsideconcerts": {
 "fields": [
@@ -5999,15 +5997,15 @@
 },
 "washingtonwomenslacrosseclub": {
 "fields": [],
-"from": "Washington Women’s Lacrosse Club|A club for women’s lacrosse players at UW."
+"from": "Washington Women’s Lacrosse Club|Campus women's lacrosse club with multiple regional championships."
 },
 "washingtonwomensultimatefrisbee": {
 "fields": [],
-"from": "Washington Women’s Ultimate Frisbee|Women's ultimate frisbee team promoting fitness, teamwork, and fun."
+"from": "Washington Women’s Ultimate Frisbee|Element Ultimate, UW women's ultimate frisbee team competing nationally."
 },
 "washingtonyachtclub": {
 "fields": [],
-"from": "Washington Yacht Club|A club for sailing and yachting enthusiasts at UW."
+"from": "Washington Yacht Club|Student‑run sailing club teaching members to sail on Seattle waters."
 },
 "wasiancultureclub": {
 "fields": [],
@@ -6079,25 +6077,25 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "WiUX: Women in User Experience|A UW club supporting women interested in user experience design."
+"from": "WiUX: Women in User Experience|Empowers and connects women in UX and related fields."
 },
 "womenempowermentthroughcollaborationsawarenessandresourcesforeducation": {
 "fields": [
-"Social Sciences"
+"Health"
 ],
-"from": "Women Empowerment through Collaborations, Awareness, and Resources for Education|A student organization promoting women’s empowerment through education and resources."
+"from": "Women Empowerment through Collaborations, Awareness, and Resources for Education|Group advancing women’s health education and resources locally and globally."
 },
 "womeninchemicalengineering": {
 "fields": [
 "Engineering"
 ],
-"from": "Women in Chemical Engineering at the University of Washington|A club supporting women in chemical engineering at UW."
+"from": "Women in Chemical Engineering at the University of Washington|Community for women in chemical engineering offering mentorship and events."
 },
 "womenincomputing": {
 "fields": [
 "Computing & Math"
 ],
-"from": "Women in Computing|Organization supporting women in computing fields."
+"from": "Women in Computing|Women in Computing supports women and non-binary CSE students at UW."
 },
 "womeninconsultingatwashington": {
 "fields": [
@@ -6109,7 +6107,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Women in Informatics|Supports women pursuing computer science and related fields."
+"from": "Women in Informatics|Diversity org empowering women in tech and hosting inclusive hackathons."
 },
 "womeninlawsociety": {
 "fields": [
@@ -6157,7 +6155,7 @@
 },
 "womensicehockeyclub": {
 "fields": [],
-"from": "Women’s Ice Hockey Club UW Chapter|A UW club for women who play ice hockey."
+"from": "Women’s Ice Hockey Club UW Chapter|University of Washington women's ice hockey club."
 },
 "womenslawcaucus": {
 "fields": [
@@ -6167,7 +6165,7 @@
 },
 "womensrugby": {
 "fields": [],
-"from": "Women’s Rugby at UW|A club for women’s rugby players at UW."
+"from": "Women’s Rugby at UW|Inclusive university rugby club for womxn, open to all skill levels."
 },
 "womensrunclub": {
 "fields": [],
@@ -6175,7 +6173,7 @@
 },
 "womenswaterpoloclub": {
 "fields": [],
-"from": "Women’s Water Polo Club at University of Washington|Student‑run club for women's water polo."
+"from": "Women’s Water Polo Club at University of Washington|University women's water polo club competing in Northwest Division."
 },
 "woof3d": {
 "fields": [
@@ -6360,7 +6358,7 @@
 },
 "ravishingrholambdazeta": {
 "fields": [],
-"from": "RAVISHING Rho Lambda Zeta 💙|Zeta Phi Beta sorority chapter supporting mothers and babies."
+"from": "RAVISHING Rho Lambda Zeta 💙|Rho Lambda Zeta chapter of Zeta Phi Beta sorority at UW."
 },
 "jsacareer": {
 "fields": [],

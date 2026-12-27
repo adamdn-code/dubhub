@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:24",
+ "updated": "2026-12-26T18:22",
  "applications": [
   {
    "id": "DgL7MgjoY6X",
@@ -503,6 +503,30 @@
    "post": "https://www.instagram.com/p/DhYlh2_FBqW/",
    "posted": "2026-12-25",
    "logo": "/ig/clubs/uwsyz.jpg",
+   "category": "Greek Life"
+  },
+  {
+   "id": "DhZCyOwAUj8",
+   "host": "UW alpha Kappa Delta Phi (@uw_akdphi)",
+   "for": "Winter recruitment",
+   "kind": "Membership",
+   "deadline": null,
+   "link": "https://linktr.ee/uwakdphi",
+   "post": "https://www.instagram.com/p/DhZCyOwAUj8/",
+   "posted": "2026-12-25",
+   "logo": "/ig/clubs/uw_akdphi.jpg",
+   "category": "Greek Life"
+  },
+  {
+   "id": "DhbOrBMRSX0",
+   "host": "UW Chi Sigma Alpha (@uwchisigs)",
+   "for": "Winter rush",
+   "kind": "Membership",
+   "deadline": null,
+   "link": "https://linktr.ee/uwchisigs",
+   "post": "https://www.instagram.com/p/DhbOrBMRSX0/",
+   "posted": "2026-12-26",
+   "logo": "/ig/clubs/uwchisigs.jpg",
    "category": "Greek Life"
   }
  ]

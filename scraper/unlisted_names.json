@@ -296,10 +296,12 @@
   "checked": "2026-11-23"
  },
  "Engineering Peer Educators": {
-  "status": "new",
+  "status": "none",
   "by": [
    "New Student and Transfer Programs (@uwnstp)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-26"
  },
  "Esec Team": {
   "status": "none",

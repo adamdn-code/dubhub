@@ -116,8 +116,8 @@
    "instagram": "https://www.instagram.com/uw_akdphi/",
    "website": "https://linktr.ee/uwakdphi",
    "category": "Greek Life",
-   "about": "Asian‑interest sorority fostering sisterhood and cultural connections.",
-   "description": "UW Alpha Kappa Delta Phi is a sorority that builds a supportive sisterhood while celebrating Asian heritage. They hold rush events and after‑hour gatherings for members to connect and grow together.",
+   "about": "Alpha Kappa Delta Phi Asian-interest fraternity, Pi Chapter at UW.",
+   "description": "Alpha Kappa Delta Phi offers brotherhood, cultural programming, and leadership opportunities for Asian-interest students. The chapter hosts rush events and builds lasting friendships within the UW community.",
    "logo": "/ig/clubs/uw_akdphi.jpg",
    "last_event": "2027-01-07",
    "fields": []
@@ -806,8 +806,8 @@
    "instagram": "https://www.instagram.com/uwchisigs/",
    "website": "https://linktr.ee/uwchisigs",
    "category": "Greek Life",
-   "about": "Sisterhood sorority focused on lasting friendships and shared memories.",
-   "description": "UW Chi Sigma Alpha celebrates sisterhood through supportive events, holiday traditions, and personal connections. Members share stories and create lasting bonds that extend beyond college.",
+   "about": "Chi Sigma Alpha sorority, Alpha Chapter, promoting sisterhood at UW.",
+   "description": "Chi Sigma Alpha celebrates sisterhood while supporting Make‑A‑Wish and other charitable causes. The sorority welcomes new members during rush and creates lasting memories through events and philanthropy.",
    "logo": "/ig/clubs/uwchisigs.jpg",
    "last_event": "2027-01-14",
    "fields": []
@@ -1383,13 +1383,11 @@
    "instagram": "https://www.instagram.com/wgauw/",
    "website": "https://www.uw-wga.org",
    "category": "Gaming",
-   "about": "Campus hub for esports, gaming, and pop‑culture events.",
-   "description": "The Gaming Association is the home for UW esports teams and pop‑culture clubs, sharing news, events, and gaming content. Members can join tournaments, watch streams, and connect over shared interests.",
+   "about": "Campus hub for esports and gaming clubs, sharing events and pop‑culture content.",
+   "description": "Gaming Assoc. at UW serves as the hub for esports and gaming‑related clubs on campus. They share news, events, and content about games, tournaments, and gaming culture.",
    "logo": "/ig/clubs/wgauw.jpg",
    "last_event": "2027-04-24",
-   "fields": [
-    "Computing & Math"
-   ]
+   "fields": []
   },
   {
    "name": "Girl Gains UW",
@@ -2847,8 +2845,8 @@
    "instagram": "https://www.instagram.com/rlz1920/",
    "website": "https://marchforbabies.org/team/rholambdazeta",
    "category": "Greek Life",
-   "about": "Zeta Phi Beta sorority chapter supporting mothers and babies.",
-   "description": "Rho Lambda Zeta is the UW chapter of Zeta Phi Beta sorority, focusing on health initiatives for mothers and babies. Members raise funds and organize donation drives.",
+   "about": "Rho Lambda Zeta chapter of Zeta Phi Beta sorority at UW.",
+   "description": "Rho Lambda Zeta members champion philanthropy, focusing on moms and babies in need through donation drives and fundraising. The sorority also fosters sisterhood and community service on campus.",
    "logo": "/ig/clubs/rlz1920.jpg",
    "last_event": "2027-05-01",
    "fields": []
@@ -3725,8 +3723,8 @@
    "instagram": "https://www.instagram.com/vsauw/",
    "website": "https://linktr.ee/vsauw",
    "category": "Cultural",
-   "about": "Vietnamese student association celebrating culture and community at UW.",
-   "description": "VSAUW brings Vietnamese students together through cultural events, games, and community gatherings. Activities include general meetings, holiday celebrations, and sports like Turkey Bowl, fostering school spirit and friendship.",
+   "about": "Vietnamese Student Association fostering community and culture at UW.",
+   "description": "VSAUW brings Vietnamese culture to campus through socials, games, and community events. Members celebrate holidays, host friendly competitions, and share their heritage with fellow Huskies.",
    "logo": "/ig/clubs/vsauw.jpg",
    "last_event": "2026-12-01",
    "fields": []
@@ -3789,8 +3787,8 @@
    "instagram": "https://www.instagram.com/uwwomenslax/",
    "website": "https://www.washingtonwomenslax.com/",
    "category": "Sports",
-   "about": "A club for women’s lacrosse players at UW.",
-   "description": "To participate in the WCLA as a part of NWWLL at a competitive level, while instilling values of good sportsmanship and athleticism and growing the sport of women's lacrosse at UW.",
+   "about": "Campus women's lacrosse club with multiple regional championships.",
+   "description": "UW Women’s Lacrosse is the campus club for women who love lacrosse, boasting five regional championships. They run clinics, such as the recent partnership with Seattle Wolfpack Lacrosse, to teach and enjoy the sport.",
    "logo": "/ig/clubs/uwwomenslax.jpg",
    "last_event": "2026-11-19",
    "fields": []
@@ -3801,8 +3799,8 @@
    "instagram": "https://www.instagram.com/uwelement/",
    "website": "http://grouprai.se/krispykreme91958s",
    "category": "Sports",
-   "about": "Women's ultimate frisbee team promoting fitness, teamwork, and fun.",
-   "description": "Washington Women’s Ultimate Frisbee fields a competitive women's ultimate team. The club promotes fitness, teamwork, and fun on the disc field.",
+   "about": "Element Ultimate, UW women's ultimate frisbee team competing nationally.",
+   "description": "Element Ultimate competes at the highest level of women's ultimate frisbee, building on national finalist success. The team welcomes new players and showcases skill and teamwork on the field.",
    "logo": "/ig/clubs/uwelement.jpg",
    "last_event": "2026-12-05",
    "fields": []
@@ -3813,8 +3811,8 @@
    "instagram": "https://www.instagram.com/washingtonyachtclub/",
    "website": "https://linktr.ee/washingtonyachtclub",
    "category": "Outdoors",
-   "about": "A club for sailing and yachting enthusiasts at UW.",
-   "description": "Our purpose is to teach and promote sailing among students, staff and alumni of the University of Washington.",
+   "about": "Student‑run sailing club teaching members to sail on Seattle waters.",
+   "description": "Washington Yacht Club is a student‑run sailing organization founded in 1948. It offers members the chance to learn to sail on the waters around Seattle.",
    "logo": "/ig/clubs/washingtonyachtclub.jpg",
    "discord": "https://discord.gg/5uGyJvtXM6",
    "discord_server": "Washington Yacht Club",
@@ -3840,8 +3838,8 @@
    "instagram": "https://www.instagram.com/womeninux_uw/",
    "website": "https://womeninux.framer.website",
    "category": "Tech",
-   "about": "A UW club supporting women interested in user experience design.",
-   "description": "WiUX creates a community for women studying or working in UX, offering networking, skill-building, and mentorship opportunities. Join to collaborate on projects and learn from industry professionals.",
+   "about": "Empowers and connects women in UX and related fields.",
+   "description": "Women in User Experience is a community that supports and links women studying or working in UX and related disciplines. It offers networking, mentorship, and events to help members grow professionally and personally.",
    "logo": "/ig/clubs/womeninux_uw.jpg",
    "last_event": "2026-11-20",
    "fields": [
@@ -3854,12 +3852,12 @@
    "instagram": "https://www.instagram.com/wecareuw/",
    "website": "https://huskylink.washington.edu/wecareuw/club_signup",
    "category": "Service",
-   "about": "A student organization promoting women’s empowerment through education and resources.",
-   "description": "WECARE works to empower women globally through expanding resources for health, education, and more. We aim to create an environment where students from all backgrounds and identities can gain a sense of community together between shared values. Through workshops, outreach, and collaborations with community partners, we aim to close knowledge gaps and reduce stigma surrounding topics that are often overlooked in traditional education. We understand that education is empowerment. WECARE is one of the founding RSOs of the Pregnancy Test Access Project, bringing free pregnancy tests to UW's campus, available for all students! More info on our Instagram @wecareuw.",
+   "about": "Group advancing women’s health education and resources locally and globally.",
+   "description": "WE CARE UW focuses on women’s health education and access, collaborating to raise awareness and provide resources both locally and globally.",
    "logo": "/ig/clubs/wecareuw.jpg",
    "last_event": "2026-12-01",
    "fields": [
-    "Social Sciences"
+    "Health"
    ]
   },
   {
@@ -3868,8 +3866,8 @@
    "instagram": "https://www.instagram.com/wcheuw/",
    "website": "https://linktr.ee/WChEUW",
    "category": "Engineering",
-   "about": "A club supporting women in chemical engineering at UW.",
-   "description": "The primary purpose of this organization is to educate, empower, and advocate for women in chemical engineering, and their supporters, by providing an open space for dialogue, mentorship, collaboration, camaraderie, and skill building.",
+   "about": "Community for women in chemical engineering offering mentorship and events.",
+   "description": "Women in Chemical Engineering supports female chemical engineering students with community events, mentorship, and professional‑development opportunities.",
    "logo": "/ig/clubs/wcheuw.jpg",
    "last_event": "2026-12-01",
    "fields": [
@@ -3882,8 +3880,8 @@
    "instagram": "https://www.instagram.com/uw.wic/",
    "website": "https://linktr.ee/uw.wic",
    "category": "Tech",
-   "about": "Organization supporting women in computing fields.",
-   "description": "Women in Computing creates a supportive environment for female students in computer science and related disciplines, promoting mentorship and professional growth.",
+   "about": "Women in Computing supports women and non-binary CSE students at UW.",
+   "description": "Women in Computing provides networking, workshops, and social events for women and non‑binary CSE students. The group fosters a supportive community within the Allen School and beyond.",
    "logo": "/ig/clubs/uw.wic.jpg",
    "last_event": "2026-11-17",
    "fields": [
@@ -3896,8 +3894,8 @@
    "instagram": "https://www.instagram.com/uwwinfo/",
    "website": "http://linktr.ee/uwwinfo",
    "category": "Tech",
-   "about": "Supports women pursuing computer science and related fields.",
-   "description": "Women in Informatics brings together students in computing to network, mentor, and promote gender equity in tech.",
+   "about": "Diversity org empowering women in tech and hosting inclusive hackathons.",
+   "description": "UW Women in Informatics is a diversity‑focused group that empowers women to lead in technology. They host a beginner‑friendly hackathon with tracks for design, development, and product strategy, and welcome participants of all majors and genders.",
    "logo": "/ig/clubs/uwwinfo.jpg",
    "last_event": "2027-01-31",
    "fields": [
@@ -3910,8 +3908,8 @@
    "instagram": "https://www.instagram.com/womenshockeyuw/",
    "website": "https://linktr.ee/whockeyuw",
    "category": "Sports",
-   "about": "A UW club for women who play ice hockey.",
-   "description": "The Women's Ice Hockey Club provides a supportive environment for female students to train, compete, and enjoy the sport together. Members practice regularly and participate in games and tournaments.",
+   "about": "University of Washington women's ice hockey club.",
+   "description": "The UW Women’s Ice Hockey Club shares team moments and game updates on Instagram. They post photos from events like their recent photo night and announce upcoming ACHA home games and house team matches.",
    "logo": "/ig/clubs/womenshockeyuw.jpg",
    "last_event": "2027-01-23",
    "fields": []
@@ -3922,8 +3920,8 @@
    "instagram": "https://www.instagram.com/uwwomxnsrugby/",
    "website": "http://linktr.ee/uwwomxnsrugby",
    "category": "Sports",
-   "about": "A club for women’s rugby players at UW.",
-   "description": "It shall be the purpose of this organization to play and promote the game of rugby.",
+   "about": "Inclusive university rugby club for womxn, open to all skill levels.",
+   "description": "Womxn’s Husky Rugby Club is the university’s inclusive rugby team for womxn. The club invites anyone interested to reach out via direct message to learn more.",
    "logo": "/ig/clubs/uwwomxnsrugby.jpg",
    "last_event": "2026-11-21",
    "fields": []
@@ -3934,8 +3932,8 @@
    "instagram": "https://www.instagram.com/uwwaterpolo/",
    "website": "https://together.uw.edu/Campaign/uw-womens-water-polo",
    "category": "Sports",
-   "about": "Student‑run club for women's water polo.",
-   "description": "The Women’s Water Polo Club offers training, competition, and camaraderie for students interested in playing water polo.",
+   "about": "University women's water polo club competing in Northwest Division.",
+   "description": "UW Women’s Water Polo is the university’s official women’s water polo club. The team has a history of success, winning multiple Northwest Division championships.",
    "logo": "/ig/clubs/uwwaterpolo.jpg",
    "last_event": "2026-11-07",
    "fields": []
