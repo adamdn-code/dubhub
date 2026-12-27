@@ -306,8 +306,8 @@
    "instagram": "https://www.instagram.com/uwarmyrotc/",
    "website": "http://linktr.ee/uwarmyrotc",
    "category": "Service",
-   "about": "Army ROTC program developing future military leaders at UW.",
-   "description": "The UW Army ROTC program, known as the Kinnear Husky Battalion, trains cadets for future Army leadership. Through rigorous training and ceremonies like the Branching Ceremony, cadets prepare for commissions as officers in various Army branches. The program welcomes new members and highlights achievements of its cadets.",
+   "about": "Student program preparing cadets for Army leadership and service.",
+   "description": "The UW Army ROTC trains cadets for leadership roles in the U.S. Army. Activities include rigorous training, ceremonies such as the Branching Ceremony, and spotlight features on cadets like CDT Johnny Reistoffer. The Kinnear Husky Battalion fosters camaraderie and service.",
    "logo": "/ig/clubs/uwarmyrotc.jpg",
    "last_event": "2026-11-28",
    "fields": []
@@ -1520,8 +1520,8 @@
    "instagram": "https://www.instagram.com/huskyhillel/",
    "website": "http://linktr.ee/HillelUW",
    "category": "Faith & Spirituality",
-   "about": "Jewish student organization fostering community and cultural programming.",
-   "description": "Hillel UW is the Jewish student organization at the University of Washington, fostering community and cultural programming. It offers a welcoming space for students to connect and celebrate.",
+   "about": "Jewish student organization fostering community, charity, and cultural events.",
+   "description": "Hillel UW creates a vibrant Jewish community on campus through events, charity drives, and cultural celebrations. Volunteers help with projects like Challah4Hunger and share news across social media. The organization recently earned a Community Choice Award for its B’Mitzvah program.",
    "logo": "/ig/clubs/huskyhillel.jpg",
    "last_event": "2026-12-13",
    "fields": []
@@ -1597,14 +1597,13 @@
    "handle": "hcdeuw",
    "instagram": "https://www.instagram.com/hcdeuw/",
    "website": "https://linktr.ee/hcdeuw",
-   "category": "Engineering",
-   "about": "Human Centered Design & Engineering program at UW",
-   "description": "HCDE at UW focuses on Human Centered Design & Engineering, advancing systems and technology that are accessible and sustainable. Students and faculty collaborate on innovative projects for a prosperous future.",
+   "category": "Tech",
+   "about": "Student and faculty group advancing human‑centered design and engineering.",
+   "description": "HCDE @ UW unites students and faculty to advance human‑centered design and engineering. Their speaker series features professionals from companies like OpenAI, Salesforce, and Microsoft sharing real‑world practice. The group works toward accessible, sustainable futures.",
    "logo": "/ig/clubs/hcdeuw.jpg",
    "last_event": "2026-12-10",
    "fields": [
-    "Engineering",
-    "Computing & Math"
+    "Engineering"
    ]
   },
   {
@@ -1787,8 +1786,8 @@
    "instagram": "https://www.instagram.com/uwhuskytkd/",
    "website": "https://linktr.ee/uwtkd",
    "category": "Sports",
-   "about": "Official UW Taekwondo team offering training and competition.",
-   "description": "The Husky Taekwondo Club is the official university team for practicing Taekwondo. Members train together throughout the academic year and can connect via DM for more information.",
+   "about": "Student martial‑arts club practicing Taekwondo and competing.",
+   "description": "The Husky Taekwondo Club offers students a place to train in Taekwondo and progress through belt testing. Members recently celebrated belt tests and run fundraisers for equipment like a Daedo scoring system. Join the club to improve skills and support the team.",
    "logo": "/ig/clubs/uwhuskytkd.jpg",
    "last_event": "2026-12-16",
    "fields": []
@@ -2163,8 +2162,8 @@
    "instagram": "https://www.instagram.com/uwluxvideo/",
    "website": "http://linktr.ee/uwluxvideo",
    "category": "Arts",
-   "about": "Student film club that creates and screens original movies.",
-   "description": "LUX is UW’s film production club where students collaborate to make short and feature‑length films. Weekly meetings, screenings, and merch sales keep the community creative and connected.",
+   "about": "Student film club making movies, hosting screenings, and selling merch.",
+   "description": "LUX is UW’s film production club where students meet weekly to make and showcase movies. They host screenings, release short films like a holiday‑themed Christmas short, and sell club merchandise. Members collaborate on all aspects of production from script to post‑production.",
    "logo": "/ig/clubs/uwluxvideo.jpg",
    "last_event": "2026-12-02",
    "fields": [

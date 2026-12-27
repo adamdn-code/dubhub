@@ -487,7 +487,7 @@
 },
 "armyrotc": {
 "fields": [],
-"from": "ARMY ROTC at UW|Army ROTC program developing future military leaders at UW."
+"from": "ARMY ROTC at UW|Student program preparing cadets for Army leadership and service."
 },
 "artificialintelligencestudentcollective": {
 "fields": [
@@ -2399,7 +2399,7 @@
 },
 "hilleljewishcenterforcampuslife": {
 "fields": [],
-"from": "Hillel at the UW: Jewish Center for Campus Life|Jewish student organization fostering community and cultural programming."
+"from": "Hillel at the UW: Jewish Center for Campus Life|Jewish student organization fostering community, charity, and cultural events."
 },
 "hinduyuva": {
 "fields": [],
@@ -2469,10 +2469,9 @@
 },
 "humancentereddesignandengineeringstudentassociationforundergraduates": {
 "fields": [
-"Engineering",
-"Computing & Math"
+"Engineering"
 ],
-"from": "Human Centered Design and Engineering Student Association for Undergraduates|Human Centered Design & Engineering program at UW"
+"from": "Human Centered Design and Engineering Student Association for Undergraduates|Student and faculty group advancing human‑centered design and engineering."
 },
 "humanfactorsandergonomicssocietystudent": {
 "fields": [
@@ -2741,7 +2740,7 @@
 },
 "huskytaekwondoclub": {
 "fields": [],
-"from": "Husky Taekwondo Club|Official UW Taekwondo team offering training and competition."
+"from": "Husky Taekwondo Club|Student martial‑arts club practicing Taekwondo and competing."
 },
 "huskytennisclub": {
 "fields": [],
@@ -3339,7 +3338,7 @@
 "fields": [
 "Arts & Humanities"
 ],
-"from": "LUX: Film Production Club|Student film club that creates and screens original movies."
+"from": "LUX: Film Production Club|Student film club making movies, hosting screenings, and selling merch."
 },
 "machmotorcycleclub": {
 "fields": [],

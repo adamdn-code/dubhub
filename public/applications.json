@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:22",
+ "updated": "2026-12-27T02:08",
  "applications": [
   {
    "id": "DgL7MgjoY6X",
@@ -168,18 +168,6 @@
    "posted": "2026-11-18",
    "logo": "/ig/clubs/uw_sao.jpg",
    "category": "Other"
-  },
-  {
-   "id": "DgNzxnluYfD",
-   "host": "Undergraduate Theatre Society @ University of Washington (@uw_uts)",
-   "for": "Crew positions",
-   "kind": "Team & staff",
-   "deadline": null,
-   "link": "http://linktr.ee/uwuts/",
-   "post": "https://www.instagram.com/p/DgNzxnluYfD/",
-   "posted": "2026-11-26",
-   "logo": "/ig/clubs/uw_uts.jpg",
-   "category": "Arts"
   },
   {
    "id": "DgbMtPtGDkS",
@@ -479,6 +467,18 @@
    "post": "https://www.instagram.com/p/DhN9wVSEf7A/",
    "posted": "2026-12-21",
    "logo": "/ig/clubs/uwchisigs.jpg",
+   "category": "Greek Life"
+  },
+  {
+   "id": "DhTKvzjo7Ag",
+   "host": "Greeks Take Action (@greekstakeactionuw)",
+   "for": "Executive board",
+   "kind": "Officer & board",
+   "deadline": null,
+   "link": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=W9229i_wGkSZoBYqxQYL0jG2vaJjqWNHttNvp-q-dzFUM1JQNkY2WkJWRTAwNkowTEU3TVc5SUtXVi4u",
+   "post": "https://www.instagram.com/p/DhTKvzjo7Ag/",
+   "posted": "2026-12-23",
+   "logo": "/ig/clubs/greekstakeactionuw.jpg",
    "category": "Greek Life"
   },
   {

@@ -63,6 +63,12 @@
   "handle": null,
   "checked": "2026-11-27"
  },
+ "Alpha Upsilon Undines": {
+  "status": "new",
+  "by": [
+   "UW Chi Sigma Alpha (@uwchisigs)"
+  ]
+ },
  "AMA Puget Sound": {
   "status": "none",
   "by": [
@@ -328,10 +334,12 @@
   "checked": "2026-12-01"
  },
  "FIG Leaders": {
-  "status": "new",
+  "status": "none",
   "by": [
    "New Student and Transfer Programs (@uwnstp)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-27"
  },
  "Figma": {
   "status": "known",
@@ -821,6 +829,12 @@
   "handle": null,
   "checked": "2026-11-14"
  },
+ "Saturnian Alpha Sigma": {
+  "status": "new",
+  "by": [
+   "UW Chi Sigma Alpha (@uwchisigs)"
+  ]
+ },
  "Save Khmer at UW": {
   "status": "new",
   "by": [
@@ -945,6 +959,12 @@
   "status": "new",
   "by": [
    "University of Washington SDS (@uw_sds)"
+  ]
+ },
+ "Twinkling Alpha Taus": {
+  "status": "new",
+  "by": [
+   "UW Chi Sigma Alpha (@uwchisigs)"
   ]
  },
  "UDS": {
