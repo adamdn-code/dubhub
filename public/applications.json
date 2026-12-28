@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:37",
+ "updated": "2026-12-28T06:59",
  "applications": [
   {
    "id": "DgL7MgjoY6X",
@@ -52,7 +52,7 @@
   {
    "id": "DggY_oHsQ3e",
    "host": "ASUW Queer Student Commission (@asuwqsc)",
-   "for": "Queer Prom performer",
+   "for": "Perform at Queer Prom",
    "kind": "Auditions & tryouts",
    "deadline": "2027-01-01",
    "link": "https://qsc.asuw.org/",
@@ -64,7 +64,7 @@
   {
    "id": "Dgvt-qRtM2y",
    "host": "East African Student Association at UW (@uweasa)",
-   "for": "EASA board",
+   "for": "EASA board positions",
    "kind": "Officer & board",
    "deadline": "2027-01-01",
    "link": "http://linktr.ee/uweasa",
@@ -86,10 +86,22 @@
    "category": "Engineering"
   },
   {
+   "id": "Dgs72Cxk7kT",
+   "host": "Lambda Theta Alpha Latin Sorority, Inc (@lta_gammaomicron)",
+   "for": "2027 Big Man on Campus Coachella Edition",
+   "kind": "Programs",
+   "deadline": "2027-01-03",
+   "link": "https://lnk.bio/gammaomicron",
+   "post": "https://www.instagram.com/p/Dgs72Cxk7kT/",
+   "posted": "2026-12-08",
+   "logo": "/ig/clubs/lta_gammaomicron.jpg",
+   "category": "Greek Life"
+  },
+  {
    "id": "DhV0OoBIJTq",
    "host": "Lambda Theta Alpha Latin Sorority, Inc (@lta_gammaomicron)",
-   "for": "Big Man on Campus",
-   "kind": "Officer & board",
+   "for": "2027 Big Man on Campus",
+   "kind": "Programs",
    "deadline": "2027-01-03",
    "link": "https://lnk.bio/gammaomicron",
    "post": "https://www.instagram.com/p/DhV0OoBIJTq/",
@@ -144,18 +156,6 @@
    "posted": "2026-12-21",
    "logo": "/ig/clubs/thekompanyuw.jpg",
    "category": "Arts"
-  },
-  {
-   "id": "DgtLtqPJt0K",
-   "host": "E-Truck (@uwetruck)",
-   "for": "Structures and ESD subteams",
-   "kind": "Team & staff",
-   "deadline": "2027-01-12",
-   "link": "https://linktr.ee/etruckuw",
-   "post": "https://www.instagram.com/p/DgtLtqPJt0K/",
-   "posted": "2026-12-08",
-   "logo": "/ig/clubs/uwetruck.jpg",
-   "category": "Engineering"
   },
   {
    "id": "Df5iJxPGQD8",
@@ -242,39 +242,27 @@
    "category": "Business"
   },
   {
+   "id": "Dgk0g3jj6CA",
+   "host": "New Student and Transfer Programs (@uwnstp)",
+   "for": "Virtual Orientation Leaders and FIG Leaders",
+   "kind": "Team & staff",
+   "deadline": null,
+   "link": "https://nstp.uw.edu/apply",
+   "post": "https://www.instagram.com/p/Dgk0g3jj6CA/",
+   "posted": "2026-12-05",
+   "logo": "/ig/clubs/uwnstp.jpg",
+   "category": "Other"
+  },
+  {
    "id": "DgoPl4VJdDZ",
    "host": "AVELA UW (@avela_uw)",
-   "for": "Volunteer for Scholarship Nights",
+   "for": "Scholarship Night Volunteers",
    "kind": "Team & staff",
    "deadline": null,
    "link": "https://tinyurl.com/afe-avela-26",
    "post": "https://www.instagram.com/p/DgoPl4VJdDZ/",
    "posted": "2026-12-06",
    "logo": "/ig/clubs/avela_uw.jpg",
-   "category": "Engineering"
-  },
-  {
-   "id": "DgrGJIYj5iW",
-   "host": "New Student and Transfer Programs (@uwnstp)",
-   "for": "Virtual Orientation Leaders and FIG Leaders",
-   "kind": "Team & staff",
-   "deadline": null,
-   "link": "https://nstp.uw.edu/apply",
-   "post": "https://www.instagram.com/p/DgrGJIYj5iW/",
-   "posted": "2026-12-07",
-   "logo": "/ig/clubs/uwnstp.jpg",
-   "category": "Other"
-  },
-  {
-   "id": "Dgqo4mYGB-X",
-   "host": "SASE UW (@saseuw)",
-   "for": "Mentor mentee program",
-   "kind": "Programs",
-   "deadline": null,
-   "link": "https://linktr.ee/saseuw",
-   "post": "https://www.instagram.com/p/Dgqo4mYGB-X/",
-   "posted": "2026-12-07",
-   "logo": "/ig/clubs/saseuw.jpg",
    "category": "Engineering"
   },
   {
@@ -288,6 +276,30 @@
    "posted": "2026-12-07",
    "logo": "/ig/clubs/uw_deltachi.jpg",
    "category": "Greek Life"
+  },
+  {
+   "id": "Dgqo4mYGB-X",
+   "host": "SASE UW (@saseuw)",
+   "for": "Mentorship program",
+   "kind": "Programs",
+   "deadline": null,
+   "link": "https://linktr.ee/saseuw",
+   "post": "https://www.instagram.com/p/Dgqo4mYGB-X/",
+   "posted": "2026-12-07",
+   "logo": "/ig/clubs/saseuw.jpg",
+   "category": "Engineering"
+  },
+  {
+   "id": "DgtLtqPJt0K",
+   "host": "E-Truck (@uwetruck)",
+   "for": "Structures and ESD subteams",
+   "kind": "Team & staff",
+   "deadline": null,
+   "link": null,
+   "post": "https://www.instagram.com/p/DgtLtqPJt0K/",
+   "posted": "2026-12-08",
+   "logo": "/ig/clubs/uwetruck.jpg",
+   "category": "Engineering"
   },
   {
    "id": "Dgs20IgTMNm",
@@ -328,7 +340,7 @@
   {
    "id": "Dg6Q-Q1uPxQ",
    "host": "cseed (@cseeduw)",
-   "for": "Officer positions",
+   "for": "new officers",
    "kind": "Officer & board",
    "deadline": null,
    "link": "http://cseed.co",
@@ -506,14 +518,38 @@
    "category": "Greek Life"
   },
   {
-   "id": "DhbOrBMRSX0",
+   "id": "DhbVaaxt6IY",
+   "host": "THE KOMPANY (@thekompanyuw)",
+   "for": "Winter auditions",
+   "kind": "Auditions & tryouts",
+   "deadline": null,
+   "link": null,
+   "post": "https://www.instagram.com/p/DhbVaaxt6IY/",
+   "posted": "2026-12-26",
+   "logo": "/ig/clubs/thekompanyuw.jpg",
+   "category": "Arts"
+  },
+  {
+   "id": "DhbWGyPjzl9",
+   "host": "Hounds of Music at UW (@uwhounds)",
+   "for": "Lower voices auditions",
+   "kind": "Auditions & tryouts",
+   "deadline": null,
+   "link": "https://www.tiktok.com/@hounds.of.music?_t=8qVJUwebwD8&_r=1",
+   "post": "https://www.instagram.com/p/DhbWGyPjzl9/",
+   "posted": "2026-12-26",
+   "logo": "/ig/clubs/uwhounds.jpg",
+   "category": "Arts"
+  },
+  {
+   "id": "DhdrRaxy5m6",
    "host": "UW Chi Sigma Alpha (@uwchisigs)",
    "for": "Winter rush",
    "kind": "Membership",
    "deadline": null,
    "link": "https://linktr.ee/uwchisigs",
-   "post": "https://www.instagram.com/p/DhbOrBMRSX0/",
-   "posted": "2026-12-26",
+   "post": "https://www.instagram.com/p/DhdrRaxy5m6/",
+   "posted": "2026-12-27",
    "logo": "/ig/clubs/uwchisigs.jpg",
    "category": "Greek Life"
   }

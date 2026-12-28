@@ -456,10 +456,12 @@
   "checked": "2026-12-24"
  },
  "HOSA": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Origami Club at UW (@uw_origamiclub)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-28"
  },
  "Husky SafeT": {
   "status": "none",
@@ -476,6 +478,12 @@
   ],
   "same_as": "@huskytrumpets",
   "checked": "2026-12-08"
+ },
+ "HuskySat-2": {
+  "status": "new",
+  "by": [
+   "HSL (@huskysatlab)"
+  ]
  },
  "HWSC": {
   "status": "none",
@@ -973,6 +981,12 @@
   "status": "new",
   "by": [
    "Undergraduate Business Council (UBC) (@ubc.uw)"
+  ]
+ },
+ "University Nanonsatellite Program": {
+  "status": "new",
+  "by": [
+   "HSL (@huskysatlab)"
   ]
  },
  "University Nanonsatellite Program (UNP)": {
