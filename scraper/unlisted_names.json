@@ -480,10 +480,12 @@
   "checked": "2026-12-08"
  },
  "HuskySat-2": {
-  "status": "new",
+  "status": "none",
   "by": [
    "HSL (@huskysatlab)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-28"
  },
  "HWSC": {
   "status": "none",

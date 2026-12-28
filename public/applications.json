@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:59",
+ "updated": "2026-12-28T12:22",
  "applications": [
   {
    "id": "DgL7MgjoY6X",
@@ -132,6 +132,18 @@
    "posted": "2026-12-10",
    "logo": "/ig/clubs/gpssuw.jpg",
    "category": "Service"
+  },
+  {
+   "id": "DhZeIwzvRTq",
+   "host": "Business Impact Group UW (@businessimpactgroupuw)",
+   "for": "Project Manager",
+   "kind": "Team & staff",
+   "deadline": "2027-01-05",
+   "link": null,
+   "post": "https://www.instagram.com/p/DhZeIwzvRTq/",
+   "posted": "2026-12-25",
+   "logo": "/ig/clubs/businessimpactgroupuw.jpg",
+   "category": "Business"
   },
   {
    "id": "DgRXq_xh8HE",
@@ -552,6 +564,18 @@
    "posted": "2026-12-27",
    "logo": "/ig/clubs/uwchisigs.jpg",
    "category": "Greek Life"
+  },
+  {
+   "id": "DhgFyv4E7qy",
+   "host": "UW Case Club (C²) (@uw_csquared)",
+   "for": "General Membership or CAMP Membership",
+   "kind": "Membership",
+   "deadline": null,
+   "link": null,
+   "post": "https://www.instagram.com/p/DhgFyv4E7qy/",
+   "posted": "2026-12-28",
+   "logo": "/ig/clubs/uw_csquared.jpg",
+   "category": "Business"
   }
  ]
 }

@@ -705,8 +705,8 @@
    "instagram": "https://www.instagram.com/businessimpactgroupuw/",
    "website": "https://linktr.ee/uwbig",
    "category": "Business",
-   "about": "Undergraduate consulting organization helping startups, small businesses, and nonprofits grow.",
-   "description": "Business Impact Group connects UW undergraduates with startups, small businesses, and social organizations to provide consulting support. Members gain real‑world experience while helping clients accelerate growth.",
+   "about": "Undergraduate consulting org that helps startups and small businesses grow.",
+   "description": "Business Impact Group UW is the university’s largest undergraduate consulting organization, working with startups, small businesses, and social organizations to accelerate growth. They offer hands‑on consulting experience and leadership roles like Project Manager for motivated students. Join to develop real‑world business skills while making an impact.",
    "logo": "/ig/clubs/businessimpactgroupuw.jpg",
    "last_event": "2026-11-20",
    "fields": [
@@ -743,8 +743,8 @@
    "instagram": "https://www.instagram.com/uw_csquared/",
    "website": "https://linktr.ee/uwcsquared",
    "category": "Business",
-   "about": "Hosts case competitions for students to develop problem‑solving skills.",
-   "description": "UW Case Club (C²) runs campus‑wide case competitions, letting students tackle real‑world business challenges. It’s a great place to build analytical and teamwork abilities while connecting with peers.",
+   "about": "Student club focused on case competition training and community at UW.",
+   "description": "UW Case Club (C²) is the campus’s premier case‑competition RSO, fostering creativity, competition, and community among students. They recruit members each winter, welcoming both newcomers and experienced casers to learn and compete together. The club provides a supportive environment to develop business‑case skills.",
    "logo": "/ig/clubs/uw_csquared.jpg",
    "last_event": "2026-11-16",
    "fields": [
@@ -917,6 +917,18 @@
    "description": "The Climbing Team is UW’s competitive rock‑climbing squad, training multiple nights a week at local gyms. Members of all skill levels can join, compete, and support each other on the wall.",
    "logo": "/ig/clubs/climbuw.jpg",
    "last_event": "2026-12-07",
+   "fields": []
+  },
+  {
+   "name": "Communists At University of Washington",
+   "handle": "communistsatuw",
+   "instagram": "https://www.instagram.com/communistsatuw/",
+   "website": "http://communistusa.org",
+   "category": "Social",
+   "about": "Student group promoting communist ideas and organizing on campus.",
+   "description": "Communists at UW is a student organization that supports the Communists of America and encourages members to get organized. They invite anyone interested in communist ideas to DM them for involvement. Their posts highlight solidarity with historic revolutions such as Cuba.",
+   "logo": "/ig/clubs/communistsatuw.jpg",
+   "last_event": "2026-12-28",
    "fields": []
   },
   {
