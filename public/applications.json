@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:22",
+ "updated": "2026-12-28T18:23",
  "applications": [
   {
    "id": "DgL7MgjoY6X",
@@ -168,6 +168,18 @@
    "posted": "2026-12-21",
    "logo": "/ig/clubs/thekompanyuw.jpg",
    "category": "Arts"
+  },
+  {
+   "id": "DhgiUZrGBOC",
+   "host": "UW School of Nursing (@uwson)",
+   "for": "DNP program Autumn 2027",
+   "kind": "Programs",
+   "deadline": "2027-01-15",
+   "link": "https://linkin.bio/uwson",
+   "post": "https://www.instagram.com/p/DhgiUZrGBOC/",
+   "posted": "2026-12-28",
+   "logo": "/ig/clubs/uwson.jpg",
+   "category": "Academic"
   },
   {
    "id": "Df5iJxPGQD8",

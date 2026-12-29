@@ -744,10 +744,12 @@
   "checked": "2026-12-14"
  },
  "Peer Health Educators": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW LiveWell (@uwlivewell)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-28"
  },
  "Peer Wellness Coaches": {
   "status": "new",
@@ -802,6 +804,12 @@
   ],
   "handle": null,
   "checked": "2026-12-24"
+ },
+ "RCA": {
+  "status": "new",
+  "by": [
+   "Communists at UW (@communistsatuw)"
+  ]
  },
  "RCSA": {
   "status": "found",

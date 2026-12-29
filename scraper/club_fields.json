@@ -1708,8 +1708,10 @@
 "from": "DubHacks NEXT|Student‑run startup incubator offering a 16‑week growth program."
 },
 "dubshotphotographyclub": {
-"fields": [],
-"from": "Dubshot Photography Club|Photography club hosting photowalks and sharing student work across UW."
+"fields": [
+"Arts & Humanities"
+],
+"from": "Dubshot Photography Club|UW photography club that shares student work and organizes photowalks."
 },
 "dubstech": {
 "fields": [
@@ -4752,7 +4754,7 @@
 },
 "sigmapsizeta": {
 "fields": [],
-"from": "Sigma Psi Zeta|Greek‑letter sisterhood emphasizing red and gold traditions."
+"from": "Sigma Psi Zeta|Sigma Psi Zeta fraternity chapter at the University of Washington."
 },
 "sikhstudentassociation": {
 "fields": [],
@@ -6376,7 +6378,7 @@
 },
 "super": {
 "fields": [],
-"from": "SUPER UW|Student activist group supporting Palestinian equality and awareness."
+"from": "SUPER UW|Student group advocating for Palestinian equality and broader social justice."
 },
 "sds": {
 "fields": [],

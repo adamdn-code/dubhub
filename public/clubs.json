@@ -1125,11 +1125,13 @@
    "instagram": "https://www.instagram.com/dubshot_uw/",
    "website": "https://linktr.ee/dubshot",
    "category": "Arts",
-   "about": "Photography club hosting photowalks and sharing student work across UW.",
-   "description": "Dubshot Photography Club brings together UW photographers of all levels for photowalks, workshops, and showcases. Share your shots with #uwdubshot for a chance to be featured on the club’s feed.",
+   "about": "UW photography club that shares student work and organizes photowalks.",
+   "description": "Dubshot Photography Club connects UW photographers of all skill levels, showcasing images via #uwdubshot and offering resources like a competition spreadsheet. They host regular photowalks around Seattle, encouraging members to explore and capture the city together.",
    "logo": "/ig/clubs/dubshot_uw.jpg",
    "last_event": "2026-12-06",
-   "fields": []
+   "fields": [
+    "Arts & Humanities"
+   ]
   },
   {
    "name": "DubsTech",
@@ -2936,8 +2938,8 @@
    "instagram": "https://www.instagram.com/uwsyz/",
    "website": "http://linktr.ee/uwsyz",
    "category": "Greek Life",
-   "about": "Greek‑letter sisterhood emphasizing red and gold traditions.",
-   "description": "UW Sigma Psi Zeta is a Greek‑life organization founded in 2003. Members celebrate their colors red and gold, uphold Sam’s Law of no violations, and share memories through snapshots and personal stories.",
+   "about": "Sigma Psi Zeta fraternity chapter at the University of Washington.",
+   "description": "𝚺𝚿𝚭 ･ Rho Chapter ･ est. 2003\n🌹 True to our colors, red and gold\n💛 SYZters forever, heart and soul\nSam’s Law: No Violations",
    "logo": "/ig/clubs/uwsyz.jpg",
    "last_event": "2026-11-16",
    "fields": []
@@ -3184,9 +3186,9 @@
    "handle": "super_uw",
    "instagram": "https://www.instagram.com/super_uw/",
    "website": "https://linktr.ee/superuw",
-   "category": "Service",
-   "about": "Student activist group supporting Palestinian equality and awareness.",
-   "description": "SUPER UW unites students to advocate for Palestinian equality and raise awareness of regional issues. The group organizes fundraisers, informational events, and solidarity actions.",
+   "category": "Social",
+   "about": "Student group advocating for Palestinian equality and broader social justice.",
+   "description": "SUPER UW brings together students who advocate for Palestinian self‑determination and wider social justice causes. The club shares statements, news and calls to action on issues such as Gaza, Cuba and Indigenous land rights.",
    "logo": "/ig/clubs/super_uw.jpg",
    "last_event": "2026-12-31",
    "fields": []
