@@ -52,7 +52,7 @@ def api(path, **params):
     for _ in range(5):
         r = requests.get(f"{API}{path}", params=params, timeout=30,
                          headers={"Authorization": f"Bot {TOKEN}",
-                                  "User-Agent": "DubHub (https://github.com/adamxlegend/dubhub, 1.0)"})
+                                  "User-Agent": "DubHub (https://github.com/adamdn-code/dubhub, 1.0)"})
         if r.status_code == 429:
             time.sleep(float(r.json().get("retry_after", 2)) + 0.5)
             continue

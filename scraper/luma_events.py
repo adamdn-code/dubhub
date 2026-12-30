@@ -73,7 +73,7 @@ from find_unlisted_clubs import similar_huskylink
 from guess_instagram_handles import OTHER_SCHOOL, STRONG_UW_SIGN, UW_USERNAME
 
 API = "https://api.luma.com"
-HEADERS = {"User-Agent": "Mozilla/5.0 (DubHub UW events; github.com/adamxlegend/dubhub)", "Accept": "application/json"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (DubHub UW events; github.com/adamdn-code/dubhub)", "Accept": "application/json"}
 PAUSE = 1.0  # seconds between requests
 SEATTLE = ZoneInfo("America/Los_Angeles")
 UW = ("47.6553", "-122.3035")

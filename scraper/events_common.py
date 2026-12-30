@@ -499,7 +499,7 @@ def locate(location):
         try:
             r = requests.get(
                 f"https://nominatim.openstreetmap.org/search?{q}",
-                headers={"User-Agent": "DubHub event scraper (github.com/adamxlegend/dubhub)"},
+                headers={"User-Agent": "DubHub event scraper (github.com/adamdn-code/dubhub)"},
                 timeout=20,
             )
             hit = r.json()[0] if r.ok and r.json() else None

@@ -49,7 +49,7 @@ from events_common import (
 from uw_buildings import find_building
 
 BASE = "https://huskylink.washington.edu"
-HEADERS = {"User-Agent": "DubHub club scraper (github.com/adamxlegend/dubhub)"}
+HEADERS = {"User-Agent": "DubHub club scraper (github.com/adamdn-code/dubhub)"}
 DAYS_AHEAD = 30  # events further out than this are skipped
 
 # HuskyLink's categories -> the categories the website uses.

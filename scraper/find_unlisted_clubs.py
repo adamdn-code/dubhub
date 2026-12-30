@@ -120,7 +120,7 @@ CAMPUS_PROGRAMS = ["Figma", "Notion", "GitHub", "Cursor", "Perplexity", "Canva",
                    "Claude Builder Club", "Microsoft Learn Student Ambassadors", "Google Developer Groups"]
 LISTING_DAYS = 30
 LISTING_STAMP = STATE_DIR / "unlisted_listing_pages.txt"  # when the UW listing pages were last read
-HEADERS = {"User-Agent": "Mozilla/5.0 (DubHub club finder; github.com/adamxlegend/dubhub)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (DubHub club finder; github.com/adamdn-code/dubhub)"}
 
 # UW pages that list student groups, and which links on each lead to a group's own page (followed
 # two levels: the list, then each group's page; at most PAGES_PER_LISTING pages each). Many of these

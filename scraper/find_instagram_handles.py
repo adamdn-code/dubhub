@@ -35,7 +35,7 @@ import requests
 
 from events_common import CLUB_INSTAGRAM_FILE, HUSKYLINK_FILE, club_key
 
-HEADERS = {"User-Agent": "Mozilla/5.0 (DubHub club finder; github.com/adamxlegend/dubhub)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (DubHub club finder; github.com/adamdn-code/dubhub)"}
 SKIP_HOSTS = ("huskylink.washington.edu", "instagram.com", "discord.gg", "discord.com", "facebook.com")
 IG_LINK = re.compile(r"instagram\.com/([A-Za-z0-9_.]{2,30})", re.I)
 AT_HANDLE = re.compile(r"(?<![\w.@/])@([A-Za-z0-9_.]{3,30})")
