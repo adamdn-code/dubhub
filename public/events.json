@@ -1,87 +1,6 @@
 {
- "updated": "2026-12-28T18:25",
+ "updated": "2026-12-29T22:02",
  "events": [
-  {
-   "id": "Dg-xcTMxine-0",
-   "title": "Q Center Study Hours",
-   "type": "Study",
-   "host": "UW Q Center (@uwqcenter)",
-   "where": "HUB 315",
-   "pos": [
-    47.65537,
-    -122.3051
-   ],
-   "date": "2026-12-28",
-   "start": "11:00",
-   "end": "16:00",
-   "url": "https://www.instagram.com/p/Dg-xcTMxine/",
-   "source": "instagram",
-   "description": "Need a place to study, fuel, or prepare for finals? We’re here in HUB 315 Monday to Thursday 11 am - 4 pm. Open to all queer, trans, and allied students!\n\n#universityofwashington #qcenter #huskies #finalsweek #finals",
-   "image": "/ig/posts/Dg-xcTMxine.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dg-xcTMxine": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dhf2ddGKX7E-0",
-   "title": "Rally Against Imperialism",
-   "type": "Club",
-   "host": "Communists at UW (@communistsatuw)",
-   "where": "Pike Place Market",
-   "pos": [
-    47.6094,
-    -122.34141
-   ],
-   "date": "2026-12-28",
-   "start": "17:00",
-   "end": null,
-   "url": "https://www.instagram.com/p/Dhf2ddGKX7E/",
-   "source": "instagram",
-   "description": "The United States has attacked Cuba. 70 years ago Cuba was a veritable Epstein’s Island for the U.S elite. The Cuban Revolution ended this exploitation. We must defend the revolution against Trump, Rubio and the rest of the United States war machine. The working class is the only power that can stop this war. That working class needs a party that will fight with it on the streets, in our workplaces, and everywhere else. We need communists not duplicitous Democrats who will do nothing to stop imperialism. Join the RCA at 5:00 today at Pike Place to rally against imperialism.\n#cuba #revolution #solidarity #rapidresponse #marxism",
-   "image": "/ig/posts/Dhf2ddGKX7E.jpg",
-   "likes": 63,
-   "comments": 0,
-   "post_counts": {
-    "Dhf2ddGKX7E": [
-     63,
-     0
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dhf2pmbCHgm-0",
-   "title": "Cuba Solidarity Rally",
-   "type": "Hangout",
-   "host": "SUPER UW (@super_uw)",
-   "where": "Pike Place Market",
-   "pos": [
-    47.6094,
-    -122.34141
-   ],
-   "date": "2026-12-28",
-   "start": "17:00",
-   "end": null,
-   "url": "https://www.instagram.com/p/Dhf2pmbCHgm/",
-   "source": "instagram",
-   "description": "🚨BREAKING🚨EMERGENCY MOBILIZATION FOR CUBA\n\nCuba is under attack! Overnight, the United States launched a surprise strike on Havana.\n\nAs the smoke rises over Havana the people of Cuba will rise to defend their homes and their revolution. The time is NOW to stand beside them in demanding HANDS OFF CUBA. NO WAR, NO EMBARGO, NO BLOCKADE.\n\nJoin us and partner organizations 12/28, 5:00 pm at Pike Place Market for a rally in solidarity with Cuba against this war of aggression! 🔥\n\n📍 Pike Place Market\n⏰ Monday, Dec. 28, 5:00 PM",
-   "image": "/ig/posts/Dhf2pmbCHgm.jpg",
-   "likes": 612,
-   "comments": 6,
-   "post_counts": {
-    "Dhf2pmbCHgm": [
-     612,
-     6
-    ]
-   },
-   "posts": 1
-  },
   {
    "id": "DgGr5LAht1x-0",
    "title": "Holiday Clinic",
@@ -1632,7 +1551,7 @@
    "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
    "source": "instagram",
    "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
-   "image": "/ig/posts/Dgn7CIwsIkn.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -1686,7 +1605,7 @@
    "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
    "source": "instagram",
    "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
-   "image": "/ig/posts/Dgn7CIwsIkn.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -1767,7 +1686,7 @@
    "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
    "source": "instagram",
    "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
-   "image": "/ig/posts/Dgn7CIwsIkn.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -1848,7 +1767,7 @@
    "url": "https://www.instagram.com/p/Dgn7CIwsIkn/",
    "source": "instagram",
    "description": "Where strategy meets build. 🚀 UNIFY is back: team up business and CS students (teams of 3-4), crack one Accenture case, and compete for $3,500 in prizes. \n\nRegister by Jan 8 (link in bio).",
-   "image": "/ig/posts/Dgn7CIwsIkn.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -2330,6 +2249,54 @@
     ]
    },
    "posts": 2
+  },
+  {
+   "id": "DheROTDAoiR-0",
+   "title": "Husky Open",
+   "type": "Game night",
+   "host": "UW Husky Badminton (@husky.badminton)",
+   "where": null,
+   "pos": null,
+   "date": "2027-02-13",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DheROTDAoiR/",
+   "source": "instagram",
+   "description": "We are excited to announce the official date for the 2027 Husky Open: February 13th and 14th! \nKeep a look out for more information about Husky Open! See you all there!",
+   "image": "/ig/posts/DheROTDAoiR.jpg",
+   "likes": 32,
+   "comments": 0,
+   "post_counts": {
+    "DheROTDAoiR": [
+     32,
+     0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DheROTDAoiR-1",
+   "title": "Husky Open",
+   "type": "Game night",
+   "host": "UW Husky Badminton (@husky.badminton)",
+   "where": null,
+   "pos": null,
+   "date": "2027-02-14",
+   "start": null,
+   "end": null,
+   "url": "https://www.instagram.com/p/DheROTDAoiR/",
+   "source": "instagram",
+   "description": "We are excited to announce the official date for the 2027 Husky Open: February 13th and 14th! \nKeep a look out for more information about Husky Open! See you all there!",
+   "image": "/ig/posts/DheROTDAoiR.jpg",
+   "likes": 32,
+   "comments": 0,
+   "post_counts": {
+    "DheROTDAoiR": [
+     32,
+     0
+    ]
+   },
+   "posts": 1
   },
   {
    "id": "DhRVJH_hzde-6",

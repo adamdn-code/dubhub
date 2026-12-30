@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-28T18:23",
+ "updated": "2026-12-29T22:01",
  "applications": [
-  {
-   "id": "DgL7MgjoY6X",
-   "host": "UWROV at UW (@uwrov)",
-   "for": "Winter applications",
-   "kind": "Membership",
-   "deadline": "2026-12-28",
-   "link": "https://linktr.ee/uwrov",
-   "post": "https://www.instagram.com/p/DgL7MgjoY6X/",
-   "posted": "2026-11-25",
-   "logo": "/ig/clubs/uwrov.jpg",
-   "category": "Engineering"
-  },
-  {
-   "id": "DgdljN9kj_g",
-   "host": "UWROV at UW (@uwrov)",
-   "for": "Club membership",
-   "kind": "Membership",
-   "deadline": "2026-12-28",
-   "link": "https://linktr.ee/uwrov",
-   "post": "https://www.instagram.com/p/DgdljN9kj_g/",
-   "posted": "2026-12-02",
-   "logo": "/ig/clubs/uwrov.jpg",
-   "category": "Engineering"
-  },
   {
    "id": "DeiQCYesjVY",
    "host": "Bricolage (@bricolageuw)",
@@ -144,6 +120,18 @@
    "posted": "2026-12-25",
    "logo": "/ig/clubs/businessimpactgroupuw.jpg",
    "category": "Business"
+  },
+  {
+   "id": "DhbNuCPiVYj",
+   "host": "GREY MATTERS JOURNAL (@greymattersjournal)",
+   "for": "Planning committee",
+   "kind": "Team & staff",
+   "deadline": "2027-01-06",
+   "link": "https://linktr.ee/GreyMattersJournal",
+   "post": "https://www.instagram.com/p/DhbNuCPiVYj/",
+   "posted": "2026-12-26",
+   "logo": "/ig/clubs/greymattersjournal.jpg",
+   "category": "Academic"
   },
   {
    "id": "DgRXq_xh8HE",
@@ -530,18 +518,6 @@
    "category": "Greek Life"
   },
   {
-   "id": "DhZCyOwAUj8",
-   "host": "UW alpha Kappa Delta Phi (@uw_akdphi)",
-   "for": "Winter recruitment",
-   "kind": "Membership",
-   "deadline": null,
-   "link": "https://linktr.ee/uwakdphi",
-   "post": "https://www.instagram.com/p/DhZCyOwAUj8/",
-   "posted": "2026-12-25",
-   "logo": "/ig/clubs/uw_akdphi.jpg",
-   "category": "Greek Life"
-  },
-  {
    "id": "DhbVaaxt6IY",
    "host": "THE KOMPANY (@thekompanyuw)",
    "for": "Winter auditions",
@@ -566,14 +542,26 @@
    "category": "Arts"
   },
   {
-   "id": "DhdrRaxy5m6",
+   "id": "DhhOAsBDGFB",
+   "host": "UW alpha Kappa Delta Phi (@uw_akdphi)",
+   "for": "Winter recruitment",
+   "kind": "Membership",
+   "deadline": null,
+   "link": "https://linktr.ee/uwakdphi",
+   "post": "https://www.instagram.com/p/DhhOAsBDGFB/",
+   "posted": "2026-12-28",
+   "logo": "/ig/clubs/uw_akdphi.jpg",
+   "category": "Greek Life"
+  },
+  {
+   "id": "DhfaZJWBMgR",
    "host": "UW Chi Sigma Alpha (@uwchisigs)",
    "for": "Winter rush",
    "kind": "Membership",
    "deadline": null,
    "link": "https://linktr.ee/uwchisigs",
-   "post": "https://www.instagram.com/p/DhdrRaxy5m6/",
-   "posted": "2026-12-27",
+   "post": "https://www.instagram.com/p/DhfaZJWBMgR/",
+   "posted": "2026-12-28",
    "logo": "/ig/clubs/uwchisigs.jpg",
    "category": "Greek Life"
   },
@@ -588,6 +576,18 @@
    "posted": "2026-12-28",
    "logo": "/ig/clubs/uw_csquared.jpg",
    "category": "Business"
+  },
+  {
+   "id": "DhjmtN2kR36",
+   "host": "Kappa Sigma Fraternity (@uwkappasig)",
+   "for": "Winter rush",
+   "kind": "Membership",
+   "deadline": null,
+   "link": null,
+   "post": "https://www.instagram.com/p/DhjmtN2kR36/",
+   "posted": "2026-12-29",
+   "logo": "/ig/clubs/uwkappasig.jpg",
+   "category": "Greek Life"
   }
  ]
 }

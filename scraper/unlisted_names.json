@@ -752,10 +752,12 @@
   "checked": "2026-12-28"
  },
  "Peer Wellness Coaches": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW LiveWell (@uwlivewell)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-29"
  },
  "Perplexity": {
   "status": "none",
