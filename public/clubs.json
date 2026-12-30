@@ -9,6 +9,8 @@
    "about": "Christian fellowship empowering Asian American students on campus.",
    "description": "AAIV UW is a Christian fellowship that seeks to empower Asian American students to further God’s Kingdom at the University of Washington. They provide a space for connection, worship, and service.",
    "logo": "/ig/clubs/aaivuw.jpg",
+   "discord": "https://discord.gg/kMuFgAZRKu",
+   "discord_server": "AAIV UW 26-27",
    "last_event": "2026-11-21",
    "fields": []
   },
@@ -221,6 +223,8 @@
    "about": "Learns and practices American Sign Language together.",
    "description": "The ASL Club meets weekly to teach and practice American Sign Language, welcoming beginners and experienced signers alike. Members enjoy social activities like bowling and support each other through the academic quarter.",
    "logo": "/ig/clubs/uwaslclub.jpg",
+   "discord": "https://discord.gg/8j3Av2SMQd",
+   "discord_server": "UW ASL Club",
    "last_event": "2027-01-04",
    "fields": [
     "Arts & Humanities"
@@ -249,6 +253,8 @@
    "about": "Student chapter of the American Society of Mechanical Engineers.",
    "description": "ASME at UW provides networking, social events, and technical training for aspiring mechanical engineers. Members gain industry insights and collaborate on engineering projects.",
    "logo": "/ig/clubs/asmeuw.jpg",
+   "discord": "https://discord.gg/9yvTNfvZdm",
+   "discord_server": "ASME@UW",
    "last_event": "2026-12-02",
    "fields": [
     "Engineering"
@@ -263,6 +269,8 @@
    "about": "Community for UW anime, manga, and gaming fans.",
    "description": "Anime Nation UW unites the campus’s anime, manga, and gaming enthusiasts through meet‑ups, drafts, and creative fan projects. Their lively gatherings keep the fandom spirit thriving.",
    "logo": "/ig/clubs/animenationuw.jpg",
+   "discord": "https://discord.gg/JSBdQfM",
+   "discord_server": "Anime Nation UW",
    "last_event": "2026-11-23",
    "fields": []
   },
@@ -337,6 +345,8 @@
    "about": "Raises awareness of Asian mental health through storytelling and events.",
    "description": "Asian Alliance 4 Mental Health focuses on visibility for Asian mental health issues, using storytelling and community fundraisers. They host events like a Chipotle fundraiser to bring people together and support the cause.",
    "logo": "/ig/clubs/aamhuw.jpg",
+   "discord": "https://discord.gg/cnyxqtzB77",
+   "discord_server": "UW Asian Alliance for Mental Health",
    "last_event": "2026-12-09",
    "fields": [
     "Health"
@@ -376,7 +386,7 @@
    "about": "Community for those interested in computing education and outreach.",
    "description": "The Association for Computing Education (ACE) brings together students passionate about teaching and learning computing. They host events such as the Computing Bee to engage members in educational activities.",
    "logo": "/ig/clubs/ace_uw.jpg",
-   "discord": "https://discord.gg/WhhMrWH2Kt",
+   "discord": "https://discord.gg/Fy9DfTxaTK",
    "discord_server": "Association for Computing Education (ACE)",
    "last_event": "2026-12-02",
    "fields": [
@@ -407,6 +417,8 @@
    "handle": "uwaueg",
    "instagram": "https://www.instagram.com/uwaueg/",
    "source": "huskylink",
+   "discord": "https://discord.gg/5BRrFW9SN7",
+   "discord_server": "AUEG",
    "last_event": "2026-10-06",
    "fields": [
     "Engineering",
@@ -624,6 +636,8 @@
    "handle": "uw_bwb",
    "instagram": "https://www.instagram.com/uw_bwb/",
    "source": "huskylink",
+   "discord": "https://discord.gg/CCp4HtTbYc",
+   "discord_server": "Bioengineers Without Borders",
    "last_event": "2026-10-08",
    "fields": [
     "Engineering",
@@ -692,8 +706,6 @@
    "about": "Student‑run literary and visual arts journal publishing poetry, prose, and art.",
    "description": "Bricolage is the campus literary and visual arts journal, publishing poetry, prose, and artwork from students. With over 40 years of history, it welcomes submissions each semester and showcases creative voices across the university.",
    "logo": "/ig/clubs/bricolageuw.jpg",
-   "discord": "https://discord.gg/y24aJH3b5C",
-   "discord_server": "Bricolage Literary & Visual Arts Journal",
    "last_event": "2026-12-02",
    "fields": [
     "Arts & Humanities"
@@ -889,6 +901,8 @@
    "about": "Student‑led volunteer club serving UW and Seattle community.",
    "description": "Circle K International at UW organizes service projects and community outreach throughout Seattle. Members meet weekly to plan initiatives that make a positive impact locally.",
    "logo": "/ig/clubs/uwcki.jpg",
+   "discord": "https://discord.gg/qAUGa3m8Mg",
+   "discord_server": "Circle K International - UW",
    "last_event": "2026-12-02",
    "fields": []
   },
@@ -916,6 +930,8 @@
    "about": "Competitive rock climbing team training at local gyms for UW students.",
    "description": "The Climbing Team is UW’s competitive rock‑climbing squad, training multiple nights a week at local gyms. Members of all skill levels can join, compete, and support each other on the wall.",
    "logo": "/ig/clubs/climbuw.jpg",
+   "discord": "https://discord.gg/MreE7CJFRA",
+   "discord_server": "2026 - 2027 UW Climbing Team",
    "last_event": "2026-12-07",
    "fields": []
   },
@@ -952,6 +968,8 @@
    "about": "Builds a welcoming community for computing students at UW.",
    "description": "COM² connects Allen School students through social events, creative workshops, and a sense of home on campus. Activities like Vision Boards & Vibes help members set goals and bond over shared interests.",
    "logo": "/ig/clubs/uwcom2.jpg",
+   "discord": "https://discord.gg/TyHTz6gtX8",
+   "discord_server": "Computing Community (COM2) @ the University of Washington",
    "last_event": "2027-01-06",
    "fields": [
     "Computing & Math"
@@ -1010,6 +1028,8 @@
    "about": "Multicultural Christian community focused on faith and fellowship.",
    "description": "Cru at UW provides a welcoming space for students to explore Christianity together. Through events, small groups, and service, members grow spiritually and build lasting friendships.",
    "logo": "/ig/clubs/uwcru.jpg",
+   "discord": "https://discord.gg/Uau5q26VhE",
+   "discord_server": "Cru Seattle Metro Server",
    "last_event": "2026-12-10",
    "fields": []
   },
@@ -1064,6 +1084,8 @@
    "about": "Pre‑dental society for students interested in dentistry.",
    "description": "Delta Delta Sigma is the official pre‑dental society at UW, open to anyone interested in dentistry. Members meet to share resources, learn about dental careers, and support each other through the application process.",
    "logo": "/ig/clubs/uw.dds.jpg",
+   "discord": "https://discord.gg/9KPMer8tDf",
+   "discord_server": "DDS ʚ🦷ɞ",
    "last_event": "2026-12-04",
    "fields": [
     "Health"
@@ -1128,6 +1150,8 @@
    "about": "UW photography club that shares student work and organizes photowalks.",
    "description": "Dubshot Photography Club connects UW photographers of all skill levels, showcasing images via #uwdubshot and offering resources like a competition spreadsheet. They host regular photowalks around Seattle, encouraging members to explore and capture the city together.",
    "logo": "/ig/clubs/dubshot_uw.jpg",
+   "discord": "https://discord.gg/yHb9Ra4rsA",
+   "discord_server": "Dubshot @ UW",
    "last_event": "2026-12-06",
    "fields": [
     "Arts & Humanities"
@@ -1142,6 +1166,8 @@
    "about": "UW's largest tech community offering workshops, hackathons, and talks on data science.",
    "description": "Dubstech is UW’s biggest tech hub where students learn and create together. From beginner workshops to full‑scale hackathons, members explore design, data science, and software engineering in a collaborative environment.",
    "logo": "/ig/clubs/dubstechuw.jpg",
+   "discord": "https://discord.gg/RJQNJmuCcw",
+   "discord_server": "DubsTech",
    "last_event": "2026-11-13",
    "fields": [
     "Computing & Math"
@@ -1170,6 +1196,8 @@
    "about": "Focuses on earthquake engineering research and education.",
    "description": "Rising to the challenge, one skyscraper at a time",
    "logo": "/ig/clubs/eeriatuw.jpg",
+   "discord": "https://discord.gg/DHBcdSYPmk",
+   "discord_server": "EERI at UW",
    "last_event": "2026-11-16",
    "fields": [
     "Engineering"
@@ -1184,6 +1212,8 @@
    "about": "Student group discussing environmental justice, sustainability, climate, and policy.",
    "description": "The Environmental Policy Student Association brings together students passionate about climate, sustainability, and social justice. Meet weekly to discuss policy developments and collaborate on solutions for a greener future.",
    "logo": "/ig/clubs/epsauw.jpg",
+   "discord": "https://discord.gg/EKwKRekrnW",
+   "discord_server": "Environmental Policy Student Association at UW",
    "last_event": "2026-12-02",
    "fields": [
     "Social Sciences"
@@ -1278,6 +1308,8 @@
    "about": "Community for first‑generation UW students pursuing business leadership.",
    "description": "The UW First Generation Business Leaders club supports first‑gen Huskies interested in business. It offers networking, mentorship, and leadership development.",
    "logo": "/ig/clubs/uw_fgbl.jpg",
+   "discord": "https://discord.gg/trgDr9w6a4",
+   "discord_server": "First Generation Business Leaders",
    "last_event": "2026-11-17",
    "fields": [
     "Business"
@@ -1292,6 +1324,8 @@
    "about": "Community for underrepresented pre‑law students at UW.",
    "description": "First Generation Leaders in Pre-Law creates a supportive community for underrepresented pre‑law students at UW. Recognized as the 2024 Kelly ECC Breakout Organization of the Year, it offers networking and mentorship.",
    "logo": "/ig/clubs/fgll.uw.jpg",
+   "discord": "https://discord.gg/esJEzVTJ9r",
+   "discord_server": "First Generation Leaders in Law (FGLL)",
    "last_event": "2026-11-18",
    "fields": [
     "Social Sciences"
@@ -1660,6 +1694,8 @@
    "about": "Campus badminton club offering open play, tournaments, and social events.",
    "description": "UW Husky Badminton is the official campus badminton club, hosting open play sessions in the IMA gym and the annual Husky Open tournament. Follow them for updates on games, socials like the Winter Formal, and ways to join the fun.",
    "logo": "/ig/clubs/husky.badminton.jpg",
+   "discord": "https://discord.gg/UTfs8Egek4",
+   "discord_server": "Husky Badminton Club",
    "last_event": "2027-02-14",
    "fields": []
   },
@@ -1742,6 +1778,8 @@
    "about": "Math‑focused RSO for UW students who love numbers and problem solving.",
    "description": "The Husky Math Club is an RSO for math lovers at UW Seattle, providing a community for those interested in mathematics. Members can discuss topics, solve problems, and share their passion.",
    "logo": "/ig/clubs/huskymathclub.jpg",
+   "discord": "https://discord.gg/yjxsgpTvnP",
+   "discord_server": "Husky Math Club",
    "last_event": "2026-12-11",
    "fields": [
     "Computing & Math"
@@ -1753,8 +1791,8 @@
    "instagram": "https://www.instagram.com/huskyroundnetclub/",
    "website": "https://sites.google.com/a/uw.edu/uwspike/",
    "category": "Sports",
-   "about": "Pick‑up roundnet games for all skill levels.",
-   "description": "UW Husky Roundnet Club offers casual pick‑up games of roundnet at Denny Field. Anyone can join the Wednesday and Sunday sessions for fun and friendly competition.",
+   "about": "Co‑ed club playing roundnet (spikeball) on campus fields.",
+   "description": "The Husky Roundnet Club meets for casual pickup games on Denny Field, welcoming anyone interested in spikeball. Drop by Wednesdays at 5 pm or Sundays at 2 pm for a fun, low‑key session.",
    "logo": "/ig/clubs/huskyroundnetclub.jpg",
    "last_event": "2026-11-14",
    "fields": []
@@ -1768,6 +1806,8 @@
    "about": "Student-run running group meeting for regular runs.",
    "description": "The Husky Running Club gathers in the quad for regular runs throughout the week, with weekday evenings in the autumn quarter. Whether you’re a seasoned runner or just starting, you’re invited to join.",
    "logo": "/ig/clubs/huskyrunningclub.jpg",
+   "discord": "https://discord.gg/QkTvC542Cs",
+   "discord_server": "Husky Running Club",
    "last_event": "2026-12-04",
    "fields": []
   },
@@ -1827,8 +1867,8 @@
    "instagram": "https://www.instagram.com/huskywintersports/",
    "website": "https://linktr.ee/huskywintersports",
    "category": "Outdoors",
-   "about": "Teaches skiing and snowboarding, organizes gear raffles.",
-   "description": "Husky Winter Sports teaches skiing and snowboarding during the winter quarter and organizes gear raffles year‑round. The club welcomes all skill levels to hit the slopes and improve their technique.",
+   "about": "Club teaching skiing and snowboarding, organizing winter sport trips.",
+   "description": "Husky Winter Sports teaches skiing and snowboarding during the winter quarter and organizes trips like a Whistler outing. They also host gear raffles and share updates for members.",
    "logo": "/ig/clubs/huskywintersports.jpg",
    "last_event": "2026-12-07",
    "fields": []
@@ -1842,6 +1882,8 @@
    "about": "Promotes inclusive, sustainable design and play technology for all.",
    "description": "HuskyADAPT is a student organization that builds an inclusive, sustainable, multidisciplinary community through accessible design and play technology. It brings together students interested in adaptive solutions and innovative design.",
    "logo": "/ig/clubs/huskyadapt.jpg",
+   "discord": "https://discord.gg/Mu3Puhz7eD",
+   "discord_server": "HuskyADAPT",
    "last_event": "2026-12-05",
    "fields": [
     "Engineering"
@@ -1868,6 +1910,8 @@
    "about": "Support network for Muslim students in tech.",
    "description": "iMuslims supports Muslim students at UW and beyond, focusing on tech career growth and community building. Events are open to everyone interested in the mission.",
    "logo": "/ig/clubs/imuslimsuw.jpg",
+   "discord": "https://discord.gg/wgRazKFACA",
+   "discord_server": "UW imuslims",
    "last_event": "2026-11-19",
    "fields": [
     "Computing & Math"
@@ -1930,9 +1974,9 @@
    "handle": "uwisengineering",
    "instagram": "https://www.instagram.com/uwisengineering/",
    "website": "https://uwiise.weebly.com/",
-   "category": "Academic",
-   "about": "Official Instagram for UW's Industrial & Systems Engineering department.",
-   "description": "The UW Industrial & Systems Engineering Instagram shares news, research highlights, and updates from the department. It serves students and faculty interested in industrial and systems engineering.",
+   "category": "Engineering",
+   "about": "Official page for UW's Industrial & Systems Engineering department.",
+   "description": "The UW Industrial & Systems Engineering Instagram page shares department news, merchandise, and resources for ISE students. It connects the community with updates on apparel and events.",
    "logo": "/ig/clubs/uwisengineering.jpg",
    "last_event": "2026-12-04",
    "fields": [
@@ -2081,6 +2125,8 @@
    "about": "Student group celebrating Khmer culture and community at UW.",
    "description": "KhSA organizes cultural events, fundraisers, and community gatherings like holiday photo shoots with Cambodian Santa. They also host raffles featuring Khmer accessories, museum passes, and other gifts to engage members.",
    "logo": "/ig/clubs/khsauw.jpg",
+   "discord": "https://discord.gg/4CxQxr2GWZ",
+   "discord_server": "Khmer Student Association UW",
    "last_event": "2026-12-11",
    "fields": []
   },
@@ -2131,6 +2177,8 @@
    "about": "Latine student union celebrating culture and wellness.",
    "description": "The UW Latine Student Union meets weekly to celebrate Latinx culture and promote self‑care among members. Events feature cozy study breaks with food, tea, and community bonding.",
    "logo": "/ig/clubs/uwlsu.jpg",
+   "discord": "https://discord.gg/kJmQbKJgWM",
+   "discord_server": "UW Latine Student Union's server",
    "last_event": "2026-12-08",
    "fields": []
   },
@@ -2288,6 +2336,8 @@
    "about": "Forum for building and fostering a diverse tech community at UW.",
    "description": "Minorities In Tech creates a supportive space for underrepresented students interested in technology. It offers RSVPs, resources, and networking to help members grow and connect within the UW tech scene.",
    "logo": "/ig/clubs/minoritiesintech.jpg",
+   "discord": "https://discord.gg/CycEJpjsbT",
+   "discord_server": "Minorities In Tech",
    "last_event": "2026-12-09",
    "fields": [
     "Computing & Math"
@@ -2316,6 +2366,8 @@
    "about": "MSA volunteer group doing charitable service",
    "description": "MSA Volunteer Corps organizes charitable actions like sandwich drives for neighbors in need. They focus on Sadaqah and community service.",
    "logo": "/ig/clubs/msauw.vc.jpg",
+   "discord": "https://discord.gg/YafNBsfCQd",
+   "discord_server": "MSA Volunteer Corps",
    "last_event": "2026-12-04",
    "fields": []
   },
@@ -2342,6 +2394,8 @@
    "about": "Student musicians raising funds for nonprofits through performances.",
    "description": "Music for Charity brings together UW musicians to perform and raise awareness and funds for nonprofit causes. Members of all skill levels can join concerts and events, blending music passion with community impact.",
    "logo": "/ig/clubs/musicforcharityatuw.jpg",
+   "discord": "https://discord.gg/DPzkpFhzm2",
+   "discord_server": "Music for Charity at UW",
    "last_event": "2026-11-22",
    "fields": [
     "Arts & Humanities"
@@ -2370,6 +2424,8 @@
    "about": "Muslim Student Association building community, worship, and service at UW.",
    "description": "MSA UW is the Muslim Student Association at the University of Washington, offering worship, volunteer opportunities, and social groups. Their Instagram promotes WhatsApp community chats, activity suggestions, and reflections on the quarter.",
    "logo": "/ig/clubs/msauw.jpg",
+   "discord": "https://discord.gg/wb56SYhaF6",
+   "discord_server": "MSA UW Seattle",
    "last_event": "2026-12-04",
    "fields": []
   },
@@ -2422,6 +2478,8 @@
    "about": "Community and cultural unity for Japanese American students at UW",
    "description": "The Nikkei Student Union brings together Japanese American students at UW to build community and celebrate shared heritage. They host casual study gatherings where members can connect and support each other academically.",
    "logo": "/ig/clubs/nsu_uw.jpg",
+   "discord": "https://discord.gg/MkPwJYGy4s",
+   "discord_server": "Nikkei Student Union @ UW",
    "last_event": "2026-12-06",
    "fields": []
   },
@@ -2487,6 +2545,8 @@
    "about": "Organic chemistry tutoring club for UW students",
    "description": "Organic Steps offers peer‑led tutoring and review sessions to help students master organic chemistry concepts. Join their Discord for updates and attend scheduled study meetings.",
    "logo": "/ig/clubs/ostepsuw.jpg",
+   "discord": "https://discord.gg/nNk6pq92Pa",
+   "discord_server": "Organic Steps",
    "last_event": "2026-11-18",
    "fields": [
     "Sciences"
@@ -2513,6 +2573,8 @@
    "about": "Club for UW students to learn and practice origami.",
    "description": "The Origami Club welcomes all UW students, beginners or experienced, to explore paper‑folding art. Meetings feature workshops and collaborations, like the recent joint session with HOSA.",
    "logo": "/ig/clubs/uw_origamiclub.jpg",
+   "discord": "https://discord.gg/BJ6Scfz",
+   "discord_server": "Origami Club at UW",
    "last_event": "2026-12-03",
    "fields": [
     "Arts & Humanities"
@@ -2662,6 +2724,8 @@
    "about": "Campus Pokémon club hosting tournaments, meetups, and art events.",
    "description": "The Pokémon Trainer Club at UW brings together fans for tournaments, meetups, and creative art features. Members enjoy seasonal events, share artwork, and celebrate the Pokémon community on campus.",
    "logo": "/ig/clubs/uwpkmn.jpg",
+   "discord": "https://discord.gg/PHgz2hWk8C",
+   "discord_server": "Pokemon Trainer Club @ UW",
    "last_event": "2026-12-02",
    "fields": []
   },
@@ -2712,6 +2776,8 @@
    "about": "Undergraduate group supporting students passionate about pharmacy.",
    "description": "UW Pre‑Pharmacy Club is a student‑run community for those exploring pharmacy careers. It provides encouragement, information, and a space to connect with fellow pre‑pharmacy enthusiasts.",
    "logo": "/ig/clubs/uwprepharmacy.jpg",
+   "discord": "https://discord.gg/VqS93CqrpA",
+   "discord_server": "UW Pre-Pharmacy Club",
    "last_event": "2026-12-02",
    "fields": [
     "Health"
@@ -2938,8 +3004,8 @@
    "instagram": "https://www.instagram.com/uwsyz/",
    "website": "http://linktr.ee/uwsyz",
    "category": "Greek Life",
-   "about": "Sigma Psi Zeta fraternity chapter at the University of Washington.",
-   "description": "𝚺𝚿𝚭 ･ Rho Chapter ･ est. 2003\n🌹 True to our colors, red and gold\n💛 SYZters forever, heart and soul\nSam’s Law: No Violations",
+   "about": "Sigma Psi Zeta sorority chapter fostering sisterhood and service.",
+   "description": "Sigma Psi Zeta (Rho Chapter) is a sorority founded in 2003 that celebrates sisterhood with red and gold traditions. Their posts feature member spotlights, advice for new recruits, and the spirit of SYZterhood.",
    "logo": "/ig/clubs/uwsyz.jpg",
    "last_event": "2026-11-16",
    "fields": []
@@ -3054,7 +3120,7 @@
    "about": "Guiding UW students toward software engineering careers.",
    "description": "The UW Software Engineering Career Club helps students explore software engineering pathways with guidance, networking, and resources. Join to connect with peers and learn about career development in tech.",
    "logo": "/ig/clubs/swecc.uw.jpg",
-   "discord": "https://discord.gg/Z8ZDcdRqrs",
+   "discord": "https://discord.gg/Pbk4sCEWDY",
    "discord_server": "Software Engineering Career Club @ UW",
    "last_event": "2026-11-09",
    "fields": [
@@ -3187,8 +3253,8 @@
    "instagram": "https://www.instagram.com/super_uw/",
    "website": "https://linktr.ee/superuw",
    "category": "Social",
-   "about": "Student group advocating for Palestinian equality and broader social justice.",
-   "description": "SUPER UW brings together students who advocate for Palestinian self‑determination and wider social justice causes. The club shares statements, news and calls to action on issues such as Gaza, Cuba and Indigenous land rights.",
+   "about": "Student group advocating for Palestinian equality and global solidarity.",
+   "description": "SUPER UW unites students to advocate for Palestinian equality and broader global justice. Their posts call for rallies, solidarity actions, and highlight Indigenous land acknowledgments in Seattle.",
    "logo": "/ig/clubs/super_uw.jpg",
    "last_event": "2026-12-31",
    "fields": []
@@ -3264,6 +3330,8 @@
    "about": "Campus tea club welcoming all to share tea and conversation.",
    "description": "The Tea Club is the official campus group for tea enthusiasts, open to everyone. They share meeting info via Discord and welcome members to enjoy tea together and discuss a variety of topics.",
    "logo": "/ig/clubs/teaclubuw.jpg",
+   "discord": "https://discord.gg/vcTYXYSgaP",
+   "discord_server": "Tea Club",
    "last_event": "2026-12-04",
    "fields": []
   },
@@ -3409,6 +3477,8 @@
    "about": "Student hiking club exploring Washington trails.",
    "description": "UW Hiking Club brings students together for year‑round hikes across Washington, with a Discord community for planning and sharing trail experiences.",
    "logo": "/ig/clubs/hikingclubuw.jpg",
+   "discord": "https://discord.gg/q2YJhRwxPQ",
+   "discord_server": "Hiking Club @ UW",
    "last_event": "2026-11-08",
    "fields": []
   },
@@ -3421,6 +3491,8 @@
    "about": "UW’s first K‑Pop dance cover company, creating performances and choreography.",
    "description": "THE KOMPANY focuses on K‑Pop dance covers, original choreography, and YouTube videos. They hold workshops and auditions to train members and share their work both on campus and online.",
    "logo": "/ig/clubs/thekompanyuw.jpg",
+   "discord": "https://discord.gg/XwmBVCXvzU",
+   "discord_server": "THE KOMPANY",
    "last_event": "2027-01-16",
    "fields": [
     "Arts & Humanities"
@@ -3512,6 +3584,8 @@
    "about": "Local humanitarian and volunteer organization serving Seattle area.",
    "description": "Seattle Tzu Ching (TCCA) is a student group at UW dedicated to humanitarian and volunteer projects in the Seattle community. Join their Discord to connect and get involved.",
    "logo": "/ig/clubs/tzuching_seattle.jpg",
+   "discord": "https://discord.gg/9auuxeGvqW",
+   "discord_server": "⊹₊ Tzu Ching (TCCA) Seattle & UW ˎˊ˗",
    "last_event": "2026-11-19",
    "fields": []
   },
@@ -3788,6 +3862,8 @@
    "about": "Student public interest research and activism group.",
    "description": "WashPIRG at UW is a student‑run public interest research group that advocates for environmental and social issues. Since 1976 they organize campaigns like wildlife crossing legislation and host regular meetings on campus. Members are recognized for their contributions, such as Andrea from the Earth & Energy Campaign.",
    "logo": "/ig/clubs/washpirg_uw.jpg",
+   "discord": "https://discord.gg/V5nrdmB6TT",
+   "discord_server": "UW WashPIRG",
    "last_event": "2026-12-07",
    "fields": []
   },
@@ -3824,7 +3900,7 @@
    "about": "Student‑run sailing club teaching members to sail on Seattle waters.",
    "description": "Washington Yacht Club is a student‑run sailing organization founded in 1948. It offers members the chance to learn to sail on the waters around Seattle.",
    "logo": "/ig/clubs/washingtonyachtclub.jpg",
-   "discord": "https://discord.gg/5uGyJvtXM6",
+   "discord": "https://discord.gg/G7mmRPa6U7",
    "discord_server": "Washington Yacht Club",
    "last_event": "2026-12-20",
    "fields": []
@@ -3976,6 +4052,8 @@
    "handle": "writersinprogressuw",
    "instagram": "https://www.instagram.com/writersinprogressuw/",
    "source": "huskylink",
+   "discord": "https://discord.gg/xdtUe9NsKZ",
+   "discord_server": "Writers in Progress",
    "last_event": "2027-03-08",
    "fields": [
     "Arts & Humanities"

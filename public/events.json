@@ -1,81 +1,6 @@
 {
- "updated": "2026-12-29T22:02",
+ "updated": "2026-12-30T12:30",
  "events": [
-  {
-   "id": "DgGr5LAht1x-0",
-   "title": "Holiday Clinic",
-   "type": "Club",
-   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
-   "where": "Eureka City Gymnastics",
-   "pos": null,
-   "date": "2026-12-29",
-   "start": "09:00",
-   "end": "13:00",
-   "url": "https://www.instagram.com/p/DgGr5LAht1x/",
-   "source": "instagram",
-   "description": "One week left! Gift your son an unforgettable experience this holiday season!",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgGr5LAht1x": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dg-xcTMxine-1",
-   "title": "Q Center Study Hours",
-   "type": "Study",
-   "host": "UW Q Center (@uwqcenter)",
-   "where": "HUB 315",
-   "pos": [
-    47.65537,
-    -122.3051
-   ],
-   "date": "2026-12-29",
-   "start": "11:00",
-   "end": "16:00",
-   "url": "https://www.instagram.com/p/Dg-xcTMxine/",
-   "source": "instagram",
-   "description": "Need a place to study, fuel, or prepare for finals? We’re here in HUB 315 Monday to Thursday 11 am - 4 pm. Open to all queer, trans, and allied students!\n\n#universityofwashington #qcenter #huskies #finalsweek #finals",
-   "image": "/ig/posts/Dg-xcTMxine.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dg-xcTMxine": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DenkLcPFKOB-0",
-   "title": "Washington Holiday Clinic",
-   "type": "Club",
-   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
-   "where": "Emerald City Gym WA",
-   "pos": null,
-   "date": "2026-12-29",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DenkLcPFKOB/",
-   "source": "instagram",
-   "description": "Reminder that the Dawgs are hosting three days of training at @emeraldcity_gymwa, coached by @brody_luskuw and the Dawgs from December 29th to the 31st for the Washington Holiday Clinic! 🐺",
-   "image": "/ig/posts/DenkLcPFKOB.jpg",
-   "likes": 48,
-   "comments": 0,
-   "post_counts": {
-    "DenkLcPFKOB": [
-     48,
-     0
-    ]
-   },
-   "posts": 1
-  },
   {
    "id": "DgGr5LAht1x-1",
    "title": "Holiday Clinic",
@@ -225,6 +150,30 @@
     "DhGlWovMLQ6": [
      289,
      6
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DhjGZ5lnSv1-0",
+   "title": "New Year's Eve Rally",
+   "type": "Hangout",
+   "host": "SUPER UW (@super_uw)",
+   "where": "Seattle Center, Fisher Pavilion",
+   "pos": null,
+   "date": "2026-12-31",
+   "start": "20:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DhjGZ5lnSv1/",
+   "source": "instagram",
+   "description": "From autonomous activists:\nIn this coming new year, we remain committed to fighting for a free and liberated Palestine, from the river to the sea 🇵🇸\n\nRing in the new year with us, bring your noisemakers, flags, pots and pans, energy and voice at Seattle Center, Fisher Pavillion @ 8 pm. See you there!\n\nGlory to the resistance \nGlory to our martyrs \nVictory to Palestine and all struggling peoples of the world 🇵🇸🇱🇧🇮🇷🇨🇺",
+   "image": "/ig/posts/DhjGZ5lnSv1.jpg",
+   "likes": 96,
+   "comments": 1,
+   "post_counts": {
+    "DhjGZ5lnSv1": [
+     96,
+     1
     ]
    },
    "posts": 1

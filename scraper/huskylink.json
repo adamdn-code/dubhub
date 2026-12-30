@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:27",
+ "updated": "2026-12-30T11:41",
  "clubs": [
   {
    "name": "3D4M Collective",
@@ -498,6 +498,14 @@
    "logo": null
   },
   {
+   "name": "American Muslim Medical Student Association at UWSOM",
+   "website": "https://huskylink.washington.edu/mmsa/",
+   "category": "Academic",
+   "about": "The Muslim Medical Student Association (MMSA) at UWSoM is dedicated to fostering an inclusive environment for Muslim…",
+   "description": "The Muslim Medical Student Association (MMSA) at UWSoM is dedicated to fostering an inclusive environment for Muslim medical students to thrive academically, professionally, and spiritually.",
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_602185_Screenshot_20261109_at_54348PM_5d728217-6e61-40f8-8a6e-6a23ac65f684_119204425.png"
+  },
+  {
    "name": "American Pharmacists Association: University of Washington Student Chapter",
    "website": "http://www.pharmacist.com",
    "category": "Academic",
@@ -949,8 +957,8 @@
    "name": "Association of Latino Professionals for America",
    "website": "https://sites.uw.edu/uwalpfa/home/",
    "category": "Business",
-   "about": "ALPFA UW serves to enhance both the personal and professionals development of our members in their journey to becoming…",
-   "description": "ALPFA UW serves to enhance both the personal and professionals development of our members in their journey to becoming Leaders for Impact.",
+   "about": "The ALPFA University of Washington Chapter is dedicated to empowering aspiring professionals of all Latine identities…",
+   "description": "The ALPFA University of Washington Chapter is dedicated to empowering aspiring professionals of all Latine identities and backgrounds. Our mission is to provide members with the resources, support, and opportunities needed to become impactful changemakers and leaders in their careers. We achieve this by fostering connections with companies and professionals who share our commitment to diversity and inclusion, bridging the gap between our members and their future successes.",
    "logo": null
   },
   {
@@ -2359,7 +2367,7 @@
    "category": "Service",
    "about": "We work to increase access to menstrual care and education by developing global partnerships, cultivating Social…",
    "description": "We work to increase access to menstrual care and education by developing global partnerships, cultivating Social Enterprises, mobilizing volunteers, and innovating sustainable solutions for menstruation.",
-   "logo": null
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_630772_Untitled_design_4_9a8399c4-140d-41c1-87b5-e9b27f9d0677_1218174446.png"
   },
   {
    "name": "Dead Elk Society",
@@ -5495,7 +5503,7 @@
    "category": "Academic",
    "about": "The Microphiles Journal is an undergraduate microbiology journal put together entirely by students, aiming to showcase…",
    "description": "The Microphiles Journal is an undergraduate microbiology journal put together entirely by students, aiming to showcase the diversity of microbiology to all audiences while providing an opportunity for students to develop different skills.",
-   "logo": null
+   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_606515_Microphiles_Logo_ed1d148f-0d34-4856-ae1c-2c47361901e1_123015636.png"
   },
   {
    "name": "Middle Eastern and South Asian Law Student Association",
@@ -5704,14 +5712,6 @@
    "about": "A group of students who enjoy singing pop songs arranged for choir and A cappella.",
    "description": "A group of students who enjoy singing pop songs arranged for choir and A cappella.",
    "logo": null
-  },
-  {
-   "name": "Muslim Medical Student Association at UWSOM",
-   "website": "https://huskylink.washington.edu/mmsa/",
-   "category": "Academic",
-   "about": "The Muslim Medical Student Association (MMSA) at UWSoM is dedicated to fostering an inclusive environment for Muslim…",
-   "description": "The Muslim Medical Student Association (MMSA) at UWSoM is dedicated to fostering an inclusive environment for Muslim medical students to thrive academically, professionally, and spiritually.",
-   "logo": "https://huskylink.washington.edu/upload/washington/2026/s2_image_upload_602185_Screenshot_20261109_at_54348PM_5d728217-6e61-40f8-8a6e-6a23ac65f684_119204425.png"
   },
   {
    "name": "Muslim PreDental Association at UW",

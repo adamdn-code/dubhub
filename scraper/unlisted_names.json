@@ -63,6 +63,12 @@
   "handle": null,
   "checked": "2026-11-27"
  },
+ "Alpha Taus": {
+  "status": "new",
+  "by": [
+   "UW Chi Sigma Alpha (@uwchisigs)"
+  ]
+ },
  "Alpha Upsilon Undines": {
   "status": "none",
   "by": [
@@ -808,10 +814,12 @@
   "checked": "2026-12-24"
  },
  "RCA": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Communists at UW (@communistsatuw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-30"
  },
  "RCSA": {
   "status": "found",
