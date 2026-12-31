@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:30",
+ "updated": "2026-12-30T18:21",
  "applications": [
   {
    "id": "DeiQCYesjVY",
@@ -98,6 +98,18 @@
    "category": "Social"
   },
   {
+   "id": "Dhlr5U7xyRu",
+   "host": "UW Pre-Pharmacy Club (@uwprepharmacy)",
+   "for": "General executives",
+   "kind": "Officer & board",
+   "deadline": "2027-01-04",
+   "link": "https://linktr.ee/uwprepharm",
+   "post": "https://www.instagram.com/p/Dhlr5U7xyRu/",
+   "posted": "2026-12-30",
+   "logo": "/ig/clubs/uwprepharmacy.jpg",
+   "category": "Academic"
+  },
+  {
    "id": "DgygC3mxP5l",
    "host": "UW GPSS (@gpssuw)",
    "for": "Budget & Office Director",
@@ -168,6 +180,18 @@
    "posted": "2026-12-28",
    "logo": "/ig/clubs/uwson.jpg",
    "category": "Academic"
+  },
+  {
+   "id": "DhjfF3kvyQl",
+   "host": "New Student and Transfer Programs (@uwnstp)",
+   "for": "FIG leader",
+   "kind": "Officer & board",
+   "deadline": "2027-01-25",
+   "link": "https://nstp.uw.edu/apply",
+   "post": "https://www.instagram.com/p/DhjfF3kvyQl/",
+   "posted": "2026-12-29",
+   "logo": "/ig/clubs/uwnstp.jpg",
+   "category": "Other"
   },
   {
    "id": "Df5iJxPGQD8",

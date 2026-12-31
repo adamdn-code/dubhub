@@ -64,10 +64,12 @@
   "checked": "2026-11-27"
  },
  "Alpha Taus": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW Chi Sigma Alpha (@uwchisigs)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-30"
  },
  "Alpha Upsilon Undines": {
   "status": "none",
