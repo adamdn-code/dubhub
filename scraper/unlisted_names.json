@@ -848,10 +848,12 @@
   "checked": "2026-12-26"
  },
  "Replit": {
-  "status": "new",
+  "status": "none",
   "by": [
    "the list of companies' campus programs"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-31"
  },
  "SARVA": {
   "status": "none",
