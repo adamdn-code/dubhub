@@ -864,16 +864,20 @@
   "checked": "2026-11-14"
  },
  "Saturnian Alpha Sigma": {
-  "status": "new",
+  "status": "none",
   "by": [
    "UW Chi Sigma Alpha (@uwchisigs)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-31"
  },
  "Save Khmer at UW": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Khmer Student Association UW (@khsauw)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2026-12-31"
  },
  "Seattle Alpha Education Foundation": {
   "status": "new",
