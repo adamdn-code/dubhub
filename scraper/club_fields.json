@@ -235,7 +235,7 @@
 },
 "alphaphialphafraternityincorporated": {
 "fields": [],
-"from": "Alpha Phi Alpha Fraternity Incorporated|Fraternity chapter fostering brotherhood, scholarship, leadership, and service."
+"from": "Alpha Phi Alpha Fraternity Incorporated|A historic Alpha Phi Alpha fraternity chapter fostering brotherhood, scholarship, and service at UW."
 },
 "alphaphiomegagammaalpha": {
 "fields": [],
@@ -440,7 +440,7 @@
 },
 "animenation": {
 "fields": [],
-"from": "Anime Nation at the University of Washington|Community for UW anime, manga, and gaming fans."
+"from": "Anime Nation at the University of Washington|Brings UW anime, manga, and gaming fans together with events and merch."
 },
 "anticinemacinemaclub": {
 "fields": [
@@ -1120,7 +1120,7 @@
 "fields": [
 "Social Sciences"
 ],
-"from": "Center for International Relations and Cultural Leadership Exchange|Promotes cultural engagement and global awareness for Huskies."
+"from": "Center for International Relations and Cultural Leadership Exchange|Promotes cultural engagement and global experiences for Huskies."
 },
 "centralasianstudentassociation": {
 "fields": [],
@@ -1509,7 +1509,7 @@
 "fields": [
 "Computing & Math"
 ],
-"from": "Data Science Society at UW|Student society exploring data science via projects, teams, and meetings."
+"from": "Data Science Society at UW|Explore data science through projects, research, and team collaborations."
 },
 "dawgpack": {
 "fields": [],
@@ -4282,10 +4282,9 @@
 },
 "productspace": {
 "fields": [
-"Business",
-"Computing & Math"
+"Business"
 ],
-"from": "Product Space|Develops product leadership skills for students interested in tech and business."
+"from": "Product Space|Develop product leadership skills and network with peers."
 },
 "programonclimatechangeundergraduatecohort": {
 "fields": [
@@ -6384,8 +6383,10 @@
 "from": "SUPER UW|Student group advocating for Palestinian equality and global solidarity."
 },
 "sds": {
-"fields": [],
-"from": "University of Washington SDS|Student chapter advocating democratic society and Palestinian solidarity."
+"fields": [
+"Social Sciences"
+],
+"from": "University of Washington SDS|Student group advocating for democratic activism and social justice."
 },
 "gwssrso": {
 "fields": [
@@ -6395,10 +6396,9 @@
 },
 "claudebuilderclubseattle": {
 "fields": [
-"Engineering",
 "Computing & Math"
 ],
-"from": "Claude Builder Club @ UW Seattle|Learns and builds AI projects using Claude AI platform."
+"from": "Claude Builder Club @ UW Seattle|Learn and build AI applications with Claude AI."
 },
 "boxing": {
 "fields": [],
@@ -6425,7 +6425,7 @@
 "fields": [
 "Business"
 ],
-"from": "Muslim in Business at the University of Washington|Community for Muslim and all students interested in business."
+"from": "Muslim in Business at the University of Washington|Community for Muslim students interested in business and finance."
 },
 "aiche": {
 "fields": [
@@ -6439,5 +6439,9 @@
 "Computing & Math"
 ],
 "from": "HCDEsa|Undergraduate association for Human Centered Design & Engineering students."
+},
+"kendamaclub": {
+"fields": [],
+"from": "Kendama Club at UW|Practice and play kendama, a Japanese cup‑and‑ball skill toy."
 }
 }

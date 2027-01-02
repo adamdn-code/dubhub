@@ -142,8 +142,8 @@
    "instagram": "https://www.instagram.com/uwalphas/",
    "website": "https://docs.google.com/forms/d/e/1FAIpQLSepGMjT229wcPOX9u_C2uv3XLWatnTWtFuXRrLprr62Ui6Z9g/viewform?usp=dialog",
    "category": "Greek Life",
-   "about": "Fraternity chapter fostering brotherhood, scholarship, leadership, and service.",
-   "description": "Alpha Xi is the 35th house of Alpha Phi Alpha Fraternity at UW, founded in 1939. The chapter emphasizes brotherhood, scholarship, leadership, and service, hosting events that connect members across generations and mentor high‑school students. Members also participate in regional conferences and alumni gatherings.",
+   "about": "A historic Alpha Phi Alpha fraternity chapter fostering brotherhood, scholarship, and service at UW.",
+   "description": "Alpha Xi is the UW chapter of Alpha Phi Alpha, the first intercollegiate Black fraternity. It promotes brotherhood, scholarship, leadership, and community service, and members mentor high‑school students and attend regional conferences. The chapter celebrates a long legacy of service and leadership on campus.",
    "logo": "/ig/clubs/uwalphas.jpg",
    "last_event": "2026-11-16",
    "fields": []
@@ -264,8 +264,8 @@
    "instagram": "https://www.instagram.com/animenationuw/",
    "website": "http://linktr.ee/anuw",
    "category": "Cultural",
-   "about": "Community for UW anime, manga, and gaming fans.",
-   "description": "Anime Nation UW unites the campus’s anime, manga, and gaming enthusiasts through meet‑ups, drafts, and creative fan projects. Their lively gatherings keep the fandom spirit thriving.",
+   "about": "Brings UW anime, manga, and gaming fans together with events and merch.",
+   "description": "Anime Nation UW unites the campus anime, manga, and gaming community. They host fun activities like hoodie design contests, fan‑dub sessions, and game hangouts, letting members share their love for anime culture. Join for a lively, creative space where fans can connect and showcase their passion.",
    "logo": "/ig/clubs/animenationuw.jpg",
    "discord": "https://discord.gg/JSBdQfM",
    "discord_server": "Anime Nation UW",
@@ -776,10 +776,10 @@
    "instagram": "https://www.instagram.com/uwcircle/",
    "website": "https://linktr.ee/uwcircle",
    "category": "Cultural",
-   "about": "Promotes cultural engagement and global awareness for Huskies.",
-   "description": "UW CIRCLE creates events and resources that celebrate cultural diversity and prepare students for a global future. Join to meet new friends, explore traditions, and engage in meaningful conversations.",
+   "about": "Promotes cultural engagement and global experiences for Huskies.",
+   "description": "UW CIRCLE encourages cultural participation through events like Global Casino Night and seasonal activities. The group offers resources for students to connect, learn, and thrive in a global future.",
    "logo": "/ig/clubs/uwcircle.jpg",
-   "last_event": "2026-12-19",
+   "last_event": "2027-01-09",
    "fields": [
     "Social Sciences"
    ]
@@ -909,12 +909,11 @@
    "instagram": "https://www.instagram.com/claude.uofwa/",
    "website": "https://discord.gg/ggZrNu55F",
    "category": "Tech",
-   "about": "Learns and builds AI projects using Claude AI platform.",
-   "description": "Claude Builder Club provides students with opportunities to learn and create AI applications using Claude AI. The club is supported by Claude AI and welcomes members interested in hands‑on AI development.",
+   "about": "Learn and build AI applications with Claude AI.",
+   "description": "Claude Builder Club offers hands‑on learning to create AI‑powered tools using Claude AI. Backed by the Claude team, the club shares portfolio events and resources for members to showcase their work.",
    "logo": "/ig/clubs/claude.uofwa.jpg",
    "last_event": "2026-11-30",
    "fields": [
-    "Engineering",
     "Computing & Math"
    ]
   },
@@ -1067,9 +1066,9 @@
    "handle": "data_science_society_uw",
    "instagram": "https://www.instagram.com/data_science_society_uw/",
    "website": "https://data-science-society-at-uw.github.io/club-website/",
-   "category": "Academic",
-   "about": "Student society exploring data science via projects, teams, and meetings.",
-   "description": "The Data Science Society introduces members to data science through six specialized teams, from consulting to research. They host general meetings each semester to share the club’s history and spark collaboration.",
+   "category": "Tech",
+   "about": "Explore data science through projects, research, and team collaborations.",
+   "description": "The Data Science Society connects students with research and consulting opportunities in data science. Members join tracks like research navigation or independent projects and participate in team meetings and workshops.",
    "logo": "/ig/clubs/data_science_society_uw.jpg",
    "last_event": "2026-11-19",
    "fields": [
@@ -2114,6 +2113,18 @@
    "fields": []
   },
   {
+   "name": "Kendama Club at UW",
+   "handle": "uwkendama",
+   "instagram": "https://www.instagram.com/uwkendama/",
+   "website": "https://discord.gg/B2GrWNudq",
+   "category": "Sports",
+   "about": "Practice and play kendama, a Japanese cup‑and‑ball skill toy.",
+   "description": "Kendama Club gathers students and locals for weekly jam sessions to practice the kendama. Meetups are held on Fridays and special events feature guest players.",
+   "logo": "/ig/clubs/uwkendama.jpg",
+   "last_event": "2027-01-02",
+   "fields": []
+  },
+  {
    "name": "Khmer Student Association",
    "handle": "khsauw",
    "instagram": "https://www.instagram.com/khsauw/",
@@ -2404,8 +2415,8 @@
    "instagram": "https://www.instagram.com/uw.mib/",
    "website": "https://docs.google.com/forms/d/e/1FAIpQLSf_e1qPm907RlGYr-3lcMXENAkRvp9PWG-YooY8KMa2BaIPOw/viewform?usp=publish-editor",
    "category": "Business",
-   "about": "Community for Muslim and all students interested in business.",
-   "description": "Muslim in Business connects students who share an interest in business and Islamic values. They host events like halal wealth‑building workshops and provide networking opportunities with free food and guest speakers.",
+   "about": "Community for Muslim students interested in business and finance.",
+   "description": "Muslim in Business provides a supportive space for Muslim students pursuing business careers. They host events like halal investing workshops and community service activities such as feeding drives.",
    "logo": "/ig/clubs/uw.mib.jpg",
    "last_event": "2026-12-09",
    "fields": [
@@ -2815,13 +2826,12 @@
    "instagram": "https://www.instagram.com/uwproductspace/",
    "website": "https://docs.google.com/document/d/1ygdqFs5zO052P20lyYbcLxsjXCGjzVycLry7ZfxJuQY/edit?tab=t.0",
    "category": "Business",
-   "about": "Develops product leadership skills for students interested in tech and business.",
-   "description": "Product Space cultivates tomorrow’s product leaders and connects a nationwide family of students. Events explore tech, consulting, AI, and product topics, and members enjoy retreats together.",
+   "about": "Develop product leadership skills and network with peers.",
+   "description": "Product Space cultivates tomorrow’s product leaders through workshops, networking events, and a tight‑knit community. They run recruitment cycles each winter and host sessions on product fundamentals, casing, and career building.",
    "logo": "/ig/clubs/uwproductspace.jpg",
-   "last_event": "2026-12-01",
+   "last_event": "2027-01-07",
    "fields": [
-    "Business",
-    "Computing & Math"
+    "Business"
    ]
   },
   {
@@ -3665,12 +3675,14 @@
    "handle": "uw_sds",
    "instagram": "https://www.instagram.com/uw_sds/",
    "website": null,
-   "category": "Social",
-   "about": "Student chapter advocating democratic society and Palestinian solidarity.",
-   "description": "UW SDS is a campus chapter of Students for a Democratic Society, promoting progressive politics and social justice. The group shares news, organizes discussions, and supports causes such as Palestinian rights.",
+   "category": "Service",
+   "about": "Student group advocating for democratic activism and social justice.",
+   "description": "University of Washington SDS mobilizes students around democratic and social‑justice causes. They organize emergency protests and actions supporting global issues like Iran and Cuba.",
    "logo": "/ig/clubs/uw_sds.jpg",
-   "last_event": "2026-12-02",
-   "fields": []
+   "last_event": "2027-01-02",
+   "fields": [
+    "Social Sciences"
+   ]
   },
   {
    "name": "Urban Accessibility Group",

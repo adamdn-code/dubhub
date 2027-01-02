@@ -1,183 +1,6 @@
 {
- "updated": "2026-12-31T22:43",
+ "updated": "2027-01-01T21:50",
  "events": [
-  {
-   "id": "DgGr5LAht1x-2",
-   "title": "Holiday Clinic",
-   "type": "Club",
-   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
-   "where": "Eureka City Gymnastics",
-   "pos": null,
-   "date": "2026-12-31",
-   "start": "09:00",
-   "end": "13:00",
-   "url": "https://www.instagram.com/p/DgGr5LAht1x/",
-   "source": "instagram",
-   "description": "One week left! Gift your son an unforgettable experience this holiday season!",
-   "image": null,
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "DgGr5LAht1x": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dg-xcTMxine-3",
-   "title": "Q Center Study Hours",
-   "type": "Study",
-   "host": "UW Q Center (@uwqcenter)",
-   "where": "HUB 315",
-   "pos": [
-    47.65537,
-    -122.3051
-   ],
-   "date": "2026-12-31",
-   "start": "11:00",
-   "end": "16:00",
-   "url": "https://www.instagram.com/p/Dg-xcTMxine/",
-   "source": "instagram",
-   "description": "Need a place to study, fuel, or prepare for finals? We’re here in HUB 315 Monday to Thursday 11 am - 4 pm. Open to all queer, trans, and allied students!\n\n#universityofwashington #qcenter #huskies #finalsweek #finals",
-   "image": "/ig/posts/Dg-xcTMxine.jpg",
-   "likes": null,
-   "comments": null,
-   "post_counts": {
-    "Dg-xcTMxine": [
-     null,
-     null
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DhlrrqrNSbi-0",
-   "title": "Mass at Newman",
-   "type": "Club",
-   "host": "Catholic Newman Center @ Univ. of Washington (@uwnewman)",
-   "where": "Newman Center",
-   "pos": [
-    47.66168,
-    -122.3062
-   ],
-   "date": "2026-12-31",
-   "start": "17:30",
-   "end": null,
-   "url": "https://www.instagram.com/p/DhlrrqrNSbi/",
-   "source": "instagram",
-   "description": "January 1st is the Feast of Mary, Mother of God! It is a Holy Day of Obligation, so we hope to see you at Mass- either at Newman or Blessed Sacrament!\nBlessed Mother Mary, pray for us!",
-   "image": "/ig/posts/DhlrrqrNSbi.jpg",
-   "likes": 16,
-   "comments": 0,
-   "post_counts": {
-    "DhlrrqrNSbi": [
-     16,
-     0
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DhGlWovMLQ6-0",
-   "title": "New Year Same Genocide",
-   "type": "Hangout",
-   "host": "SUPER UW (@super_uw)",
-   "where": "Seattle Center",
-   "pos": [
-    47.62125,
-    -122.34974
-   ],
-   "date": "2026-12-31",
-   "start": "20:00",
-   "end": null,
-   "url": "https://www.instagram.com/p/DhGlWovMLQ6/",
-   "source": "instagram",
-   "description": "via autonomous organizers: ‼️NEW YEAR SAME GENOCIDE‼️\n\nFriends, comrades, and people of Greater Seattle, we raise our voices in resistance to the expansionist, terr.orist zi.onist entity.\n\nThe occupying enemy continues to spread its terror across the Levant. From Ga.za and all over the Palestinian land to Lebanon, it mar.tyrs people of the land, levels towns and homes to the ground, and destroys all that comes in its path.\n\nWe speak up for the people of the land. \nWe speak up for the honorable resistance.\nWe speak up until our land is free.\n \nDate: Thursday, December 31st, 2026 at 8PM\nLocation: Seattle Center\n\nRESIST • LIBERATE • RETURN \n\n🇵🇸 LONG LIVE PALESTINE 🇵🇸\n🇱🇧 LONG LIVE LEBANON 🇱🇧\n💚 LONG LIVE THE RE.SISTANCE 💛",
-   "image": "/ig/posts/DhGlWovMLQ6.jpg",
-   "likes": 289,
-   "comments": 6,
-   "post_counts": {
-    "DhGlWovMLQ6": [
-     289,
-     6
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DhjGZ5lnSv1-0",
-   "title": "New Year's Eve Rally",
-   "type": "Hangout",
-   "host": "SUPER UW (@super_uw)",
-   "where": "Seattle Center, Fisher Pavilion",
-   "pos": null,
-   "date": "2026-12-31",
-   "start": "20:00",
-   "end": null,
-   "url": "https://www.instagram.com/p/DhjGZ5lnSv1/",
-   "source": "instagram",
-   "description": "From autonomous activists:\nIn this coming new year, we remain committed to fighting for a free and liberated Palestine, from the river to the sea 🇵🇸\n\nRing in the new year with us, bring your noisemakers, flags, pots and pans, energy and voice at Seattle Center, Fisher Pavillion @ 8 pm. See you there!\n\nGlory to the resistance \nGlory to our martyrs \nVictory to Palestine and all struggling peoples of the world 🇵🇸🇱🇧🇮🇷🇨🇺",
-   "image": "/ig/posts/DhjGZ5lnSv1.jpg",
-   "likes": 96,
-   "comments": 1,
-   "post_counts": {
-    "DhjGZ5lnSv1": [
-     96,
-     1
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "Dhos2evJY5K-0",
-   "title": "New Year Countdown",
-   "type": "Hangout",
-   "host": "SUPER UW (@super_uw)",
-   "where": "Seattle Center, Fisher Pavilion",
-   "pos": null,
-   "date": "2026-12-31",
-   "start": "20:00",
-   "end": null,
-   "url": "https://www.instagram.com/p/Dhos2evJY5K/",
-   "source": "instagram",
-   "description": "Tonight! \n\nRing in the new year with us, bring your noisemakers, flags, pots and pans, energy and voice at Seattle Center, Fisher Pavillion @ 8 pm. See you there!\n\nGlory to the resistance \nGlory to our martyrs \nVictory to Palestine and all struggling peoples of the world 🇵🇸🇱🇧🇮🇷🇨🇺",
-   "image": "/ig/posts/Dhos2evJY5K.jpg",
-   "likes": 41,
-   "comments": 0,
-   "post_counts": {
-    "Dhos2evJY5K": [
-     41,
-     0
-    ]
-   },
-   "posts": 1
-  },
-  {
-   "id": "DenkLcPFKOB-2",
-   "title": "Washington Holiday Clinic",
-   "type": "Club",
-   "host": "Washington Men's Gymnastics (@washingtonmensgymnastics)",
-   "where": "Emerald City Gym WA",
-   "pos": null,
-   "date": "2026-12-31",
-   "start": null,
-   "end": null,
-   "url": "https://www.instagram.com/p/DenkLcPFKOB/",
-   "source": "instagram",
-   "description": "Reminder that the Dawgs are hosting three days of training at @emeraldcity_gymwa, coached by @brody_luskuw and the Dawgs from December 29th to the 31st for the Washington Holiday Clinic! 🐺",
-   "image": "/ig/posts/DenkLcPFKOB.jpg",
-   "likes": 48,
-   "comments": 0,
-   "post_counts": {
-    "DenkLcPFKOB": [
-     48,
-     0
-    ]
-   },
-   "posts": 1
-  },
   {
    "id": "DhlrrqrNSbi-1",
    "title": "Mass at Newman",
@@ -252,6 +75,60 @@
     "DhPMrMYRR2E": [
      60,
      1
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DhqTAY1AfvL-0",
+   "title": "First Jam of the Year",
+   "type": "Game night",
+   "host": "Kendama Club at UW (@uwkendama)",
+   "where": "Denny Field",
+   "pos": [
+    47.65976,
+    -122.30581
+   ],
+   "date": "2027-01-02",
+   "start": "13:00",
+   "end": null,
+   "url": "https://www.instagram.com/p/DhqTAY1AfvL/",
+   "source": "instagram",
+   "description": "FIRST JAM OF THE YEAR!!\n\nSaturday Denny Field 1pm\n\nWeather should be decent at 1! See you there!\n\n#uwkendama",
+   "image": "/ig/posts/DhqTAY1AfvL.jpg",
+   "likes": 18,
+   "comments": 1,
+   "post_counts": {
+    "DhqTAY1AfvL": [
+     18,
+     1
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dhrcg_DRMqS-0",
+   "title": "Emergency Protest No War on Iran",
+   "type": "Club",
+   "host": "University of Washington SDS (@uw_sds)",
+   "where": "Westlake Park",
+   "pos": [
+    47.61091,
+    -122.33699
+   ],
+   "date": "2027-01-02",
+   "start": "14:30",
+   "end": null,
+   "url": "https://www.instagram.com/p/Dhrcg_DRMqS/",
+   "source": "instagram",
+   "description": "📢EMERGENCY PROTEST ALERT!\nThe U.S. and Israel have launched renewed strikes on Iran! Meet us in the streets at 2:30pm, Saturday January 2 at Westlake Park for an emergency protest to demand:\n🇮🇷NO WAR ON IRAN!",
+   "image": "/ig/posts/Dhrcg_DRMqS.jpg",
+   "likes": 3,
+   "comments": 0,
+   "post_counts": {
+    "Dhrcg_DRMqS": [
+     3,
+     0
     ]
    },
    "posts": 1
@@ -466,6 +343,33 @@
    "posts": 1
   },
   {
+   "id": "Dhq0-SRGgPN-0",
+   "title": "Intro to Product + Product Space",
+   "type": "Club",
+   "host": "Product Space @ UW (@uwproductspace)",
+   "where": "Paccar Hall 294",
+   "pos": [
+    47.65909,
+    -122.30867
+   ],
+   "date": "2027-01-05",
+   "start": "19:00",
+   "end": "20:00",
+   "url": "https://www.instagram.com/p/Dhq0-SRGgPN/",
+   "source": "instagram",
+   "description": "Winter recruitment is our second and final cycle, and it all kicks off next week!\n\nDates to mark:\nTue 1/5: Intro to Product + Product Space | 7–8 PM, Paccar Hall 294\nWed 1/6: Networking | 7–8 PM, Paccar Hall 390\nThu 1/7: Intro to Casing | 7–8 PM, Founders Hall 170\n\n✨Fri 1/8: Applications due✨\n\nWhether you’re into design, PM, or engineering, come meet us and see what we’re about. Looking forward to meeting you guys starting Tuesday!\n\n#uofwa #uw #seattle #productspace #uwproductspace",
+   "image": "/ig/posts/Dhq0-SRGgPN.jpg",
+   "likes": 26,
+   "comments": 1,
+   "post_counts": {
+    "Dhq0-SRGgPN": [
+     26,
+     1
+    ]
+   },
+   "posts": 1
+  },
+  {
    "id": "DgbMtPtGDkS-0",
    "title": "FLAxAI Kick-Off",
    "type": "Club",
@@ -559,7 +463,7 @@
    "url": "https://www.instagram.com/p/DhbWGyPjzl9/",
    "source": "instagram",
    "description": "LOWER VOICES, we have a couple spots open for winter quarter!! sign up for auditions via link in bio! see you soon ;)\n(caveat, we currently only have space to hold auditions for LOWER VOICES—basses, baris, tenors—not upper voices!)",
-   "image": "/ig/posts/DhbWGyPjzl9.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -624,6 +528,33 @@
    "aliases": [
     "DhmR1H7mK8B-0"
    ]
+  },
+  {
+   "id": "Dhq0-SRGgPN-1",
+   "title": "Networking",
+   "type": "Club",
+   "host": "Product Space @ UW (@uwproductspace)",
+   "where": "Paccar Hall 390",
+   "pos": [
+    47.65909,
+    -122.30867
+   ],
+   "date": "2027-01-06",
+   "start": "19:00",
+   "end": "20:00",
+   "url": "https://www.instagram.com/p/Dhq0-SRGgPN/",
+   "source": "instagram",
+   "description": "Winter recruitment is our second and final cycle, and it all kicks off next week!\n\nDates to mark:\nTue 1/5: Intro to Product + Product Space | 7–8 PM, Paccar Hall 294\nWed 1/6: Networking | 7–8 PM, Paccar Hall 390\nThu 1/7: Intro to Casing | 7–8 PM, Founders Hall 170\n\n✨Fri 1/8: Applications due✨\n\nWhether you’re into design, PM, or engineering, come meet us and see what we’re about. Looking forward to meeting you guys starting Tuesday!\n\n#uofwa #uw #seattle #productspace #uwproductspace",
+   "image": "/ig/posts/Dhq0-SRGgPN.jpg",
+   "likes": 26,
+   "comments": 1,
+   "post_counts": {
+    "Dhq0-SRGgPN": [
+     26,
+     1
+    ]
+   },
+   "posts": 1
   },
   {
    "id": "DhRVJH_hzde-0",
@@ -726,6 +657,33 @@
     "DhmcC5lgeYy": [
      2,
      0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "Dhq0-SRGgPN-2",
+   "title": "Intro to Casing",
+   "type": "Club",
+   "host": "Product Space @ UW (@uwproductspace)",
+   "where": "Founders Hall 170",
+   "pos": [
+    47.65882,
+    -122.30706
+   ],
+   "date": "2027-01-07",
+   "start": "19:00",
+   "end": "20:00",
+   "url": "https://www.instagram.com/p/Dhq0-SRGgPN/",
+   "source": "instagram",
+   "description": "Winter recruitment is our second and final cycle, and it all kicks off next week!\n\nDates to mark:\nTue 1/5: Intro to Product + Product Space | 7–8 PM, Paccar Hall 294\nWed 1/6: Networking | 7–8 PM, Paccar Hall 390\nThu 1/7: Intro to Casing | 7–8 PM, Founders Hall 170\n\n✨Fri 1/8: Applications due✨\n\nWhether you’re into design, PM, or engineering, come meet us and see what we’re about. Looking forward to meeting you guys starting Tuesday!\n\n#uofwa #uw #seattle #productspace #uwproductspace",
+   "image": "/ig/posts/Dhq0-SRGgPN.jpg",
+   "likes": 26,
+   "comments": 1,
+   "post_counts": {
+    "Dhq0-SRGgPN": [
+     26,
+     1
     ]
    },
    "posts": 1
@@ -835,7 +793,7 @@
    "source": "huskylink",
    "description": "Tryouts for the first ever UW club basketball team!\nDon't worry, everyone will make a team, I just need to see what our skill level looks like so I can place us in the appropriate league\nContact me if you're interested but unable to make it, we will work out alternate arrangements",
    "image": null,
-   "rsvps": 0
+   "rsvps": 1
   },
   {
    "id": "DhGTDbCGNf6-1",
@@ -877,7 +835,7 @@
    "url": "https://www.instagram.com/p/DhdvCnlHYzw/",
    "source": "instagram",
    "description": "How about starting winter quarter on a high note? \n\nCome unwind with fellow graduate and professional students for some Karaoke, drinks, and snacks! \nRSVP with the link in bio!",
-   "image": "/ig/posts/DhdvCnlHYzw.jpg",
+   "image": null,
    "likes": null,
    "comments": null,
    "post_counts": {
@@ -988,6 +946,30 @@
    "post_counts": {
     "DhbVaaxt6IY": [
      42,
+     0
+    ]
+   },
+   "posts": 1
+  },
+  {
+   "id": "DhpU-RkNWO2-0",
+   "title": "Global Casino Night",
+   "type": "Game night",
+   "host": "UW CIRCLE (@uwcircle)",
+   "where": "Denny Room, Oak Hall",
+   "pos": null,
+   "date": "2027-01-09",
+   "start": "17:30",
+   "end": "20:30",
+   "url": "https://www.instagram.com/p/DhpU-RkNWO2/",
+   "source": "instagram",
+   "description": "Join us for CIRCLE’s Global “Casino” Night 🎰, welcoming new and returning Huskies to Winter 2027 with an exciting evening of games from around the world!\n\nCome play, make new friends, and enjoy a fun-filled evening! You’ll also have the chance to compete for exclusive prizes throughout the event, with food and drinks provided to keep the festivities going. We encourage everyone to dress to impress in suits, dresses, or cultural attire. \n\nDISCLAIMER‼️: No real money is involved in this event. There are no buy-ins or monetary exchanges. Please be cautious of anyone attempting to sell raffles or chips.\n\nThis event is made possible by our generous sponsors, Bank of America and Husky Mobile! Visit their stations during the event for additional opportunities to win exciting prizes.\n\n📍Location: Denny Room, Oak Hall\n🗓️ Date: Saturday, January 9, 2027\n⏰ Time: 5:30 - 8:30 PM\nRegistration link: https://forms.gle/yTbTVEA9WfcUp5Ln9",
+   "image": "/ig/posts/DhpU-RkNWO2.jpg",
+   "likes": 3,
+   "comments": 0,
+   "post_counts": {
+    "DhpU-RkNWO2": [
+     3,
      0
     ]
    },

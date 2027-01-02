@@ -247,6 +247,12 @@
   "handle": null,
   "checked": "2026-11-16"
  },
+ "Claude Builders Club": {
+  "status": "new",
+  "by": [
+   "Women in Computing @ UW Seattle (@uw.wic)"
+  ]
+ },
  "Coed Bible Studies": {
   "status": "none",
   "by": [
@@ -880,10 +886,12 @@
   "checked": "2026-12-31"
  },
  "Seattle Alpha Education Foundation": {
-  "status": "new",
+  "status": "none",
   "by": [
    "Alpha Xi (AΞ) Chapter of AΦA (@uwalphas)"
-  ]
+  ],
+  "handle": null,
+  "checked": "2027-01-01"
  },
  "Seattle Sigma Gamma Rho": {
   "status": "new",
@@ -1161,6 +1169,12 @@
   "status": "new",
   "by": [
    "RAVISHING Rho Lambda Zeta 💙 (@rlz1920)"
+  ]
+ },
+ "ZLAM": {
+  "status": "new",
+  "by": [
+   "ZETA TAU ALPHA (@uwzeta)"
   ]
  }
 }
